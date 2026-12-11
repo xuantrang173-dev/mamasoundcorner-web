@@ -16,7 +16,9 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
   <div class="detail">
     <div>
       {p.images?.length ? (<>
-        <div class="shot main"><img id="mainImg" src={p.images[0]} alt={`${p.title} - ảnh sản phẩm`} width="720" height="720" /></div>
+        <div class="shot main"><img id="mainImg" src={p.images[0]} alt={`${p.title} - ảnh sản phẩm`} width="720" height="720" />
+          {p.images.length > 1 && <><button type="button" class="nav prev" data-step="-1" aria-label="Ảnh trước">‹</button><button type="button" class="nav next" data-step="1" aria-label="Ảnh sau">›</button><span class="count" id="imgCount">1 / {p.images.length}</span></>}
+        </div>
         <div class="thumbs">{p.images.map((src, i) => <button type="button" class="shot" data-src={src} aria-label={`Xem ảnh ${i + 1}`}><img src={src} alt="" loading="lazy" width="180" height="180" /></button>)}</div>
       </>) : <div style="aspect-ratio:4/5"><Cover title={p.title} sub="Mama Sound Corner" color={p.color} big /></div>}
     </div>
@@ -52,10 +54,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       </tbody></table></div>
     </div>
   </div>
-  {p.covers && <>
-    <h2 style="margin-top:40px">Trọn bộ {p.covers.length} cuốn</h2>
-    <div class="covers">{p.covers.map((c) => <figure><div class="shot"><img src={c.src} alt={`Bìa ${c.t}`} loading="lazy" width="480" height="338" /></div><figcaption>{c.t}</figcaption></figure>)}</div>
-  </>}
   <h2 style="margin-top:40px">Học liệu khác</h2>
   <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}><span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
 </div></section>
@@ -67,8 +65,17 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
     f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label') || 'Video';
     f.className = 'yt'; b.replaceWith(f);
   }));
-  document.querySelectorAll<HTMLButtonElement>('.thumbs [data-src]').forEach((b) => b.addEventListener('click', () => {
-    const m = document.getElementById('mainImg') as HTMLImageElement | null; if (m) m.src = b.dataset.src!;
-  }));
+  const th = [...document.querySelectorAll<HTMLButtonElement>('.thumbs [data-src]')];
+  let cur = 0;
+  const show = (i: number) => {
+    cur = (i + th.length) % th.length;
+    (document.getElementById('mainImg') as HTMLImageElement).src = th[cur].dataset.src!;
+    th.forEach((t, k) => t.classList.toggle('on', k === cur));
+    th[cur].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    const c = document.getElementById('imgCount'); if (c) c.textContent = `${cur + 1} / ${th.length}`;
+  };
+  th.forEach((b, i) => b.addEventListener('click', () => show(i)));
+  document.querySelectorAll<HTMLButtonElement>('.shot.main .nav').forEach((b) => b.addEventListener('click', () => show(cur + Number(b.dataset.step))));
+  th[0]?.classList.add('on');
 </script>
 </Base>
