@@ -17,6 +17,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
     <div>
       {p.images?.length ? (<>
         <div class="shot main"><img id="mainImg" src={p.images[0]} alt={`${p.title} - ảnh sản phẩm`} width="720" height="720" />
+          {p.sample && <a class="try" href={`/doc-thu/${p.slug}`}>📖 Đọc thử {p.sample.title}</a>}
           {p.images.length > 1 && <><button type="button" class="nav prev" data-step="-1" aria-label="Ảnh trước">‹</button><button type="button" class="nav next" data-step="1" aria-label="Ảnh sau">›</button><span class="count" id="imgCount">1 / {p.images.length}</span></>}
         </div>
         <div class="thumbs">{p.images.map((src, i) => <button type="button" class="shot" data-src={src} aria-label={`Xem ảnh ${i + 1}`}><img src={src} alt="" loading="lazy" width="180" height="180" /></button>)}</div>
@@ -33,7 +34,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
               <b>{v.name}</b>
               <p class="price" style="font-size:22px;color:var(--rose);margin:4px 0">{vnd(v.price)}</p>
               <ul>{v.note.map((x) => <li>{x}</li>)}</ul>
-              <AddToCart k={`${p.slug}-${i}`} t={`${p.title} · ${v.name}`} sub="Học liệu" p={v.price} col={p.color} primary={i === 0} />
+              <div class="row" style="gap:8px"><AddToCart k={`${p.slug}-${i}`} t={`${p.title} · ${v.name}`} sub="Học liệu" p={v.price} col={p.color} primary={i === 0} />
+              {i === 0 && p.sample && <a class="btn" href={`/doc-thu/${p.slug}`}>Đọc thử 1 cuốn</a>}</div>
             </div>
           ))}
         </div>

@@ -44,7 +44,7 @@ const cur = (h: string) => (path === h || path.startsWith(h + '/') ? 'page' : un
   <span>
     <a href="/trang">This is Trang</a>
     <a href="/library/chon-sach-theo-level">Chọn sách theo level của con</a>
-    {SITE.facebookGroup ? <a href={SITE.facebookGroup}>Nhóm Góc Đọc Của Mẹ</a> : <span>Nhóm Góc Đọc Của Mẹ</span>}
+    {SITE.facebookGroup && <a href={SITE.facebookGroup}>Nhóm Góc Đọc Của Mẹ</a>}
     {SITE.sentenceApp && <a href={SITE.sentenceApp} target="_blank" rel="noopener">Web app luyện mẫu câu ↗</a>}
   </span>
 </div></footer>

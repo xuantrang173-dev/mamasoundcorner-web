@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import AddToCart from '../../components/AddToCart.astro';
+import { PRODUCTS } from '../../data/products';
+import { messenger, vnd } from '../../data/site';
+export const getStaticPaths = () => PRODUCTS.filter((p) => p.sample).map((p) => ({ params: { slug: p.slug }, props: { p } }));
+const { p } = Astro.props;
+const s = p.sample!;
+const pages = Array.from({ length: s.pages }, (_, i) => `${s.dir}/${String(i + 1).padStart(2, '0')}.webp`);
+const pdf = p.versions?.[0];
+---
+<Base title={`Đọc thử ${s.title}`} description={`Lật mở và đọc thử trọn cuốn ${s.title} trong bộ ${p.title} của Mama Sound Corner.`}>
+<section class="band"><div class="wrap">
+  <p><a href={`/goc-hoc/${p.slug}`}>← {p.title}</a></p>
+  <span class="tag s">Đọc thử miễn phí</span>
+  <h1 style="margin-top:10px">{s.title}</h1>
+  <p class="lead">Một cuốn trong bộ {p.title}. Mẹ bấm mũi tên, vuốt hoặc chạm vào mép sách để lật trang.</p>
+
+  <div class="book-wrap">
+    <div class="book" id="book" aria-live="polite">
+      {pages.map((src, i) => (
+        <div class="leaf" style={`z-index:${pages.length - i}`} data-i={i}>
+          <img src={src} alt={`${s.title} - trang ${i + 1}`} width="1000" height="705" loading={i < 2 ? 'eager' : 'lazy'} />
+        </div>
+      ))}
+      <button type="button" class="edge prev" aria-label="Trang trước"></button>
+      <button type="button" class="edge next" aria-label="Trang sau"></button>
+    </div>
+    <div class="book-bar">
+      <button type="button" class="btn" id="bPrev">‹ Trang trước</button>
+      <span id="bCount">1 / {pages.length}</span>
+      <button type="button" class="btn p" id="bNext">Trang sau ›</button>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+    <div style="flex:1 1 300px"><h2 style="margin:0 0 6px">Mẹ thích cuốn này?</h2><p style="margin:0">Trọn bộ {p.title} có 10 cuốn như vậy, kèm Mama's Guide và QR {p.slug === 'little-voice' ? 'nghe bài hát' : 'video hướng dẫn đọc'}.</p></div>
+    <div class="row">
+      {pdf && <AddToCart k={`${p.slug}-0`} t={`${p.title} · ${pdf.name}`} sub="Học liệu" p={pdf.price} col={p.color} label={`Thêm bản PDF ${vnd(pdf.price)}`} />}
+      <a class="btn" href={`/goc-hoc/${p.slug}#phien-ban`}>Xem các phiên bản</a>
+      <a class="btn" href={messenger(`Chào Mama, mình vừa đọc thử ${s.title} và muốn hỏi về bộ ${p.title}.`)}>Nhắn Mama</a>
+    </div>
+  </div>
+</div></section>
+</Base>
+
+<style>
+  .book-wrap{max-width:860px;margin:24px auto 0}
+  .book{position:relative;aspect-ratio:1000/705;perspective:2200px}
+  .leaf{position:absolute;inset:0;transform-origin:left center;transition:transform .9s ease-in-out,box-shadow .9s;transform-style:preserve-3d;backface-visibility:hidden;border-radius:4px 10px 10px 4px;overflow:hidden;background:#fff;box-shadow:0 18px 40px -18px rgba(58,36,48,.45),inset 8px 0 14px -8px rgba(0,0,0,.25)}
+  .leaf img{display:block;width:100%;height:100%;object-fit:cover}
+  .leaf::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.12),transparent 8%,transparent 92%,rgba(0,0,0,.06));pointer-events:none}
+  .leaf.flipped{transform:rotateY(-178deg);box-shadow:none}
+  .edge{position:absolute;top:0;bottom:0;width:22%;background:transparent;border:0;cursor:pointer;z-index:9999}
+  .edge.prev{left:0}.edge.next{right:0}
+  .book-bar{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px}
+  .book-bar .btn:disabled{opacity:.4;cursor:default}
+  @media (prefers-reduced-motion: reduce){.leaf{transition:none}}
+</style>
+<script>
+  const leaves = [...document.querySelectorAll<HTMLElement>('.leaf')];
+  const n = leaves.length; let cur = 0;
+  const count = document.getElementById('bCount')!;
+  const bp = document.getElementById('bPrev') as HTMLButtonElement, bn = document.getElementById('bNext') as HTMLButtonElement;
+  const render = () => {
+    leaves.forEach((l, i) => {
+      l.classList.toggle('flipped', i < cur);
+      // trang đang/đã lật nằm trên cùng để thấy hiệu ứng lật; mặt sau ẩn nên lật xong là biến mất
+      l.style.zIndex = String(i < cur ? n * 3 + i : n * 2 - i);
+    });
+    count.textContent = `${cur + 1} / ${n}`;
+    bp.disabled = cur === 0; bn.disabled = cur === n - 1;
+  };
+  const go = (d: number) => { const t = Math.min(n - 1, Math.max(0, cur + d)); if (t !== cur) { cur = t; render(); } };
+  bp.addEventListener('click', () => go(-1)); bn.addEventListener('click', () => go(1));
+  document.querySelector('.edge.prev')!.addEventListener('click', () => go(-1));
+  document.querySelector('.edge.next')!.addEventListener('click', () => go(1));
+  document.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
+  let x0 = 0; const book = document.getElementById('book')!;
+  book.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  book.addEventListener('touchend', (e) => { const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); });
+  render();
+</script>

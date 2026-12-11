@@ -112,3 +112,4 @@ footer a{margin-right:14px}
 .shot.main .nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.92);font-size:24px;line-height:1;cursor:pointer;color:var(--ink)}
 .shot.main .prev{left:8px}.shot.main .next{right:8px}
 .shot.main .count{position:absolute;bottom:8px;right:10px;font-size:12px;background:rgba(255,255,255,.9);border-radius:10px;padding:2px 8px}
+.shot.main .try{position:absolute;left:10px;bottom:8px;background:var(--rose);color:#fff;text-decoration:none;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
