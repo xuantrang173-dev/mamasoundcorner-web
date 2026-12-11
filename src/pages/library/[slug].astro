@@ -1,0 +1,64 @@
+---
+import Base from '../../layouts/Base.astro';
+import Gallery from '../../components/Gallery.astro';
+import AddToCart from '../../components/AddToCart.astro';
+import { visibleBooks, CONDITION } from '../../data/books';
+import { messenger, vnd } from '../../data/site';
+export const getStaticPaths = () => visibleBooks().map((b) => ({ params: { slug: b.slug }, props: { b } }));
+const { b } = Astro.props;
+const c = CONDITION[b.condition];
+const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title, sku: b.sku, description: b.hook, image: b.images.map((x) => new URL(x, Astro.site).href),
+  itemCondition: 'https://schema.org/UsedCondition',
+  ...(b.price ? { offers: { '@type': 'Offer', price: b.price, priceCurrency: 'VND', availability: b.qty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/PreOrder' } } : {}) };
+---
+<Base title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
+<section class="band"><div class="wrap">
+  <p><a href="/library">← Mama's Library</a></p>
+  {b.sample && <p class="note">Đây là bài mẫu để Trang duyệt style viết. Giá và tình trạng chưa phải thông tin thật.</p>}
+  <div class="detail">
+    <Gallery images={b.images} alt={`${b.title} - ảnh thật của cuốn sách`} ratio="4/5" />
+    <div>
+      <div>{b.ages.map((a) => <span class="tag s">{a} tuổi</span>)}{b.kidLevels.map((l) => <span class="tag s">{l}</span>)}<span class="tag">{b.type}</span></div>
+      <h1 style="margin:10px 0 4px">{b.title}</h1>
+      {b.series && <p class="mute" style="margin:0 0 10px">{b.series}</p>}
+      <p class="lead">{b.hook}</p>
+      <div class="buy card">
+        <div class="row" style="justify-content:space-between;align-items:baseline">
+          <span class="price" style="font-size:26px;color:var(--rose)">{b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
+          <span class="stock">{b.qty === 0 ? 'Đã bán hết' : b.qty === 1 ? 'Chỉ còn 1 cuốn' : `Còn ${b.qty} cuốn`}</span>
+        </div>
+        <p style="margin:8px 0"><b>Tình trạng: {c.label}.</b> {c.desc} {b.conditionNote}</p>
+        {b.qty > 0 ? (
+          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Mama's Library · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
+        ) : (<>
+          {b.waiting ? <p class="mute" style="margin:0 0 8px">{b.waiting} mẹ đang chờ cuốn này.</p> : null}
+          <a class="btn p" href={messenger(`Chào Mama, mình muốn giữ cuốn ${b.title} (${b.sku}) khi có lại.`)}>Nhắn Mama giữ sách khi có lại</a>
+        </>)}
+      </div>
+    </div>
+  </div>
+
+  <div class="bk-body">
+    <h2>Câu chuyện</h2><p>{b.story}</p>
+    <h2>Con nhận được gì</h2><ul>{b.gives.map((x) => <li>{x}</li>)}</ul>
+    <h2>Từ khóa mẹ đọc cùng con</h2>
+    <div class="scroll"><table><thead><tr><th>Từ</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{b.keywords.map(([w, i, v]) => <tr><td>{w}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+    {b.sound && <p class="tip"><b>Âm mẹ hay đọc sai:</b> {b.sound}</p>}
+    <h2>Câu hỏi mẹ hỏi con</h2>
+    <div class="scroll"><table><thead><tr><th>Câu hỏi</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{b.questions.map(([e, i, v]) => <tr><td>{e}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+    <h2>Đọc cùng con theo tuổi</h2>
+    <div class="grid">{b.byAge.map((x) => <div class="card"><b>{x.age}</b><p style="margin:6px 0 0">{x.how}</p></div>)}</div>
+    <h2>Chơi tiếp sau khi đọc</h2><ul>{b.activities.map((x) => <li>{x}</li>)}</ul>
+    <p class="mute" style="margin-top:24px">Mã sách: {b.sku}</p>
+  </div>
+</div></section>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>
+<style>
+  .note{background:#f3e2b5;border-radius:10px;padding:10px 14px}
+  .buy{margin-top:16px}
+  .stock{font-weight:600;color:var(--rose)}
+  .bk-body{max-width:760px;margin-top:36px}
+  .bk-body h2{margin-top:32px}
+  .tip{background:color-mix(in srgb,var(--sage) 18%,transparent);border-radius:10px;padding:12px 14px;margin-top:14px}
+</style>

@@ -1,0 +1,21 @@
+---
+interface Props { images: string[]; alt: string; ratio?: string }
+const { images, alt, ratio = '1' } = Astro.props;
+---
+<div class="gal">
+  <div class="shot main" style={`aspect-ratio:${ratio}`}><img class="gal-main" src={images[0]} alt={alt} width="960" height="1200" />
+    {images.length > 1 && <><button type="button" class="nav prev" data-step="-1" aria-label="Ảnh trước">‹</button><button type="button" class="nav next" data-step="1" aria-label="Ảnh sau">›</button><span class="count">1 / {images.length}</span></>}
+    <slot />
+  </div>
+  {images.length > 1 && <div class="thumbs">{images.map((src, i) => <button type="button" class="shot" data-src={src} aria-label={`Xem ảnh ${i + 1}`}><img src={src} alt="" loading="lazy" width="200" height="250" /></button>)}</div>}
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.gal').forEach((g) => {
+    const th = [...g.querySelectorAll<HTMLButtonElement>('.thumbs [data-src]')]; if (!th.length) return;
+    const main = g.querySelector<HTMLImageElement>('.gal-main')!, cnt = g.querySelector('.count'); let cur = 0;
+    const show = (i: number) => { cur = (i + th.length) % th.length; main.src = th[cur].dataset.src!; th.forEach((t, k) => t.classList.toggle('on', k === cur)); th[cur].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); if (cnt) cnt.textContent = `${cur + 1} / ${th.length}`; };
+    th.forEach((b, i) => b.addEventListener('click', () => show(i)));
+    g.querySelectorAll<HTMLButtonElement>('.nav').forEach((b) => b.addEventListener('click', () => show(cur + Number(b.dataset.step))));
+    th[0].classList.add('on');
+  });
+</script>
