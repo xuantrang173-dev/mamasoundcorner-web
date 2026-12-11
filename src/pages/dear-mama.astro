@@ -1,11 +1,42 @@
 ---
 import Base from '../layouts/Base.astro';
+import episodes from '../data/dear-mama.json';
+const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
 ---
-<Base title="Dear Mama" description="Mỗi ngày một lời nhắn gửi mẹ, có video, chữ tiếng Anh để đọc theo và bản dịch tiếng Việt. Bắt đầu từ 16/12.">
+<Base title="Dear Mama" description="Mỗi ngày một lời nhắn gửi mẹ, có video, chữ tiếng Anh để đọc theo và bản dịch tiếng Việt.">
 <section class="band hero"><div class="wrap narrow">
   <h1>Dear Mama</h1>
-  <p class="lead">Mỗi ngày một lời nhắn gửi mẹ, có video, chữ tiếng Anh để đọc theo và bản dịch tiếng Việt. Bắt đầu từ 16/12.</p>
-  <p class="mute">Trang này đang được hoàn thiện.</p>
+  <p class="lead">Mỗi ngày một lời nhắn gửi mẹ, có video, chữ tiếng Anh để đọc theo và bản dịch tiếng Việt.</p>
   <div class="row"><a class="btn p" href="/qua">Nhận quà dùng thử</a><a class="btn" href="/goc-hoc">Xem Góc học của mẹ</a></div>
 </div></section>
+<section class="band"><div class="wrap">
+  <div class="dm-list">
+    {episodes.map((e) => (
+      <article class="card dm" id={e.date}>
+        <video src={e.video} poster={e.poster} controls playsinline preload="none" width="1080" height="1920"></video>
+        <p class="mute dm-date">{fmt(e.date)}</p>
+        <h2>{e.title}</h2>
+        {e.outro && <p class="dm-outro">“{e.outro}”</p>}
+        <details>
+          <summary>Đọc lời nhắn (EN · VI)</summary>
+          <ol>{e.lines.map((l) => <li><span lang="en">{l.en}</span><span class="mute">{l.vi}</span></li>)}</ol>
+        </details>
+      </article>
+    ))}
+  </div>
+</div></section>
+<style>
+  .dm-list{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+  .dm{display:flex;flex-direction:column;gap:4px}
+  .dm video{width:100%;height:auto;aspect-ratio:9/16;border-radius:10px;background:var(--roseBg);margin-bottom:8px}
+  .dm-date{margin:0;font-size:14px}
+  .dm h2{font-size:22px;margin:0}
+  .dm-outro{font-family:Lora,Georgia,serif;font-style:italic;margin:0 0 6px}
+  .dm summary{cursor:pointer;color:var(--rose);font-weight:600}
+  .dm ol{padding-left:20px;margin:10px 0 0}
+  .dm li{margin-bottom:8px}
+  .dm li span{display:block}
+  .dm li span[lang=en]{font-family:Lora,Georgia,serif}
+  .dm li .mute{font-size:14px}
+</style>
 </Base>
