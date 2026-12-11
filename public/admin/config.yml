@@ -146,9 +146,9 @@ collections:
       - { name: activities, label: "Chơi tiếp", widget: list, required: false, field: { name: item, label: "Hoạt động", widget: text } }
 
   - name: combos
-    label: "Mama's Box (combo)"
-    label_singular: "Mama's Box"
-    description: "Gộp 6-8 cuốn cùng chủ đề, cùng tuổi. Sách trong hộp Đang bán thì chỉ bán theo hộp. Hộp 2-3 tuần chưa bán: chọn Trạng thái Ẩn, các cuốn tự về kệ sách lẻ."
+    label: "Mama Picks (set Mama chọn sẵn)"
+    label_singular: "Mama Picks"
+    description: "Gộp 6-8 cuốn cùng chủ đề, cùng tuổi. Sách trong set Đang bán thì chỉ bán theo set. Set 2-3 tuần chưa bán: chọn Trạng thái Ẩn, các cuốn tự về kệ sách lẻ."
     folder: src/content/combos
     format: json
     extension: json
@@ -159,9 +159,9 @@ collections:
     summary: "{{title}} · {{status}} · {{stock}}"
     fields:
       # ---- Phần 1: Trang nhập ----
-      - { name: title, label: "Tên hộp", widget: string, hint: "Đặt theo nhu cầu của mẹ, ví dụ: Giáng sinh đầu tiên của con" }
+      - { name: title, label: "Tên set", widget: string, hint: "Đặt theo nhu cầu của mẹ, ví dụ: Giáng sinh đầu tiên của con" }
       - name: books
-        label: "Các cuốn trong hộp"
+        label: "Các cuốn trong set"
         widget: relation
         collection: books
         value_field: "{{slug}}"
@@ -178,7 +178,7 @@ collections:
         display_fields: [title]
         required: false
         hint: "Cuốn đẹp nhất hoặc hấp dẫn nhất, đứng đầu danh sách."
-      - { name: price, label: "Giá hộp (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Gợi ý: tổng giá lẻ trừ 10-15%, làm tròn. Web tự hiện giá lẻ gạch đi." }
+      - { name: price, label: "Giá set (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Gợi ý: tổng giá lẻ trừ 10-15%, làm tròn. Web tự hiện giá lẻ gạch đi." }
       - { name: photos, label: "Ảnh chụp cả bộ", widget: image, multiple: true, required: false, hint: "Ảnh xếp cả combo. Không có thì web dùng bìa các cuốn." }
       - name: ages
         label: "Tuổi của con"
@@ -194,7 +194,7 @@ collections:
           - { label: "Còn", value: con }
           - { label: "Đang giữ", value: dang-giu }
           - { label: "Đã bán", value: da-ban }
-        hint: "Đã bán thì các cuốn trong hộp tự hiện Đã bán."
+        hint: "Đã bán thì các cuốn trong set tự hiện Đã bán."
       - { name: note, label: "Ghi chú cho Claude", widget: text, required: false }
       - name: status
         label: "Trạng thái"
@@ -204,7 +204,7 @@ collections:
           - { label: "Chờ viết bài", value: cho-viet }
           - { label: "Chờ duyệt", value: cho-duyet }
           - { label: "Đang bán", value: dang-ban }
-          - { label: "Ẩn (tách các cuốn về kệ lẻ)", value: an }
+          - { label: "Ẩn (tách các cuốn về Your Picks)", value: an }
 
       # ---- Phần 2: Claude viết, Trang sửa nếu muốn ----
       - { name: hook, label: "Câu mở đầu", widget: text, required: false }

@@ -24,16 +24,16 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
       <p class="lead">{b.hook}</p>
       <div class="buy card">
         <div class="row" style="justify-content:space-between;align-items:baseline">
-          <span class="price" style="font-size:26px;color:var(--rose)">{b.combo ? "Bán trong Mama's Box" : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
+          <span class="price" style="font-size:26px;color:var(--rose)">{b.combo ? "Bán trong Mama Picks" : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
           <span class:list={['stock', b.stock !== 'con' && 'off']}>{b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock]}</span>
         </div>
         <p style="margin:8px 0"><b>Tình trạng: {c.label}.</b> {c.desc} {b.conditionNote}</p>
         {b.combo ? (<>
-          <p class="incombo">Cuốn này nằm trong Mama's Box <b>{b.combo.title}</b>. Sách trong hộp chỉ bán theo cả bộ, kèm bộ hướng dẫn đọc chung.</p>
-          <div class="row"><a class="btn p" href={`/library/box/${b.combo.slug}`}>Xem hộp {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi Mama's Box ${b.combo.title}.`)}>Nhắn Mama</a></div>
+          <p class="incombo">Cuốn này nằm trong Mama Picks <b>{b.combo.title}</b>. Sách trong set chỉ bán theo cả bộ, kèm bộ hướng dẫn đọc chung.</p>
+          <div class="row"><a class="btn p" href={`/library/mama-picks/${b.combo.slug}`}>Xem set {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi Mama Picks ${b.combo.title}.`)}>Nhắn Mama</a></div>
         </>) : b.stock === 'con' ? (<>
-          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Kệ sách lẻ · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
-          <p class="small mute" style="margin:10px 0 0">Sách lẻ: đơn tối thiểu {LOOSE_MIN} cuốn, mẹ chọn thêm ở <a href="/library#ke-le">kệ sách lẻ</a>. Kèm thẻ 5 từ khóa có IPA.</p>
+          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Your Picks · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
+          <p class="small mute" style="margin:10px 0 0">Your Picks: đơn tối thiểu {LOOSE_MIN} cuốn, mẹ chọn thêm ở <a href="/library#your-picks">Your Picks</a>. Kèm thẻ 5 từ khóa có IPA.</p>
         </>) : b.stock === 'dang-giu' ? (<>
           <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ cuốn này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
           <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama xếp hàng chờ</a>

@@ -57,7 +57,7 @@ import { LOOSE_MIN } from '../data/books';
     const min = (window as any).__LOOSE_MIN__ as number, loose = c.filter((x) => x.k.startsWith('ML-')).length;
     const short = loose > 0 && loose < min, warn = document.getElementById('minWarn')!;
     warn.hidden = !short;
-    if (short) { warn.innerHTML = ''; warn.append(`Sách lẻ cần tối thiểu ${min} cuốn một đơn. Giỏ đang có ${loose} cuốn lẻ, mẹ chọn thêm ${min - loose} cuốn ở `); const a = document.createElement('a'); a.href = '/library#ke-le'; a.textContent = 'kệ sách lẻ'; warn.append(a, ' nhé.'); }
+    if (short) { warn.innerHTML = ''; warn.append(`Your Picks cần tối thiểu ${min} cuốn một đơn. Giỏ đang có ${loose} cuốn tự chọn, mẹ chọn thêm ${min - loose} cuốn ở `); const a = document.createElement('a'); a.href = '/library#your-picks'; a.textContent = 'Your Picks'; warn.append(a, ' nhé.'); }
     for (const id of ['sendCart', 'copyCart']) { const el = document.getElementById(id)!; el.classList.toggle('disabled', short); el.setAttribute('aria-disabled', String(short)); }
     foot.hidden = false;
   };

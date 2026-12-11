@@ -15,20 +15,20 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   <p class="lead">Mỗi cuốn Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Sách cũ nên mỗi tựa thường chỉ có một vài cuốn, hết là hết.</p>
   <div class="row" style="align-items:center"><a class="btn" href="/library/chon-sach-theo-level">Cách xếp level của con</a><span class="mute">Đợt sách mới lên kệ mỗi tối thứ 6, 20h.</span></div>
 </div></section>
-<section class="band" id="box"><div class="wrap">
-  <h2 style="margin-bottom:6px">Mama's Box <span class="mute h2s">hộp sách theo chủ đề</span></h2>
-  <p class="mute" style="margin-top:0">Mỗi hộp 6–8 cuốn cùng một chủ đề, hợp một độ tuổi, kèm bộ hướng dẫn đọc: từ khóa có IPA, câu hỏi mẹ hỏi con và trò chơi tiếp nối. Mỗi hộp chỉ có một bộ.</p>
+<section class="band" id="mama-picks"><div class="wrap">
+  <h2 style="margin-bottom:6px">Mama Picks <span class="mute h2s">Mama chọn sẵn cho con</span></h2>
+  <p class="mute" style="margin-top:0">Mỗi set 6–8 cuốn cùng một chủ đề, hợp một độ tuổi, kèm bộ hướng dẫn đọc: từ khóa có IPA, câu hỏi mẹ hỏi con và trò chơi tiếp nối. Mỗi set chỉ có một bộ.</p>
   {combos.length ? (<>
-    <div class="row cage" role="group" aria-label="Lọc Mama's Box theo tuổi của con">
+    <div class="row cage" role="group" aria-label="Lọc Mama Picks theo tuổi của con">
       <button type="button" class="chip on" data-ca="">Mọi độ tuổi</button>
       {AGES.map((a) => <button type="button" class="chip" data-ca={a}>{a} tuổi</button>)}
     </div>
     <div class="grid combos" id="combos">
       {combos.map((c) => (
         <div class="card combo" data-age={c.ages.join('|')}>
-          <a class="bk-link" href={`/library/box/${c.slug}`}>
+          <a class="bk-link" href={`/library/mama-picks/${c.slug}`}>
             <div class="shot cb-img">
-              <img src={c.images[0]} alt={`Mama's Box ${c.title}`} loading="lazy" />
+              <img src={c.images[0]} alt={`Mama Picks ${c.title}`} loading="lazy" />
               <span class:list={['badge', c.stock !== 'con' && 'out']}>{STOCK[c.stock]}</span>
             </div>
             <b class="bk-t">{c.title}</b>
@@ -36,20 +36,20 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
           </a>
           <div class="bk-foot">
             <span><span class="price">{c.price ? vnd(c.price) : 'Giá đang cập nhật'}</span>{c.price && c.retail > c.price ? <s class="mute small" style="margin-left:6px">{vnd(c.retail)}</s> : null}</span>
-            {c.stock === 'con' && c.price ? <AddToCart icon k={`combo:${c.slug}`} t={`Mama's Box: ${c.title}`} sub={`Mama's Box · ${c.books.length} cuốn`} p={c.price} col="#b5646d" /> : null}
+            {c.stock === 'con' && c.price ? <AddToCart icon k={`combo:${c.slug}`} t={`Mama Picks: ${c.title}`} sub={`Mama Picks · ${c.books.length} cuốn`} p={c.price} col="#b5646d" /> : null}
           </div>
         </div>
       ))}
     </div>
-    <p class="mute" id="cEmpty" hidden>Chưa có Mama's Box cho độ tuổi này. Mẹ xem kệ sách lẻ bên dưới, hoặc nhắn Mama để được báo khi có hộp mới.</p>
+    <p class="mute" id="cEmpty" hidden>Chưa có Mama Picks cho độ tuổi này. Mẹ xem Your Picks bên dưới, hoặc nhắn Mama để được báo khi có set mới.</p>
   </>) : (
-    <div class="card"><p style="margin:0">Mama's Box đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12. Trong lúc chờ, mẹ xem kệ sách lẻ bên dưới nhé.</p></div>
+    <div class="card"><p style="margin:0">Mama Picks đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12. Trong lúc chờ, mẹ xem Your Picks bên dưới nhé.</p></div>
   )}
 </div></section>
 
-<section class="band" id="ke-le" style="padding-top:0"><div class="wrap">
-  <h2 style="margin-bottom:6px">Kệ sách lẻ</h2>
-  <p class="mute" style="margin-top:0">Những cuốn hay nhưng chưa xếp vào chủ đề nào. Mỗi cuốn kèm thẻ 5 từ khóa có IPA. Đơn sách lẻ tối thiểu {LOOSE_MIN} cuốn.</p>
+<section class="band" id="your-picks" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:6px">Your Picks <span class="mute h2s">mẹ tự chọn từng cuốn</span></h2>
+  <p class="mute" style="margin-top:0">Mỗi cuốn kèm thẻ 5 từ khóa có IPA. Đơn tối thiểu {LOOSE_MIN} cuốn.</p>
 </div><div class="wrap lib">
   <aside class="side"><details class="fbox" open><summary>Bộ lọc</summary>
   <div class="filters" id="filters">
@@ -73,7 +73,7 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
         </a>
         <div class="bk-foot">
           <span class="price">{b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
-          {b.stock === 'con' && b.price && <AddToCart icon k={b.sku} t={b.title} sub={`Kệ sách lẻ · ${b.sku}`} p={b.price} col="#b5646d" />}
+          {b.stock === 'con' && b.price && <AddToCart icon k={b.sku} t={b.title} sub={`Your Picks · ${b.sku}`} p={b.price} col="#b5646d" />}
         </div>
       </div>
     ))}
