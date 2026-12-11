@@ -1,0 +1,78 @@
+---
+import books from '../data/shelf.json';
+---
+<div class="bshelf" id="bshelf" aria-label="20 cuốn picturebook PDF của Mama">
+  <div class="bs-view">
+    <div class="bs-track">
+      {books.map((b, i) => (
+        <a class:list={['bk', i === 0 && 'on']} href={b.href} style={`--c:${b.col};--r:${b.r}`} data-i={i} aria-label={`${b.t} (${b.set})`}>
+          <span class="sp"><span class="st">{b.t}</span></span>
+          <img src={b.src} alt={`Bìa ${b.t}`} loading={i < 2 ? 'eager' : 'lazy'} decoding="async" />
+        </a>
+      ))}
+    </div>
+  </div>
+  <div class="bs-plank"></div>
+  <p class="bs-cap"><span class="bs-set">{books[0].set}</span> <span class="bs-t">{books[0].t}</span></p>
+</div>
+<style>
+  .bshelf{--h:230px;--sw:22px;--g:3px;position:relative;padding:18px 14px 0;background:rgba(255,255,255,.55);border-radius:16px}
+  .bs-view{overflow:hidden;height:calc(var(--h) + 6px)}
+  .bs-track{display:flex;align-items:flex-end;gap:var(--g);height:100%;transition:transform .7s cubic-bezier(.4,.1,.2,1);will-change:transform}
+  .bk{position:relative;flex:0 0 var(--sw);height:calc(var(--h) * .9);border-radius:3px 3px 1px 1px;overflow:hidden;background:var(--c);box-shadow:inset -4px 0 0 rgba(0,0,0,.14),inset 3px 0 0 rgba(255,255,255,.18);transition:flex-basis .7s cubic-bezier(.4,.1,.2,1),height .7s cubic-bezier(.4,.1,.2,1),box-shadow .4s;text-decoration:none;cursor:pointer}
+  .bk .sp{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transition:opacity .35s}
+  .bk .st{writing-mode:vertical-rl;transform:rotate(180deg);color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-height:88%;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+  .bk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s .2s}
+  .bk:nth-child(3n){height:calc(var(--h) * .84)}.bk:nth-child(4n+1){height:calc(var(--h) * .96)}.bk:nth-child(5n+2){height:calc(var(--h) * .87)}
+  .bk.on{flex-basis:calc(var(--h) * var(--r));height:var(--h);box-shadow:0 10px 22px rgba(58,36,48,.28);border-radius:4px}
+  .bk.on img{opacity:1}
+  .bk.on .sp{opacity:0}
+  @media(hover:hover){.bk:not(.on):hover{filter:brightness(1.08)}}
+  .bs-plank{height:12px;margin:0 -8px;border-radius:3px;background:linear-gradient(#a8744c,#7d5234);box-shadow:0 6px 10px rgba(58,36,48,.18)}
+  .bs-cap{margin:10px 0 0;padding-bottom:12px;text-align:center;font-size:14px;min-height:1.5em}
+  .bs-set{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute,#8a7a80);margin-right:6px}
+  .bs-t{font-weight:600}
+  @media(max-width:760px){.bshelf{--h:170px;--sw:15px;--g:2px;padding:12px 10px 0}.bk .st{font-size:8px}.bs-cap{font-size:13px}}
+  @media(prefers-reduced-motion:reduce){.bs-track,.bk,.bk img{transition:none}}
+</style>
+<script>
+  const root = document.getElementById('bshelf');
+  if (root) {
+    const view = root.querySelector('.bs-view') as HTMLElement;
+    const track = root.querySelector('.bs-track') as HTMLElement;
+    const bks = Array.from(root.querySelectorAll<HTMLAnchorElement>('.bk'));
+    const capSet = root.querySelector('.bs-set')!, capT = root.querySelector('.bs-t')!;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let i = 0, timer = 0, hov = false, vis = true;
+    const place = () => {
+      const cs = getComputedStyle(root);
+      const h = parseFloat(cs.getPropertyValue('--h')), sw = parseFloat(cs.getPropertyValue('--sw')), g = parseFloat(cs.getPropertyValue('--g'));
+      const r = parseFloat(bks[i].style.getPropertyValue('--r'));
+      const cw = h * r, total = (bks.length - 1) * (sw + g) + cw, W = view.clientWidth;
+      let x = W / 2 - (i * (sw + g) + cw / 2);
+      x = Math.min(0, Math.max(W - total, x));
+      if (total < W) x = (W - total) / 2;
+      track.style.transform = `translateX(${x}px)`;
+    };
+    const go = (n: number) => {
+      bks[i].classList.remove('on');
+      i = (n + bks.length) % bks.length;
+      bks[i].classList.add('on');
+      const img = bks[i].querySelector('img')!; capT.textContent = img.alt.replace(/^Bìa /, '');
+      capSet.textContent = bks[i].getAttribute('aria-label')!.match(/\(([^)]+)\)$/)![1];
+      const nx = bks[(i + 1) % bks.length].querySelector('img')!; nx.loading = 'eager';
+      place();
+    };
+    const tick = () => { if (!hov && vis && !document.hidden) go(i + 1); };
+    const start = () => { clearInterval(timer); if (!still) timer = window.setInterval(tick, 2600); };
+    bks.forEach((b, n) => b.addEventListener('click', (e) => { if (n !== i) { e.preventDefault(); go(n); start(); } }));
+    root.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hov = true; });
+    root.addEventListener('pointerleave', () => (hov = false));
+    let sx = 0;
+    view.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; }, { passive: true });
+    view.addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 35) { go(i + (d < 0 ? 1 : -1)); start(); } });
+    new IntersectionObserver(([en]) => { vis = en.isIntersecting; }).observe(root);
+    new ResizeObserver(place).observe(view);
+    place(); start();
+  }
+</script>

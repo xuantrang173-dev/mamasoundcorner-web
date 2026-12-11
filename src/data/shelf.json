@@ -1,0 +1,162 @@
+[
+ {
+  "t": "Benny the Little Bunny Loves Mama",
+  "src": "/img/bia/lf-benny-the-little-bunny-loves-mama.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#da8c3e",
+  "r": 1.42
+ },
+ {
+  "t": "Twinkle Twinkle Little Star",
+  "src": "/img/bia/lv-twinkle-twinkle-little-star.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#305091",
+  "r": 1.42
+ },
+ {
+  "t": "Dodo the Dolphin Tells the Truth",
+  "src": "/img/bia/lf-dodo-the-honest-dolphin.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#108ff0",
+  "r": 1.42
+ },
+ {
+  "t": "Baa Baa Black Sheep",
+  "src": "/img/bia/lv-baa-baa-blacksheep.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#afd030",
+  "r": 1.42
+ },
+ {
+  "t": "Kiki the Penguin Learns to Wait",
+  "src": "/img/bia/lf-kiki-the-penguin-learns-to-wait.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#da8c3e",
+  "r": 1.42
+ },
+ {
+  "t": "Baby Shark",
+  "src": "/img/bia/lv-baby-shark.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#ec9f2b",
+  "r": 1.42
+ },
+ {
+  "t": "Lulu the Jealous Fox",
+  "src": "/img/bia/lf-lulu-the-jealous-fox.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#a1a120",
+  "r": 1.42
+ },
+ {
+  "t": "If You're Happy",
+  "src": "/img/bia/lv-if-you_re-happy.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#bf5858",
+  "r": 0.708
+ },
+ {
+  "t": "Milo the Worried Turtle",
+  "src": "/img/bia/lf-milo-the-worried-turtle.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#b07030",
+  "r": 1.42
+ },
+ {
+  "t": "Itsy Bitsy Spider",
+  "src": "/img/bia/lv-itsy-pitsy-spider.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#34a9e3",
+  "r": 1.42
+ },
+ {
+  "t": "Penny the Proud Peacock",
+  "src": "/img/bia/lf-penny-the-proud-peacock.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#79a918",
+  "r": 1.42
+ },
+ {
+  "t": "Old MacDonald",
+  "src": "/img/bia/lv-old-macdonald.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#e3a934",
+  "r": 1.42
+ },
+ {
+  "t": "The Angry Lion",
+  "src": "/img/bia/lf-the-angry-lion.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#c7c751",
+  "r": 1.42
+ },
+ {
+  "t": "One Little Finger",
+  "src": "/img/bia/lv-one-little-finger.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#c75151",
+  "r": 1.412
+ },
+ {
+  "t": "The Sad Elephant",
+  "src": "/img/bia/lf-the-sad-elephant.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#e3a934",
+  "r": 1.42
+ },
+ {
+  "t": "The Wheels on the Bus",
+  "src": "/img/bia/lv-wheels-on-the-bus.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#34a9e3",
+  "r": 1.42
+ },
+ {
+  "t": "Mia the Scared Mouse",
+  "src": "/img/bia/lf-the-scared-mouse.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#8c3535",
+  "r": 1.42
+ },
+ {
+  "t": "Finger Family",
+  "src": "/img/bia/lv-finger-family.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#da8c3e",
+  "r": 1.42
+ },
+ {
+  "t": "Pip the Shy Hedgehog",
+  "src": "/img/bia/lf-the-shy-hog-pip.webp",
+  "set": "Little Feelings",
+  "href": "/goc-hoc/little-feelings",
+  "col": "#a1a120",
+  "r": 1.42
+ },
+ {
+  "t": "Walking Walking",
+  "src": "/img/bia/lv-walking-walking.webp",
+  "set": "Little Voice",
+  "href": "/goc-hoc/little-voice",
+  "col": "#a2a23d",
+  "r": 1.42
+ }
+]
