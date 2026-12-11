@@ -1,7 +1,7 @@
 export type Version = { name: string; price: number; note: string[] };
 export type Product = {
   slug: string; title: string; short: string; level: string; fit: string;
-  inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; color: string;
+  inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; unit?: string; color: string;
   sentences: [string, string, string][]; sentencesTitle?: string;
 };
 
@@ -9,9 +9,13 @@ export type Product = {
 export const fromPrice = (p: Product) => p.versions?.length ? Math.min(...p.versions.map((v) => v.price)) : p.price;
 
 export const PRODUCTS: Product[] = [
-  { slug: 'lo-trinh-phat-am-30-ngay', title: 'Lộ trình tự học phát âm 30 ngày', short: 'Daily Tracker 30 ngày, ebook 44 âm IPA chuẩn Mỹ và video khẩu hình. Mỗi ngày khoảng 30 phút.', level: 'Level 1',
+  { slug: 'lo-trinh-phat-am-30-ngay', title: 'Lộ trình tự học phát âm 30 ngày', short: 'Daily Tracker 30 ngày, 400 câu mẹ dùng với bé, ebook 44 âm IPA chuẩn Mỹ. Bản nâng cao có 44 video và hỗ trợ qua Zalo.', level: 'Level 1',
     fit: 'Mẹ chưa biết IPA, muốn học phát âm đúng từ gốc nhưng sợ học rồi bỏ giữa chừng. Lộ trình chia nhỏ từng ngày, mỗi ngày làm một chút rồi tick lại.',
-    inside: ['Daily Tracker 30 ngày Chinh phục phát âm tiếng Anh', 'Ebook Hướng dẫn phát âm tiếng Anh chuẩn Mỹ theo IPA: 44 âm, cụm phụ âm, quy luật trong câu, bài tập', 'Video hướng dẫn khẩu hình', 'Tuần 1: 20 nguyên âm theo khẩu hình. Tuần 2: nguyên âm có R giọng Mỹ. Tuần 3: phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/. Tuần 4: cụm phụ âm, nối âm, rút gọn, nhấn nhá. Ngày 29–30: tổng kết 44 âm', 'Chương trình học nâng cao kèm video'],
+    inside: ['Daily Tracker 30 ngày Chinh phục phát âm tiếng Anh', 'Ebook Hướng dẫn phát âm tiếng Anh chuẩn Mỹ theo IPA: 44 âm, cụm phụ âm, quy luật trong câu, bài tập', '400 câu tiếng Anh thông dụng mẹ dùng với bé', '44 video hướng dẫn khẩu hình (bản nâng cao)', 'Tuần 1: 20 nguyên âm theo khẩu hình. Tuần 2: nguyên âm có R giọng Mỹ. Tuần 3: phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/. Tuần 4: cụm phụ âm, nối âm, rút gọn, nhấn nhá. Ngày 29–30: tổng kết 44 âm'],
+    versions: [
+      { name: 'Daily Tracker', price: 125000, note: ['Daily Tracker gồm từ vựng luyện tập', '400 câu tiếng Anh thông dụng mẹ dùng với bé hằng ngày', 'Tặng kèm ebook hướng dẫn phát âm', 'Lộ trình 30 ngày khoa học, dễ thực hành'] },
+      { name: 'Daily Tracker nâng cao', price: 350000, note: ['Daily Tracker đầy đủ', 'Tặng kèm ebook hướng dẫn phát âm', '44 video hướng dẫn chi tiết cách phát âm từng âm', 'Hỗ trợ, chăm sóc qua Zalo trong 30 ngày'] },
+    ],
     steps: ['Đọc phần khẩu hình trong ebook và tập theo (5 phút).', 'Luyện từ vựng, ghi âm, nghe lại, luyện đến khi ổn hơn một chút (10 phút).', 'Thử tongue twister cho cơ miệng quen (5 phút).', 'Luyện mẫu câu dùng ngay với con (10 phút), rồi tick vào Tracker.'],
     color: '#c0727a', sentencesTitle: 'Ví dụ trong ebook',
     sentences: [['sit, hit, big', '/ɪ/', 'Âm i ngắn, miệng mở nhẹ, dứt khoát'], ['bit, ship, trick', '/bɪt/ /ʃɪp/ /trɪk/', 'Từ có phiên âm để tập'], ['Hands up.', '/hændz ʌp/', 'Giơ tay lên nào']] },
@@ -42,10 +46,11 @@ export const PRODUCTS: Product[] = [
     steps: ['In 1 trang, mẹ con cùng ngồi tô.', 'Mẹ đọc từ khóa có IPA và chỉ vào hình.', 'Dùng câu trong Mama guideline, tick câu mẹ đã nói được.', 'Khen con: "Good job, baby!"'],
     color: '#6f9a55',
     sentences: [['What is this, sweetie?', '/wɒt ɪz ðɪs, ˈswiː.ti/', 'Đây là gì con nhỉ?'], ['Color the dog brown!', '/ˈkʌl.ər ðə dɒɡ braʊn/', 'Tô con chó màu nâu đi!'], ['Can you say woof woof?', '/kæn juː seɪ wʊf wʊf/', 'Con nói gâu gâu được không?']] },
-  { slug: 'chinh-phat-am-1-1', title: 'Chỉnh phát âm 1-1', short: 'Mama nghe và chỉnh phát âm riêng cho mẹ.', level: 'Level 1',
-    fit: 'Mẹ muốn được nghe và chỉnh phát âm trực tiếp, theo tốc độ của mình.',
-    inside: ['Buổi chỉnh phát âm riêng', 'Nhận xét cụ thể từng âm', 'Bài tập về nhà'],
-    steps: ['Mẹ gửi đoạn ghi âm đọc sách.', 'Mama chỉ ra âm cần chỉnh và cách sửa.', 'Mẹ tập lại và gửi bản mới.'], color: '#9b5c74',
+  { slug: 'membership-phat-am', title: 'Membership chương trình học phát âm', short: 'Lộ trình cá nhân hóa, Mama hướng dẫn 1-1 và sửa âm cho mẹ trong suốt quá trình học.', level: 'Level 1',
+    fit: 'Mẹ muốn được nghe và sửa âm trực tiếp, có lộ trình riêng theo trình độ và thời gian của mình.',
+    inside: ['Lộ trình cá nhân hóa theo trình độ và thời gian của mẹ', 'Mama hướng dẫn 1-1', 'Bài luyện tập theo trình độ', 'Miễn phí toàn bộ học liệu của Mama Sound Corner', 'Đồng hành, hỗ trợ và sửa âm trong quá trình học'],
+    price: 500000, unit: '/tháng',
+    steps: ['Mẹ làm bài kiểm tra phát âm đầu vào để Mama xếp lộ trình.', 'Mỗi tuần tập theo bài luyện tập, gửi ghi âm cho Mama.', 'Mama nghe, chỉ ra âm cần chỉnh và cách sửa, mẹ tập lại.'], color: '#9b5c74',
     sentences: [["Let's read together.", '/lets riːd təˈɡeð.ər/', 'Mình cùng đọc nhé.']] },
   { slug: 'combo-dong-hanh-thang-12', title: 'Combo Đồng hành tháng 12', short: 'Lộ trình phát âm + 20 cuốn truyện + worksheet. Ưu đãi đến hết 31/12.', level: 'Level 1–2',
     fit: 'Mẹ muốn vừa học phát âm vừa có sẵn truyện và worksheet để dùng cùng con.',

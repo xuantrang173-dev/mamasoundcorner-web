@@ -4,7 +4,7 @@ export const SITE = {
   tagline: 'Mẹ tự tin đồng hành tiếng Anh cùng con',
   // Tên trang Facebook dùng trong link m.me, ví dụ 'mamasoundcorner'. Để trống: nút Messenger hiện thông báo thay vì mở link.
   fanpage: '61570196709078',
-  sentenceApp: '', // link web app luyện mẫu câu
+  sentenceApp: 'https://practice.mamasoundcorner.com', // link web app luyện mẫu câu
   facebookGroup: '', // link nhóm Góc Đọc Của Mẹ
   // Google Apps Script web app nhận form (lưu Google Sheet). Để trống: form chỉ hiện thông báo thành công.
   leadEndpoint: '',
