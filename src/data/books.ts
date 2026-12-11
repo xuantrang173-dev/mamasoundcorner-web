@@ -17,6 +17,8 @@ export type Book = {
   qty: number; waiting?: number; price?: number; condition: Condition; conditionNote?: string;
   images: string[];
   ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: string; topics: string[];
+  about?: [string, string][];  // thông tin xuất bản: [nhãn, giá trị]
+  aboutText?: string;          // vài câu giới thiệu về bộ sách, nguồn gốc, đánh giá
   hook: string;              // 1 câu: vì sao mẹ nên có cuốn này
   story: string;             // tóm tắt nội dung, không spoil hết
   gives: string[];           // con nhận được gì
@@ -33,7 +35,16 @@ export const BOOKS: Book[] = [
     sku: 'ML-0001', slug: 'happy-birthday-to-me', title: 'Happy Birthday To Me', series: 'Disney Babies · Playtime Friends',
     status: 'cho-duyet', sample: true, qty: 1, price: 30000, condition: 'tot', conditionNote: 'Không rách, không vết bút, đủ trang.',
     images: [1, 2, 3, 4, 5].map((i) => `/img/library/ML-0001/${i}.webp`),
-    ages: ['0–2', '3–5'], kidLevels: ['Làm quen', 'Starters'], type: 'Board book có quai xách', topics: ['Sinh nhật', 'Chia sẻ', 'Tình bạn'],
+    ages: ['0–2', '3–5'], kidLevels: ['Làm quen', 'Starters'], type: 'Sách bìa cứng có quai xách', topics: ['Sinh nhật', 'Chia sẻ', 'Tình bạn'],
+    about: [
+      ['Bộ sách', 'Disney Playtime Friends (20 cuốn)'],
+      ['Tác giả', 'Marilyn L. Bollinger'],
+      ['Minh họa', 'Alvin S. White Studio'],
+      ['Nhà phát hành', 'Disney Books by Mail (Mỹ)'],
+      ['Năm', 'Đầu thập niên 1990'],
+      ['Định dạng', 'Sách bìa cứng, có quai xách, khổ nhỏ vừa tay bé'],
+    ],
+    aboutText: 'Playtime Friends là bộ 20 cuốn Disney phát hành qua đường thư cho các gia đình Mỹ đầu thập niên 1990, với các nhân vật Disney Babies: Mickey, Minnie, Donald, Daisy thời còn bé. Mỗi cuốn kể một tình huống quen thuộc của trẻ nhỏ như đi khám răng, có em bé, đi học, và cuối sách luôn có trang Parenting Matters viết riêng cho ba mẹ. Bộ sách không còn phát hành mới, nay chủ yếu tìm được ở dạng sách cũ. Mama chưa tìm thấy đánh giá đáng tin cậy nào trên các trang sách lớn, nên không trích điểm số.',
     hook: 'Một cuốn sách bé tự xách đi như chiếc túi nhỏ, kể chuyện bữa tiệc sinh nhật và bài học đầu tiên về chia sẻ.',
     story: 'Hôm nay là sinh nhật Baby Daisy. Bạn bè đến chơi, có bánh, có bóng bay, có quà. Nhưng Daisy mải làm nhân vật chính đến mức quên mất các bạn. Khi các bạn không muốn chơi nữa, Daisy hiểu ra điều gì đó, và bữa tiệc rẽ sang một hướng ấm áp hơn.',
     gives: ['Biết một bữa tiệc sinh nhật có gì: bánh, nến, quà, bóng bay, lời chúc.', 'Học nói "Thank you" khi nhận quà.', 'Hiểu rằng niềm vui to hơn khi mình chia sẻ với bạn.', 'Cuối sách có trang Parenting Matters gợi ý cho ba mẹ cách nói chuyện với con về tiệc sinh nhật.'],

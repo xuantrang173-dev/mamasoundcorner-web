@@ -39,16 +39,29 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
   </div>
 
   <div class="bk-body">
-    <h2>Câu chuyện</h2><p>{b.story}</p>
-    <h2>Con nhận được gì</h2><ul>{b.gives.map((x) => <li>{x}</li>)}</ul>
-    <h2>Từ khóa mẹ đọc cùng con</h2>
-    <div class="scroll"><table><thead><tr><th>Từ</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{b.keywords.map(([w, i, v]) => <tr><td>{w}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
-    {b.sound && <p class="tip"><b>Âm mẹ hay đọc sai:</b> {b.sound}</p>}
-    <h2>Câu hỏi mẹ hỏi con</h2>
-    <div class="scroll"><table><thead><tr><th>Câu hỏi</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{b.questions.map(([e, i, v]) => <tr><td>{e}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
-    <h2>Đọc cùng con theo tuổi</h2>
-    <div class="grid">{b.byAge.map((x) => <div class="card"><b>{x.age}</b><p style="margin:6px 0 0">{x.how}</p></div>)}</div>
-    <h2>Chơi tiếp sau khi đọc</h2><ul>{b.activities.map((x) => <li>{x}</li>)}</ul>
+    {(b.about || b.aboutText) && <section class="sec open-sec">
+      <h2>Về cuốn sách</h2>
+      {b.about && <dl class="meta">{b.about.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>}
+      {b.aboutText && <div class="clip"><p>{b.aboutText}</p></div>}
+    </section>}
+    <details class="sec" open>
+      <summary><h2>Câu chuyện và con nhận được gì</h2><span class="more"></span></summary>
+      <p>{b.story}</p><ul>{b.gives.map((x) => <li>{x}</li>)}</ul>
+    </details>
+    <details class="sec">
+      <summary><h2>Từ khóa mẹ đọc cùng con</h2><span class="more"></span></summary>
+      <div class="scroll"><table><thead><tr><th>Từ</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{b.keywords.map(([w, i, v]) => <tr><td>{w}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+      {b.sound && <p class="tip"><b>Âm mẹ hay đọc sai:</b> {b.sound}</p>}
+    </details>
+    <details class="sec">
+      <summary><h2>Câu hỏi mẹ hỏi con</h2><span class="more"></span></summary>
+      <div class="scroll"><table><thead><tr><th>Câu hỏi</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{b.questions.map(([e, i, v]) => <tr><td>{e}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+    </details>
+    <details class="sec">
+      <summary><h2>Đọc theo tuổi và chơi tiếp</h2><span class="more"></span></summary>
+      <div class="grid">{b.byAge.map((x) => <div class="card"><b>{x.age}</b><p style="margin:6px 0 0">{x.how}</p></div>)}</div>
+      <h3 style="margin-top:18px">Chơi tiếp sau khi đọc</h3><ul>{b.activities.map((x) => <li>{x}</li>)}</ul>
+    </details>
     <p class="mute" style="margin-top:24px">Mã sách: {b.sku}</p>
   </div>
 </div></section>
@@ -59,6 +72,24 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
   .buy{margin-top:16px}
   .stock{font-weight:600;color:var(--rose)}
   .bk-body{max-width:760px;margin-top:36px}
-  .bk-body h2{margin-top:32px}
+  .sec{border-top:1px solid var(--line);padding:6px 0}
+  .sec h2{font-size:22px;margin:14px 0}
+  .sec summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
+  .sec summary::-webkit-details-marker{display:none}
+  .more::after{content:"Xem thêm +";font-size:14px;color:var(--rose);white-space:nowrap}
+  details[open] .more::after{content:"Thu gọn −"}
+  .meta{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0 0 12px}
+  .meta dt{color:var(--mute)}.meta dd{margin:0}
+  .clip p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0}
+  .clip.open p{display:block}
+  :global(.clip-btn){background:none;border:0;padding:4px 0;color:var(--rose);font:inherit;font-size:14px;cursor:pointer}
   .tip{background:color-mix(in srgb,var(--sage) 18%,transparent);border-radius:10px;padding:12px 14px;margin-top:14px}
 </style>
+<script>
+  document.querySelectorAll<HTMLElement>('.clip').forEach((c) => {
+    const p = c.querySelector('p')!; if (p.scrollHeight <= p.clientHeight + 2) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'clip-btn'; b.textContent = 'Xem thêm +';
+    b.addEventListener('click', () => { c.classList.toggle('open'); b.textContent = c.classList.contains('open') ? 'Thu gọn −' : 'Xem thêm +'; });
+    c.append(b);
+  });
+</script>
