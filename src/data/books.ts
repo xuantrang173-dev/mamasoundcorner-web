@@ -8,6 +8,10 @@ export const CONDITION: Record<Condition, { label: string; desc: string }> = {
   tot: { label: 'Tốt', desc: 'Có dấu dùng nhẹ: mép bìa hơi mòn, gáy hơi cũ.' },
   kha: { label: 'Khá', desc: 'Có vết hoặc mòn rõ, vẫn đọc tốt, đủ trang.' },
 };
+export type Stock = 'con' | 'dang-giu' | 'da-ban';
+export const STOCK: Record<Stock, string> = { con: 'Còn', 'dang-giu': 'Đang giữ', 'da-ban': 'Đã bán' };
+/** Kệ sách lẻ: đơn tối thiểu bao nhiêu cuốn. */
+export const LOOSE_MIN = 3;
 export const AGES = ['0–2', '3–5', '6–8', '9+'] as const;
 export const BOOK_TYPES = ['Bìa mềm', 'Bìa cứng', 'Board book', 'Sách tương tác', 'Early reader', 'Chapter book'] as const;
 export const KID_LEVELS = ['Làm quen', 'Starters', 'Movers', 'Flyers', 'B1', 'B2'] as const;
@@ -15,6 +19,8 @@ export const KID_LEVELS = ['Làm quen', 'Starters', 'Movers', 'Flyers', 'B1', 'B
 export type Book = {
   sku: string; slug: string; title: string; series?: string; author?: string;
   status: 'cho-viet' | 'cho-duyet' | 'dang-ban' | 'an'; pages?: number;
+  stock: Stock;             // nhãn Còn / Đang giữ / Đã bán
+  combo?: { slug: string; title: string }; // cuốn nằm trong combo nào (thì chỉ bán theo combo)
   qty: number; waiting?: number; price?: number; condition: Condition; conditionNote?: string;
   images: string[];
   ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: (typeof BOOK_TYPES)[number]; topics: string[];
@@ -33,15 +39,36 @@ export type Book = {
 
 const str = (v?: string | null) => v ?? '';
 const list = <T,>(v?: T[] | null) => v ?? [];
+const kw = (v?: { word?: string | null; ipa?: string | null; vi?: string | null }[] | null) => list(v).map((k) => [str(k.word), str(k.ipa), str(k.vi)] as [string, string, string]);
+const qs = (v?: { en?: string | null; ipa?: string | null; vi?: string | null }[] | null) => list(v).map((k) => [str(k.en), str(k.ipa), str(k.vi)] as [string, string, string]);
 
-/** Đọc sách từ src/content/books (Trang nhập qua /admin). */
-export async function getBooks(): Promise<Book[]> {
+export type Combo = {
+  slug: string; title: string; status: Book['status']; stock: Stock;
+  books: Book[]; star?: Book; price?: number; retail: number;
+  images: string[]; ages: string[]; hook: string; why?: string;
+  keywords: [string, string, string][]; questions: [string, string, string][]; activities: string[];
+  plan: { when: string; what: string }[];
+};
+
+let cache: Promise<{ books: Book[]; combos: Combo[] }> | undefined;
+/** Đọc sách và combo từ src/content (Trang nhập qua /admin). */
+export const loadLibrary = () => (cache ??= load());
+
+async function load() {
   const { getCollection } = await import('astro:content');
-  const all = await getCollection('books');
-  return all
-    .map(({ id, data: d }) => ({
+  const rawCombos = await getCollection('combos');
+  // Sách thuộc combo đang hoạt động (không Ẩn) thì chỉ bán theo combo.
+  const inCombo = new Map<string, { slug: string; title: string; stock: Stock }>();
+  for (const c of rawCombos) if (c.data.status !== 'an') for (const s of list(c.data.books)) inCombo.set(s, { slug: c.id, title: c.data.title, stock: c.data.stock });
+
+  const books: Book[] = (await getCollection('books'))
+    .map(({ id, data: d }) => {
+      const qty = d.qty ?? 0, cb = inCombo.get(id);
+      const stock: Stock = cb ? cb.stock : qty <= 0 ? 'da-ban' : d.held ? 'dang-giu' : 'con';
+      return {
       sku: str(d.sku), slug: id, title: d.title, series: d.series ?? undefined,
-      status: d.status, qty: d.qty ?? 0, price: d.price ?? undefined,
+      status: d.status, qty: stock === 'da-ban' ? 0 : qty, price: d.price ?? undefined, stock,
+      combo: cb ? { slug: cb.slug, title: cb.title } : undefined,
       condition: (d.condition ?? 'tot') as Condition, conditionNote: d.conditionNote ?? undefined,
       images: d.images?.length ? d.images : list(d.photos),
       pages: d.pages ?? undefined,
@@ -49,16 +76,41 @@ export async function getBooks(): Promise<Book[]> {
       type: (d.type ?? 'Bìa mềm') as Book['type'], topics: list(d.topics),
       about: [...list(d.about).map((r) => [str(r.label), str(r.value)] as [string, string]), ...(d.pages && !list(d.about).some((r) => r.label === 'Số trang') ? [['Số trang', `${d.pages} trang`] as [string, string]] : [])],
       aboutText: d.aboutText ?? undefined, hook: str(d.hook), story: str(d.story), gives: list(d.gives),
-      keywords: list(d.keywords).map((k) => [str(k.word), str(k.ipa), str(k.vi)] as [string, string, string]),
+      keywords: kw(d.keywords),
       sound: d.sound ?? undefined,
-      questions: list(d.questions).map((k) => [str(k.en), str(k.ipa), str(k.vi)] as [string, string, string]),
+      questions: qs(d.questions),
       byAge: list(d.byAge).map((k) => ({ age: str(k.age), how: str(k.how) })),
       activities: list(d.activities),
-    }))
+      };
+    })
     .sort((a, b) => b.sku.localeCompare(a.sku));
+
+  const bySlug = new Map(books.map((b) => [b.slug, b]));
+  const combos: Combo[] = rawCombos.map(({ id, data: d }) => {
+    const bs = list(d.books).map((s) => bySlug.get(s)).filter((b): b is Book => !!b);
+    const star = (d.star && bySlug.get(d.star)) || bs[0];
+    const ordered = star ? [star, ...bs.filter((b) => b !== star)] : bs;
+    return {
+      slug: id, title: d.title, status: d.status, stock: d.stock, books: ordered, star, price: d.price ?? undefined,
+      retail: bs.reduce((a, b) => a + (b.price ?? 0), 0),
+      images: [...list(d.photos), ...ordered.map((b) => b.images[0]).filter(Boolean)],
+      ages: list(d.ages).length ? list(d.ages) : [...new Set(bs.flatMap((b) => b.ages))],
+      hook: str(d.hook) || (star ? star.hook : ''), why: d.why ?? undefined,
+      keywords: list(d.keywords).length ? kw(d.keywords) : bs.flatMap((b) => b.keywords).filter((k, i, a) => a.findIndex((x) => x[0] === k[0]) === i).slice(0, 20),
+      questions: qs(d.questions), activities: list(d.activities),
+      plan: list(d.plan).map((p) => ({ when: str(p.when), what: str(p.what) })),
+    };
+  });
+  return { books, combos };
 }
 
-/** Sách hiện trong danh mục: chỉ sách Đang bán. */
-export const listedBooks = async () => (await getBooks()).filter((b) => b.status === 'dang-ban');
+export const getBooks = async () => (await loadLibrary()).books;
+const shown = (s: Book['status']) => s === 'dang-ban';
+/** Kệ sách lẻ: sách Đang bán, không nằm trong combo nào. */
+export const looseBooks = async () => (await getBooks()).filter((b) => shown(b.status) && !b.combo);
+/** Combo hiện trong danh mục. */
+export const listedCombos = async () => (await loadLibrary()).combos.filter((c) => shown(c.status));
+/** Combo có trang riêng (Chờ duyệt: trang ẩn để Trang duyệt). */
+export const pagedCombos = async () => (await loadLibrary()).combos.filter((c) => c.status === 'dang-ban' || c.status === 'cho-duyet');
 /** Sách có trang riêng: Đang bán, và Chờ duyệt (trang ẩn, chỉ Trang có link để duyệt). */
 export const pagedBooks = async () => (await getBooks()).filter((b) => b.status === 'dang-ban' || b.status === 'cho-duyet');

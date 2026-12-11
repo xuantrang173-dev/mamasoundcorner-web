@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { LOOSE_MIN } from '../data/books';
 ---
 <Base title="Giỏ hàng" description="Giỏ học liệu và sách của mẹ. Gửi danh sách cho Mama qua Messenger để kiểm tra sách và chốt đơn.">
 <section class="band"><div class="wrap narrow">
@@ -8,6 +9,7 @@ import Base from '../layouts/Base.astro';
   <div id="cartList"></div>
   <div id="cartFoot" hidden>
     <p style="display:flex;justify-content:space-between;font-size:18px;margin:16px 0"><span id="sumLabel">Tạm tính</span><b class="price" id="sum"></b></p>
+    <p class="minwarn" id="minWarn" hidden></p>
     <p class="small mute">Sách cũ mỗi cuốn chỉ có một bản. Mama giữ sách cho mẹ khi nhận được tin nhắn.</p>
     <div class="row"><a class="btn p" id="sendCart" href="#messenger">Gửi danh sách cho Mama qua Messenger</a><button class="btn" id="copyCart" type="button">Sao chép danh sách</button></div>
     <p class="small" style="margin:18px 0 6px"><b>Tin nhắn sẽ gửi:</b></p>
@@ -15,6 +17,11 @@ import Base from '../layouts/Base.astro';
   </div>
 </div></section>
 </Base>
+<style>
+  .minwarn{background:#f3e2b5;border-radius:10px;padding:10px 14px}
+  .btn.disabled{opacity:.45;pointer-events:none}
+</style>
+<script define:vars={{ LOOSE_MIN }}>window.__LOOSE_MIN__ = LOOSE_MIN;</script>
 <script>
   import { getCart, setCart, toast } from '../scripts/client';
   const cfg = (window as any).__MSC__;
@@ -22,7 +29,7 @@ import Base from '../layouts/Base.astro';
   const list = document.getElementById('cartList')!, foot = document.getElementById('cartFoot')!;
   const text = () => {
     const c = getCart(), sum = c.reduce((a, x) => a + x.p, 0);
-    return 'Chào Mama, mình muốn hỏi và đặt:\n' + c.map((x, i) => `${i + 1}. ${x.t}${x.sub.startsWith('ML-') ? ' (' + x.k + ')' : ''}${x.p ? ' – ' + vnd(x.p) : ''}`).join('\n') +
+    return 'Chào Mama, mình muốn hỏi và đặt:\n' + c.map((x, i) => `${i + 1}. ${x.t}${x.k.startsWith('ML-') ? ' (' + x.k + ')' : ''}${x.p ? ' – ' + vnd(x.p) : ''}`).join('\n') +
       (sum ? `\nTạm tính: ${vnd(sum)} (chưa gồm ship)` : '') + '\nMama kiểm tra giúp mình còn hàng không nhé.';
   };
   const render = () => {
@@ -46,6 +53,12 @@ import Base from '../layouts/Base.astro';
     document.getElementById('sumLabel')!.textContent = c.some((x) => !x.p) ? 'Tạm tính (chưa gồm món báo giá)' : 'Tạm tính';
     document.getElementById('msgprev')!.textContent = text();
     (document.getElementById('sendCart') as HTMLAnchorElement).href = cfg.fanpage ? `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(text())}` : '#messenger';
+    // Kệ sách lẻ: đơn tối thiểu LOOSE_MIN cuốn
+    const min = (window as any).__LOOSE_MIN__ as number, loose = c.filter((x) => x.k.startsWith('ML-')).length;
+    const short = loose > 0 && loose < min, warn = document.getElementById('minWarn')!;
+    warn.hidden = !short;
+    if (short) { warn.innerHTML = ''; warn.append(`Sách lẻ cần tối thiểu ${min} cuốn một đơn. Giỏ đang có ${loose} cuốn lẻ, mẹ chọn thêm ${min - loose} cuốn ở `); const a = document.createElement('a'); a.href = '/library#ke-le'; a.textContent = 'kệ sách lẻ'; warn.append(a, ' nhé.'); }
+    for (const id of ['sendCart', 'copyCart']) { const el = document.getElementById(id)!; el.classList.toggle('disabled', short); el.setAttribute('aria-disabled', String(short)); }
     foot.hidden = false;
   };
   document.getElementById('copyCart')!.addEventListener('click', () => {

@@ -55,6 +55,7 @@ collections:
         hint: "Ảnh đầu tiên là bìa trước. Thêm bìa sau, 2-3 trang bên trong. Claude sẽ tách nền và căn chỉnh."
       - { name: price, label: "Giá bán (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Ví dụ 30000" }
       - { name: qty, label: "Số lượng còn", widget: number, value_type: int, min: 0, default: 1, hint: "Bán hết thì đổi về 0, web tự chuyển sang nút Nhắn Mama giữ sách." }
+      - { name: held, label: "Có mẹ đang giữ", widget: boolean, default: false, required: false, hint: "Bật khi có mẹ hẹn lấy, web hiện nhãn Đang giữ. Bán xong thì đổi Số lượng về 0." }
       - name: condition
         label: "Tình trạng"
         widget: select
@@ -142,4 +143,99 @@ collections:
         fields:
           - { name: age, label: "Tuổi", widget: string }
           - { name: how, label: "Cách đọc", widget: text }
+      - { name: activities, label: "Chơi tiếp", widget: list, required: false, field: { name: item, label: "Hoạt động", widget: text } }
+
+  - name: combos
+    label: "Combo sách"
+    label_singular: "Combo"
+    description: "Gộp 6-8 cuốn cùng chủ đề, cùng tuổi. Sách đã vào combo thì chỉ bán theo combo. Combo 2-3 tuần chưa bán: chọn Trạng thái Ẩn, các cuốn tự về kệ sách lẻ."
+    folder: src/content/combos
+    format: json
+    extension: json
+    create: true
+    delete: true
+    slug: "{{title}}"
+    identifier_field: title
+    summary: "{{title}} · {{status}} · {{stock}}"
+    fields:
+      # ---- Phần 1: Trang nhập ----
+      - { name: title, label: "Tên combo", widget: string, hint: "Đặt theo nhu cầu của mẹ, ví dụ: Giáng sinh đầu tiên của con" }
+      - name: books
+        label: "Các cuốn trong combo"
+        widget: relation
+        collection: books
+        value_field: "{{slug}}"
+        search_fields: [title]
+        display_fields: [title]
+        multiple: true
+        hint: "Chọn trong các sách đã nhập. Nên 6-8 cuốn."
+      - name: star
+        label: "Cuốn nổi bật"
+        widget: relation
+        collection: books
+        value_field: "{{slug}}"
+        search_fields: [title]
+        display_fields: [title]
+        required: false
+        hint: "Cuốn đẹp nhất hoặc hấp dẫn nhất, đứng đầu danh sách."
+      - { name: price, label: "Giá combo (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Gợi ý: tổng giá lẻ trừ 10-15%, làm tròn. Web tự hiện giá lẻ gạch đi." }
+      - { name: photos, label: "Ảnh chụp cả bộ", widget: image, multiple: true, required: false, hint: "Ảnh xếp cả combo. Không có thì web dùng bìa các cuốn." }
+      - name: ages
+        label: "Tuổi của con"
+        widget: select
+        multiple: true
+        required: false
+        options: ["0–2", "3–5", "6–8", "9+"]
+      - name: stock
+        label: "Còn hàng"
+        widget: select
+        default: con
+        options:
+          - { label: "Còn", value: con }
+          - { label: "Đang giữ", value: dang-giu }
+          - { label: "Đã bán", value: da-ban }
+        hint: "Đã bán thì các cuốn trong combo tự hiện Đã bán."
+      - { name: note, label: "Ghi chú cho Claude", widget: text, required: false }
+      - name: status
+        label: "Trạng thái"
+        widget: select
+        default: cho-viet
+        options:
+          - { label: "Chờ viết bài", value: cho-viet }
+          - { label: "Chờ duyệt", value: cho-duyet }
+          - { label: "Đang bán", value: dang-ban }
+          - { label: "Ẩn (tách các cuốn về kệ lẻ)", value: an }
+
+      # ---- Phần 2: Claude viết, Trang sửa nếu muốn ----
+      - { name: hook, label: "Câu mở đầu", widget: text, required: false }
+      - { name: why, label: "Vì sao Mama xếp combo này", widget: text, required: false }
+      - name: keywords
+        label: "Từ khóa chung"
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.word}} {{fields.ipa}}"
+        fields:
+          - { name: word, label: "Từ", widget: string }
+          - { name: ipa, label: "IPA", widget: string }
+          - { name: vi, label: "Nghĩa", widget: string }
+      - name: plan
+        label: "Lịch đọc gợi ý"
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.when}}"
+        fields:
+          - { name: when, label: "Khi nào", widget: string }
+          - { name: what, label: "Đọc gì, làm gì", widget: text }
+      - name: questions
+        label: "Câu hỏi mẹ hỏi con"
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.en}}"
+        fields:
+          - { name: en, label: "Tiếng Anh", widget: string }
+          - { name: ipa, label: "IPA", widget: string }
+          - { name: vi, label: "Nghĩa", widget: string }
       - { name: activities, label: "Chơi tiếp", widget: list, required: false, field: { name: item, label: "Hoạt động", widget: text } }

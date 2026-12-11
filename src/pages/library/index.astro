@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { listedBooks, CONDITION, AGES, KID_LEVELS, BOOK_TYPES } from '../../data/books';
+import { looseBooks, listedCombos, STOCK, LOOSE_MIN, CONDITION, AGES, KID_LEVELS, BOOK_TYPES } from '../../data/books';
 import { vnd } from '../../data/site';
-const books = await listedBooks();
+const books = await looseBooks();
+const combos = await listedCombos();
 const topics = [...new Set(books.flatMap((b) => b.topics))];
 const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con', [...KID_LEVELS]], ['type', 'Loại sách', [...BOOK_TYPES]], ['topic', 'Chủ đề', topics]] as const;
 ---
@@ -14,30 +15,65 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   <p class="lead">Mỗi cuốn Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Sách cũ nên mỗi tựa thường chỉ có một vài cuốn, hết là hết.</p>
   <div class="row" style="align-items:center"><a class="btn" href="/library/chon-sach-theo-level">Cách xếp level của con</a><span class="mute">Đợt sách mới lên kệ mỗi tối thứ 6, 20h.</span></div>
 </div></section>
-<section class="band"><div class="wrap lib">
+<section class="band" id="combo"><div class="wrap">
+  <h2 style="margin-bottom:6px">Combo theo chủ đề</h2>
+  <p class="mute" style="margin-top:0">Mỗi combo 6–8 cuốn cùng một chủ đề, hợp một độ tuổi, kèm bộ hướng dẫn đọc: từ khóa có IPA, câu hỏi mẹ hỏi con và trò chơi tiếp nối. Mỗi combo chỉ có một bộ.</p>
+  {combos.length ? (<>
+    <div class="row cage" role="group" aria-label="Lọc combo theo tuổi của con">
+      <button type="button" class="chip on" data-ca="">Mọi độ tuổi</button>
+      {AGES.map((a) => <button type="button" class="chip" data-ca={a}>{a} tuổi</button>)}
+    </div>
+    <div class="grid combos" id="combos">
+      {combos.map((c) => (
+        <div class="card combo" data-age={c.ages.join('|')}>
+          <a class="bk-link" href={`/library/combo/${c.slug}`}>
+            <div class="shot cb-img">
+              <img src={c.images[0]} alt={`Combo ${c.title}`} loading="lazy" />
+              <span class:list={['badge', c.stock !== 'con' && 'out']}>{STOCK[c.stock]}</span>
+            </div>
+            <b class="bk-t">{c.title}</b>
+            <span class="mute" style="font-size:14px">{c.books.length} cuốn · {c.ages.join(', ')} tuổi</span>
+          </a>
+          <div class="bk-foot">
+            <span><span class="price">{c.price ? vnd(c.price) : 'Giá đang cập nhật'}</span>{c.price && c.retail > c.price ? <s class="mute small" style="margin-left:6px">{vnd(c.retail)}</s> : null}</span>
+            {c.stock === 'con' && c.price ? <AddToCart icon k={`combo:${c.slug}`} t={`Combo ${c.title}`} sub={`Combo ${c.books.length} cuốn`} p={c.price} col="#b5646d" /> : null}
+          </div>
+        </div>
+      ))}
+    </div>
+    <p class="mute" id="cEmpty" hidden>Chưa có combo cho độ tuổi này. Mẹ xem kệ sách lẻ bên dưới, hoặc nhắn Mama để được báo khi có combo mới.</p>
+  </>) : (
+    <div class="card"><p style="margin:0">Combo đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12. Trong lúc chờ, mẹ xem kệ sách lẻ bên dưới nhé.</p></div>
+  )}
+</div></section>
+
+<section class="band" id="ke-le" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:6px">Kệ sách lẻ</h2>
+  <p class="mute" style="margin-top:0">Những cuốn hay nhưng chưa xếp vào chủ đề nào. Mỗi cuốn kèm thẻ 5 từ khóa có IPA. Đơn sách lẻ tối thiểu {LOOSE_MIN} cuốn.</p>
+</div><div class="wrap lib">
   <aside class="side"><details class="fbox" open><summary>Bộ lọc</summary>
   <div class="filters" id="filters">
     {groups.map(([k, label, opts]) => (
       <div class="fg"><b>{label}</b><div class="row">{opts.map((o) => <button type="button" class="chip" data-k={k} data-v={o}>{o}</button>)}</div></div>
     ))}
-    <label class="mute" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="onlyStock" /> Chỉ hiện sách còn hàng</label>
+    <label class="mute" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="onlyStock" /> Chỉ hiện sách còn</label>
     <button type="button" class="clear" id="clearF">Xóa bộ lọc</button>
   </div></details></aside>
   <div class="main">
   <p class="mute" id="resCount"></p>
   <div class="grid books" id="books">
     {books.map((b) => (
-      <div class="card book" data-age={b.ages.join('|')} data-lv={b.kidLevels.join('|')} data-type={b.type} data-topic={b.topics.join('|')} data-stock={b.qty > 0 ? '1' : '0'}>
+      <div class="card book" data-age={b.ages.join('|')} data-lv={b.kidLevels.join('|')} data-type={b.type} data-topic={b.topics.join('|')} data-stock={b.stock === 'con' ? '1' : '0'}>
         <a class="bk-link" href={`/library/${b.slug}`}>
           <div class="shot bk-img"><img src={b.images[0]} alt={b.title} loading="lazy" width="480" height="600" />
-            {b.qty === 0 ? <span class="badge out">Đã bán</span> : b.qty === 1 ? <span class="badge">Chỉ còn 1 cuốn</span> : <span class="badge">Còn {b.qty} cuốn</span>}
+            <span class:list={['badge', b.stock !== 'con' && 'out']}>{b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock]}</span>
           </div>
           <b class="bk-t">{b.title}</b>
           <span class="mute" style="font-size:14px">{b.ages.join(', ')} tuổi · {b.kidLevels.join(', ')} · {CONDITION[b.condition].label}</span>
         </a>
         <div class="bk-foot">
-          <span class="price">{b.qty === 0 ? (b.waiting ? `${b.waiting} mẹ đang chờ` : 'Báo mình khi có lại') : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
-          {b.qty > 0 && b.price && <AddToCart icon k={b.sku} t={b.title} sub={`Mama's Library · ${b.sku}`} p={b.price} col="#b5646d" />}
+          <span class="price">{b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
+          {b.stock === 'con' && b.price && <AddToCart icon k={b.sku} t={b.title} sub={`Kệ sách lẻ · ${b.sku}`} p={b.price} col="#b5646d" />}
         </div>
       </div>
     ))}
@@ -70,7 +106,13 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   .bk-t{font-family:Lora,serif;font-size:18px}
   .badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.94);border-radius:999px;font-size:12px;font-weight:600;padding:3px 10px;color:var(--rose)}
   .badge.out{color:var(--mute)}
-  .book .price{color:var(--rose);font-weight:600}
+  .book .price,.combo .price{color:var(--rose);font-weight:600}
+  .cage{gap:6px;margin:4px 0 16px}
+  .grid.combos{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+  .combo{display:flex;flex-direction:column;gap:6px;padding:12px}
+  .cb-img{position:relative;aspect-ratio:4/3}
+  .cb-img img{object-fit:cover;background:#f6efe6}
+  @media (max-width:760px){.grid.combos{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script>
   const sel: Record<string, Set<string>> = {};
@@ -97,4 +139,14 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   const q = new URLSearchParams(location.search);
   q.forEach((v, k) => document.querySelector<HTMLButtonElement>(`.chip[data-k="${k}"][data-v="${CSS.escape(v)}"]`)?.click());
   apply();
+  // lọc combo theo tuổi
+  const cbs = [...document.querySelectorAll<HTMLElement>('#combos .combo')];
+  const cAges = [...document.querySelectorAll<HTMLButtonElement>('.chip[data-ca]')];
+  const pickAge = (a: string) => {
+    cAges.forEach((b) => b.classList.toggle('on', b.dataset.ca === a));
+    let n = 0; cbs.forEach((c) => { const ok = !a || (c.dataset.age || '').split('|').includes(a); c.hidden = !ok; if (ok) n++; });
+    const e = document.getElementById('cEmpty'); if (e) e.hidden = n > 0;
+  };
+  cAges.forEach((b) => b.addEventListener('click', () => pickAge(b.dataset.ca!)));
+  if (q.get('age')) pickAge(q.get('age')!);
 </script>

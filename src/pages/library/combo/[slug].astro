@@ -1,0 +1,95 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Gallery from '../../../components/Gallery.astro';
+import AddToCart from '../../../components/AddToCart.astro';
+import { pagedCombos, STOCK, CONDITION } from '../../../data/books';
+import { messenger, vnd } from '../../../data/site';
+export const getStaticPaths = async () => (await pagedCombos()).map((c) => ({ params: { slug: c.slug }, props: { c } }));
+const { c } = Astro.props;
+const n = c.books.length;
+const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Combo ${c.title}`, description: c.hook, image: c.images.map((x) => new URL(x, Astro.site).href),
+  itemCondition: 'https://schema.org/UsedCondition',
+  ...(c.price ? { offers: { '@type': 'Offer', price: c.price, priceCurrency: 'VND', availability: c.stock === 'con' ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut' } } : {}) };
+---
+<Base noindex={c.status !== 'dang-ban'} title={`Combo ${c.title} · Mama's Library`} description={`${c.hook} Combo ${n} cuốn cho bé ${c.ages.join(', ')} tuổi, kèm từ khóa có IPA và cách đọc cùng con.`}>
+<section class="band"><div class="wrap">
+  <p><a href="/library#combo">← Combo theo chủ đề</a></p>
+  {c.status === 'cho-duyet' && <p class="note">Bản nháp chờ Trang duyệt, chưa hiện trong danh mục. Duyệt xong, vào /admin đổi Trạng thái sang Đang bán.</p>}
+  <div class="detail">
+    <Gallery images={c.images} alt={`Combo ${c.title}`} ratio="4/5" />
+    <div>
+      <div><span class="tag s">Combo {n} cuốn</span>{c.ages.map((a) => <span class="tag s">{a} tuổi</span>)}</div>
+      <h1 style="margin:10px 0 4px">{c.title}</h1>
+      <p class="lead">{c.hook}</p>
+      <div class="buy card">
+        <div class="row" style="justify-content:space-between;align-items:baseline">
+          <span><span class="price" style="font-size:26px;color:var(--rose)">{c.price ? vnd(c.price) : 'Giá đang cập nhật'}</span>{c.price && c.retail > c.price ? <s class="mute" style="margin-left:8px">{vnd(c.retail)}</s> : null}</span>
+          <span class:list={['stock', c.stock !== 'con' && 'off']}>{STOCK[c.stock]}</span>
+        </div>
+        <p style="margin:8px 0">{n} cuốn sách cũ tuyển chọn, chỉ có một bộ. Kèm bộ hướng dẫn đọc chung cho cả combo.</p>
+        {c.stock === 'con' ? (
+          <div class="row"><AddToCart k={`combo:${c.slug}`} t={`Combo ${c.title}`} sub={`Combo ${n} cuốn`} p={c.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi combo ${c.title}.`)}>Nhắn Mama</a></div>
+        ) : c.stock === 'dang-giu' ? (<>
+          <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ combo này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
+          <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ combo ${c.title}.`)}>Nhắn Mama xếp hàng chờ</a>
+        </>) : (
+          <a class="btn p" href={messenger(`Chào Mama, combo ${c.title} đã bán rồi. Khi có combo tương tự Mama báo mình nhé.`)}>Nhắn Mama báo khi có combo tương tự</a>
+        )}
+      </div>
+    </div>
+  </div>
+
+  <div class="bk-body">
+    {c.why && <section class="sec open-sec"><h2>Vì sao Mama xếp combo này</h2><p>{c.why}</p></section>}
+    <section class="sec open-sec">
+      <h2>{n} cuốn trong combo</h2>
+      <div class="cb-books">
+        {c.books.map((b) => (
+          <a class="card cb-book" href={`/library/${b.slug}`}>
+            <div class="shot"><img src={b.images[0]} alt={b.title} loading="lazy" /></div>
+            <div><b>{b.title}</b>{b === c.star && <span class="tag s star">Cuốn nổi bật</span>}
+              <p class="small mute" style="margin:4px 0">{CONDITION[b.condition].label} · {b.ages.join(', ')} tuổi</p>
+              <p class="small" style="margin:0">{b.hook}</p></div>
+          </a>
+        ))}
+      </div>
+    </section>
+    {c.keywords.length > 0 && <details class="sec" open>
+      <summary><h2>Từ khóa chung của combo</h2><span class="more"></span></summary>
+      <div class="scroll"><table><thead><tr><th>Từ</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{c.keywords.map(([w, i, v]) => <tr><td>{w}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+    </details>}
+    {c.plan.length > 0 && <details class="sec">
+      <summary><h2>Lịch đọc gợi ý</h2><span class="more"></span></summary>
+      <div class="scroll"><table><tbody>{c.plan.map((p) => <tr><td style="white-space:nowrap"><b>{p.when}</b></td><td>{p.what}</td></tr>)}</tbody></table></div>
+    </details>}
+    {c.questions.length > 0 && <details class="sec">
+      <summary><h2>Câu hỏi mẹ hỏi con</h2><span class="more"></span></summary>
+      <div class="scroll"><table><thead><tr><th>Câu hỏi</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{c.questions.map(([e, i, v]) => <tr><td>{e}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+    </details>}
+    {c.activities.length > 0 && <details class="sec">
+      <summary><h2>Chơi tiếp sau khi đọc</h2><span class="more"></span></summary>
+      <ul>{c.activities.map((x) => <li>{x}</li>)}</ul>
+    </details>}
+  </div>
+</div></section>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>
+<style>
+  .note{background:#f3e2b5;border-radius:10px;padding:10px 14px}
+  .buy{margin-top:16px}
+  .stock{font-weight:600;color:var(--rose)}
+  .stock.off{color:var(--mute)}
+  .bk-body{max-width:820px;margin-top:36px}
+  .sec{border-top:1px solid var(--line);padding:6px 0}
+  .sec h2{font-size:22px;margin:14px 0}
+  .sec summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
+  .sec summary::-webkit-details-marker{display:none}
+  .more::after{content:"Xem thêm +";font-size:14px;color:var(--rose);white-space:nowrap}
+  details[open] .more::after{content:"Thu gọn −"}
+  .cb-books{display:grid;gap:10px;margin-bottom:14px}
+  .cb-book{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:center;padding:10px;text-decoration:none;color:inherit}
+  .cb-book .shot{aspect-ratio:4/5}
+  .cb-book .shot img{object-fit:cover}
+  .cb-book b{font-family:Lora,serif;font-size:17px;margin-right:6px}
+  .star{font-size:11px}
+</style>

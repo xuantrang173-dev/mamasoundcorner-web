@@ -2,14 +2,14 @@
 import Base from '../../layouts/Base.astro';
 import Gallery from '../../components/Gallery.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { pagedBooks, CONDITION } from '../../data/books';
+import { pagedBooks, CONDITION, STOCK, LOOSE_MIN } from '../../data/books';
 import { messenger, vnd } from '../../data/site';
 export const getStaticPaths = async () => (await pagedBooks()).map((b) => ({ params: { slug: b.slug }, props: { b } }));
 const { b } = Astro.props;
 const c = CONDITION[b.condition];
 const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title, sku: b.sku, description: b.hook, image: b.images.map((x) => new URL(x, Astro.site).href),
   itemCondition: 'https://schema.org/UsedCondition',
-  ...(b.price ? { offers: { '@type': 'Offer', price: b.price, priceCurrency: 'VND', availability: b.qty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/PreOrder' } } : {}) };
+  ...(b.price && !b.combo ? { offers: { '@type': 'Offer', price: b.price, priceCurrency: 'VND', availability: b.stock === 'con' ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut' } } : {}) };
 ---
 <Base noindex={b.status !== 'dang-ban'} title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
 <section class="band"><div class="wrap">
@@ -24,13 +24,20 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
       <p class="lead">{b.hook}</p>
       <div class="buy card">
         <div class="row" style="justify-content:space-between;align-items:baseline">
-          <span class="price" style="font-size:26px;color:var(--rose)">{b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
-          <span class="stock">{b.qty === 0 ? 'Đã bán hết' : b.qty === 1 ? 'Chỉ còn 1 cuốn' : `Còn ${b.qty} cuốn`}</span>
+          <span class="price" style="font-size:26px;color:var(--rose)">{b.combo ? 'Bán theo combo' : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
+          <span class:list={['stock', b.stock !== 'con' && 'off']}>{b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock]}</span>
         </div>
         <p style="margin:8px 0"><b>Tình trạng: {c.label}.</b> {c.desc} {b.conditionNote}</p>
-        {b.qty > 0 ? (
-          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Mama's Library · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
-        ) : (<>
+        {b.combo ? (<>
+          <p class="incombo">Cuốn này nằm trong combo <b>{b.combo.title}</b>. Sách trong combo chỉ bán theo cả bộ, kèm bộ hướng dẫn đọc chung.</p>
+          <div class="row"><a class="btn p" href={`/library/combo/${b.combo.slug}`}>Xem combo {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi combo ${b.combo.title}.`)}>Nhắn Mama</a></div>
+        </>) : b.stock === 'con' ? (<>
+          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Kệ sách lẻ · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
+          <p class="small mute" style="margin:10px 0 0">Sách lẻ: đơn tối thiểu {LOOSE_MIN} cuốn, mẹ chọn thêm ở <a href="/library#ke-le">kệ sách lẻ</a>. Kèm thẻ 5 từ khóa có IPA.</p>
+        </>) : b.stock === 'dang-giu' ? (<>
+          <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ cuốn này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
+          <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama xếp hàng chờ</a>
+        </>) : (<>
           {b.waiting ? <p class="mute" style="margin:0 0 8px">{b.waiting} mẹ đang chờ cuốn này.</p> : null}
           <a class="btn p" href={messenger(`Chào Mama, mình muốn giữ cuốn ${b.title} (${b.sku}) khi có lại.`)}>Nhắn Mama giữ sách khi có lại</a>
         </>)}
@@ -71,6 +78,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
   .note{background:#f3e2b5;border-radius:10px;padding:10px 14px}
   .buy{margin-top:16px}
   .stock{font-weight:600;color:var(--rose)}
+  .stock.off{color:var(--mute)}
+  .incombo{background:#f3e2b5;border-radius:10px;padding:10px 14px}
   .bk-body{max-width:760px;margin-top:36px}
   .sec{border-top:1px solid var(--line);padding:6px 0}
   .sec h2{font-size:22px;margin:14px 0}

@@ -18,6 +18,7 @@ const books = defineCollection({
     condition: z.preprocess((v) => (v === '' ? null : v), z.enum(['nhu-moi', 'tot', 'kha']).nullish()),
     conditionNote: s, type: s, pages: num, note: s,
     status: z.enum(['cho-viet', 'cho-duyet', 'dang-ban', 'an']).default('cho-viet'),
+    held: z.boolean().nullish(),
     sku: s, series: s,
     images: z.array(z.string()).nullish(),
     ages: z.array(z.string()).nullish(), kidLevels: z.array(z.string()).nullish(), topics: z.array(z.string()).nullish(),
@@ -32,4 +33,25 @@ const books = defineCollection({
   }),
 });
 
-export const collections = { books };
+// Combo: gộp 6-8 cuốn cùng chủ đề, cùng tuổi. Sách trong combo chỉ bán theo combo.
+const combos = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/combos' }),
+  schema: z.object({
+    title: z.string(),
+    books: z.array(z.string()).nullish(),
+    star: s,
+    price: num,
+    photos: z.array(z.string()).nullish(),
+    ages: z.array(z.string()).nullish(),
+    note: s,
+    status: z.enum(['cho-viet', 'cho-duyet', 'dang-ban', 'an']).default('cho-viet'),
+    stock: z.enum(['con', 'dang-giu', 'da-ban']).default('con'),
+    hook: s, why: s,
+    keywords: z.array(pair('word', 'ipa', 'vi')).nullish(),
+    questions: z.array(pair('en', 'ipa', 'vi')).nullish(),
+    activities: z.array(z.string()).nullish(),
+    plan: z.array(pair('when', 'what')).nullish(),
+  }),
+});
+
+export const collections = { books, combos };
