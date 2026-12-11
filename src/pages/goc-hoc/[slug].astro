@@ -57,7 +57,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
     </div>
   </div>
   <h2 style="margin-top:40px">Học liệu khác</h2>
-  <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}><span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
+  <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}>{x.images && <span class="shot card-img"><img src={x.images[0]} alt={x.title} loading="lazy" width="720" height="540" /></span>}<span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
 </div></section>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 <script>
