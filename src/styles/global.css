@@ -56,8 +56,8 @@ td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertic
 .pl:hover{border-color:var(--rose)}
 .fig{position:relative;min-height:300px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
 .fbs{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px}
-.fb{flex:0 0 min(82%,300px);scroll-snap-align:start;align-self:flex-start;border-radius:16px;border:1px solid var(--line);background:#fff;padding:10px}
-.fb img{display:block;width:100%;height:auto;border-radius:8px}
+.fb{flex:0 0 min(82%,320px);scroll-snap-align:start;border-radius:16px;border:1px solid var(--line);background:#fff;overflow:hidden;box-shadow:0 8px 20px -14px rgba(58,36,48,.35)}
+.fb img{display:block;width:100%;height:auto;aspect-ratio:4/3}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
 .faq summary{cursor:pointer;padding:14px 44px 14px 16px;font-weight:600;list-style:none;position:relative;min-height:44px}
 .faq summary::-webkit-details-marker{display:none}
