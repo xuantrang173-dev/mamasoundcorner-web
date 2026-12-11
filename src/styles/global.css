@@ -99,3 +99,8 @@ footer a{margin-right:14px}
 .thumbs .shot{aspect-ratio:1;cursor:pointer}
 .card-img{aspect-ratio:4/3;margin:-4px -4px 12px}
 .pages .shot{aspect-ratio:3/4}
+.covers{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+.covers figure{margin:0}
+.covers .shot{aspect-ratio:1.42}
+.covers .shot img{object-fit:contain}
+.covers figcaption{font-size:14px;margin-top:6px;line-height:1.35}

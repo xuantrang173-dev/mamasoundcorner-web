@@ -48,6 +48,10 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       </tbody></table></div>
     </div>
   </div>
+  {p.covers && <>
+    <h2 style="margin-top:40px">Trọn bộ {p.covers.length} cuốn</h2>
+    <div class="covers">{p.covers.map((c) => <figure><div class="shot"><img src={c.src} alt={`Bìa ${c.t}`} loading="lazy" width="480" height="338" /></div><figcaption>{c.t}</figcaption></figure>)}</div>
+  </>}
   <h2 style="margin-top:40px">Học liệu khác</h2>
   <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}><span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
 </div></section>
