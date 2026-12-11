@@ -1,7 +1,7 @@
 export type Version = { name: string; price: number; note: string[] };
 export type Product = {
   slug: string; title: string; short: string; level: string; fit: string;
-  inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; unit?: string; images?: string[]; covers?: { src: string; t: string }[]; color: string;
+  inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; unit?: string; images?: string[]; covers?: { src: string; t: string }[]; video?: { id: string; title: string }; color: string;
   sentences: [string, string, string][]; sentencesTitle?: string;
 };
 
@@ -9,7 +9,7 @@ export type Product = {
 export const fromPrice = (p: Product) => p.versions?.length ? Math.min(...p.versions.map((v) => v.price)) : p.price;
 
 export const PRODUCTS: Product[] = [
-  { slug: 'lo-trinh-phat-am-30-ngay', images: ['/img/sp/dt-1.webp', '/img/sp/dt-2.webp', '/img/sp/eb-1.webp', '/img/sp/eb-3.webp'], title: 'Lộ trình tự học phát âm 30 ngày', short: 'Daily Tracker 30 ngày, 400 câu mẹ dùng với bé, ebook 44 âm IPA chuẩn Mỹ. Bản nâng cao có 44 video và hỗ trợ qua Zalo.', level: 'Level 1',
+  { slug: 'lo-trinh-phat-am-30-ngay', video: { id: '8-M2r_l5JN8', title: 'Video mẫu trong bản Daily Tracker nâng cao (350k)' }, images: ['/img/sp/dt-1.webp', '/img/sp/dt-2.webp', '/img/sp/eb-1.webp', '/img/sp/eb-3.webp'], title: 'Lộ trình tự học phát âm 30 ngày', short: 'Daily Tracker 30 ngày, 400 câu mẹ dùng với bé, ebook 44 âm IPA chuẩn Mỹ. Bản nâng cao có 44 video và hỗ trợ qua Zalo.', level: 'Level 1',
     fit: 'Mẹ chưa biết IPA, muốn học phát âm đúng từ gốc nhưng sợ học rồi bỏ giữa chừng. Lộ trình chia nhỏ từng ngày, mỗi ngày làm một chút rồi tick lại.',
     inside: ['Daily Tracker 30 ngày Chinh phục phát âm tiếng Anh', 'Ebook Hướng dẫn phát âm tiếng Anh chuẩn Mỹ theo IPA: 44 âm, cụm phụ âm, quy luật trong câu, bài tập', '400 câu tiếng Anh thông dụng mẹ dùng với bé', '44 video hướng dẫn khẩu hình (bản nâng cao)', 'Tuần 1: 20 nguyên âm theo khẩu hình. Tuần 2: nguyên âm có R giọng Mỹ. Tuần 3: phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/. Tuần 4: cụm phụ âm, nối âm, rút gọn, nhấn nhá. Ngày 29–30: tổng kết 44 âm'],
     versions: [

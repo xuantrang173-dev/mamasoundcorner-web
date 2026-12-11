@@ -39,6 +39,10 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
         <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)}{p.unit} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Nhắn Mama để báo giá'}</p>
       )}
       <div class="row">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}>Nhắn Mama hỏi thêm</a></div>
+      {p.video && <>
+        <h3 style="margin-top:26px">{p.video.title}</h3>
+        <button type="button" class="yt" data-yt={p.video.id} aria-label={`Phát ${p.video.title}`} style={`background-image:url(https://i.ytimg.com/vi/${p.video.id}/hqdefault.jpg)`}><span class="yt-play">▶</span></button>
+      </>}
       <h3 style="margin-top:26px">Phù hợp với</h3><p>{p.fit}</p>
       <h3>Bên trong có gì</h3><ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
       <h3>Mẹ sẽ làm gì với con</h3><ol>{p.steps.map((x) => <li>{x}</li>)}</ol>
@@ -57,6 +61,12 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
 </div></section>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 <script>
+  document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label') || 'Video';
+    f.className = 'yt'; b.replaceWith(f);
+  }));
   document.querySelectorAll<HTMLButtonElement>('.thumbs [data-src]').forEach((b) => b.addEventListener('click', () => {
     const m = document.getElementById('mainImg') as HTMLImageElement | null; if (m) m.src = b.dataset.src!;
   }));

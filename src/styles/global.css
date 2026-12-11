@@ -104,3 +104,5 @@ footer a{margin-right:14px}
 .covers .shot{aspect-ratio:1.42}
 .covers .shot img{object-fit:contain}
 .covers figcaption{font-size:14px;margin-top:6px;line-height:1.35}
+.yt{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#222 center/cover no-repeat;position:relative;cursor:pointer;padding:0}
+.yt-play{position:absolute;inset:0;margin:auto;width:68px;height:48px;border-radius:12px;background:rgba(181,100,109,.92);color:#fff;display:grid;place-items:center;font-size:22px}
