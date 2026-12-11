@@ -34,13 +34,12 @@ import Base from '../layouts/Base.astro';
     }
     for (const x of c) {
       const row = document.createElement('div'); row.className = 'ci';
-      const cov = document.createElement('div'); cov.className = 'cov'; cov.style.background = x.col; cov.textContent = x.t;
       const mid = document.createElement('div'); const b = document.createElement('b'); b.textContent = x.t; const s = document.createElement('div'); s.className = 'tiny mute'; s.textContent = x.sub; mid.append(b, s);
       const right = document.createElement('div'); right.style.cssText = 'display:flex;gap:10px;align-items:center';
       const pr = document.createElement('span'); pr.className = 'price'; pr.textContent = x.p ? vnd(x.p) : 'Báo giá';
       const rm = document.createElement('button'); rm.className = 'x2'; rm.type = 'button'; rm.textContent = '×'; rm.setAttribute('aria-label', 'Bỏ ' + x.t);
       rm.addEventListener('click', () => { setCart(getCart().filter((y) => y.k !== x.k)); render(); });
-      right.append(pr, rm); row.append(cov, mid, right); list.append(row);
+      right.append(pr, rm); row.append(mid, right); list.append(row);
     }
     const sum = c.reduce((a, x) => a + x.p, 0);
     document.getElementById('sum')!.textContent = vnd(sum);

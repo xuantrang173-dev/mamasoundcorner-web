@@ -76,7 +76,7 @@ form .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:
 form .ck input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--rose)}
 .err{color:#b3261e;font-size:13px;min-height:1.2em;margin:4px 0 0}
 .or{text-align:center;color:var(--mute);font-size:14px;margin:10px 0 8px}
-.ci{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ci{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .ci .cov{font-size:9px;padding:4px}
 .x2{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer;font-size:18px}
 .msgprev{white-space:pre-wrap;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px;font-size:14px}
