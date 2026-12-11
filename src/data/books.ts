@@ -31,7 +31,7 @@ export type Book = {
 export const BOOKS: Book[] = [
   {
     sku: 'ML-0001', slug: 'happy-birthday-to-me', title: 'Happy Birthday To Me', series: 'Disney Babies · Playtime Friends',
-    status: 'cho-duyet', sample: true, qty: 1, condition: 'tot', conditionNote: 'Trang điền tình trạng thật sau khi xem kỹ sách.',
+    status: 'cho-duyet', sample: true, qty: 1, price: 30000, condition: 'tot', conditionNote: 'Không rách, không vết bút, đủ trang.',
     images: [1, 2, 3, 4, 5].map((i) => `/img/library/ML-0001/${i}.webp`),
     ages: ['0–2', '3–5'], kidLevels: ['Làm quen', 'Starters'], type: 'Board book có quai xách', topics: ['Sinh nhật', 'Chia sẻ', 'Tình bạn'],
     hook: 'Một cuốn sách bé tự xách đi như chiếc túi nhỏ, kể chuyện bữa tiệc sinh nhật và bài học đầu tiên về chia sẻ.',
