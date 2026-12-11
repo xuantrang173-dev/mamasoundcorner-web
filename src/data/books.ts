@@ -57,9 +57,9 @@ export const loadLibrary = () => (cache ??= load());
 async function load() {
   const { getCollection } = await import('astro:content');
   const rawCombos = await getCollection('combos');
-  // Sách thuộc combo đang hoạt động (không Ẩn) thì chỉ bán theo combo.
+  // Sách thuộc combo Đang bán thì chỉ bán theo combo (combo nháp chưa giữ sách).
   const inCombo = new Map<string, { slug: string; title: string; stock: Stock }>();
-  for (const c of rawCombos) if (c.data.status !== 'an') for (const s of list(c.data.books)) inCombo.set(s, { slug: c.id, title: c.data.title, stock: c.data.stock });
+  for (const c of rawCombos) if (c.data.status === 'dang-ban') for (const s of list(c.data.books)) inCombo.set(s, { slug: c.id, title: c.data.title, stock: c.data.stock });
 
   const books: Book[] = (await getCollection('books'))
     .map(({ id, data: d }) => {

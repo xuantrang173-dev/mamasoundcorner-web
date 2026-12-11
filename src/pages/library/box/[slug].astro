@@ -7,18 +7,18 @@ import { messenger, vnd } from '../../../data/site';
 export const getStaticPaths = async () => (await pagedCombos()).map((c) => ({ params: { slug: c.slug }, props: { c } }));
 const { c } = Astro.props;
 const n = c.books.length;
-const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Combo ${c.title}`, description: c.hook, image: c.images.map((x) => new URL(x, Astro.site).href),
+const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Mama's Box ${c.title}`, description: c.hook, image: c.images.map((x) => new URL(x, Astro.site).href),
   itemCondition: 'https://schema.org/UsedCondition',
   ...(c.price ? { offers: { '@type': 'Offer', price: c.price, priceCurrency: 'VND', availability: c.stock === 'con' ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut' } } : {}) };
 ---
-<Base noindex={c.status !== 'dang-ban'} title={`Combo ${c.title} · Mama's Library`} description={`${c.hook} Combo ${n} cuốn cho bé ${c.ages.join(', ')} tuổi, kèm từ khóa có IPA và cách đọc cùng con.`}>
+<Base noindex={c.status !== 'dang-ban'} title={`Mama's Box ${c.title} · Mama's Library`} description={`${c.hook} Hộp ${n} cuốn cho bé ${c.ages.join(', ')} tuổi, kèm từ khóa có IPA và cách đọc cùng con.`}>
 <section class="band"><div class="wrap">
-  <p><a href="/library#combo">← Combo theo chủ đề</a></p>
+  <p><a href="/library#box">← Mama's Box</a></p>
   {c.status === 'cho-duyet' && <p class="note">Bản nháp chờ Trang duyệt, chưa hiện trong danh mục. Duyệt xong, vào /admin đổi Trạng thái sang Đang bán.</p>}
   <div class="detail">
-    <Gallery images={c.images} alt={`Combo ${c.title}`} ratio="4/5" />
+    <Gallery images={c.images} alt={`Mama's Box ${c.title}`} ratio="4/5" />
     <div>
-      <div><span class="tag s">Combo {n} cuốn</span>{c.ages.map((a) => <span class="tag s">{a} tuổi</span>)}</div>
+      <div><span class="tag s">Mama's Box · {n} cuốn</span>{c.ages.map((a) => <span class="tag s">{a} tuổi</span>)}</div>
       <h1 style="margin:10px 0 4px">{c.title}</h1>
       <p class="lead">{c.hook}</p>
       <div class="buy card">
@@ -26,23 +26,23 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Combo 
           <span><span class="price" style="font-size:26px;color:var(--rose)">{c.price ? vnd(c.price) : 'Giá đang cập nhật'}</span>{c.price && c.retail > c.price ? <s class="mute" style="margin-left:8px">{vnd(c.retail)}</s> : null}</span>
           <span class:list={['stock', c.stock !== 'con' && 'off']}>{STOCK[c.stock]}</span>
         </div>
-        <p style="margin:8px 0">{n} cuốn sách cũ tuyển chọn, chỉ có một bộ. Kèm bộ hướng dẫn đọc chung cho cả combo.</p>
+        <p style="margin:8px 0">{n} cuốn sách cũ tuyển chọn, chỉ có một bộ. Kèm bộ hướng dẫn đọc chung cho cả hộp.</p>
         {c.stock === 'con' ? (
-          <div class="row"><AddToCart k={`combo:${c.slug}`} t={`Combo ${c.title}`} sub={`Combo ${n} cuốn`} p={c.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi combo ${c.title}.`)}>Nhắn Mama</a></div>
+          <div class="row"><AddToCart k={`combo:${c.slug}`} t={`Mama's Box: ${c.title}`} sub={`Mama's Box · ${n} cuốn`} p={c.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi Mama's Box ${c.title}.`)}>Nhắn Mama</a></div>
         ) : c.stock === 'dang-giu' ? (<>
-          <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ combo này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
-          <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ combo ${c.title}.`)}>Nhắn Mama xếp hàng chờ</a>
+          <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ hộp này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
+          <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ Mama's Box ${c.title}.`)}>Nhắn Mama xếp hàng chờ</a>
         </>) : (
-          <a class="btn p" href={messenger(`Chào Mama, combo ${c.title} đã bán rồi. Khi có combo tương tự Mama báo mình nhé.`)}>Nhắn Mama báo khi có combo tương tự</a>
+          <a class="btn p" href={messenger(`Chào Mama, Mama's Box ${c.title} đã bán rồi. Khi có hộp tương tự Mama báo mình nhé.`)}>Nhắn Mama báo khi có hộp tương tự</a>
         )}
       </div>
     </div>
   </div>
 
   <div class="bk-body">
-    {c.why && <section class="sec open-sec"><h2>Vì sao Mama xếp combo này</h2><p>{c.why}</p></section>}
+    {c.why && <section class="sec open-sec"><h2>Vì sao Mama xếp hộp này</h2><p>{c.why}</p></section>}
     <section class="sec open-sec">
-      <h2>{n} cuốn trong combo</h2>
+      <h2>{n} cuốn trong hộp</h2>
       <div class="cb-books">
         {c.books.map((b) => (
           <a class="card cb-book" href={`/library/${b.slug}`}>
@@ -55,7 +55,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Combo 
       </div>
     </section>
     {c.keywords.length > 0 && <details class="sec" open>
-      <summary><h2>Từ khóa chung của combo</h2><span class="more"></span></summary>
+      <summary><h2>Từ khóa chung của cả hộp</h2><span class="more"></span></summary>
       <div class="scroll"><table><thead><tr><th>Từ</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{c.keywords.map(([w, i, v]) => <tr><td>{w}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
     </details>}
     {c.plan.length > 0 && <details class="sec">

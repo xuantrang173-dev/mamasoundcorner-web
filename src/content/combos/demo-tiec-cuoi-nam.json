@@ -1,0 +1,28 @@
+{
+  "title": "Tiệc cuối năm của bé",
+  "books": ["i-smell-christmas", "happy-birthday-to-me"],
+  "star": "i-smell-christmas",
+  "price": 59000,
+  "photos": [],
+  "ages": ["3–5"],
+  "stock": "con",
+  "note": "Bản demo để Trang xem giao diện, chỉ có 2 cuốn.",
+  "status": "cho-duyet",
+  "hook": "Hai bữa tiệc đầu đời của con, Giáng sinh và sinh nhật, kể bằng những câu tiếng Anh ngắn mẹ đọc được ngay.",
+  "why": "Tháng 12 nhà nào cũng có tiệc. Hai cuốn này cùng nói về một buổi sum họp: có bánh, có quà, có người thân. Từ vựng lặp lại giữa hai cuốn (party, present, cake, tree) nên con nghe đi nghe lại mà không chán, mẹ cũng chỉ cần luyện một bộ từ.",
+  "plan": [
+    { "when": "Ngày 1–3", "what": "Đọc I Smell Christmas. Cho con cào và ngửi từng trang, mẹ gọi tên mùi: cookie, hot chocolate, tree." },
+    { "when": "Ngày 4–6", "what": "Đọc Happy Birthday To Me. Dừng ở trang các bạn bỏ đi, hỏi con vì sao các bạn buồn." },
+    { "when": "Ngày 7", "what": "Đọc cả hai cuốn liền nhau. Hỏi con: Which party do you like? Con thích bữa tiệc nào hơn?" },
+    { "when": "Tuần 2", "what": "Mỗi tối con chọn một cuốn. Mẹ để con tự nói các từ con đã thuộc, mẹ đọc phần còn lại." }
+  ],
+  "questions": [
+    { "en": "What can you smell?", "ipa": "/wʌt kæn juː smel/", "vi": "Con ngửi thấy mùi gì?" },
+    { "en": "Who is at the party?", "ipa": "/huː ɪz æt ðə ˈpɑːr.t̬i/", "vi": "Ai đến dự tiệc?" },
+    { "en": "What present do you want?", "ipa": "/wʌt ˈprez.ənt duː juː wɑːnt/", "vi": "Con muốn quà gì?" }
+  ],
+  "activities": [
+    "Làm một bữa tiệc nhỏ cho gấu bông: con mời khách, mẹ và con nói Merry Christmas và Happy birthday.",
+    "Gói một món quà tí hon, con tập nói Thank you for the present!"
+  ]
+}
