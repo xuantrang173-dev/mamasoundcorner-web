@@ -16,7 +16,7 @@ import { SITE, vnd } from '../../data/site';
   <h2>Học liệu trọn bộ</h2>
   <div class="grid">
     {PRODUCTS.map((p) => (
-      <div class="card"><span class="tag s">{p.level}</span><h3 style="margin-top:8px"><a href={`/goc-hoc/${p.slug}`} style="text-decoration:none">{p.title}</a></h3><p>{p.short}</p>
+      <div class="card">{p.images && <a class="shot card-img" href={`/goc-hoc/${p.slug}`}><img src={p.images[0]} alt={p.title} loading="lazy" width="720" height="540" /></a>}<span class="tag s">{p.level}</span><h3 style="margin-top:8px"><a href={`/goc-hoc/${p.slug}`} style="text-decoration:none">{p.title}</a></h3><p>{p.short}</p>
         <p class="price" style="color:var(--rose);font-weight:600">{fromPrice(p) ? (p.versions ? `Từ ${vnd(fromPrice(p)!)}` : vnd(fromPrice(p)!) + (p.unit ?? '')) : 'Nhắn Mama để báo giá'}</p>
         <div class="row">{p.versions ? <a class="btn p" href={`/goc-hoc/${p.slug}#phien-ban`}>Chọn phiên bản</a> : <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}<a class="btn" href={`/goc-hoc/${p.slug}`}>Xem chi tiết</a></div></div>
     ))}

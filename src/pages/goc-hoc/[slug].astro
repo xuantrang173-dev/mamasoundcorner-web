@@ -7,7 +7,7 @@ import { messenger, vnd } from '../../data/site';
 export const getStaticPaths = () => PRODUCTS.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 const { p } = Astro.props;
 const others = PRODUCTS.filter((x) => x !== p).slice(0, 3);
-const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: p.short, brand: 'Mama Sound Corner',
+const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: p.short, brand: 'Mama Sound Corner', ...(p.images ? { image: p.images.map((x) => new URL(x, Astro.site).href) } : {}),
   ...(fromPrice(p) ? { offers: { '@type': 'Offer', price: fromPrice(p), priceCurrency: 'VND', availability: 'https://schema.org/InStock' } } : {}) };
 ---
 <Base title={p.title} description={`${p.short} ${p.fit}`}>
@@ -15,8 +15,10 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
   <p><a href="/goc-hoc">← Góc học của mẹ</a></p>
   <div class="detail">
     <div>
-      <div style="aspect-ratio:4/5"><Cover title={p.title} sub="Mama Sound Corner" color={p.color} big /></div>
-      <div class="thumbs"><div class="ph">Trang bên trong 1</div><div class="ph">Trang bên trong 2</div><div class="ph">Trang bên trong 3</div><div class="ph">Ảnh mẹ con dùng thật</div></div>
+      {p.images?.length ? (<>
+        <div class="shot main"><img id="mainImg" src={p.images[0]} alt={`${p.title} - ảnh sản phẩm`} width="720" height="720" /></div>
+        <div class="thumbs">{p.images.map((src, i) => <button type="button" class="shot" data-src={src} aria-label={`Xem ảnh ${i + 1}`}><img src={src} alt="" loading="lazy" width="180" height="180" /></button>)}</div>
+      </>) : <div style="aspect-ratio:4/5"><Cover title={p.title} sub="Mama Sound Corner" color={p.color} big /></div>}
     </div>
     <div>
       <span class="tag s">{p.level}</span>
@@ -50,4 +52,9 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
   <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}><span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
 </div></section>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.thumbs [data-src]').forEach((b) => b.addEventListener('click', () => {
+    const m = document.getElementById('mainImg') as HTMLImageElement | null; if (m) m.src = b.dataset.src!;
+  }));
+</script>
 </Base>

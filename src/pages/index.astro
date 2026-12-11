@@ -55,7 +55,7 @@ const faq = [
     <h2>Ba mẹ nói gì về Mama Sound Corner</h2>
     <div class="row"><button class="btn" id="fbPrev" aria-label="Ảnh trước">←</button><button class="btn" id="fbNext" aria-label="Ảnh sau">→</button></div>
   </div>
-  <div class="fbs" id="fbs">{[1,2,3,4,5,6].map((i) => <div class="fb">Ảnh chụp feedback {i}</div>)}</div>
+  <div class="fbs" id="fbs">{Array.from({ length: 10 }, (_, i) => <div class="fb"><img src={`/img/feedback/fb-${String(i + 1).padStart(2, '0')}.webp`} alt="Tin nhắn cảm nhận của ba mẹ" loading="lazy" width="600" height="400" /></div>)}</div>
 </div></section>
 
 <section class="band hero"><div class="wrap narrow">

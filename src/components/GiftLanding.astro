@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import LeadForm from './LeadForm.astro';
-interface Props { src: string; title: string; h1: string; lead: string; inside: string[]; fit: string; formTitle: string; cta: string; next: { h: string; d: string; href: string; btn: string }; description: string }
+interface Props { src: string; title: string; h1: string; lead: string; inside: string[]; fit: string; formTitle: string; cta: string; next: { h: string; d: string; href: string; btn: string }; description: string; pages?: string[] }
 const p = Astro.props;
 ---
 <Base title={p.title} description={p.description}>
@@ -10,7 +10,7 @@ const p = Astro.props;
     <span class="tag s">Miễn phí</span>
     <h1 style="margin-top:10px">{p.h1}</h1>
     <p class="lead">{p.lead}</p>
-    <div class="pages"><div class="ph">Trang bên trong 1</div><div class="ph">Trang bên trong 2</div><div class="ph">Trang bên trong 3</div></div>
+    {p.pages && <div class="pages">{p.pages.map((src) => <div class="shot"><img src={src} alt="Trang bên trong" loading="lazy" width="510" height="720" /></div>)}</div>}
     <h3>Quà gồm có</h3>
     <ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
     <h3>Phù hợp với</h3>
