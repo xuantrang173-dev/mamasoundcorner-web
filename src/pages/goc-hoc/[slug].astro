@@ -56,6 +56,17 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       </tbody></table></div>
     </div>
   </div>
+  {p.pairs && <>
+    <h2 style="margin-top:40px">Trang mẫu</h2>
+    <p>Mỗi trang tô màu cho con đi kèm một trang Mama guideline: từ vựng có IPA và mẫu câu để mẹ nói với con trong lúc tô.</p>
+    <div class="pairs">{p.pairs.map((x) => (
+      <div class="pair card"><b>Chủ đề {x.topic}</b>
+        <div class="pair-imgs">
+          <figure><div class="shot"><img src={x.color} alt={`Trang tô màu chủ đề ${x.topic}`} loading="lazy" width="566" height="800" /></div><figcaption>Trang tô màu cho con</figcaption></figure>
+          <figure><div class="shot"><img src={x.guide} alt={`Mama guideline chủ đề ${x.topic}`} loading="lazy" width="566" height="800" /></div><figcaption>Mama guideline: mẫu câu cho mẹ</figcaption></figure>
+        </div></div>))}
+    </div>
+  </>}
   <h2 style="margin-top:40px">Học liệu khác</h2>
   <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}><span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
 </div></section>

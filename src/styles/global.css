@@ -113,3 +113,7 @@ footer a{margin-right:14px}
 .shot.main .prev{left:8px}.shot.main .next{right:8px}
 .shot.main .count{position:absolute;bottom:8px;right:10px;font-size:12px;background:rgba(255,255,255,.9);border-radius:10px;padding:2px 8px}
 .shot.main .try{position:absolute;left:10px;bottom:8px;background:var(--rose);color:#fff;text-decoration:none;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.pair-imgs figure{margin:0}.pair-imgs .shot{aspect-ratio:566/800}
+.pair-imgs figcaption{font-size:13px;margin-top:4px;color:var(--mute)}
