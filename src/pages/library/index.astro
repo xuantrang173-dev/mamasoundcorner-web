@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import AddToCart from '../../components/AddToCart.astro';
 import { listedBooks, CONDITION, AGES, KID_LEVELS, BOOK_TYPES } from '../../data/books';
 import { vnd } from '../../data/site';
 const books = await listedBooks();
@@ -26,14 +27,19 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   <p class="mute" id="resCount"></p>
   <div class="grid books" id="books">
     {books.map((b) => (
-      <a class="card book" href={`/library/${b.slug}`} data-age={b.ages.join('|')} data-lv={b.kidLevels.join('|')} data-type={b.type} data-topic={b.topics.join('|')} data-stock={b.qty > 0 ? '1' : '0'}>
-        <div class="shot bk-img"><img src={b.images[0]} alt={b.title} loading="lazy" width="480" height="600" />
-          {b.qty === 0 ? <span class="badge out">Đã bán</span> : b.qty === 1 ? <span class="badge">Chỉ còn 1 cuốn</span> : <span class="badge">Còn {b.qty} cuốn</span>}
+      <div class="card book" data-age={b.ages.join('|')} data-lv={b.kidLevels.join('|')} data-type={b.type} data-topic={b.topics.join('|')} data-stock={b.qty > 0 ? '1' : '0'}>
+        <a class="bk-link" href={`/library/${b.slug}`}>
+          <div class="shot bk-img"><img src={b.images[0]} alt={b.title} loading="lazy" width="480" height="600" />
+            {b.qty === 0 ? <span class="badge out">Đã bán</span> : b.qty === 1 ? <span class="badge">Chỉ còn 1 cuốn</span> : <span class="badge">Còn {b.qty} cuốn</span>}
+          </div>
+          <b class="bk-t">{b.title}</b>
+          <span class="mute" style="font-size:14px">{b.ages.join(', ')} tuổi · {b.kidLevels.join(', ')} · {CONDITION[b.condition].label}</span>
+        </a>
+        <div class="bk-foot">
+          <span class="price">{b.qty === 0 ? (b.waiting ? `${b.waiting} mẹ đang chờ` : 'Báo mình khi có lại') : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
+          {b.qty > 0 && b.price ? <AddToCart k={b.sku} t={b.title} sub={`Mama's Library · ${b.sku}`} p={b.price} col="#b5646d" /> : <a class="btn" href={`/library/${b.slug}`}>Xem sách</a>}
         </div>
-        <b class="bk-t">{b.title}</b>
-        <span class="mute" style="font-size:14px">{b.ages.join(', ')} tuổi · {b.kidLevels.join(', ')} · {CONDITION[b.condition].label}</span>
-        <span class="price">{b.qty === 0 ? (b.waiting ? `${b.waiting} mẹ đang chờ` : 'Báo mình khi có lại') : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
-      </a>
+      </div>
     ))}
   </div>
   <p class="mute" id="empty" hidden>Chưa có cuốn nào khớp. Mẹ bỏ bớt bộ lọc, hoặc <a href="/library/chon-sach-theo-level">xem cách chọn sách theo level</a>.</p>
@@ -57,6 +63,9 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   .book{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;padding:12px}
   .bk-img{aspect-ratio:4/5;position:relative;margin-bottom:6px}
   .bk-img img{object-fit:cover}
+  .bk-link{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;flex:1}
+  .bk-foot{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:4px}
+  .bk-foot .btn{justify-content:center;width:100%}
   .bk-t{font-family:Lora,serif;font-size:18px}
   .badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.94);border-radius:999px;font-size:12px;font-weight:600;padding:3px 10px;color:var(--rose)}
   .badge.out{color:var(--mute)}
