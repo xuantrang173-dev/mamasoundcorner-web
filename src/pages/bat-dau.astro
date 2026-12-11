@@ -25,7 +25,7 @@ const ages = ['0–2 tuổi', '3–5 tuổi', '6–8 tuổi', '9+ tuổi'];
             {l.products.map((s) => <a class="card pl" href={`/goc-hoc/${s}`}><b>{P[s].title}</b><span class="go">Xem chi tiết →</span></a>)}
           </div></>}
         <p style="margin:16px 0 6px"><b>Sách trong Mama's Library cho con <span data-agel>3–5 tuổi</span></b></p>
-        <p>Mama's Library đang chuẩn bị đợt sách đầu tiên. <a href="/library/chon-sach-theo-level">Chưa rõ con ở trình độ nào? Đọc bài chọn sách theo level của con</a></p>
+        <p><a href="/library/chon-sach-theo-level">Chưa rõ con ở trình độ nào? Đọc bài chọn sách theo level của con</a></p>
         <div class="row"><a class="btn p" href={`#messenger`} data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a>{l.products.length > 0 && <a class="btn" href="/goc-hoc">Xem cả Góc học của mẹ</a>}{l.library && <a class="btn" href="/library">Vào Mama's Library</a>}</div>
       </div>
     ))}

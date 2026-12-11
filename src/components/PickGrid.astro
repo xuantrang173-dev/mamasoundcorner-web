@@ -1,0 +1,109 @@
+---
+// Lưới sản phẩm có bộ lọc bên trái, dùng chung cho Mama Picks và Your Picks.
+import AddToCart from './AddToCart.astro';
+import { AGES, KID_LEVELS, BOOK_TYPES } from '../data/books';
+import { vnd } from '../data/site';
+export type PickItem = {
+  href: string; img: string; title: string; meta: string; badge: string; out: boolean;
+  price?: number; retail?: number;
+  cart?: { k: string; t: string; sub: string; p: number };
+  age: string[]; lv: string[]; type: string[]; topic: string[];
+};
+interface Props { items: PickItem[]; unit: string; empty: string; wide?: boolean }
+const { items, unit, empty, wide } = Astro.props;
+const topics = [...new Set(items.flatMap((i) => i.topic))];
+const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con', [...KID_LEVELS]], ['type', 'Loại sách', [...BOOK_TYPES]], ['topic', 'Chủ đề', topics]] as const;
+---
+<div class="lib" data-unit={unit}>
+  <aside class="side"><details class="fbox" open><summary>Bộ lọc</summary>
+  <div class="filters">
+    {groups.filter(([, , opts]) => opts.length).map(([k, label, opts]) => (
+      <div class="fg"><b>{label}</b><div class="row">{opts.map((o) => <button type="button" class="chip" data-k={k} data-v={o}>{o}</button>)}</div></div>
+    ))}
+    <label class="mute" style="display:flex;gap:6px;align-items:center"><input type="checkbox" class="onlyStock" /> Chỉ hiện {unit} còn</label>
+    <button type="button" class="clear">Xóa bộ lọc</button>
+  </div></details></aside>
+  <div class="main">
+    <p class="mute resCount"></p>
+    <div class:list={['grid', 'items', wide && 'wide']}>
+      {items.map((it) => (
+        <div class="card item" data-age={it.age.join('|')} data-lv={it.lv.join('|')} data-type={it.type.join('|')} data-topic={it.topic.join('|')} data-stock={it.out ? '0' : '1'}>
+          <a class="bk-link" href={it.href}>
+            <div class="shot bk-img"><img src={it.img} alt={it.title} loading="lazy" width="480" height="600" />
+              <span class:list={['badge', it.out && 'out']}>{it.badge}</span>
+            </div>
+            <b class="bk-t">{it.title}</b>
+            <span class="mute m">{it.meta}</span>
+          </a>
+          <div class="bk-foot">
+            <span><span class="price">{it.price ? vnd(it.price) : 'Giá đang cập nhật'}</span>{it.price && it.retail && it.retail > it.price ? <s class="mute rt">{vnd(it.retail)}</s> : null}</span>
+            {it.cart && <AddToCart icon {...it.cart} col="#b5646d" />}
+          </div>
+        </div>
+      ))}
+    </div>
+    <p class="mute emptyMsg" hidden set:html={empty} />
+  </div>
+</div>
+<style>
+  .lib{display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px;align-items:start}
+  .side{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto;padding-right:4px}
+  .side .row{gap:6px}
+  .fbox summary{font-weight:600;font-size:18px;cursor:pointer;list-style:none;margin-bottom:12px}
+  .fbox summary::-webkit-details-marker{display:none}
+  .filters{display:grid;gap:18px}
+  .fg b{display:block;font-size:14px;margin-bottom:6px}
+  .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .clear{background:none;border:0;padding:0;color:var(--rose);font:inherit;font-size:14px;cursor:pointer;text-align:left}
+  .main .grid.items{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
+  .main .grid.items.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+  .item{display:flex;flex-direction:column;gap:6px;padding:12px}
+  .bk-link{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;flex:1}
+  .bk-img{aspect-ratio:4/5;position:relative;margin-bottom:6px}
+  .bk-img img{object-fit:cover}
+  .bk-t{font-family:Lora,serif;font-size:18px}
+  .m{font-size:14px}
+  .badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.94);border-radius:999px;font-size:12px;font-weight:600;padding:3px 10px;color:var(--rose)}
+  .badge.out{color:var(--mute)}
+  .price{color:var(--rose);font-weight:600}
+  .rt{margin-left:6px;font-size:13px}
+  .bk-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;min-height:40px}
+  .bk-foot :global(.cart-ico){width:40px;height:40px;min-height:0;padding:0;border-radius:50%;justify-content:center;flex:0 0 40px}
+  @media (max-width:760px){
+    .lib{grid-template-columns:minmax(0,1fr);gap:16px}.side{position:static}
+    .fbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.fbox summary{margin:0}.fbox[open] summary{margin-bottom:12px}.fbox summary::after{content:" ▾"}
+    .main .grid.items,.main .grid.items.wide{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .item{padding:8px;gap:4px}.item .bk-t{font-size:15px;line-height:1.3}.item .m{font-size:12px}
+    .item .badge{font-size:10px;padding:2px 7px;top:6px;left:6px}.item .price{font-size:14px}.item .rt{display:block;margin:0;font-size:11px}
+    .item .bk-foot{min-height:34px}.item .bk-foot :global(.cart-ico){width:34px;height:34px;flex-basis:34px}
+  }
+</style>
+<script>
+  document.querySelectorAll<HTMLElement>('.lib[data-unit]').forEach((root) => {
+    const unit = root.dataset.unit!;
+    const sel: Record<string, Set<string>> = {};
+    const cards = [...root.querySelectorAll<HTMLElement>('.item')];
+    const only = root.querySelector<HTMLInputElement>('.onlyStock')!;
+    const apply = () => {
+      let n = 0;
+      cards.forEach((c) => {
+        const ok = Object.entries(sel).every(([k, vs]) => !vs.size || (c.dataset[k] || '').split('|').some((v) => vs.has(v))) && (!only.checked || c.dataset.stock === '1');
+        c.hidden = !ok; if (ok) n++;
+      });
+      root.querySelector('.resCount')!.textContent = `${n} ${unit}`;
+      (root.querySelector('.emptyMsg') as HTMLElement).hidden = n > 0;
+    };
+    root.querySelectorAll<HTMLButtonElement>('.chip[data-k]').forEach((b) => b.addEventListener('click', () => {
+      const k = b.dataset.k!, v = b.dataset.v!; (sel[k] ??= new Set());
+      sel[k].has(v) ? sel[k].delete(v) : sel[k].add(v); b.classList.toggle('on');
+      b.setAttribute('aria-pressed', String(b.classList.contains('on'))); apply();
+    }));
+    only.addEventListener('change', apply);
+    root.querySelector('.clear')!.addEventListener('click', () => { Object.values(sel).forEach((v) => v.clear()); root.querySelectorAll('.chip.on').forEach((c) => c.classList.remove('on')); only.checked = false; apply(); });
+    if (matchMedia('(max-width:760px)').matches) root.querySelector('.fbox')?.removeAttribute('open');
+    // nhận ?age=3–5&lv=Starters từ trang Bắt đầu
+    new URLSearchParams(location.search).forEach((v, k) => root.querySelector<HTMLButtonElement>(`.chip[data-k="${k}"][data-v="${CSS.escape(v)}"]`)?.click());
+    apply();
+  });
+</script>

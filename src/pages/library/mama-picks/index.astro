@@ -1,0 +1,28 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PickGrid, { type PickItem } from '../../../components/PickGrid.astro';
+import { listedCombos, STOCK } from '../../../data/books';
+const uniq = <T,>(a: T[]) => [...new Set(a)];
+const items: PickItem[] = (await listedCombos()).map((c) => ({
+  href: `/library/mama-picks/${c.slug}`, img: c.images[0], title: c.title,
+  meta: `${c.books.length} cuốn · ${c.ages.join(', ')} tuổi`,
+  badge: STOCK[c.stock], out: c.stock !== 'con', price: c.price, retail: c.retail,
+  cart: c.stock === 'con' && c.price ? { k: `combo:${c.slug}`, t: `Mama Picks: ${c.title}`, sub: `Mama Picks · ${c.books.length} cuốn`, p: c.price } : undefined,
+  age: c.ages, lv: uniq(c.books.flatMap((b) => b.kidLevels)), type: uniq(c.books.map((b) => b.type)), topic: uniq(c.books.flatMap((b) => b.topics)),
+}));
+---
+<Base title="Mama Picks · Mama's Library" description="Set sách ngoại văn cũ Mama chọn sẵn theo chủ đề và độ tuổi, 6–8 cuốn một set, kèm bộ hướng dẫn đọc cùng con có IPA.">
+<section class="band hero"><div class="wrap">
+  <p><a href="/library">← Mama's Library</a></p>
+  <h1 style="margin-top:6px">Mama Picks</h1>
+  <p class="lead">Set sách Mama chọn sẵn cho con. Mỗi set 6–8 cuốn cùng một chủ đề, hợp một độ tuổi, kèm bộ hướng dẫn đọc: từ khóa có IPA, câu hỏi mẹ hỏi con và trò chơi tiếp nối. Mỗi set chỉ có một bộ.</p>
+  <div class="row" style="align-items:center"><a class="btn" href="/library/your-picks">Xem Your Picks, mẹ tự chọn từng cuốn</a></div>
+</div></section>
+<section class="band"><div class="wrap">
+  {items.length ? (
+    <PickGrid items={items} unit="set" wide empty={'Chưa có set nào khớp. Mẹ bỏ bớt bộ lọc, hoặc <a href="/library/your-picks">tự chọn từng cuốn ở Your Picks</a>.'} />
+  ) : (
+    <div class="card"><p style="margin:0">Set Mama Picks đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12. Trong lúc chờ, mẹ <a href="/library/your-picks">tự chọn từng cuốn ở Your Picks</a> nhé.</p></div>
+  )}
+</div></section>
+</Base>

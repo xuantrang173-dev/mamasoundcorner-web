@@ -13,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
 ---
 <Base noindex={b.status !== 'dang-ban'} title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
 <section class="band"><div class="wrap">
-  <p><a href="/library">← Mama's Library</a></p>
+  <p><a href={b.combo ? `/library/mama-picks/${b.combo.slug}` : '/library/your-picks'}>← {b.combo ? b.combo.title : 'Your Picks'}</a></p>
   {b.status === 'cho-duyet' && <p class="note">Bản nháp chờ Trang duyệt, chưa hiện trong danh mục. Duyệt xong, vào /admin đổi Trạng thái sang Đang bán.</p>}
   <div class="detail">
     <Gallery images={b.images} alt={`${b.title} - ảnh thật của cuốn sách`} ratio="4/5" />
@@ -33,7 +33,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
           <div class="row"><a class="btn p" href={`/library/mama-picks/${b.combo.slug}`}>Xem set {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi Mama Picks ${b.combo.title}.`)}>Nhắn Mama</a></div>
         </>) : b.stock === 'con' ? (<>
           <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Your Picks · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
-          <p class="small mute" style="margin:10px 0 0">Your Picks: đơn tối thiểu {LOOSE_MIN} cuốn, mẹ chọn thêm ở <a href="/library#your-picks">Your Picks</a>. Kèm thẻ 5 từ khóa có IPA.</p>
+          <p class="small mute" style="margin:10px 0 0">Your Picks: đơn tối thiểu {LOOSE_MIN} cuốn, mẹ chọn thêm ở <a href="/library/your-picks">Your Picks</a>. Kèm thẻ 5 từ khóa có IPA.</p>
         </>) : b.stock === 'dang-giu' ? (<>
           <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ cuốn này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
           <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama xếp hàng chờ</a>
