@@ -1,7 +1,7 @@
 export type Version = { name: string; price: number; note: string[] };
 export type Product = {
   slug: string; title: string; short: string; level: string; fit: string;
-  inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; unit?: string; images?: string[]; covers?: { src: string; t: string }[]; video?: { id: string; title: string }; sample?: { title: string; pages: number; dir: string }; pairs?: { topic: string; color: string; guide: string }[]; color: string;
+  inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; unit?: string; images?: string[]; covers?: { src: string; t: string }[]; video?: { id: string; title: string }; sample?: { title: string; pages: number; dir: string }; color: string;
   sentences: [string, string, string][]; sentencesTitle?: string;
 };
 
@@ -39,7 +39,7 @@ export const PRODUCTS: Product[] = [
     steps: ['Scan & Listen: quét QR, cùng bé nghe bài hát và xem tranh. Chưa cần bắt bé hát.', 'Read & Point: mở từng trang, đọc câu theo IPA, chỉ vào tranh cho bé tìm.', 'Sing Together: mở lại bài hát và hát cùng bé.', 'Làm worksheet cùng bé.'],
     color: '#5f7fa8', sentencesTitle: "Mẫu câu Mama says trong cuốn The Itsy Bitsy Spider",
     sentences: [["Let's count the legs!", '/lets kaʊnt ðə legz/', 'Mình cùng đếm chân nhện nào!'], ['How many legs?', '/haʊ ˈmeni legz/', 'Có bao nhiêu chân?'], ['Hands up!', '/hændz ʌp/', 'Giơ tay lên cao!'], ['Climb down!', '/klaɪm daʊn/', 'Leo xuống nào!'], ['Is it sunny or rainy?', '/ɪz ɪt ˈsʌni ɔːr ˈreɪni/', 'Trời nắng hay trời mưa?']] },
-  { slug: 'worksheet-84-trang', images: ['/img/sp/ws-1.webp', '/img/ws/03.webp', '/img/ws/04.webp', '/img/ws/23.webp', '/img/ws/24.webp', '/img/ws/43.webp', '/img/ws/44.webp', '/img/ws/63.webp', '/img/ws/64.webp'], pairs: [{ topic: 'Animals', color: '/img/ws/03.webp', guide: '/img/ws/04.webp' }, { topic: 'Fruits', color: '/img/ws/23.webp', guide: '/img/ws/24.webp' }, { topic: 'Food', color: '/img/ws/43.webp', guide: '/img/ws/44.webp' }, { topic: 'Farm animals', color: '/img/ws/63.webp', guide: '/img/ws/64.webp' }], title: 'Worksheet tô màu', short: '84 trang tô màu theo 4 chủ đề Animals, Fruits, Food, Farm animals. Mỗi trang tô màu đi kèm một trang Mama guideline có mẫu câu cho mẹ.', level: 'Level 1',
+  { slug: 'worksheet-84-trang', images: ['/img/sp/ws-1.webp', '/img/ws/03.webp', '/img/ws/04.webp', '/img/ws/23.webp', '/img/ws/24.webp', '/img/ws/43.webp', '/img/ws/44.webp', '/img/ws/63.webp', '/img/ws/64.webp'], title: 'Worksheet tô màu', short: '84 trang tô màu theo 4 chủ đề Animals, Fruits, Food, Farm animals. Mỗi trang tô màu đi kèm một trang Mama guideline có mẫu câu cho mẹ.', level: 'Level 1',
     fit: 'Con 2–6 tuổi thích tô màu. Mẹ muốn có sẵn câu tiếng Anh để nói với con trong lúc tô, tạo môi trường tiếng Anh tự nhiên.',
     inside: ['84 trang PDF, tải về không giới hạn số lần', '4 chủ đề: Animals, Fruits, Food, Farm animals', 'Từ vựng tiếng Anh có IPA trên mỗi trang', 'Mama guideline: 10 câu mẫu cho mỗi con vật, có IPA và nghĩa', 'Ô tick để mẹ đánh dấu câu đã nói được'],
     price: 30000,
