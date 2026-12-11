@@ -44,7 +44,7 @@ export const BOOKS: Book[] = [
       ['Năm', 'Đầu thập niên 1990'],
       ['Định dạng', 'Sách bìa cứng, có quai xách, khổ nhỏ vừa tay bé'],
     ],
-    aboutText: 'Playtime Friends là bộ 20 cuốn Disney phát hành qua đường thư cho các gia đình Mỹ đầu thập niên 1990, với các nhân vật Disney Babies: Mickey, Minnie, Donald, Daisy thời còn bé. Mỗi cuốn kể một tình huống quen thuộc của trẻ nhỏ như đi khám răng, có em bé, đi học, và cuối sách luôn có trang Parenting Matters viết riêng cho ba mẹ. Bộ sách không còn phát hành mới, nay chủ yếu tìm được ở dạng sách cũ. Mama chưa tìm thấy đánh giá đáng tin cậy nào trên các trang sách lớn, nên không trích điểm số.',
+    aboutText: 'Playtime Friends là bộ 20 cuốn Disney phát hành qua đường thư cho các gia đình Mỹ đầu thập niên 1990, với các nhân vật Disney Babies: Mickey, Minnie, Donald, Daisy thời còn bé. Mỗi cuốn kể một tình huống quen thuộc của trẻ nhỏ như đi khám răng, có em bé, đi học, và cuối sách luôn có trang Parenting Matters viết riêng cho ba mẹ. Bộ sách không còn phát hành mới, nay chủ yếu tìm được ở dạng sách cũ.',
     hook: 'Một cuốn sách bé tự xách đi như chiếc túi nhỏ, kể chuyện bữa tiệc sinh nhật và bài học đầu tiên về chia sẻ.',
     story: 'Hôm nay là sinh nhật Baby Daisy. Bạn bè đến chơi, có bánh, có bóng bay, có quà. Nhưng Daisy mải làm nhân vật chính đến mức quên mất các bạn. Khi các bạn không muốn chơi nữa, Daisy hiểu ra điều gì đó, và bữa tiệc rẽ sang một hướng ấm áp hơn.',
     gives: ['Biết một bữa tiệc sinh nhật có gì: bánh, nến, quà, bóng bay, lời chúc.', 'Học nói "Thank you" khi nhận quà.', 'Hiểu rằng niềm vui to hơn khi mình chia sẻ với bạn.', 'Cuối sách có trang Parenting Matters gợi ý cho ba mẹ cách nói chuyện với con về tiệc sinh nhật.'],
