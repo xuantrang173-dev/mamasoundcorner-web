@@ -37,7 +37,7 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
         </a>
         <div class="bk-foot">
           <span class="price">{b.qty === 0 ? (b.waiting ? `${b.waiting} mẹ đang chờ` : 'Báo mình khi có lại') : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
-          {b.qty > 0 && b.price ? <AddToCart k={b.sku} t={b.title} sub={`Mama's Library · ${b.sku}`} p={b.price} col="#b5646d" /> : <a class="btn" href={`/library/${b.slug}`}>Xem sách</a>}
+          {b.qty > 0 && b.price && <AddToCart icon k={b.sku} t={b.title} sub={`Mama's Library · ${b.sku}`} p={b.price} col="#b5646d" />}
         </div>
       </div>
     ))}
@@ -64,8 +64,8 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   .bk-img{aspect-ratio:4/5;position:relative;margin-bottom:6px}
   .bk-img img{object-fit:cover}
   .bk-link{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;flex:1}
-  .bk-foot{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:4px}
-  .bk-foot .btn{justify-content:center;width:100%}
+  .bk-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;min-height:40px}
+  .bk-foot :global(.cart-ico){width:40px;height:40px;min-height:0;padding:0;border-radius:50%;justify-content:center;flex:0 0 40px}
   .bk-t{font-family:Lora,serif;font-size:18px}
   .badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.94);border-radius:999px;font-size:12px;font-weight:600;padding:3px 10px;color:var(--rose)}
   .badge.out{color:var(--mute)}
