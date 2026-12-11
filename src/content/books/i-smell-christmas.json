@@ -1,0 +1,149 @@
+{
+  "title": "I Smell Christmas",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "cho-duyet",
+  "sku": "ML-0002",
+  "images": [
+    "/img/library/ML-0002/1.webp",
+    "/img/library/ML-0002/2.webp",
+    "/img/library/ML-0002/3.webp",
+    "/img/library/ML-0002/4.webp",
+    "/img/library/ML-0002/5.webp"
+  ],
+  "series": "Mercer Mayer's Little Critter · A Nose Tickler",
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Giáng sinh",
+    "Gia đình",
+    "Giác quan"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Little Critter của Mercer Mayer"
+    },
+    {
+      "label": "Tác giả và minh họa",
+      "value": "Mercer Mayer"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Inchworm Press, GT Publishing (New York, Mỹ)"
+    },
+    {
+      "label": "Năm",
+      "value": "1997"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ ngang, có 8 miếng cào ra mùi Giáng sinh"
+    },
+    {
+      "label": "ISBN",
+      "value": "1-57719-221-4"
+    }
+  ],
+  "aboutText": "Little Critter là nhân vật nhỏ lông xù của tác giả Mercer Mayer, xuất hiện từ năm 1975 trong hơn 200 cuốn sách kể chuyện đời thường của một bạn nhỏ: đi học, đi ngủ, giúp ba mẹ, làm anh lớn. I Smell Christmas là ấn bản đặc biệt năm 1997 thuộc dòng \"A Nose Tickler\", mỗi trang có một miếng cào ra mùi: cây thông, eggnog quế, kẹo bạc hà, bánh táo... Sách đã gần 30 năm nên mùi ở các miếng cào có thể đã nhạt, nhưng tranh và chữ vẫn nguyên vẹn.",
+  "hook": "Một mùa Giáng sinh ấm áp cùng gia đình Little Critter, kể bằng những câu tiếng Anh ngắn và gần gũi, với 8 miếng cào cho bé ngửi thử mùi Giáng sinh.",
+  "story": "Little Critter cùng cả nhà chuẩn bị đón Giáng sinh. Bạn giúp ba dựng cây thông, nhưng cây bị nghiêng, bạn đẩy nhẹ một cái và... Uh-oh! Mẹ pha sô-cô-la nóng, em gái uống cốc nhỏ còn Little Critter uống cốc to vì \"I am big\". Sáng hôm sau, dưới gốc cây đầy quà, và Little Critter nhận được đúng chiếc găng bóng chày mình mong và cây kẹo mút to nhất thế giới.",
+  "gives": [
+    "Biết những việc cả nhà làm khi đón Giáng sinh: dựng cây thông, làm bánh, uống sô-cô-la nóng, mở quà.",
+    "Làm quen với cặp từ trái nghĩa big và little qua câu chuyện cốc to cốc nhỏ.",
+    "Học nói \"Thank you\" và \"Merry Christmas\" trong ngữ cảnh thật.",
+    "Câu văn ngắn, lặp cấu trúc \"I help...\", \"I get...\", hợp để bé tập đọc theo mẹ."
+  ],
+  "keywords": [
+    {
+      "word": "Christmas",
+      "ipa": "/ˈkrɪs.məs/",
+      "vi": "Giáng sinh"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cây (thông)"
+    },
+    {
+      "word": "smell",
+      "ipa": "/smel/",
+      "vi": "ngửi, mùi"
+    },
+    {
+      "word": "hot chocolate",
+      "ipa": "/ˌhɑːt ˈtʃɑːk.lət/",
+      "vi": "sô-cô-la nóng"
+    },
+    {
+      "word": "cookie",
+      "ipa": "/ˈkʊk.i/",
+      "vi": "bánh quy"
+    },
+    {
+      "word": "present",
+      "ipa": "/ˈprez.ənt/",
+      "vi": "món quà"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to, lớn"
+    },
+    {
+      "word": "little",
+      "ipa": "/ˈlɪt̬.əl/",
+      "vi": "nhỏ"
+    }
+  ],
+  "sound": "Chữ \"t\" trong \"Christmas\" là âm câm: đọc /ˈkrɪs.məs/, không đọc \"crít-mát\". Âm /sm/ trong \"smell\" đọc liền, không chèn thành \"xơ-meo\".",
+  "questions": [
+    {
+      "en": "What can you smell?",
+      "ipa": "/wʌt kæn juː smel/",
+      "vi": "Con ngửi thấy mùi gì?"
+    },
+    {
+      "en": "Who has a big cup?",
+      "ipa": "/huː hæz ə bɪɡ kʌp/",
+      "vi": "Ai có cốc to?"
+    },
+    {
+      "en": "How many presents can you see?",
+      "ipa": "/haʊ ˈmen.i ˈprez.ənts kæn juː siː/",
+      "vi": "Con thấy mấy món quà?"
+    },
+    {
+      "en": "What do you want for Christmas?",
+      "ipa": "/wʌt duː juː wɑːnt fɔːr ˈkrɪs.məs/",
+      "vi": "Con muốn quà gì cho Giáng sinh?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm từng trang, cho con cào nhẹ miếng mùi rồi hỏi \"What can you smell?\". Chỉ tranh gọi tên tree, cookie, present."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Cho con tự đọc các câu ngắn. Dừng ở trang cốc to cốc nhỏ, cùng con tìm thêm đồ vật big và little trong nhà."
+    }
+  ],
+  "activities": [
+    "Cùng con trang trí cây thông nhỏ hoặc vẽ một cây thông, vừa làm vừa nói tree, star, ball.",
+    "Pha sô-cô-la nóng: mẹ cốc to, con cốc nhỏ, tập câu \"I drink a big cup\" và \"You drink a little cup\".",
+    "Chơi đoán mùi: bịt mắt con, cho ngửi quế, cam, kẹo bạc hà rồi hỏi \"What can you smell?\"."
+  ]
+}
