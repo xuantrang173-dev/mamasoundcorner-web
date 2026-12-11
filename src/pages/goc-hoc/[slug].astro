@@ -2,13 +2,13 @@
 import Base from '../../layouts/Base.astro';
 import Cover from '../../components/Cover.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { PRODUCTS } from '../../data/products';
+import { PRODUCTS, fromPrice } from '../../data/products';
 import { messenger, vnd } from '../../data/site';
 export const getStaticPaths = () => PRODUCTS.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 const { p } = Astro.props;
 const others = PRODUCTS.filter((x) => x !== p).slice(0, 3);
 const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: p.short, brand: 'Mama Sound Corner',
-  ...(p.price ? { offers: { '@type': 'Offer', price: p.price, priceCurrency: 'VND', availability: 'https://schema.org/InStock' } } : {}) };
+  ...(fromPrice(p) ? { offers: { '@type': 'Offer', price: fromPrice(p), priceCurrency: 'VND', availability: 'https://schema.org/InStock' } } : {}) };
 ---
 <Base title={p.title} description={`${p.short} ${p.fit}`}>
 <section class="band"><div class="wrap">
@@ -22,13 +22,26 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       <span class="tag s">{p.level}</span>
       <h1 style="margin-top:10px">{p.title}</h1>
       <p class="lead">{p.short}</p>
-      <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Giá lẻ đang cập nhật'}</p>
-      <div class="row"><AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} /><a class="btn" href={messenger(`Chào Mama, mình muốn đặt ${p.title}.`)}>Nhắn Mama ngay</a></div>
+      {p.versions ? (
+        <div id="phien-ban" class="vers">
+          {p.versions.map((v, i) => (
+            <div class="card ver">
+              <b>{v.name}</b>
+              <p class="price" style="font-size:22px;color:var(--rose);margin:4px 0">{vnd(v.price)}</p>
+              <ul>{v.note.map((x) => <li>{x}</li>)}</ul>
+              <AddToCart k={`${p.slug}-${i}`} t={`${p.title} · ${v.name}`} sub="Học liệu" p={v.price} col={p.color} primary={i === 0} />
+            </div>
+          ))}
+        </div>
+      ) : (
+        <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Nhắn Mama để báo giá'}</p>
+      )}
+      <div class="row">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}>Nhắn Mama hỏi thêm</a></div>
       <h3 style="margin-top:26px">Phù hợp với</h3><p>{p.fit}</p>
       <h3>Bên trong có gì</h3><ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
       <h3>Mẹ sẽ làm gì với con</h3><ol>{p.steps.map((x) => <li>{x}</li>)}</ol>
-      <h3>Câu mẫu mẹ dùng</h3>
-      <div class="scroll"><table><thead><tr><th>Câu</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>
+      <h3>{p.sentencesTitle ?? 'Câu mẫu mẹ dùng'}</h3>
+      <div class="scroll"><table><thead><tr><th>Tiếng Anh</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>
         {p.sentences.map(([en, ipa, vi]) => <tr><td>{en}</td><td class="ipa">{ipa}</td><td>{vi}</td></tr>)}
       </tbody></table></div>
     </div>

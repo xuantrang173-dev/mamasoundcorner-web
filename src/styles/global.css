@@ -88,3 +88,6 @@ footer a{margin-right:14px}
 @media(max-width:760px){.split,.detail,.lp{grid-template-columns:minmax(0,1fr)}.lv{grid-template-columns:minmax(0,1fr)}.fig{min-height:220px}.lpf{position:static}}
 @media(max-width:600px){nav.top a.l{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.vers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:14px 0}
+.ver ul{margin:6px 0 12px;padding-left:18px;font-size:14px}

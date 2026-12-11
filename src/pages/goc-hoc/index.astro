@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { PRODUCTS, FREE } from '../../data/products';
-import { SITE } from '../../data/site';
+import { PRODUCTS, FREE, fromPrice } from '../../data/products';
+import { SITE, vnd } from '../../data/site';
 ---
 <Base title="Góc học của mẹ" description="Học liệu tiếng Anh cho mẹ: lộ trình phát âm IPA 30 ngày, truyện Little Feelings, Little Voice, worksheet tô màu. Có quà và ebook miễn phí.">
 <section class="band"><div class="wrap">
@@ -17,7 +17,8 @@ import { SITE } from '../../data/site';
   <div class="grid">
     {PRODUCTS.map((p) => (
       <div class="card"><span class="tag s">{p.level}</span><h3 style="margin-top:8px"><a href={`/goc-hoc/${p.slug}`} style="text-decoration:none">{p.title}</a></h3><p>{p.short}</p>
-        <div class="row"><AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} /><a class="btn" href={`/goc-hoc/${p.slug}`}>Xem chi tiết</a></div></div>
+        <p class="price" style="color:var(--rose);font-weight:600">{fromPrice(p) ? (p.versions ? `Từ ${vnd(fromPrice(p)!)}` : vnd(fromPrice(p)!)) : 'Nhắn Mama để báo giá'}</p>
+        <div class="row">{p.versions ? <a class="btn p" href={`/goc-hoc/${p.slug}#phien-ban`}>Chọn phiên bản</a> : <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}<a class="btn" href={`/goc-hoc/${p.slug}`}>Xem chi tiết</a></div></div>
     ))}
   </div>
 </div></section>

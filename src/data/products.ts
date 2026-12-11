@@ -1,45 +1,62 @@
+export type Version = { name: string; price: number; note: string[] };
 export type Product = {
   slug: string; title: string; short: string; level: string; fit: string;
-  inside: string[]; steps: string[]; price?: number; oldPrice?: number; color: string;
-  sentences: [string, string, string][];
+  inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; color: string;
+  sentences: [string, string, string][]; sentencesTitle?: string;
 };
 
-const S: [string, string, string][] = [
-  ["Let's read together.", '/lɛts riːd təˈɡɛðər/', 'Mình cùng đọc nhé.'],
-  ['How do you feel?', '/haʊ duː juː fiːl/', 'Con thấy thế nào?'],
-  ['What can you see?', '/wʌt kæn juː siː/', 'Con nhìn thấy gì?'],
-];
+/** Giá thấp nhất để hiện trên thẻ ("từ ..."). */
+export const fromPrice = (p: Product) => p.versions?.length ? Math.min(...p.versions.map((v) => v.price)) : p.price;
 
 export const PRODUCTS: Product[] = [
-  { slug: 'lo-trinh-phat-am-30-ngay', title: 'Lộ trình phát âm 30 ngày', short: 'Video 44 âm IPA, khẩu hình, Daily Tracker 30 ngày.', level: 'Level 1',
-    fit: 'Mẹ chưa biết IPA, muốn học cách đọc phiên âm và phát âm đúng từ gốc.',
-    inside: ['Video hướng dẫn 44 âm IPA', 'Video khẩu hình từng âm', 'Daily Tracker 30 ngày', 'Tuần 1: 20 nguyên âm. Tuần 2: nguyên âm có R giọng Mỹ. Tuần 3: phụ âm khó /θ/ /ð/ /v/ /r/ /l/. Tuần 4: cụm phụ âm, nối âm, rút gọn, nhấn nhá. Ngày 29–30: ôn 44 âm'],
-    steps: ['Mỗi ngày xem 1 video ngắn, tập theo khẩu hình 10–15 phút.', 'Đánh dấu Daily Tracker để giữ nhịp.', 'Dùng ngay âm vừa học trong câu nói với con.'], color: '#c0727a', sentences: S },
-  { slug: 'little-feelings', title: 'Little Feelings (10 cuốn)', short: 'Truyện cảm xúc, mẹ đọc cho con, có IPA phần mẹ đọc.', level: 'Level 1–2',
-    fit: 'Con dưới 6 tuổi, mẹ là người đọc chính. Giúp con gọi tên cảm xúc bằng tiếng Anh.',
-    inside: ['10 cuốn truyện về 10 cảm xúc', 'IPA cho phần mẹ đọc', 'Câu hỏi gợi ý mẹ hỏi con cuối mỗi cuốn'],
-    steps: ['Đọc chậm, chỉ tay theo chữ.', 'Dừng lại hỏi con về khuôn mặt nhân vật.', 'Cuối truyện hỏi con hôm nay con thấy thế nào.'], color: '#d39a3f', sentences: S },
-  { slug: 'little-voice', title: 'Little Voice (10 cuốn)', short: 'Minh họa 10 bài hát tiếng Anh quen thuộc để mẹ con cùng hát.', level: 'Level 1–2',
-    fit: 'Con dưới 6 tuổi thích hát. Mẹ muốn có lời bài hát kèm tranh và IPA để hát cùng con.',
-    inside: ['10 cuốn minh họa 10 bài hát quen thuộc', 'Lời bài hát có IPA', 'Gợi ý động tác cho từng bài'],
-    steps: ['Mở bài hát, mẹ con cùng xem tranh.', 'Hát chậm theo lời có IPA.', 'Làm động tác, để con hát phần lặp lại.'], color: '#5f7fa8', sentences: S },
-  { slug: 'worksheet-84-trang', title: 'Worksheet 84 trang', short: 'Tô màu kèm Mama guideline: mẹ nói gì, hỏi con gì.', level: 'Level 1',
-    fit: 'Con dưới 6 tuổi thích tô màu. Mẹ muốn có sẵn câu để nói với con trong lúc tô.',
-    inside: ['84 trang tô màu', 'Mama guideline cho từng trang', 'Câu mẹ nói với con có IPA'],
-    steps: ['In 1 trang, mẹ con cùng ngồi tô.', 'Mẹ dùng câu gợi ý trong guideline.', 'Khen con và gọi tên màu, đồ vật bằng tiếng Anh.'], color: '#6f9a55', sentences: S },
-  { slug: 'chinh-phat-am-1-1', title: 'Chỉnh phát âm 1-1', short: 'Đồng hành sửa phát âm riêng cho mẹ.', level: 'Level 1',
+  { slug: 'lo-trinh-phat-am-30-ngay', title: 'Lộ trình tự học phát âm 30 ngày', short: 'Daily Tracker 30 ngày, ebook 44 âm IPA chuẩn Mỹ và video khẩu hình. Mỗi ngày khoảng 30 phút.', level: 'Level 1',
+    fit: 'Mẹ chưa biết IPA, muốn học phát âm đúng từ gốc nhưng sợ học rồi bỏ giữa chừng. Lộ trình chia nhỏ từng ngày, mỗi ngày làm một chút rồi tick lại.',
+    inside: ['Daily Tracker 30 ngày Chinh phục phát âm tiếng Anh', 'Ebook Hướng dẫn phát âm tiếng Anh chuẩn Mỹ theo IPA: 44 âm, cụm phụ âm, quy luật trong câu, bài tập', 'Video hướng dẫn khẩu hình', 'Tuần 1: 20 nguyên âm theo khẩu hình. Tuần 2: nguyên âm có R giọng Mỹ. Tuần 3: phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/. Tuần 4: cụm phụ âm, nối âm, rút gọn, nhấn nhá. Ngày 29–30: tổng kết 44 âm', 'Chương trình học nâng cao kèm video'],
+    steps: ['Đọc phần khẩu hình trong ebook và tập theo (5 phút).', 'Luyện từ vựng, ghi âm, nghe lại, luyện đến khi ổn hơn một chút (10 phút).', 'Thử tongue twister cho cơ miệng quen (5 phút).', 'Luyện mẫu câu dùng ngay với con (10 phút), rồi tick vào Tracker.'],
+    color: '#c0727a', sentencesTitle: 'Ví dụ trong ebook',
+    sentences: [['sit, hit, big', '/ɪ/', 'Âm i ngắn, miệng mở nhẹ, dứt khoát'], ['bit, ship, trick', '/bɪt/ /ʃɪp/ /trɪk/', 'Từ có phiên âm để tập'], ['Hands up.', '/hændz ʌp/', 'Giơ tay lên nào']] },
+  { slug: 'little-feelings', title: 'Little Feelings (10 cuốn)', short: '10 truyện tranh ngắn về 10 cảm xúc của bé, với những nhân vật động vật đáng yêu. Có QR video hướng dẫn đọc đúng phát âm.', level: 'Level 1–2',
+    fit: 'Con khoảng 2–6 tuổi, mẹ là người đọc chính. Giúp con nhận biết cảm xúc, tìm từ để nói ra và thấy mình được lắng nghe. Mẹ không cần giỏi tiếng Anh mới bắt đầu được.',
+    inside: ['10 truyện: Benny the Little Bunny Loves Mama, Dodo the Dolphin Tells the Truth, Kiki the Penguin Learns to Wait, Lulu the Jealous Fox, Milo the Worried Turtle, Penny the Proud Peacock, The Angry Lion, The Sad Elephant, Mia the Scared Mouse, Pip the Shy Hedgehog', 'Mỗi cuốn 10–12 trang', 'QR sau mỗi cuốn: video hướng dẫn đọc và worksheet tô màu theo chủ đề truyện', "Mama's Guide: cách chọn truyện, mẫu câu giao tiếp và IPA", 'Tặng kèm ebook hướng dẫn phát âm'],
+    versions: [
+      { name: 'Bản PDF', price: 59000, note: ['10 cuốn dạng PDF, gửi qua email sau khi thanh toán', 'Đọc trên điện thoại, máy tính bảng hoặc tự in tại nhà'] },
+      { name: 'Bộ in sẵn (DIY Print Kit)', price: 249000, note: ['120 trang in màu khổ A5, giấy Ford cứng 180gsm', 'Bấm lỗ sẵn, tặng lò xo rời để mẹ tự lắp', 'Freeship'] },
+    ],
+    steps: ['Nhìn tranh và gọi tên: "Look at the fox." "How does the fox feel?"', 'Đọc chậm, diễn cảm từng câu ngắn. Không cần giải thích mọi từ mới.', 'Kết nối với bé: con đã bao giờ thấy giống bạn ấy chưa?', 'Mỗi lần chỉ 5–10 phút. Có thể dừng ở trang bé thích.'],
+    color: '#d39a3f',
+    sentences: [['Look at the fox.', '/lʊk æt ðə fɑːks/', 'Nhìn bạn cáo kìa.'], ['How does the fox feel?', '/haʊ dʌz ðə fɑːks fiːl/', 'Bạn cáo thấy thế nào?'], ['Have you ever felt like this?', '/hæv juː ˈev.ər felt laɪk ðɪs/', 'Con đã bao giờ thấy như vậy chưa?']] },
+  { slug: 'little-voice', title: 'Little Voice (10 cuốn)', short: '10 cuốn truyện tranh minh họa riêng cho 10 bài hát tiếng Anh quen thuộc. Quét QR để nghe bài hát khi đọc.', level: 'Level 1–2',
+    fit: 'Con còn nhỏ, thích nghe nhạc. Thay vì chỉ nghe, bé khám phá bài hát qua tranh, câu chuyện và hoạt động. Mẹ bắt đầu từ những câu ngắn, từ quen thuộc.',
+    inside: ['10 bài: Twinkle Twinkle Little Star, Baa Baa Black Sheep, Baby Shark, If You\'re Happy, Itsy Bitsy Spider, Old MacDonald, One Little Finger, The Wheels on the Bus, Finger Family, Walking Walking', 'QR nghe bài hát tương ứng', "Mama's Little Word Bank: từ khóa có IPA và nghĩa", "Mama's Guide: cách chọn sách, mẫu câu giao tiếp và IPA", 'Tặng kèm ebook hướng dẫn phát âm'],
+    versions: [
+      { name: 'Bản PDF', price: 129000, note: ['Trọn bộ 10 cuốn PDF, gửi qua email', 'Tải về, tự in khi cần, dùng trọn đời'] },
+      { name: 'Bộ in sẵn (DIY Print Kit)', price: 349000, note: ['188 trang in màu khổ A5', 'Bấm lỗ sẵn, tặng lò xo rời để mẹ tự lắp', 'Tự chọn, sắp xếp theo chủ đề bé đang học', 'Freeship'] },
+    ],
+    steps: ['Scan & Listen: quét QR, cùng bé nghe bài hát và xem tranh. Chưa cần bắt bé hát.', 'Read & Point: mở từng trang, đọc câu theo IPA, chỉ vào tranh cho bé tìm.', 'Sing Together: mở lại bài hát và hát cùng bé.', 'Làm worksheet cùng bé.'],
+    color: '#5f7fa8', sentencesTitle: 'Từ khóa bài Twinkle Twinkle Little Star',
+    sentences: [['Star', '/stɑːr/', 'ngôi sao'], ['Twinkle', '/ˈtwɪŋ.kəl/', 'lấp lánh'], ['Sky', '/skaɪ/', 'bầu trời']] },
+  { slug: 'worksheet-84-trang', title: 'Worksheet tô màu 84 trang', short: 'Tô màu theo chủ đề Animals, Farm animals, Fruits. Mỗi chủ đề có từ vựng có IPA và Mama guideline.', level: 'Level 1',
+    fit: 'Con 2–6 tuổi thích tô màu. Mẹ muốn có sẵn câu tiếng Anh để nói với con trong lúc tô, tạo môi trường tiếng Anh tự nhiên.',
+    inside: ['84 trang PDF, tải về không giới hạn số lần', 'Chủ đề Animals, Farm animals, Fruits', 'Từ vựng tiếng Anh có IPA trên mỗi trang', 'Mama guideline: 10 câu mẫu cho mỗi con vật, có IPA và nghĩa', 'Ô tick để mẹ đánh dấu câu đã nói được'],
+    price: 30000,
+    steps: ['In 1 trang, mẹ con cùng ngồi tô.', 'Mẹ đọc từ khóa có IPA và chỉ vào hình.', 'Dùng câu trong Mama guideline, tick câu mẹ đã nói được.', 'Khen con: "Good job, baby!"'],
+    color: '#6f9a55',
+    sentences: [['What is this, sweetie?', '/wɒt ɪz ðɪs, ˈswiː.ti/', 'Đây là gì con nhỉ?'], ['Color the dog brown!', '/ˈkʌl.ər ðə dɒɡ braʊn/', 'Tô con chó màu nâu đi!'], ['Can you say woof woof?', '/kæn juː seɪ wʊf wʊf/', 'Con nói gâu gâu được không?']] },
+  { slug: 'chinh-phat-am-1-1', title: 'Chỉnh phát âm 1-1', short: 'Mama nghe và chỉnh phát âm riêng cho mẹ.', level: 'Level 1',
     fit: 'Mẹ muốn được nghe và chỉnh phát âm trực tiếp, theo tốc độ của mình.',
     inside: ['Buổi chỉnh phát âm riêng', 'Nhận xét cụ thể từng âm', 'Bài tập về nhà'],
-    steps: ['Mẹ gửi đoạn ghi âm đọc sách.', 'Mama chỉ ra âm cần chỉnh và cách sửa.', 'Mẹ tập lại và gửi bản mới.'], color: '#9b5c74', sentences: S },
-  { slug: 'combo-dong-hanh-thang-12', title: 'Combo Đồng hành tháng 12', short: 'Phát âm + 20 cuốn truyện + worksheet. Ưu đãi đến hết 31/12.', level: 'Level 1–2',
+    steps: ['Mẹ gửi đoạn ghi âm đọc sách.', 'Mama chỉ ra âm cần chỉnh và cách sửa.', 'Mẹ tập lại và gửi bản mới.'], color: '#9b5c74',
+    sentences: [["Let's read together.", '/lets riːd təˈɡeð.ər/', 'Mình cùng đọc nhé.']] },
+  { slug: 'combo-dong-hanh-thang-12', title: 'Combo Đồng hành tháng 12', short: 'Lộ trình phát âm + 20 cuốn truyện + worksheet. Ưu đãi đến hết 31/12.', level: 'Level 1–2',
     fit: 'Mẹ muốn vừa học phát âm vừa có sẵn truyện và worksheet để dùng cùng con.',
-    inside: ['Lộ trình phát âm 30 ngày', '10 cuốn Little Feelings', '10 cuốn Little Voice', 'Worksheet 84 trang'],
-    steps: ['Mẹ học phát âm mỗi ngày theo lộ trình.', 'Tối đọc 1 cuốn truyện hoặc hát 1 bài cùng con.', 'Cuối tuần tô 1 trang worksheet.'], price: 325000, oldPrice: 640000, color: '#8a5a3c', sentences: S },
+    inside: ['Lộ trình tự học phát âm 30 ngày', '10 cuốn Little Feelings', '10 cuốn Little Voice', 'Worksheet 84 trang', 'Ebook hướng dẫn phát âm'],
+    steps: ['Mẹ học phát âm mỗi ngày theo lộ trình.', 'Tối đọc 1 cuốn truyện hoặc hát 1 bài cùng con.', 'Cuối tuần tô 1 trang worksheet.'], price: 325000, oldPrice: 640000, color: '#8a5a3c',
+    sentences: [['How do you feel?', '/haʊ duː juː fiːl/', 'Con thấy thế nào?']] },
 ];
 
 export const FREE = [
   { slug: 'qua', title: 'Quà dùng thử', short: 'Ngày 1–3 của lộ trình phát âm, 1 trang worksheet và 1 cuốn Little Feelings mẫu.', cta: 'Nhận quà' },
-  { slug: 'ebook-phat-am', title: 'Ebook hướng dẫn phát âm', short: 'Bảng 44 âm IPA, cách đặt khẩu hình và ví dụ cho từng âm.', cta: 'Nhận ebook' },
+  { slug: 'ebook-phat-am', title: 'Ebook hướng dẫn phát âm', short: '44 âm tiếng Anh chuẩn Mỹ theo IPA, hướng dẫn khẩu hình từng âm, cụm phụ âm, quy luật nối âm và bài tập.', cta: 'Nhận ebook' },
 ];
 
 export const LEVELS = [
