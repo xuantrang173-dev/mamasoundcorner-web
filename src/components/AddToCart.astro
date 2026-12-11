@@ -1,5 +1,5 @@
 ---
 interface Props { k: string; t: string; sub: string; p: number; col: string; label?: string; primary?: boolean }
-const { label = 'Thêm vào giỏ', primary = true, ...it } = Astro.props;
+const { label = 'Thêm vào giỏ', primary = true, k, t, sub, p, col } = Astro.props;
 ---
-<button class={primary ? 'btn p' : 'btn'} type="button" data-add={JSON.stringify(it)}>{label}</button>
+<button class={primary ? 'btn p' : 'btn'} type="button" data-add={JSON.stringify({ k, t, sub, p, col })}>{label}</button>
