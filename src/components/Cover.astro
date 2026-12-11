@@ -1,0 +1,5 @@
+---
+interface Props { title: string; sub?: string; color: string; big?: boolean }
+const { title, sub, color, big } = Astro.props;
+---
+<div class="cov" style={`background:${color}`}><span style={big ? 'font-size:24px' : ''}>{title}</span>{sub && <small>{sub}</small>}</div>

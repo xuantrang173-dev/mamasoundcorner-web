@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Giỏ hàng" description="Giỏ học liệu và sách của mẹ. Gửi danh sách cho Mama qua Messenger để kiểm tra sách và chốt đơn.">
+<section class="band"><div class="wrap narrow">
+  <h1>Giỏ của mẹ</h1>
+  <p class="lead">Mẹ chọn xong thì gửi danh sách cho Mama qua Messenger. Mama kiểm tra sách còn không, báo phí ship và chốt đơn với mẹ trong tin nhắn.</p>
+  <div id="cartList"></div>
+  <div id="cartFoot" hidden>
+    <p style="display:flex;justify-content:space-between;font-size:18px;margin:16px 0"><span id="sumLabel">Tạm tính</span><b class="price" id="sum"></b></p>
+    <p class="small mute">Sách cũ mỗi cuốn chỉ có một bản. Mama giữ sách cho mẹ khi nhận được tin nhắn.</p>
+    <div class="row"><a class="btn p" id="sendCart" href="#messenger">Gửi danh sách cho Mama qua Messenger</a><button class="btn" id="copyCart" type="button">Sao chép danh sách</button></div>
+    <p class="small" style="margin:18px 0 6px"><b>Tin nhắn sẽ gửi:</b></p>
+    <div class="msgprev" id="msgprev"></div>
+  </div>
+</div></section>
+</Base>
+<script>
+  import { getCart, setCart, toast } from '../scripts/client';
+  const cfg = (window as any).__MSC__;
+  const vnd = (n: number) => n.toLocaleString('vi-VN') + 'đ';
+  const list = document.getElementById('cartList')!, foot = document.getElementById('cartFoot')!;
+  const text = () => {
+    const c = getCart(), sum = c.reduce((a, x) => a + x.p, 0);
+    return 'Chào Mama, mình muốn hỏi và đặt:\n' + c.map((x, i) => `${i + 1}. ${x.t}${x.sub.startsWith('ML-') ? ' (' + x.k + ')' : ''}${x.p ? ' – ' + vnd(x.p) : ''}`).join('\n') +
+      (sum ? `\nTạm tính: ${vnd(sum)} (chưa gồm ship)` : '') + '\nMama kiểm tra giúp mình còn hàng không nhé.';
+  };
+  const render = () => {
+    const c = getCart();
+    list.replaceChildren();
+    if (!c.length) {
+      list.innerHTML = '<div class="card"><p style="margin-top:0">Giỏ đang trống.</p><div class="row"><a class="btn p" href="/library">Vào Mama\'s Library</a><a class="btn" href="/goc-hoc">Xem Góc học của mẹ</a></div></div>';
+      foot.hidden = true; return;
+    }
+    for (const x of c) {
+      const row = document.createElement('div'); row.className = 'ci';
+      const cov = document.createElement('div'); cov.className = 'cov'; cov.style.background = x.col; cov.textContent = x.t;
+      const mid = document.createElement('div'); const b = document.createElement('b'); b.textContent = x.t; const s = document.createElement('div'); s.className = 'tiny mute'; s.textContent = x.sub; mid.append(b, s);
+      const right = document.createElement('div'); right.style.cssText = 'display:flex;gap:10px;align-items:center';
+      const pr = document.createElement('span'); pr.className = 'price'; pr.textContent = x.p ? vnd(x.p) : 'Báo giá';
+      const rm = document.createElement('button'); rm.className = 'x2'; rm.type = 'button'; rm.textContent = '×'; rm.setAttribute('aria-label', 'Bỏ ' + x.t);
+      rm.addEventListener('click', () => { setCart(getCart().filter((y) => y.k !== x.k)); render(); });
+      right.append(pr, rm); row.append(cov, mid, right); list.append(row);
+    }
+    const sum = c.reduce((a, x) => a + x.p, 0);
+    document.getElementById('sum')!.textContent = vnd(sum);
+    document.getElementById('sumLabel')!.textContent = c.some((x) => !x.p) ? 'Tạm tính (chưa gồm món báo giá)' : 'Tạm tính';
+    document.getElementById('msgprev')!.textContent = text();
+    (document.getElementById('sendCart') as HTMLAnchorElement).href = cfg.fanpage ? `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(text())}` : '#messenger';
+    foot.hidden = false;
+  };
+  document.getElementById('copyCart')!.addEventListener('click', () => {
+    navigator.clipboard?.writeText(text()).then(() => toast('Đã sao chép danh sách'), () => toast('Không sao chép được, mẹ chọn và copy đoạn tin nhắn bên dưới nhé'));
+  });
+  render();
+</script>

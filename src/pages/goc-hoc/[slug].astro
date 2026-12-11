@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cover from '../../components/Cover.astro';
+import AddToCart from '../../components/AddToCart.astro';
+import { PRODUCTS } from '../../data/products';
+import { messenger, vnd } from '../../data/site';
+export const getStaticPaths = () => PRODUCTS.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+const { p } = Astro.props;
+const others = PRODUCTS.filter((x) => x !== p).slice(0, 3);
+const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: p.short, brand: 'Mama Sound Corner',
+  ...(p.price ? { offers: { '@type': 'Offer', price: p.price, priceCurrency: 'VND', availability: 'https://schema.org/InStock' } } : {}) };
+---
+<Base title={p.title} description={`${p.short} ${p.fit}`}>
+<section class="band"><div class="wrap">
+  <p><a href="/goc-hoc">← Góc học của mẹ</a></p>
+  <div class="detail">
+    <div>
+      <div style="aspect-ratio:4/5"><Cover title={p.title} sub="Mama Sound Corner" color={p.color} big /></div>
+      <div class="thumbs"><div class="ph">Trang bên trong 1</div><div class="ph">Trang bên trong 2</div><div class="ph">Trang bên trong 3</div><div class="ph">Ảnh mẹ con dùng thật</div></div>
+    </div>
+    <div>
+      <span class="tag s">{p.level}</span>
+      <h1 style="margin-top:10px">{p.title}</h1>
+      <p class="lead">{p.short}</p>
+      <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Giá lẻ đang cập nhật'}</p>
+      <div class="row"><AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} /><a class="btn" href={messenger(`Chào Mama, mình muốn đặt ${p.title}.`)}>Nhắn Mama ngay</a></div>
+      <h3 style="margin-top:26px">Phù hợp với</h3><p>{p.fit}</p>
+      <h3>Bên trong có gì</h3><ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
+      <h3>Mẹ sẽ làm gì với con</h3><ol>{p.steps.map((x) => <li>{x}</li>)}</ol>
+      <h3>Câu mẫu mẹ dùng</h3>
+      <div class="scroll"><table><thead><tr><th>Câu</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>
+        {p.sentences.map(([en, ipa, vi]) => <tr><td>{en}</td><td class="ipa">{ipa}</td><td>{vi}</td></tr>)}
+      </tbody></table></div>
+    </div>
+  </div>
+  <h2 style="margin-top:40px">Học liệu khác</h2>
+  <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}><span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
+</div></section>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>

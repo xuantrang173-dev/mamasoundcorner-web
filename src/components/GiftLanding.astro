@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import LeadForm from './LeadForm.astro';
+interface Props { src: string; title: string; h1: string; lead: string; inside: string[]; fit: string; formTitle: string; cta: string; next: { h: string; d: string; href: string; btn: string }; description: string }
+const p = Astro.props;
+---
+<Base title={p.title} description={p.description}>
+<section class="band hero"><div class="wrap lp">
+  <div>
+    <span class="tag s">Miễn phí</span>
+    <h1 style="margin-top:10px">{p.h1}</h1>
+    <p class="lead">{p.lead}</p>
+    <div class="pages"><div class="ph">Trang bên trong 1</div><div class="ph">Trang bên trong 2</div><div class="ph">Trang bên trong 3</div></div>
+    <h3>Quà gồm có</h3>
+    <ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
+    <h3>Phù hợp với</h3>
+    <p>{p.fit}</p>
+  </div>
+  <LeadForm src={p.src} title={p.formTitle} cta={p.cta} msg={`Chào Mama, mình muốn nhận ${p.title.toLowerCase()} ạ.`} />
+</div></section>
+<section class="band"><div class="wrap row" style="align-items:center;justify-content:space-between;gap:16px">
+  <div style="flex:1 1 320px"><h2>{p.next.h}</h2><p style="margin:0">{p.next.d}</p></div>
+  <a class="btn p" href={p.next.href}>{p.next.btn}</a>
+</div></section>
+</Base>

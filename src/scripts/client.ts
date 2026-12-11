@@ -1,0 +1,56 @@
+// Dùng chung trên mọi trang: thông báo, giỏ hàng, form nhận quà.
+const $ = (s: string, r: ParentNode = document) => r.querySelector(s) as HTMLElement | null;
+const cfg = (window as any).__MSC__ as { fanpage: string; leadEndpoint: string };
+
+export const toast = (t: string) => {
+  const e = $('#toast'); if (!e) return;
+  e.textContent = t; e.classList.add('on');
+  clearTimeout((e as any)._t); (e as any)._t = setTimeout(() => e.classList.remove('on'), 2800);
+};
+
+// Nút Messenger khi chưa có tên Fanpage
+document.addEventListener('click', (e) => {
+  const a = (e.target as HTMLElement).closest('a[href="#messenger"]');
+  if (a) { e.preventDefault(); toast('Chưa gắn link Fanpage. Mama sẽ cập nhật sớm.'); }
+});
+
+// Giỏ hàng lưu trên máy của mẹ
+type Item = { k: string; t: string; sub: string; p: number; col: string };
+const KEY = 'msc-cart';
+export const getCart = (): Item[] => { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } };
+export const setCart = (c: Item[]) => {
+  try { localStorage.setItem(KEY, JSON.stringify(c)); } catch {}
+  document.querySelectorAll('[data-cnt]').forEach((n) => (n.textContent = String(c.length)));
+  document.dispatchEvent(new CustomEvent('cart'));
+};
+setCart(getCart());
+document.addEventListener('click', (e) => {
+  const b = (e.target as HTMLElement).closest('[data-add]') as HTMLElement | null;
+  if (!b) return;
+  const it: Item = JSON.parse(b.dataset.add || '{}');
+  const c = getCart();
+  if (c.some((x) => x.k === it.k)) { toast('Món này đã có trong giỏ'); return; }
+  c.push(it); setCart(c); toast(`Đã thêm vào giỏ (${c.length} món)`);
+});
+
+// Form nhận quà: số Zalo bắt buộc, email tùy chọn, ô đồng ý bắt buộc
+document.querySelectorAll<HTMLFormElement>('form.lead').forEach((f) => {
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const z = f.querySelector<HTMLInputElement>('[name=zalo]')!, m = f.querySelector<HTMLInputElement>('[name=email]')!, c = f.querySelector<HTMLInputElement>('[name=ok]')!;
+    const er = f.querySelectorAll('.err');
+    const zv = z.value.replace(/[\s.-]/g, ''), mv = m.value.trim();
+    let ok = true;
+    er[0].textContent = /^(0|\+84)\d{9}$/.test(zv) ? '' : ((ok = false), 'Mẹ nhập số Zalo 10 số, ví dụ 0901234567.');
+    er[1].textContent = !mv || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mv) ? '' : ((ok = false), 'Email chưa đúng, mẹ kiểm tra lại giúp Mama.');
+    er[2].textContent = c.checked ? '' : ((ok = false), 'Mẹ tick đồng ý để Mama gửi quà nhé.');
+    if (!ok) return;
+    const btn = f.querySelector<HTMLButtonElement>('[type=submit]')!; btn.disabled = true;
+    if (cfg.leadEndpoint) {
+      try {
+        await fetch(cfg.leadEndpoint, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ time: new Date().toISOString(), zalo: zv, email: mv, source: f.dataset.src || '', book: f.dataset.book || '' }) });
+      } catch { /* vẫn cho mẹ nhận quà */ }
+    }
+    f.hidden = true; (f.nextElementSibling as HTMLElement).hidden = false; btn.disabled = false; f.reset();
+  });
+});

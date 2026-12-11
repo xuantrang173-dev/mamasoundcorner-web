@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { LEVELS, PRODUCTS } from '../data/products';
+const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
+const ages = ['0–2 tuổi', '3–5 tuổi', '6–8 tuổi', '9+ tuổi'];
+---
+<Base title="Bắt đầu từ đâu?" description="Chọn level tiếng Anh của mẹ và tuổi của con, Mama gợi ý học liệu và sách phù hợp để mẹ đồng hành cùng con.">
+<section class="band"><div class="wrap">
+  <h1>Bắt đầu từ đâu?</h1>
+  <p class="lead">Hai câu hỏi nhỏ: mẹ đang ở level nào, và con bao nhiêu tuổi. Mama gợi ý học liệu và sách hợp với hai mẹ con.</p>
+  <h3>1. Mẹ thấy mình đang ở đâu?</h3>
+  <div class="lv">
+    {LEVELS.map((l) => <div class="card" data-lv={l.n}><span class="n">{l.n}</span><h3>{l.title}</h3><p style="margin:0">{l.desc}</p><button class="btn" type="button" data-pick={l.n}>Đây là mình</button></div>)}
+  </div>
+  <h3 style="margin-top:26px">2. Con bao nhiêu tuổi?</h3>
+  <div class="row" id="ages">{ages.map((a, i) => <button class="btn" type="button" data-age={a} aria-pressed={i === 1 ? 'true' : 'false'}>{a}</button>)}</div>
+  <div id="goi-y" style="margin-top:24px">
+    {LEVELS.map((l) => (
+      <div class="card res" data-res={l.n} hidden={l.n !== 1}>
+        <h3>Gợi ý cho level {l.n}: {l.title}</h3>
+        <p>{l.guide}</p>
+        {l.products.length > 0 && <>
+          <p style="margin:14px 0 6px"><b>Học liệu cho mẹ</b> (bấm để xem chi tiết)</p>
+          <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px">
+            {l.products.map((s) => <a class="card pl" href={`/goc-hoc/${s}`}><b>{P[s].title}</b><span class="go">Xem chi tiết →</span></a>)}
+          </div></>}
+        <p style="margin:16px 0 6px"><b>Sách trong Mama's Library cho con <span data-agel>3–5 tuổi</span></b></p>
+        <p>Mama's Library đang chuẩn bị đợt sách đầu tiên. <a href="/library/chon-sach-theo-level">Chưa rõ con ở trình độ nào? Đọc bài chọn sách theo level của con</a></p>
+        <div class="row"><a class="btn p" href={`#messenger`} data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a>{l.products.length > 0 && <a class="btn" href="/goc-hoc">Xem cả Góc học của mẹ</a>}{l.library && <a class="btn" href="/library">Vào Mama's Library</a>}</div>
+      </div>
+    ))}
+  </div>
+</div></section>
+<style>.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}#ages .btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}</style>
+</Base>
+<script>
+  const cfg = (window as any).__MSC__;
+  let lv = 1, age = '3–5 tuổi';
+  const show = (n: number, scroll: boolean) => {
+    lv = n;
+    document.querySelectorAll<HTMLElement>('.lv .card').forEach((c) => c.classList.toggle('sel', c.dataset.lv === String(n)));
+    document.querySelectorAll<HTMLElement>('.res').forEach((r) => (r.hidden = r.dataset.res !== String(n)));
+    if (scroll) document.getElementById('goi-y')!.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  };
+  const setMsg = () => document.querySelectorAll<HTMLAnchorElement>('[data-msg]').forEach((a) => {
+    if (cfg.fanpage) a.href = `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(`Chào Mama, mình ở level ${a.dataset.msg!.slice(6)}, con ${age}. Mama tư vấn giúp mình nhé.`)}`;
+  });
+  document.querySelectorAll<HTMLElement>('[data-pick]').forEach((b) => b.addEventListener('click', () => show(+b.dataset.pick!, true)));
+  document.querySelectorAll<HTMLElement>('[data-age]').forEach((b) => b.addEventListener('click', () => {
+    age = b.dataset.age!;
+    document.querySelectorAll('[data-age]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    document.querySelectorAll('[data-agel]').forEach((x) => (x.textContent = age)); setMsg();
+  }));
+  const q = +(new URLSearchParams(location.search).get('level') || 1);
+  show([1, 2, 3].includes(q) ? q : 1, location.hash === '#goi-y'); setMsg();
+</script>

@@ -1,0 +1,24 @@
+---
+import { messenger } from '../data/site';
+interface Props { src: string; title: string; cta: string; msg: string; file?: string }
+const { src, title, cta, msg, file } = Astro.props;
+---
+<div class="card lpf">
+  <form class="lead" data-src={src} novalidate>
+    <h3>{title}</h3>
+    <label for={`z-${src}`}>Số điện thoại Zalo *</label>
+    <input type="tel" id={`z-${src}`} name="zalo" inputmode="tel" autocomplete="tel" placeholder="0901 234 567" required><p class="err"></p>
+    <label for={`m-${src}`}>Email (không bắt buộc)</label>
+    <input type="email" id={`m-${src}`} name="email" autocomplete="email"><p class="err"></p>
+    <label class="ck"><input type="checkbox" name="ok" required> Mẹ đồng ý để Mama Sound Corner liên hệ qua Zalo/email. *</label><p class="err"></p>
+    <button class="btn p" type="submit" style="width:100%;margin-top:6px">{cta}</button>
+    <p class="or">hoặc</p>
+    <a class="btn" style="width:100%" href={messenger(msg)}>Nhắn Fanpage, không cần để lại số</a>
+  </form>
+  <div hidden>
+    <h3>Cảm ơn mẹ!</h3>
+    {file && <p><a class="btn p" href={file} download>Tải quà ngay</a></p>}
+    <p>Mama sẽ nhắn Zalo cho mẹ trong 24 giờ.</p>
+    <a class="btn" href="/goc-hoc">Xem Góc học của mẹ</a>
+  </div>
+</div>

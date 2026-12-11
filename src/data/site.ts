@@ -1,0 +1,17 @@
+// Cấu hình chung. Điền link thật khi Trang gửi.
+export const SITE = {
+  name: 'Mama Sound Corner',
+  tagline: 'Mẹ tự tin đồng hành tiếng Anh cùng con',
+  // Tên trang Facebook dùng trong link m.me, ví dụ 'mamasoundcorner'. Để trống: nút Messenger hiện thông báo thay vì mở link.
+  fanpage: '',
+  sentenceApp: '', // link web app luyện mẫu câu
+  facebookGroup: '', // link nhóm Góc Đọc Của Mẹ
+  // Google Apps Script web app nhận form (lưu Google Sheet). Để trống: form chỉ hiện thông báo thành công.
+  leadEndpoint: '',
+  comboDeadline: '2026-12-31T23:59:59+07:00',
+};
+
+export const messenger = (text?: string) =>
+  SITE.fanpage ? `https://m.me/${SITE.fanpage}${text ? `?text=${encodeURIComponent(text)}` : ''}` : '#messenger';
+
+export const vnd = (n: number) => n.toLocaleString('vi-VN') + 'đ';

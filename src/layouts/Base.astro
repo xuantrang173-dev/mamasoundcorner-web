@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import { SITE, messenger } from '../data/site';
+interface Props { title: string; description: string; image?: string }
+const { title, description } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const canonical = new URL(path, Astro.site).href;
+const full = path === '/' ? `${SITE.name} – ${SITE.tagline}` : `${title} | ${SITE.name}`;
+const nav = [
+  ['/bat-dau', 'Bắt đầu'], ['/goc-hoc', 'Góc học của mẹ'], ['/library', "Mama's Library"], ['/dear-mama', 'Dear Mama'], ['/trang', 'This is Trang'],
+];
+const cur = (h: string) => (path === h || path.startsWith(h + '/') ? 'page' : undefined);
+---
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{full}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+<meta property="og:type" content="website">
+<meta property="og:title" content={full}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:locale" content="vi_VN">
+<meta name="theme-color" content="#ecd3cf">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<script is:inline define:vars={{ cfg: { fanpage: SITE.fanpage, leadEndpoint: SITE.leadEndpoint } }}>window.__MSC__ = cfg;</script>
+<slot name="head" />
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua menu</a>
+<nav class="top" aria-label="Menu chính"><div class="wrap">
+  <a class="logo" href="/">Mama Sound <span>Corner</span></a>
+  {nav.map(([h, t]) => <a class="l" href={h} aria-current={cur(h)}>{t}</a>)}
+  <a class="l" href="/gio-hang" aria-current={cur('/gio-hang')} aria-label="Giỏ hàng">Giỏ <span class="cnt" data-cnt>0</span></a>
+</div></nav>
+<main id="main"><slot /></main>
+<footer class="band"><div class="wrap">
+  <span>{SITE.name} · Góc của một người mẹ đọc sách tiếng Anh cùng con</span>
+  <span>
+    <a href="/trang">This is Trang</a>
+    <a href="/library/chon-sach-theo-level">Chọn sách theo level của con</a>
+    {SITE.facebookGroup ? <a href={SITE.facebookGroup}>Nhóm Góc Đọc Của Mẹ</a> : <span>Nhóm Góc Đọc Của Mẹ</span>}
+    {SITE.sentenceApp && <a href={SITE.sentenceApp} target="_blank" rel="noopener">Web app luyện mẫu câu ↗</a>}
+  </span>
+</div></footer>
+<a class="btn p fab" href={messenger('Chào Mama, mình cần tư vấn ạ.')}>Nhắn Mama</a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>import '../scripts/client.ts';</script>
+</body>
+</html>

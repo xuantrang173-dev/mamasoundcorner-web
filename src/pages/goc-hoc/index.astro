@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import AddToCart from '../../components/AddToCart.astro';
+import { PRODUCTS, FREE } from '../../data/products';
+import { SITE } from '../../data/site';
+---
+<Base title="Góc học của mẹ" description="Học liệu tiếng Anh cho mẹ: lộ trình phát âm IPA 30 ngày, truyện Little Feelings, Little Voice, worksheet tô màu. Có quà và ebook miễn phí.">
+<section class="band"><div class="wrap">
+  <h1>Góc học của mẹ</h1>
+  <p class="lead">Mỗi học liệu có IPA rõ cho phần mẹ đọc, hướng dẫn mẹ làm gì với con, và ghi rõ level phù hợp.</p>
+  <h2 style="margin-top:8px">Miễn phí, dùng ngay</h2>
+  <div class="grid" style="margin-bottom:40px">
+    {FREE.map((f) => <div class="card"><span class="tag s">Miễn phí</span><h3 style="margin-top:8px">{f.title}</h3><p>{f.short}</p><a class="btn p" href={`/${f.slug}`}>{f.cta}</a></div>)}
+    {SITE.sentenceApp && <div class="card"><span class="tag s">Miễn phí</span><h3 style="margin-top:8px">Web app luyện mẫu câu</h3><p>Luyện nói các câu mẹ dùng hằng ngày với con: nghe mẫu, đọc theo, ôn mỗi ngày trên điện thoại.</p><a class="btn p" href={SITE.sentenceApp} target="_blank" rel="noopener">Dùng miễn phí ↗</a></div>}
+  </div>
+  <h2>Học liệu trọn bộ</h2>
+  <div class="grid">
+    {PRODUCTS.map((p) => (
+      <div class="card"><span class="tag s">{p.level}</span><h3 style="margin-top:8px"><a href={`/goc-hoc/${p.slug}`} style="text-decoration:none">{p.title}</a></h3><p>{p.short}</p>
+        <div class="row"><AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} /><a class="btn" href={`/goc-hoc/${p.slug}`}>Xem chi tiết</a></div></div>
+    ))}
+  </div>
+</div></section>
+</Base>

@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+const rows = [
+  ['Làm quen', 'Chưa đọc chữ. Nghe mẹ đọc, chỉ tranh, nhắc lại từ đơn.', 'Sách bìa cứng, lật mở, sách không chữ'],
+  ['Starters (Pre A1)', 'Biết các từ quen thuộc như màu sắc, con vật, đồ vật. Hiểu câu rất ngắn có tranh đi kèm.', 'Sách tranh ít chữ, câu lặp lại'],
+  ['Movers (A1)', 'Hiểu một câu chuyện ngắn có tranh, tự đọc được vài câu, kể lại đơn giản.', 'Sách tranh nhiều chữ hơn, sách vần'],
+  ['Flyers (A2)', 'Tự đọc sách tập đọc, truyện ngắn chia chương, hiểu chuyện xảy ra trong quá khứ.', 'Early reader, chapter book mỏng'],
+  ['B1', 'Đọc chapter book, nắm ý chính, không cần tranh nhiều.', 'Chapter book, tiểu thuyết thiếu nhi ngắn'],
+  ['B2', 'Đọc truyện dài, hiểu cảm xúc và ý ẩn của nhân vật.', 'Tiểu thuyết thiếu nhi'],
+];
+---
+<Base title="Chọn sách theo level của con" description="Cách xếp level đọc tiếng Anh của con theo Starters, Movers, Flyers, B1, B2 và quy tắc năm ngón tay để chọn sách vừa sức.">
+<article class="band"><div class="wrap narrow">
+  <p><a href="/library">← Mama's Library</a></p>
+  <h1>Chọn sách theo level của con</h1>
+  <p class="lead">Tuổi chỉ là gợi ý. Có bé 5 tuổi đã đọc được truyện ngắn, có bé 8 tuổi vẫn đang làm quen. Mẹ nhìn vào việc con đang làm được gì, rồi chọn sách đúng level đó hoặc nhỉnh hơn một chút.</p>
+  <h2>Các level trong Mama's Library</h2>
+  <p>Mama dùng thang Cambridge cho trẻ em (Starters, Movers, Flyers) và khung châu Âu (B1, B2), vì nhiều mẹ đã quen tên các level này qua chứng chỉ của con.</p>
+  <div class="scroll"><table><thead><tr><th>Level</th><th>Con thường làm được</th><th>Sách hợp</th></tr></thead><tbody>
+    {rows.map(([a, b, c]) => <tr><td style="font-weight:600;white-space:nowrap">{a}</td><td>{b}</td><td>{c}</td></tr>)}
+  </tbody></table></div>
+  <h2>Kiểm tra nhanh tại nhà: quy tắc năm ngón tay</h2>
+  <p>Mở một trang bất kỳ giữa sách, cho con đọc. Mỗi từ con không đọc được hoặc không hiểu thì gập một ngón tay.</p>
+  <p>Từ 0 đến 1 ngón: sách dễ, hợp để con đọc một mình cho vui. Từ 2 đến 3 ngón: vừa sức, hợp nhất để con đọc và mẹ nghe, chỉnh. Từ 4 đến 5 ngón: còn khó, nên để mẹ đọc cho con nghe.</p>
+  <h2>Với con chưa tự đọc</h2>
+  <p>Mẹ là người đọc chính. Chọn sách theo tuổi và theo điều con thích. Level của con lúc này là level nghe: con hiểu được bao nhiêu khi mẹ đọc và chỉ tranh.</p>
+  <div class="row" style="margin-top:20px"><a class="btn p" href="/library">Chọn sách theo level</a></div>
+</div></article>
+</Base>
