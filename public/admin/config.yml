@@ -1,0 +1,145 @@
+# Trang nhập sách cho Mama's Library. Mỗi lần bấm Save, web tự cập nhật sau khoảng 1-2 phút.
+backend:
+  name: github
+  repo: xuantrang173-dev/mamasoundcorner-web
+  branch: main
+  commit_messages:
+    create: "Sách mới: {{slug}}"
+    update: "Cập nhật sách: {{slug}}"
+    delete: "Xóa sách: {{slug}}"
+    uploadMedia: "Ảnh sách: {{path}}"
+    deleteMedia: "Xóa ảnh: {{path}}"
+
+site_url: https://mamasoundcorner.com
+display_url: https://mamasoundcorner.com/library
+media_folder: public/img/library/raw
+public_folder: /img/library/raw
+
+media_libraries:
+  default:
+    config:
+      filename_template: "{{slug}}-{{uuid_short}}"
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2000
+          height: 2000
+
+collections:
+  - name: books
+    label: "Sách Mama's Library"
+    label_singular: "Sách"
+    description: "Trang điền phần 1. Claude xử lý ảnh, viết phần 2 rồi chuyển sang Chờ duyệt."
+    folder: src/content/books
+    format: json
+    extension: json
+    create: true
+    delete: true
+    slug: "{{title}}"
+    identifier_field: title
+    summary: "{{title}} · {{status}} · còn {{qty}}"
+    sortable_fields: [title, status, qty]
+    view_filters:
+      - { label: "Chờ viết bài", field: status, pattern: cho-viet }
+      - { label: "Chờ duyệt", field: status, pattern: cho-duyet }
+      - { label: "Đang bán", field: status, pattern: dang-ban }
+      - { label: "Hết sách", field: qty, pattern: "^0$" }
+    fields:
+      # ---- Phần 1: Trang nhập ----
+      - { name: title, label: "Tên sách", widget: string, hint: "Ghi đúng tên trên bìa." }
+      - name: photos
+        label: "Ảnh chụp sách"
+        widget: image
+        multiple: true
+        hint: "Ảnh đầu tiên là bìa trước. Thêm bìa sau, 2-3 trang bên trong. Claude sẽ tách nền và căn chỉnh."
+      - { name: price, label: "Giá bán (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Ví dụ 30000" }
+      - { name: qty, label: "Số lượng còn", widget: number, value_type: int, min: 0, default: 1, hint: "Bán hết thì đổi về 0, web tự chuyển sang nút Nhắn Mama giữ sách." }
+      - name: condition
+        label: "Tình trạng"
+        widget: select
+        default: tot
+        options:
+          - { label: "Như mới: gần như chưa dùng", value: nhu-moi }
+          - { label: "Tốt: mòn nhẹ mép bìa, gáy", value: tot }
+          - { label: "Khá: có vết hoặc mòn rõ, đủ trang", value: kha }
+      - { name: conditionNote, label: "Ghi chú tình trạng", widget: string, required: false, hint: "Ví dụ: Không rách, không vết bút, đủ trang." }
+      - name: type
+        label: "Loại sách"
+        widget: select
+        required: false
+        options: ["Bìa mềm", "Bìa cứng", "Board book", "Sách tương tác", "Early reader", "Chapter book"]
+      - { name: pages, label: "Số trang", widget: number, value_type: int, required: false }
+      - { name: note, label: "Ghi chú cho Claude", widget: text, required: false, hint: "Tác giả, nguồn sách, điều Trang muốn nhấn mạnh... có gì ghi nấy." }
+      - name: status
+        label: "Trạng thái"
+        widget: select
+        default: cho-viet
+        hint: "Sách mới để Chờ viết bài. Duyệt xong bài Claude viết thì chọn Đang bán."
+        options:
+          - { label: "Chờ viết bài", value: cho-viet }
+          - { label: "Chờ duyệt", value: cho-duyet }
+          - { label: "Đang bán", value: dang-ban }
+          - { label: "Ẩn", value: an }
+
+      # ---- Phần 2: Claude viết, Trang sửa nếu muốn ----
+      - { name: sku, label: "Mã sách (Claude điền)", widget: string, required: false }
+      - { name: series, label: "Bộ sách", widget: string, required: false }
+      - { name: images, label: "Ảnh đã xử lý (Claude)", widget: image, multiple: true, required: false }
+      - name: ages
+        label: "Tuổi của con"
+        widget: select
+        multiple: true
+        required: false
+        options: ["0–2", "3–5", "6–8", "9+"]
+      - name: kidLevels
+        label: "Trình độ của con"
+        widget: select
+        multiple: true
+        required: false
+        options: ["Làm quen", "Starters", "Movers", "Flyers", "B1", "B2"]
+      - { name: topics, label: "Chủ đề", widget: list, required: false }
+      - name: about
+        label: "Về cuốn sách (thông tin xuất bản)"
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.label}}: {{fields.value}}"
+        fields:
+          - { name: label, label: "Mục", widget: string }
+          - { name: value, label: "Nội dung", widget: string }
+      - { name: aboutText, label: "Giới thiệu bộ sách", widget: text, required: false }
+      - { name: hook, label: "Câu mở đầu", widget: text, required: false }
+      - { name: story, label: "Câu chuyện", widget: text, required: false }
+      - { name: gives, label: "Con nhận được gì", widget: list, required: false, field: { name: item, label: "Ý", widget: text } }
+      - name: keywords
+        label: "Từ khóa"
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.word}} {{fields.ipa}}"
+        fields:
+          - { name: word, label: "Từ", widget: string }
+          - { name: ipa, label: "IPA", widget: string }
+          - { name: vi, label: "Nghĩa", widget: string }
+      - { name: sound, label: "Âm mẹ dễ đọc sai", widget: text, required: false }
+      - name: questions
+        label: "Câu hỏi mẹ hỏi con"
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.en}}"
+        fields:
+          - { name: en, label: "Tiếng Anh", widget: string }
+          - { name: ipa, label: "IPA", widget: string }
+          - { name: vi, label: "Nghĩa", widget: string }
+      - name: byAge
+        label: "Đọc theo tuổi"
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.age}}"
+        fields:
+          - { name: age, label: "Tuổi", widget: string }
+          - { name: how, label: "Cách đọc", widget: text }
+      - { name: activities, label: "Chơi tiếp", widget: list, required: false, field: { name: item, label: "Hoạt động", widget: text } }

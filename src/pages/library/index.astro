@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { visibleBooks, CONDITION, AGES, KID_LEVELS, BOOK_TYPES } from '../../data/books';
+import { listedBooks, CONDITION, AGES, KID_LEVELS, BOOK_TYPES } from '../../data/books';
 import { vnd } from '../../data/site';
-const books = visibleBooks();
+const books = await listedBooks();
 const topics = [...new Set(books.flatMap((b) => b.topics))];
 const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con', [...KID_LEVELS]], ['type', 'Loại sách', [...BOOK_TYPES]], ['topic', 'Chủ đề', topics]] as const;
 ---
@@ -29,7 +29,6 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
       <a class="card book" href={`/library/${b.slug}`} data-age={b.ages.join('|')} data-lv={b.kidLevels.join('|')} data-type={b.type} data-topic={b.topics.join('|')} data-stock={b.qty > 0 ? '1' : '0'}>
         <div class="shot bk-img"><img src={b.images[0]} alt={b.title} loading="lazy" width="480" height="600" />
           {b.qty === 0 ? <span class="badge out">Đã bán</span> : b.qty === 1 ? <span class="badge">Chỉ còn 1 cuốn</span> : <span class="badge">Còn {b.qty} cuốn</span>}
-          {b.sample && <span class="badge sample">Bài mẫu chờ duyệt</span>}
         </div>
         <b class="bk-t">{b.title}</b>
         <span class="mute" style="font-size:14px">{b.ages.join(', ')} tuổi · {b.kidLevels.join(', ')} · {CONDITION[b.condition].label}</span>
@@ -61,7 +60,6 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   .bk-t{font-family:Lora,serif;font-size:18px}
   .badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.94);border-radius:999px;font-size:12px;font-weight:600;padding:3px 10px;color:var(--rose)}
   .badge.out{color:var(--mute)}
-  .badge.sample{top:auto;bottom:8px;color:var(--ink);background:#f3e2b5}
   .book .price{color:var(--rose);font-weight:600}
 </style>
 <script>

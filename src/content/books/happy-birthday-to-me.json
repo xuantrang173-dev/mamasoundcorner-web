@@ -1,0 +1,144 @@
+{
+  "title": "Happy Birthday To Me",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Không rách, không vết bút, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0001",
+  "series": "Disney Babies · Playtime Friends",
+  "images": [
+    "/img/library/ML-0001/1.webp",
+    "/img/library/ML-0001/2.webp",
+    "/img/library/ML-0001/3.webp",
+    "/img/library/ML-0001/4.webp",
+    "/img/library/ML-0001/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Sinh nhật",
+    "Chia sẻ",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Disney Playtime Friends (20 cuốn)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Marilyn L. Bollinger"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Alvin S. White Studio"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Disney Books by Mail (Mỹ)"
+    },
+    {
+      "label": "Năm",
+      "value": "Đầu thập niên 1990"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng, có quai xách, khổ nhỏ vừa tay bé"
+    }
+  ],
+  "aboutText": "Playtime Friends là bộ 20 cuốn Disney phát hành qua đường thư cho các gia đình Mỹ đầu thập niên 1990, với các nhân vật Disney Babies: Mickey, Minnie, Donald, Daisy thời còn bé. Mỗi cuốn kể một tình huống quen thuộc của trẻ nhỏ như đi khám răng, có em bé, đi học, và cuối sách luôn có trang Parenting Matters viết riêng cho ba mẹ. Bộ sách không còn phát hành mới, nay chủ yếu tìm được ở dạng sách cũ.",
+  "hook": "Một cuốn sách bé tự xách đi như chiếc túi nhỏ, kể chuyện bữa tiệc sinh nhật và bài học đầu tiên về chia sẻ.",
+  "story": "Hôm nay là sinh nhật Baby Daisy. Bạn bè đến chơi, có bánh, có bóng bay, có quà. Nhưng Daisy mải làm nhân vật chính đến mức quên mất các bạn. Khi các bạn không muốn chơi nữa, Daisy hiểu ra điều gì đó, và bữa tiệc rẽ sang một hướng ấm áp hơn.",
+  "gives": [
+    "Biết một bữa tiệc sinh nhật có gì: bánh, nến, quà, bóng bay, lời chúc.",
+    "Học nói \"Thank you\" khi nhận quà.",
+    "Hiểu rằng niềm vui to hơn khi mình chia sẻ với bạn.",
+    "Cuối sách có trang Parenting Matters gợi ý cho ba mẹ cách nói chuyện với con về tiệc sinh nhật."
+  ],
+  "keywords": [
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɝːθ.deɪ/",
+      "vi": "sinh nhật"
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːr.t̬i/",
+      "vi": "bữa tiệc"
+    },
+    {
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "vi": "bánh kem"
+    },
+    {
+      "word": "balloon",
+      "ipa": "/bəˈluːn/",
+      "vi": "bóng bay"
+    },
+    {
+      "word": "present",
+      "ipa": "/ˈprez.ənt/",
+      "vi": "món quà"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "share",
+      "ipa": "/ʃer/",
+      "vi": "chia sẻ"
+    }
+  ],
+  "sound": "Âm /θ/ trong \"birthday\" và \"thank you\": đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi nhẹ, không đọc thành \"t\" hay \"ph\".",
+  "questions": [
+    {
+      "en": "Whose birthday is it?",
+      "ipa": "/huːz ˈbɝːθ.deɪ ɪz ɪt/",
+      "vi": "Sinh nhật của ai nhỉ?"
+    },
+    {
+      "en": "How many candles can you see?",
+      "ipa": "/haʊ ˈmen.i ˈkæn.dəlz kæn juː siː/",
+      "vi": "Con thấy mấy cây nến?"
+    },
+    {
+      "en": "How does Daisy feel now?",
+      "ipa": "/haʊ dʌz ˈdeɪ.zi fiːl naʊ/",
+      "vi": "Bây giờ Daisy thấy thế nào?"
+    },
+    {
+      "en": "What would you share with your friends?",
+      "ipa": "/wʌt wʊd juː ʃer wɪð jʊr frendz/",
+      "vi": "Con sẽ chia sẻ gì với bạn?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Để bé cầm quai tự xách sách. Mẹ chỉ tranh và gọi tên từng thứ: cake, balloon, present. Chưa cần đọc hết chữ."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Đọc trọn câu chuyện. Dừng ở trang các bạn bỏ đi, hỏi con vì sao các bạn buồn. Cuối truyện cùng con nói \"Happy birthday!\" và \"Thank you!\"."
+    }
+  ],
+  "activities": [
+    "Tổ chức \"sinh nhật\" cho gấu bông: con cắm nến giả, cả nhà hát Happy Birthday.",
+    "Trước khi đi dự sinh nhật bạn, cho con tự chọn quà và cùng mẹ gói quà.",
+    "Tập câu \"Thank you for the present!\" bằng cách đưa nhau quà tưởng tượng."
+  ]
+}

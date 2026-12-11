@@ -1,6 +1,6 @@
 /**
  * Mama's Library. Mỗi mục là một đầu sách (SKU).
- * Sau này dữ liệu này lấy từ Sanity; cấu trúc giữ nguyên để trang web không phải đổi.
+ * Dữ liệu từng cuốn nằm trong src/content/books/*.json, Trang nhập qua /admin.
  */
 export type Condition = 'nhu-moi' | 'tot' | 'kha';
 export const CONDITION: Record<Condition, { label: string; desc: string }> = {
@@ -14,7 +14,7 @@ export const KID_LEVELS = ['Làm quen', 'Starters', 'Movers', 'Flyers', 'B1', 'B
 
 export type Book = {
   sku: string; slug: string; title: string; series?: string; author?: string;
-  status: 'cho-viet' | 'cho-duyet' | 'dang-ban';
+  status: 'cho-viet' | 'cho-duyet' | 'dang-ban' | 'an'; pages?: number;
   qty: number; waiting?: number; price?: number; condition: Condition; conditionNote?: string;
   images: string[];
   ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: (typeof BOOK_TYPES)[number]; topics: string[];
@@ -31,45 +31,34 @@ export type Book = {
   sample?: boolean;          // bài mẫu chờ Trang duyệt
 };
 
-export const BOOKS: Book[] = [
-  {
-    sku: 'ML-0001', slug: 'happy-birthday-to-me', title: 'Happy Birthday To Me', series: 'Disney Babies · Playtime Friends',
-    status: 'cho-duyet', sample: true, qty: 1, price: 30000, condition: 'tot', conditionNote: 'Không rách, không vết bút, đủ trang.',
-    images: [1, 2, 3, 4, 5].map((i) => `/img/library/ML-0001/${i}.webp`),
-    ages: ['0–2', '3–5'], kidLevels: ['Làm quen', 'Starters'], type: 'Bìa cứng', topics: ['Sinh nhật', 'Chia sẻ', 'Tình bạn'],
-    about: [
-      ['Bộ sách', 'Disney Playtime Friends (20 cuốn)'],
-      ['Tác giả', 'Marilyn L. Bollinger'],
-      ['Minh họa', 'Alvin S. White Studio'],
-      ['Nhà phát hành', 'Disney Books by Mail (Mỹ)'],
-      ['Năm', 'Đầu thập niên 1990'],
-      ['Định dạng', 'Sách bìa cứng, có quai xách, khổ nhỏ vừa tay bé'],
-    ],
-    aboutText: 'Playtime Friends là bộ 20 cuốn Disney phát hành qua đường thư cho các gia đình Mỹ đầu thập niên 1990, với các nhân vật Disney Babies: Mickey, Minnie, Donald, Daisy thời còn bé. Mỗi cuốn kể một tình huống quen thuộc của trẻ nhỏ như đi khám răng, có em bé, đi học, và cuối sách luôn có trang Parenting Matters viết riêng cho ba mẹ. Bộ sách không còn phát hành mới, nay chủ yếu tìm được ở dạng sách cũ.',
-    hook: 'Một cuốn sách bé tự xách đi như chiếc túi nhỏ, kể chuyện bữa tiệc sinh nhật và bài học đầu tiên về chia sẻ.',
-    story: 'Hôm nay là sinh nhật Baby Daisy. Bạn bè đến chơi, có bánh, có bóng bay, có quà. Nhưng Daisy mải làm nhân vật chính đến mức quên mất các bạn. Khi các bạn không muốn chơi nữa, Daisy hiểu ra điều gì đó, và bữa tiệc rẽ sang một hướng ấm áp hơn.',
-    gives: ['Biết một bữa tiệc sinh nhật có gì: bánh, nến, quà, bóng bay, lời chúc.', 'Học nói "Thank you" khi nhận quà.', 'Hiểu rằng niềm vui to hơn khi mình chia sẻ với bạn.', 'Cuối sách có trang Parenting Matters gợi ý cho ba mẹ cách nói chuyện với con về tiệc sinh nhật.'],
-    keywords: [
-      ['birthday', '/ˈbɝːθ.deɪ/', 'sinh nhật'], ['party', '/ˈpɑːr.t̬i/', 'bữa tiệc'], ['cake', '/keɪk/', 'bánh kem'],
-      ['balloon', '/bəˈluːn/', 'bóng bay'], ['present', '/ˈprez.ənt/', 'món quà'], ['friend', '/frend/', 'bạn'], ['share', '/ʃer/', 'chia sẻ'],
-    ],
-    sound: 'Âm /θ/ trong "birthday" và "thank you": đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi nhẹ, không đọc thành "t" hay "ph".',
-    questions: [
-      ["Whose birthday is it?", '/huːz ˈbɝːθ.deɪ ɪz ɪt/', 'Sinh nhật của ai nhỉ?'],
-      ['How many candles can you see?', '/haʊ ˈmen.i ˈkæn.dəlz kæn juː siː/', 'Con thấy mấy cây nến?'],
-      ['How does Daisy feel now?', '/haʊ dʌz ˈdeɪ.zi fiːl naʊ/', 'Bây giờ Daisy thấy thế nào?'],
-      ['What would you share with your friends?', '/wʌt wʊd juː ʃer wɪð jʊr frendz/', 'Con sẽ chia sẻ gì với bạn?'],
-    ],
-    byAge: [
-      { age: '0–2 tuổi', how: 'Để bé cầm quai tự xách sách. Mẹ chỉ tranh và gọi tên từng thứ: cake, balloon, present. Chưa cần đọc hết chữ.' },
-      { age: '3–5 tuổi', how: 'Đọc trọn câu chuyện. Dừng ở trang các bạn bỏ đi, hỏi con vì sao các bạn buồn. Cuối truyện cùng con nói "Happy birthday!" và "Thank you!".' },
-    ],
-    activities: [
-      'Tổ chức "sinh nhật" cho gấu bông: con cắm nến giả, cả nhà hát Happy Birthday.',
-      'Trước khi đi dự sinh nhật bạn, cho con tự chọn quà và cùng mẹ gói quà.',
-      'Tập câu "Thank you for the present!" bằng cách đưa nhau quà tưởng tượng.',
-    ],
-  },
-];
+const str = (v?: string | null) => v ?? '';
+const list = <T,>(v?: T[] | null) => v ?? [];
 
-export const visibleBooks = (includeDraft = true) => BOOKS.filter((b) => b.status === 'dang-ban' || (includeDraft && b.status === 'cho-duyet'));
+/** Đọc sách từ src/content/books (Trang nhập qua /admin). */
+export async function getBooks(): Promise<Book[]> {
+  const { getCollection } = await import('astro:content');
+  const all = await getCollection('books');
+  return all
+    .map(({ id, data: d }) => ({
+      sku: str(d.sku), slug: id, title: d.title, series: d.series ?? undefined,
+      status: d.status, qty: d.qty ?? 0, price: d.price ?? undefined,
+      condition: (d.condition ?? 'tot') as Condition, conditionNote: d.conditionNote ?? undefined,
+      images: d.images?.length ? d.images : list(d.photos),
+      pages: d.pages ?? undefined,
+      ages: list(d.ages) as Book['ages'], kidLevels: list(d.kidLevels) as Book['kidLevels'],
+      type: (d.type ?? 'Bìa mềm') as Book['type'], topics: list(d.topics),
+      about: [...list(d.about).map((r) => [str(r.label), str(r.value)] as [string, string]), ...(d.pages && !list(d.about).some((r) => r.label === 'Số trang') ? [['Số trang', `${d.pages} trang`] as [string, string]] : [])],
+      aboutText: d.aboutText ?? undefined, hook: str(d.hook), story: str(d.story), gives: list(d.gives),
+      keywords: list(d.keywords).map((k) => [str(k.word), str(k.ipa), str(k.vi)] as [string, string, string]),
+      sound: d.sound ?? undefined,
+      questions: list(d.questions).map((k) => [str(k.en), str(k.ipa), str(k.vi)] as [string, string, string]),
+      byAge: list(d.byAge).map((k) => ({ age: str(k.age), how: str(k.how) })),
+      activities: list(d.activities),
+    }))
+    .sort((a, b) => b.sku.localeCompare(a.sku));
+}
+
+/** Sách hiện trong danh mục: chỉ sách Đang bán. */
+export const listedBooks = async () => (await getBooks()).filter((b) => b.status === 'dang-ban');
+/** Sách có trang riêng: Đang bán, và Chờ duyệt (trang ẩn, chỉ Trang có link để duyệt). */
+export const pagedBooks = async () => (await getBooks()).filter((b) => b.status === 'dang-ban' || b.status === 'cho-duyet');

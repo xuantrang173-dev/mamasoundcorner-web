@@ -2,19 +2,19 @@
 import Base from '../../layouts/Base.astro';
 import Gallery from '../../components/Gallery.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { visibleBooks, CONDITION } from '../../data/books';
+import { pagedBooks, CONDITION } from '../../data/books';
 import { messenger, vnd } from '../../data/site';
-export const getStaticPaths = () => visibleBooks().map((b) => ({ params: { slug: b.slug }, props: { b } }));
+export const getStaticPaths = async () => (await pagedBooks()).map((b) => ({ params: { slug: b.slug }, props: { b } }));
 const { b } = Astro.props;
 const c = CONDITION[b.condition];
 const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title, sku: b.sku, description: b.hook, image: b.images.map((x) => new URL(x, Astro.site).href),
   itemCondition: 'https://schema.org/UsedCondition',
   ...(b.price ? { offers: { '@type': 'Offer', price: b.price, priceCurrency: 'VND', availability: b.qty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/PreOrder' } } : {}) };
 ---
-<Base title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
+<Base noindex={b.status !== 'dang-ban'} title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
 <section class="band"><div class="wrap">
   <p><a href="/library">← Mama's Library</a></p>
-  {b.sample && <p class="note">Đây là bài mẫu đang chờ Trang duyệt style viết.</p>}
+  {b.status === 'cho-duyet' && <p class="note">Bản nháp chờ Trang duyệt, chưa hiện trong danh mục. Duyệt xong, vào /admin đổi Trạng thái sang Đang bán.</p>}
   <div class="detail">
     <Gallery images={b.images} alt={`${b.title} - ảnh thật của cuốn sách`} ratio="4/5" />
     <div>
