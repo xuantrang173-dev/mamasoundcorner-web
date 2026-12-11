@@ -1,11 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { visibleBooks, CONDITION, AGES, KID_LEVELS } from '../../data/books';
+import { visibleBooks, CONDITION, AGES, KID_LEVELS, BOOK_TYPES } from '../../data/books';
 import { vnd } from '../../data/site';
 const books = visibleBooks();
-const types = [...new Set(books.map((b) => b.type))];
 const topics = [...new Set(books.flatMap((b) => b.topics))];
-const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con', [...KID_LEVELS]], ['type', 'Loại sách', types], ['topic', 'Chủ đề', topics]] as const;
+const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con', [...KID_LEVELS]], ['type', 'Loại sách', [...BOOK_TYPES]], ['topic', 'Chủ đề', topics]] as const;
 ---
 <Base title="Mama's Library" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con: từ khóa có IPA, câu hỏi mẹ hỏi con, cách đọc theo tuổi.">
 <section class="band hero"><div class="wrap">

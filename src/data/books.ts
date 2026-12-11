@@ -9,6 +9,7 @@ export const CONDITION: Record<Condition, { label: string; desc: string }> = {
   kha: { label: 'Khá', desc: 'Có vết hoặc mòn rõ, vẫn đọc tốt, đủ trang.' },
 };
 export const AGES = ['0–2', '3–5', '6–8', '9+'] as const;
+export const BOOK_TYPES = ['Bìa mềm', 'Bìa cứng', 'Board book', 'Sách tương tác', 'Early reader', 'Chapter book'] as const;
 export const KID_LEVELS = ['Làm quen', 'Starters', 'Movers', 'Flyers', 'B1', 'B2'] as const;
 
 export type Book = {
@@ -16,7 +17,7 @@ export type Book = {
   status: 'cho-viet' | 'cho-duyet' | 'dang-ban';
   qty: number; waiting?: number; price?: number; condition: Condition; conditionNote?: string;
   images: string[];
-  ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: string; topics: string[];
+  ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: (typeof BOOK_TYPES)[number]; topics: string[];
   about?: [string, string][];  // thông tin xuất bản: [nhãn, giá trị]
   aboutText?: string;          // vài câu giới thiệu về bộ sách, nguồn gốc, đánh giá
   hook: string;              // 1 câu: vì sao mẹ nên có cuốn này
@@ -35,7 +36,7 @@ export const BOOKS: Book[] = [
     sku: 'ML-0001', slug: 'happy-birthday-to-me', title: 'Happy Birthday To Me', series: 'Disney Babies · Playtime Friends',
     status: 'cho-duyet', sample: true, qty: 1, price: 30000, condition: 'tot', conditionNote: 'Không rách, không vết bút, đủ trang.',
     images: [1, 2, 3, 4, 5].map((i) => `/img/library/ML-0001/${i}.webp`),
-    ages: ['0–2', '3–5'], kidLevels: ['Làm quen', 'Starters'], type: 'Sách bìa cứng có quai xách', topics: ['Sinh nhật', 'Chia sẻ', 'Tình bạn'],
+    ages: ['0–2', '3–5'], kidLevels: ['Làm quen', 'Starters'], type: 'Bìa cứng', topics: ['Sinh nhật', 'Chia sẻ', 'Tình bạn'],
     about: [
       ['Bộ sách', 'Disney Playtime Friends (20 cuốn)'],
       ['Tác giả', 'Marilyn L. Bollinger'],
