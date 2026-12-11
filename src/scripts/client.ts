@@ -54,3 +54,16 @@ document.querySelectorAll<HTMLFormElement>('form.lead').forEach((f) => {
     f.hidden = true; (f.nextElementSibling as HTMLElement).hidden = false; btn.disabled = false; f.reset();
   });
 });
+
+// Nút nhắn Fanpage. Trên điện thoại, m.me mở thẳng app Messenger. Trên máy tính, m.me chuyển sang messenger.com
+// và hay bắt đăng nhập lại, nên đổi sang hộp thư Facebook (dùng chung phiên đăng nhập facebook.com).
+// Hộp thư Facebook không nhận tin soạn sẵn, nên sao chép sẵn tin nhắn để mẹ dán vào.
+const mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+document.addEventListener('click', (e) => {
+  if (mobile) return;
+  const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="https://m.me/"]'); if (!a) return;
+  e.preventDefault();
+  const u = new URL(a.href); const id = u.pathname.slice(1); const text = u.searchParams.get('text');
+  window.open(`https://www.facebook.com/messages/t/${id}`, '_blank', 'noopener');
+  if (text) navigator.clipboard?.writeText(text).then(() => toast('Đã sao chép tin nhắn. Mẹ dán vào khung chat là gửi được nhé.'), () => {});
+});
