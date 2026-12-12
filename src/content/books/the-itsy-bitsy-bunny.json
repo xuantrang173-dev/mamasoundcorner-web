@@ -1,0 +1,148 @@
+{
+  "title": "The Itsy Bitsy Bunny",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Còn nhãn giá cũ ở bìa sau; ruột sạch, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0009",
+  "series": "Little Simon · Kohl's Cares",
+  "images": [
+    "/img/library/ML-0009/1.webp",
+    "/img/library/ML-0009/2.webp",
+    "/img/library/ML-0009/3.webp",
+    "/img/library/ML-0009/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Lễ Phục Sinh",
+    "Bài hát",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Jeffrey Burton"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Sanja Rešček"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Little Simon, Simon & Schuster (New York, Mỹ)"
+    },
+    {
+      "label": "Năm",
+      "value": "Xuất bản lần đầu 2016; bản này in tháng 10/2019"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ vuông nhỏ, ấn bản đặc biệt in cho chương trình Kohl's Cares"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-5344-8495-7"
+    }
+  ],
+  "aboutText": "Jeffrey Burton và họa sĩ Sanja Rešček có cả một loạt sách nhỏ viết lại lời bài hát thiếu nhi quen thuộc theo từng dịp lễ, như The Itsy Bitsy Pumpkin, The Itsy Bitsy Snowman. Cuốn này hát theo giai điệu Itsy Bitsy Spider nhưng nhân vật là chú thỏ con chuẩn bị Lễ Phục Sinh. Bản Mama có là ấn bản bìa cứng in riêng cho chương trình từ thiện Kohl's Cares ở Mỹ.",
+  "hook": "Một cuốn sách để hát chứ không chỉ để đọc: lời mới theo giai điệu Itsy Bitsy Spider, kể chuyện chú thỏ con đi chuẩn bị giỏ trứng Phục Sinh cho bạn bè.",
+  "story": "Chú thỏ con xách giỏ nhảy lên con đường mòn trên đồi. Chú cùng cáo, chim, nhím trải tấm bản đồ ra, đánh dấu từng chỗ vì chú đang lên kế hoạch cho ngày Lễ Phục Sinh. Cả cuốn sách giữ nhịp bài hát quen thuộc, nên mẹ có thể vừa lật trang vừa hát cho con nghe.",
+  "gives": [
+    "Học tiếng Anh qua giai điệu con có thể đã biết, nhớ nhanh hơn đọc thường.",
+    "Làm quen từ vựng mùa xuân và Lễ Phục Sinh: bunny, basket, egg, candy.",
+    "Nghe và lặp lại cụm từ nhịp nhàng \"itsy bitsy\", tập phát âm vui vẻ.",
+    "Tranh màu tươi sáng, nhân vật dễ thương, hợp đọc trước giờ ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "bunny",
+      "ipa": "/ˈbʌn.i/",
+      "vi": "thỏ con"
+    },
+    {
+      "word": "itsy bitsy",
+      "ipa": "/ˌɪt.si ˈbɪt.si/",
+      "vi": "bé xíu"
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɑːp/",
+      "vi": "nhảy lò cò"
+    },
+    {
+      "word": "basket",
+      "ipa": "/ˈbæs.kɪt/",
+      "vi": "cái giỏ"
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "vi": "quả trứng"
+    },
+    {
+      "word": "candy",
+      "ipa": "/ˈkæn.di/",
+      "vi": "kẹo"
+    },
+    {
+      "word": "trail",
+      "ipa": "/treɪl/",
+      "vi": "đường mòn"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "vi": "bản đồ"
+    }
+  ],
+  "sound": "\"Itsy bitsy\" có âm /ts/ ở giữa: chạm lưỡi sau răng rồi xì nhẹ, không đọc thành \"ít-xi\". \"Hop\" giọng Mỹ mở miệng rộng như \"háp\", âm /p/ cuối mím môi nhẹ.",
+  "questions": [
+    {
+      "en": "Where is the bunny going?",
+      "ipa": "/wer ɪz ðə ˈbʌn.i ˈɡoʊ.ɪŋ/",
+      "vi": "Thỏ con đang đi đâu?"
+    },
+    {
+      "en": "What is in the basket?",
+      "ipa": "/wʌt ɪz ɪn ðə ˈbæs.kɪt/",
+      "vi": "Trong giỏ có gì?"
+    },
+    {
+      "en": "Can you hop like a bunny?",
+      "ipa": "/kæn juː hɑːp laɪk ə ˈbʌn.i/",
+      "vi": "Con nhảy như thỏ được không?"
+    },
+    {
+      "en": "Who are the bunny's friends?",
+      "ipa": "/huː ɑːr ðə ˈbʌn.iz frendz/",
+      "vi": "Bạn của thỏ con là ai?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ hát theo giai điệu Itsy Bitsy Spider, làm động tác tay hai tai thỏ. Chỉ tranh gọi bunny, egg, basket."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Hát cùng con cả bài, dừng ở cuối câu để con hát tiếp từ còn thiếu. Tìm trong tranh các bạn fox, bird, hedgehog."
+    }
+  ],
+  "activities": [
+    "Hát và nhảy lò cò quanh nhà như thỏ con: \"Hop, hop, hop!\".",
+    "Giấu vài quả trứng nhựa hoặc đồ chơi nhỏ, vẽ \"bản đồ\" đơn giản cho con đi tìm như trong sách.",
+    "Cùng con trang trí vỏ trứng bằng bút màu, gọi tên màu bằng tiếng Anh."
+  ]
+}
