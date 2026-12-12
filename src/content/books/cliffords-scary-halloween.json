@@ -1,0 +1,147 @@
+{
+  "title": "Clifford's Scary Halloween",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Khổ lớn, gáy ghim hơi bong nhẹ nhưng không ảnh hưởng nội dung; ruột sạch, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0014",
+  "series": "Clifford The Big Red Dog",
+  "images": [
+    "/img/library/ML-0014/1.webp",
+    "/img/library/ML-0014/2.webp",
+    "/img/library/ML-0014/3.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Halloween",
+    "Tình bạn",
+    "Nỗi sợ"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Clifford chú chó đỏ khổng lồ, do Norman Bridwell sáng tác năm 1963"
+    },
+    {
+      "label": "Dựa theo",
+      "value": "Phim hoạt hình Clifford The Big Red Dog trên kênh PBS Kids"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Scholastic (Mỹ)"
+    },
+    {
+      "label": "Năm",
+      "value": "Đầu thập niên 2000"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ lớn đóng ghim, tranh in hiệu ứng 3-D (bản gốc kèm kính 3-D)"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-439-39453-8"
+    }
+  ],
+  "aboutText": "Clifford là chú chó đỏ to như ngôi nhà của cô bé Emily Elizabeth, một trong những nhân vật sách thiếu nhi được yêu thích nhất nước Mỹ suốt hơn 60 năm. Cuốn này dựa trên phim hoạt hình PBS Kids, tranh được in theo kiểu 3-D: đeo kính đỏ xanh thì hình nổi lên khỏi trang, không đeo vẫn đọc bình thường.",
+  "hook": "Đêm Halloween, Clifford hóa trang thành sư tử và cùng các bạn đi xin kẹo. Ai cũng hồi hộp vì mọi thứ trông thật đáng sợ, kể cả mặt trăng!",
+  "story": "Đêm Halloween, Emily Elizabeth cùng các bạn hóa trang đi xin kẹo từng nhà, Clifford đội bờm sư tử đi theo. Nhưng nhà nào cũng có trò hù dọa: cửa vừa mở là hai \"ma cà rồng\" Victor và Pedro nhảy ra. Cả nhóm vừa sợ vừa mong đến nhà bác sĩ Dihn, nơi luôn có kẹo ngon. Liệu nhà đó có đáng sợ không?",
+  "gives": [
+    "Làm quen từ vựng Halloween: costume, treat, trick, vampire, pumpkin.",
+    "Gọi tên cảm xúc scared và excited, nói về nỗi sợ một cách vui vẻ.",
+    "Tranh chi tiết, nhiều bóng thoại ngắn, hợp để con tự đọc từng câu.",
+    "Gặp lại Clifford quen thuộc nếu con đã xem phim."
+  ],
+  "keywords": [
+    {
+      "word": "Halloween",
+      "ipa": "/ˌhæl.oʊˈiːn/",
+      "vi": "lễ Halloween"
+    },
+    {
+      "word": "scary",
+      "ipa": "/ˈsker.i/",
+      "vi": "đáng sợ"
+    },
+    {
+      "word": "scared",
+      "ipa": "/skerd/",
+      "vi": "sợ"
+    },
+    {
+      "word": "treat",
+      "ipa": "/triːt/",
+      "vi": "kẹo, quà"
+    },
+    {
+      "word": "trick",
+      "ipa": "/trɪk/",
+      "vi": "trò đùa"
+    },
+    {
+      "word": "costume",
+      "ipa": "/ˈkɑː.stuːm/",
+      "vi": "đồ hóa trang"
+    },
+    {
+      "word": "vampire",
+      "ipa": "/ˈvæm.paɪɚ/",
+      "vi": "ma cà rồng"
+    },
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    }
+  ],
+  "sound": "Phân biệt \"scary\" /ˈsker.i/ (đáng sợ, nói về thứ gây sợ) và \"scared\" /skerd/ (bị sợ, nói về mình). Âm /sk/ đầu đọc liền, không chèn \"xơ-k\".",
+  "questions": [
+    {
+      "en": "What is Clifford's costume?",
+      "ipa": "/wʌt ɪz ˈklɪf.ɚdz ˈkɑː.stuːm/",
+      "vi": "Clifford hóa trang thành gì?"
+    },
+    {
+      "en": "Who are the vampires?",
+      "ipa": "/huː ɑːr ðə ˈvæm.paɪɚz/",
+      "vi": "Ma cà rồng là ai?"
+    },
+    {
+      "en": "Are you scared?",
+      "ipa": "/ɑːr juː skerd/",
+      "vi": "Con có sợ không?"
+    },
+    {
+      "en": "What costume do you want to wear?",
+      "ipa": "/wʌt ˈkɑː.stuːm duː juː wɑːnt tə wer/",
+      "vi": "Con muốn hóa trang thành gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh, gọi tên Clifford, moon, pumpkin, ghost. Đọc to \"Trick or treat!\" để con hô theo."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Để con đọc các bóng thoại ngắn, mẹ đọc phần kể. Hỏi con vì sao các bạn sợ dù biết đó là người quen."
+    }
+  ],
+  "activities": [
+    "Hóa trang bằng đồ có sẵn trong nhà, đi gõ cửa từng phòng nói \"Trick or treat!\".",
+    "Làm kính 3-D bằng giấy bóng kính đỏ và xanh, thử nhìn tranh trong sách.",
+    "Vẽ mặt bí ngô vui và mặt bí ngô sợ, tập nói happy, scared, scary."
+  ]
+}
