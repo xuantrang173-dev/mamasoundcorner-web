@@ -1,0 +1,145 @@
+{
+  "title": "The Little Mermaid",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Có vài chấm ố nhỏ ở mép vài trang; chữ và tranh rõ, đủ trang. Chỉ có sách, không kèm băng cassette.",
+  "type": "Bìa mềm",
+  "pages": 24,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0015",
+  "series": "Disney Storyteller Book & Cassette · 530B",
+  "images": [
+    "/img/library/ML-0015/1.webp",
+    "/img/library/ML-0015/2.webp",
+    "/img/library/ML-0015/3.webp",
+    "/img/library/ML-0015/4.webp",
+    "/img/library/ML-0015/5.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Cổ tích",
+    "Phim Disney",
+    "Đại dương"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Disney Storyteller Book & Cassette, mã 530B"
+    },
+    {
+      "label": "Dựa theo",
+      "value": "Phim hoạt hình The Little Mermaid (Walt Disney Pictures, 1989)"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Disneyland/Vista Records and Tapes (Burbank, California, Mỹ)"
+    },
+    {
+      "label": "Năm",
+      "value": "1990"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ vuông, 24 trang, tranh màu lấy từ phim, in tại Mỹ"
+    }
+  ],
+  "aboutText": "Disney Storyteller là dòng sách kèm băng đọc của Disney cuối thập niên 1980, đầu 1990: băng có người kể chuyện, giọng nhân vật gốc trong phim và tiếng chuông báo lật trang. Cuốn The Little Mermaid này in năm 1990, ngay sau khi phim ra rạp. Câu văn dài và giàu từ vựng hơn sách tranh thường, hợp cho con đã đọc khá.",
+  "hook": "Câu chuyện nàng tiên cá Ariel kể lại đầy đủ theo phim Disney năm 1989, bản sách in năm 1990 với tranh màu đẹp lấy từ phim.",
+  "story": "Ariel là nàng tiên cá thích khám phá những con tàu đắm và sưu tầm đồ vật của loài người, dù vua cha cấm tiếp xúc với con người. Một đêm có pháo hoa trên biển, Ariel bơi lên và nhìn thấy hoàng tử Eric. Để được lên bờ, Ariel đổi giọng hát của mình lấy đôi chân. Nhưng khi gặp lại Eric, cô không nói được lời nào...",
+  "gives": [
+    "Một câu chuyện kinh điển, con dễ hào hứng vì đã biết nhân vật qua phim.",
+    "Vốn từ phong phú về biển: ocean, ship, surface, grotto, seagull.",
+    "Nhiều lời thoại tự nhiên giữa các nhân vật, tập đọc diễn cảm.",
+    "Mở ra câu chuyện về ước mơ, sự vâng lời và cái giá của lựa chọn."
+  ],
+  "keywords": [
+    {
+      "word": "mermaid",
+      "ipa": "/ˈmɝː.meɪd/",
+      "vi": "nàng tiên cá"
+    },
+    {
+      "word": "ocean",
+      "ipa": "/ˈoʊ.ʃən/",
+      "vi": "đại dương"
+    },
+    {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "vi": "con tàu"
+    },
+    {
+      "word": "fork",
+      "ipa": "/fɔːrk/",
+      "vi": "cái nĩa"
+    },
+    {
+      "word": "prince",
+      "ipa": "/prɪns/",
+      "vi": "hoàng tử"
+    },
+    {
+      "word": "voice",
+      "ipa": "/vɔɪs/",
+      "vi": "giọng nói"
+    },
+    {
+      "word": "legs",
+      "ipa": "/leɡz/",
+      "vi": "đôi chân"
+    },
+    {
+      "word": "treasure",
+      "ipa": "/ˈtreʒ.ɚ/",
+      "vi": "kho báu"
+    }
+  ],
+  "sound": "\"Ocean\" đọc /ˈoʊ.ʃən/, chữ \"c\" đọc thành /ʃ/ như \"sh\", không đọc \"ô-xi-an\". \"Treasure\" có âm /ʒ/ ở giữa, giống \"measure\".",
+  "questions": [
+    {
+      "en": "What does Ariel find in the ship?",
+      "ipa": "/wʌt dʌz ˈer.i.əl faɪnd ɪn ðə ʃɪp/",
+      "vi": "Ariel tìm thấy gì trong tàu?"
+    },
+    {
+      "en": "What does Scuttle call the fork?",
+      "ipa": "/wʌt dʌz ˈskʌt̬.əl kɔːl ðə fɔːrk/",
+      "vi": "Scuttle gọi cái nĩa là gì?"
+    },
+    {
+      "en": "Why can't Ariel speak?",
+      "ipa": "/waɪ kænt ˈer.i.əl spiːk/",
+      "vi": "Vì sao Ariel không nói được?"
+    },
+    {
+      "en": "Would you give your voice for legs?",
+      "ipa": "/wʊd juː ɡɪv jʊr vɔɪs fɔːr leɡz/",
+      "vi": "Con có đổi giọng nói lấy đôi chân không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc, con nhìn tranh và nói tên nhân vật Ariel, Flounder, Scuttle, Eric. Dừng ở trang cái nĩa để cùng cười với \"dingelhopper\"."
+    },
+    {
+      "age": "8 tuổi trở lên",
+      "how": "Để con tự đọc lời thoại, mẹ đọc phần kể. Sau đó hỏi con nghĩ gì về lựa chọn đổi giọng hát của Ariel."
+    }
+  ],
+  "activities": [
+    "Chơi \"Dingelhopper\": lấy một đồ vật trong nhà, đặt cho nó cái tên và công dụng thật buồn cười như Scuttle.",
+    "Vẽ một kho báu dưới biển của con và gọi tên từng món bằng tiếng Anh.",
+    "Nghe bài hát Part of Your World cùng con và tìm những từ đã gặp trong sách."
+  ]
+}
