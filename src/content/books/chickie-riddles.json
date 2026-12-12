@@ -1,0 +1,153 @@
+{
+  "title": "Chickie Riddles",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách thanh lý từ thư viện Mỹ nên còn nhãn số thư viện và nhãn giá; ruột sạch, đủ trang.",
+  "type": "Early reader",
+  "pages": 48,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0007",
+  "series": "Puffin Easy-to-Read · Level 3",
+  "images": [
+    "/img/library/ML-0007/1.webp",
+    "/img/library/ML-0007/2.webp",
+    "/img/library/ML-0007/3.webp",
+    "/img/library/ML-0007/4.webp",
+    "/img/library/ML-0007/5.webp",
+    "/img/library/ML-0007/6.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Câu đố",
+    "Chơi chữ",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Puffin Easy-to-Read, Level 3 (6–9 tuổi, Reading Alone)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Katy Hall và Lisa Eisenberg"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Thor Wickstrom"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Puffin Books (Penguin, Mỹ); bản đầu của Dial Books"
+    },
+    {
+      "label": "Năm",
+      "value": "1997"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm, 48 trang, mỗi trang một câu đố kèm tranh màu"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-14-130430-8"
+    }
+  ],
+  "aboutText": "Katy Hall và Lisa Eisenberg là cặp tác giả viết rất nhiều sách câu đố cho trẻ mới tự đọc, như Buggy Riddles, Snakey Riddles, Kitty Riddles. Chickie Riddles gom những câu đố chơi chữ về gà: hỏi một câu, trả lời bằng một cách chơi chữ tiếng Anh. Level 3 của Puffin dành cho bé đã tự đọc được, câu ngắn nhưng từ vựng phong phú.",
+  "hook": "Một cuốn sách câu đố chơi chữ về gà, mỗi trang là một câu hỏi và một câu trả lời khiến cả nhà bật cười, rất hợp để con tập hiểu cái hay của tiếng Anh.",
+  "story": "Không có cốt truyện, mỗi trang là một câu đố. Vì sao con gà băng qua đường? Vì sao con gà chỉ đi nửa đường? Gà thích thời tiết nào nhất? Gà trống thích ngày lễ nào? Câu trả lời luôn là một cách chơi chữ: fowl và foul, Feather's Day và Father's Day, lay it on the line. Tranh màu nước vui nhộn giúp con đoán ý trước khi đọc đáp án.",
+  "gives": [
+    "Hiểu chơi chữ trong tiếng Anh: từ đồng âm, từ gần âm, một từ hai nghĩa.",
+    "Tập đọc câu hỏi Why, What, How và đoán đáp án.",
+    "Thêm vốn từ về gà và nông trại: hen, rooster, chick, feather, egg.",
+    "Có sẵn câu đố để con đố lại ba mẹ, bạn bè, tạo niềm vui với tiếng Anh."
+  ],
+  "keywords": [
+    {
+      "word": "chicken",
+      "ipa": "/ˈtʃɪk.ɪn/",
+      "vi": "con gà"
+    },
+    {
+      "word": "hen",
+      "ipa": "/hen/",
+      "vi": "gà mái"
+    },
+    {
+      "word": "rooster",
+      "ipa": "/ˈruː.stɚ/",
+      "vi": "gà trống"
+    },
+    {
+      "word": "feather",
+      "ipa": "/ˈfeð.ɚ/",
+      "vi": "lông vũ"
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "vi": "quả trứng"
+    },
+    {
+      "word": "riddle",
+      "ipa": "/ˈrɪd.əl/",
+      "vi": "câu đố"
+    },
+    {
+      "word": "road",
+      "ipa": "/roʊd/",
+      "vi": "con đường"
+    },
+    {
+      "word": "weather",
+      "ipa": "/ˈweð.ɚ/",
+      "vi": "thời tiết"
+    }
+  ],
+  "sound": "\"Feather\" và \"Father\" nghe gần giống nhau, đó chính là câu đùa Feather's Day: feather /ˈfeð.ɚ/ mở miệng âm \"e\", father /ˈfɑː.ðɚ/ mở rộng âm \"a\". Cả hai có /ð/: đầu lưỡi giữa hai răng, rung nhẹ.",
+  "questions": [
+    {
+      "en": "Why did the chicken cross the road?",
+      "ipa": "/waɪ dɪd ðə ˈtʃɪk.ɪn krɔːs ðə roʊd/",
+      "vi": "Vì sao con gà băng qua đường?"
+    },
+    {
+      "en": "Can you guess the answer?",
+      "ipa": "/kæn juː ɡes ði ˈæn.sɚ/",
+      "vi": "Con đoán được đáp án không?"
+    },
+    {
+      "en": "What is funny about this one?",
+      "ipa": "/wʌt ɪz ˈfʌn.i əˈbaʊt ðɪs wʌn/",
+      "vi": "Câu này buồn cười ở chỗ nào?"
+    },
+    {
+      "en": "Can you make a riddle for me?",
+      "ipa": "/kæn juː meɪk ə ˈrɪd.əl fɔːr miː/",
+      "vi": "Con nghĩ một câu đố cho mẹ nhé?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6 tuổi",
+      "how": "Mẹ đọc câu hỏi, che đáp án, cho con nhìn tranh đoán trước. Đọc đáp án rồi giải thích chỗ chơi chữ bằng tiếng Việt."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Để con tự đọc và đố lại cả nhà. Mỗi tối chọn một câu đố hay nhất, viết vào sổ \"Riddle of the Day\"."
+    }
+  ],
+  "activities": [
+    "Chơi \"Riddle time\" sau bữa tối: mỗi người đọc một câu đố trong sách, ai đoán đúng được một điểm.",
+    "Cùng con tìm cặp từ nghe giống nhau như sea và see, pear và pair, rồi vẽ tranh cho từng từ.",
+    "Luộc trứng và vẽ mặt lên vỏ, đặt tên cho \"Egg White\" của con."
+  ]
+}
