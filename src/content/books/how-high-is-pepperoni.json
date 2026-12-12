@@ -1,0 +1,153 @@
+{
+  "title": "How High Is Pepperoni?",
+  "photos": [],
+  "price": null,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "",
+  "type": "Sách tương tác",
+  "pages": null,
+  "note": "",
+  "status": "cho-viet",
+  "sku": "ML-0003",
+  "images": [
+    "/img/library/ML-0003/1.webp",
+    "/img/library/ML-0003/2.webp",
+    "/img/library/ML-0003/3.webp",
+    "/img/library/ML-0003/4.webp",
+    "/img/library/ML-0003/5.webp",
+    "/img/library/ML-0003/6.webp"
+  ],
+  "series": "Planet Dexter Jr.",
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Đo lường",
+    "Toán vui",
+    "Số đếm"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Planet Dexter Jr., dòng sách hoạt động cho trẻ"
+    },
+    {
+      "label": "Biên soạn",
+      "value": "Planet Dexter"
+    },
+    {
+      "label": "Minh họa bìa",
+      "value": "Jack Keely"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Scholastic (ấn bản dành cho trường học, Mỹ)"
+    },
+    {
+      "label": "Năm",
+      "value": "Giữa thập niên 1990"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ ngang, có ô để con tự điền số đo"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-590-11526-X"
+    }
+  ],
+  "aboutText": "Planet Dexter là thương hiệu sách hoạt động cho trẻ ra đời ở Mỹ giữa thập niên 1990, chuyên biến toán và khoa học thành trò chơi. Cuốn này dạy con đo chiều dài và chiều cao bằng thước dây, đơn vị inch. Mặt sau sách viết cho ba mẹ: đây không phải sách giáo khoa, chỉ cần một người lớn chịu chơi cùng con vài phút là đủ. Bản Mama có là ấn bản Scholastic, vốn chỉ phát hành qua kênh trường học.",
+  "hook": "Một cuốn sách để con cầm thước dây đi đo mọi thứ: tên mình dài bao nhiêu, cây bút chì, con sâu, quả dưa chuột, cái giường, cả cái bánh mì kẹp.",
+  "story": "Sách không kể chuyện mà rủ con chơi. Mỗi trang là một câu hỏi \"How long...?\" hoặc \"How high...?\" kèm một ô tròn để con ghi số đo. Con viết tên rồi đo xem tên mình dài mấy inch, đo cây bút chì, con sâu, quả dưa chuột nằm và dưa chuột đứng, đo từ sàn lên giường, lên đầu gối mình và đầu gối ba mẹ. Xen giữa là những câu đùa kiểu \"Ăn bốn cái hot dog thì con ăn bao nhiêu inch hot dog? BURP!\".",
+  "gives": [
+    "Hiểu sự khác nhau giữa long (dài, đo ngang) và high (cao, đo từ dưới lên).",
+    "Tập đặt thước đúng cách: bắt đầu từ số 0, kéo thẳng, không xoắn.",
+    "Đọc số và so sánh lớn nhỏ một cách tự nhiên qua đồ vật quanh nhà.",
+    "Học mẫu câu hỏi How long is...? và How high is...? để dùng hằng ngày."
+  ],
+  "keywords": [
+    {
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "vi": "dài"
+    },
+    {
+      "word": "high",
+      "ipa": "/haɪ/",
+      "vi": "cao"
+    },
+    {
+      "word": "measure",
+      "ipa": "/ˈmeʒ.ɚ/",
+      "vi": "đo"
+    },
+    {
+      "word": "tape",
+      "ipa": "/teɪp/",
+      "vi": "thước dây"
+    },
+    {
+      "word": "inch",
+      "ipa": "/ɪntʃ/",
+      "vi": "inch (khoảng 2,5 cm)"
+    },
+    {
+      "word": "number",
+      "ipa": "/ˈnʌm.bɚ/",
+      "vi": "con số"
+    },
+    {
+      "word": "pencil",
+      "ipa": "/ˈpen.səl/",
+      "vi": "bút chì"
+    },
+    {
+      "word": "pickle",
+      "ipa": "/ˈpɪk.əl/",
+      "vi": "dưa chuột muối"
+    }
+  ],
+  "sound": "\"Measure\" có âm /ʒ/ ở giữa, giống tiếng \"gi\" kéo nhẹ có rung, không đọc thành \"me-sơ\". \"High\" kết thúc bằng /aɪ/, chữ \"gh\" câm.",
+  "questions": [
+    {
+      "en": "How long is your name?",
+      "ipa": "/haʊ lɔːŋ ɪz jʊr neɪm/",
+      "vi": "Tên con dài bao nhiêu?"
+    },
+    {
+      "en": "How high is your bed?",
+      "ipa": "/haʊ haɪ ɪz jʊr bed/",
+      "vi": "Giường của con cao bao nhiêu?"
+    },
+    {
+      "en": "Which one is longer?",
+      "ipa": "/wɪtʃ wʌn ɪz ˈlɔːŋ.ɡɚ/",
+      "vi": "Cái nào dài hơn?"
+    },
+    {
+      "en": "Can you measure my hand?",
+      "ipa": "/kæn juː ˈmeʒ.ɚ maɪ hænd/",
+      "vi": "Con đo tay mẹ được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6 tuổi",
+      "how": "Mẹ cầm thước cùng con, đọc câu hỏi và chỉ con đặt đầu số 0. Con đọc số, mẹ viết vào ô. Chỉ cần nói long, high, big, small."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Để con tự đọc câu hỏi, tự đo và tự ghi số. Sau mỗi trang hỏi thêm \"Which one is longer?\" để con so sánh hai số đo."
+    }
+  ],
+  "activities": [
+    "Làm bảng chiều cao cả nhà dán lên tường, mỗi tháng đo lại một lần và nói \"I am ... inches high!\".",
+    "Thi đoán rồi đo: mẹ và con đoán cái thìa dài mấy inch, ai đoán gần đúng hơn thì thắng.",
+    "Đo đồ chơi của con và xếp từ ngắn đến dài, gọi tên từng món bằng tiếng Anh."
+  ]
+}
