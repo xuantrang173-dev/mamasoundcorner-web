@@ -51,6 +51,16 @@ nav.top a.l[aria-current=page]{border-color:var(--rose)}
 table{border-collapse:collapse;width:100%;font-size:15px}
 td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 .ipa{font-style:italic;color:var(--rose);white-space:nowrap}
+/* Điện thoại: bảng xếp dọc thành từng thẻ, mỗi ô một dòng, không tràn ngang */
+@media(max-width:760px){
+  .scroll{overflow:visible}
+  .scroll table,.scroll tbody,.scroll tr,.scroll td{display:block;width:auto}
+  .scroll thead{display:none}
+  .scroll tr{padding:10px 0;border-bottom:1px solid var(--line)}
+  .scroll td{border:0;padding:2px 0;white-space:normal!important}
+  .scroll td:first-child{font-weight:600}
+  .scroll .ipa{white-space:normal;word-break:break-word}
+}
 .pl{text-decoration:none;display:flex;flex-direction:column;gap:4px;padding:14px}
 .pl span.go{font-size:13px;color:var(--rose)}
 .pl:hover{border-color:var(--rose)}
