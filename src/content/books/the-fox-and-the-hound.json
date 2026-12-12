@@ -1,0 +1,150 @@
+{
+  "title": "The Fox and the Hound",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa có nếp gấp nhẹ, còn nhãn giá cũ ở bìa sau; ruột sạch, đủ trang. Chỉ có sách, không kèm băng đọc.",
+  "type": "Bìa mềm",
+  "pages": 24,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0006",
+  "series": "Disney Read-Along",
+  "images": [
+    "/img/library/ML-0006/1.webp",
+    "/img/library/ML-0006/2.webp",
+    "/img/library/ML-0006/3.webp",
+    "/img/library/ML-0006/4.webp",
+    "/img/library/ML-0006/5.webp",
+    "/img/library/ML-0006/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Tình bạn",
+    "Động vật",
+    "Phim Disney"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Disney Read-Along (sách đọc kèm băng)"
+    },
+    {
+      "label": "Dựa theo",
+      "value": "Phim hoạt hình The Fox and the Hound (Disney, 1981)"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Walt Disney Records; bản in tại Canada"
+    },
+    {
+      "label": "Năm",
+      "value": "1990"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm, 24 trang, tranh lấy từ phim"
+    },
+    {
+      "label": "ISBN",
+      "value": "1-55723-019-6"
+    }
+  ],
+  "aboutText": "Disney Read-Along là dòng sách nhỏ Disney phát hành từ những năm 1970 đến 1990, vốn đi kèm băng cassette hoặc đĩa để bé vừa nghe vừa lật trang khi nghe tiếng chuông. Cuốn này kể lại phim The Fox and the Hound năm 1981 với tranh lấy thẳng từ phim. Bản Mama có là cuốn sách in năm 1990, không kèm băng, mẹ đọc cho con nghe là đủ.",
+  "hook": "Câu chuyện Disney kinh điển về một chú cáo và một chú chó săn làm bạn thân từ bé, rồi lớn lên vẫn giữ lời \"friends forever\".",
+  "story": "Bà Widow Tweed nhặt được một chú cáo con mồ côi và đặt tên là Tod. Ở nhà bên, ông thợ săn Amos có chú chó săn con Copper. Hai bạn nhỏ gặp nhau trong rừng và chơi thân suốt mùa hè. Rồi mùa đông đến, Copper được dạy đi săn, và khi trở về, cả hai phải trả lời một câu hỏi khó: cáo và chó săn có còn làm bạn được không?",
+  "gives": [
+    "Một câu chuyện cảm động về tình bạn vượt qua khác biệt.",
+    "Gọi tên các con vật quen thuộc: fox, dog, cow, chicken.",
+    "Làm quen tiếng Anh hội thoại tự nhiên qua lời thoại nhân vật.",
+    "Mở đầu cho câu chuyện với con về bạn bè và lòng chung thủy."
+  ],
+  "keywords": [
+    {
+      "word": "fox",
+      "ipa": "/fɑːks/",
+      "vi": "con cáo"
+    },
+    {
+      "word": "hound",
+      "ipa": "/haʊnd/",
+      "vi": "chó săn"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "forever",
+      "ipa": "/fɚˈev.ɚ/",
+      "vi": "mãi mãi"
+    },
+    {
+      "word": "smell",
+      "ipa": "/smel/",
+      "vi": "ngửi, mùi"
+    },
+    {
+      "word": "farm",
+      "ipa": "/fɑːrm/",
+      "vi": "nông trại"
+    },
+    {
+      "word": "winter",
+      "ipa": "/ˈwɪn.t̬ɚ/",
+      "vi": "mùa đông"
+    },
+    {
+      "word": "spring",
+      "ipa": "/sprɪŋ/",
+      "vi": "mùa xuân"
+    }
+  ],
+  "sound": "\"Fox\" và \"farm\" bắt đầu bằng /f/: răng trên chạm nhẹ môi dưới rồi thổi hơi, không đọc thành \"ph\" bật môi. \"Hound\" có âm /aʊ/ như \"ao\", cuối là /nd/ nhẹ.",
+  "questions": [
+    {
+      "en": "Who is Tod's best friend?",
+      "ipa": "/huː ɪz tɑːdz best frend/",
+      "vi": "Bạn thân của Tod là ai?"
+    },
+    {
+      "en": "What does Copper smell?",
+      "ipa": "/wʌt dʌz ˈkɑː.pɚ smel/",
+      "vi": "Copper ngửi thấy gì?"
+    },
+    {
+      "en": "Is it winter or spring?",
+      "ipa": "/ɪz ɪt ˈwɪn.t̬ɚ ɔːr sprɪŋ/",
+      "vi": "Đây là mùa đông hay mùa xuân?"
+    },
+    {
+      "en": "Who is your best friend?",
+      "ipa": "/huː ɪz jʊr best frend/",
+      "vi": "Bạn thân của con là ai?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể tóm tắt bằng lời mình, chỉ tranh gọi tên fox, dog, farm. Đọc to câu cuối \"friends forever\" để con nói theo."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Đọc trọn từng trang, giải thích vài câu nói kiểu miền quê như huntin', smellin'. Sau đó có thể xem phim cùng con và so sánh."
+    }
+  ],
+  "activities": [
+    "Chơi trốn tìm theo mùi: giấu một miếng cam, con làm Copper đi ngửi tìm.",
+    "Vẽ Tod và Copper cạnh nhau, viết dưới tranh \"Friends forever\".",
+    "Kể tên một người bạn của con và một điều con thích làm cùng bạn bằng câu \"I like to ... with ...\"."
+  ]
+}
