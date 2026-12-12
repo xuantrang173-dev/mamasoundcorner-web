@@ -19,7 +19,7 @@ const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
         {e.outro && <p class="dm-outro">“{e.outro}”</p>}
         <details>
           <summary>Đọc lời nhắn (EN · VI)</summary>
-          <ol>{e.lines.map((l) => <li><span lang="en">{l.en}</span><span class="mute">{l.vi}</span></li>)}</ol>
+          <ol>{e.lines.map((l) => <li><span lang="en">{l.en}</span>{l.ipa && <span class="ipa">{l.ipa}</span>}<span class="mute">{l.vi}</span></li>)}</ol>
         </details>
       </article>
     ))}
@@ -37,6 +37,7 @@ const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
   .dm li{margin-bottom:8px}
   .dm li span{display:block}
   .dm li span[lang=en]{font-family:Lora,Georgia,serif}
+  .dm li .ipa{font-size:14px;color:var(--sage);font-family:"Noto Sans","Segoe UI",system-ui,sans-serif}
   .dm li .mute{font-size:14px}
 </style>
 </Base>
