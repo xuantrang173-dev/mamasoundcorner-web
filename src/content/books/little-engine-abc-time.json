@@ -1,0 +1,149 @@
+{
+  "title": "The Little Engine That Could: ABC Time",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa mòn nhẹ ở mép và gáy; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0017",
+  "series": "The Little Engine That Could",
+  "images": [
+    "/img/library/ML-0017/1.webp",
+    "/img/library/ML-0017/2.webp",
+    "/img/library/ML-0017/3.webp",
+    "/img/library/ML-0017/4.webp",
+    "/img/library/ML-0017/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Bảng chữ cái",
+    "Tàu hỏa",
+    "Tìm đồ vật"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "The Little Engine That Could, cô tàu xanh nhỏ trong truyện kinh điển của Watty Piper (1930)"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Cristina Ong"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Scholastic (Mỹ), ấn bản chỉ phát hành qua kênh trường học"
+    },
+    {
+      "label": "Tên cũ",
+      "value": "Từng in với tên The Little Engine That Could Let's Sing ABC"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ vuông, tranh màu tràn trang đôi"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-439-31408-4"
+    }
+  ],
+  "aboutText": "The Little Engine That Could là câu chuyện cô tàu xanh nhỏ \"I think I can, I think I can\" mà trẻ em Mỹ nhiều thế hệ đều biết. Cuốn ABC Time mượn nhân vật đó để dạy bảng chữ cái: cô tàu chở đồ chơi đi qua rạp xiếc, sở thú, cửa hàng đồ chơi, và ở mỗi trang đôi con tìm đồ vật bắt đầu bằng chữ cái đang học.",
+  "hook": "Lên tàu cùng cô tàu xanh nhỏ đi qua 26 chữ cái: mỗi trang đôi là một cảnh đầy màu sắc để con đi tìm đồ vật bắt đầu bằng A, B, C...",
+  "story": "Cô tàu xanh nhỏ \"chug-chug\" chở chú hề, gấu bông và búp bê đi khắp vùng quê. Ở rạp xiếc, con tìm chú hề cho chữ C và chú chó cho chữ D. Ở sở thú, có sư tử cho L và chú khỉ đu cây cho M. Cuối hành trình là cửa hàng đồ chơi với đàn xylophone, yo-yo và chú ngựa vằn cho X, Y, Z. Mỗi trang có một câu thơ ngắn gợi ý đồ cần tìm.",
+  "gives": [
+    "Học 26 chữ cái kèm một từ tiếng Anh cho mỗi chữ.",
+    "Trò chơi tìm đồ trong tranh giúp con quan sát và tập trung.",
+    "Thơ có vần ngắn, mẹ đọc nghe vui tai, con dễ thuộc.",
+    "Từ vựng đa dạng: circus, clown, dog, lion, monkey, xylophone, yo-yo, zebra."
+  ],
+  "keywords": [
+    {
+      "word": "alphabet",
+      "ipa": "/ˈæl.fə.bet/",
+      "vi": "bảng chữ cái"
+    },
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "tàu hỏa"
+    },
+    {
+      "word": "circus",
+      "ipa": "/ˈsɝː.kəs/",
+      "vi": "rạp xiếc"
+    },
+    {
+      "word": "clown",
+      "ipa": "/klaʊn/",
+      "vi": "chú hề"
+    },
+    {
+      "word": "lion",
+      "ipa": "/ˈlaɪ.ən/",
+      "vi": "sư tử"
+    },
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋ.ki/",
+      "vi": "con khỉ"
+    },
+    {
+      "word": "xylophone",
+      "ipa": "/ˈzaɪ.lə.foʊn/",
+      "vi": "đàn xylophone"
+    },
+    {
+      "word": "zebra",
+      "ipa": "/ˈziː.brə/",
+      "vi": "ngựa vằn"
+    }
+  ],
+  "sound": "\"Xylophone\" bắt đầu bằng âm /z/, không đọc \"x\" hay \"s\": ZAI-lơ-phôn. \"Zebra\" giọng Mỹ đọc /ˈziː.brə/ (\"zi-brơ\"), âm /z/ rung nhẹ ở cổ họng.",
+  "questions": [
+    {
+      "en": "What starts with C?",
+      "ipa": "/wʌt stɑːrts wɪð siː/",
+      "vi": "Cái gì bắt đầu bằng chữ C?"
+    },
+    {
+      "en": "Can you find the lion?",
+      "ipa": "/kæn juː faɪnd ðə ˈlaɪ.ən/",
+      "vi": "Con tìm được sư tử không?"
+    },
+    {
+      "en": "Where is the little blue engine?",
+      "ipa": "/wer ɪz ðə ˈlɪt̬.əl bluː ˈen.dʒɪn/",
+      "vi": "Cô tàu xanh nhỏ ở đâu?"
+    },
+    {
+      "en": "What letter is your name?",
+      "ipa": "/wʌt ˈlet̬.ɚ ɪz jʊr neɪm/",
+      "vi": "Tên con bắt đầu bằng chữ gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ chữ cái to ở góc trang, đọc tên chữ và một từ: \"C, clown!\". Cho con tìm cô tàu xanh nhỏ trên mỗi trang."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Đọc câu thơ gợi ý, để con tự tìm đồ vật trong tranh. Sau đó hỏi thêm \"What else starts with D?\"."
+    }
+  ],
+  "activities": [
+    "Chơi \"I spy\" trong nhà: \"I spy something that starts with B!\".",
+    "Xếp ghế thành đoàn tàu, mỗi toa dán một chữ cái, con \"chở\" đồ chơi có chữ cái đầu tương ứng.",
+    "Hát bài ABC cùng con và chỉ từng chữ trên trang bìa sách."
+  ]
+}
