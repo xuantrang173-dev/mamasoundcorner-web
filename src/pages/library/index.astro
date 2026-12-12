@@ -2,12 +2,12 @@
 import Base from '../../layouts/Base.astro';
 import PickGrid, { type PickItem } from '../../components/PickGrid.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { listedBooks, listedCombos, STOCK, LOOSE_MIN, CONDITION } from '../../data/books';
+import { listedBooks, listedCombos, STOCK, LOOSE_MIN } from '../../data/books';
 import { vnd } from '../../data/site';
 const combos = await listedCombos();
 const items: PickItem[] = (await listedBooks()).map((b) => ({
   href: `/library/${b.slug}`, img: b.images[0], title: b.title,
-  meta: `${b.ages.join(', ')} tuổi · ${b.kidLevels.join(', ')} · ${CONDITION[b.condition].label}`,
+  meta: `${b.ages.join(', ')} tuổi · ${b.kidLevels.join(', ')}`,
   badge: b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock], out: b.stock !== 'con',
   price: b.price, retail: b.oldPrice, priceText: b.combo ? 'Trong set Mama Picks' : undefined,
   cart: !b.combo && b.stock === 'con' && b.price ? { k: b.sku, t: b.title, sub: `Mama's Library · ${b.sku}`, p: b.price } : undefined,
