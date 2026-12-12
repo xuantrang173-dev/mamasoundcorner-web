@@ -1,0 +1,149 @@
+{
+  "title": "Making Connections with Rocky and Ruby",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Còn nhãn giá cũ ở bìa sau; ruột sạch, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0008",
+  "series": "Making Connections Learning Series",
+  "images": [
+    "/img/library/ML-0008/1.webp",
+    "/img/library/ML-0008/2.webp",
+    "/img/library/ML-0008/3.webp",
+    "/img/library/ML-0008/4.webp",
+    "/img/library/ML-0008/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Kỹ năng đọc hiểu",
+    "Cảm xúc",
+    "Tính cách"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Making Connections Learning Series (5 cuốn)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Sherry Doherty"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Lisa Galvan, cùng hai họa sĩ phụ Hannah Klingbile và Madison Babula"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Greater Essex County District School Board (Ontario, Canada)"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm đóng ghim, tranh màu nước, có trang gợi ý cho ba mẹ"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-9810440-8-8"
+    }
+  ],
+  "aboutText": "Đây là bộ sách do một sở giáo dục công lập ở Ontario, Canada làm riêng cho học sinh tiểu học, nhằm dạy kỹ năng đọc hiểu \"making connections\": liên hệ điều đang đọc với cuộc sống của mình và với những cuốn sách đã đọc. Mỗi cuốn còn nhấn vào hai đức tính; cuốn này là Self-Discipline (tự giác) và Diligence (chăm chỉ). Sách in số lượng nhỏ cho trường học, ít gặp ngoài Canada.",
+  "hook": "Một cuốn sách nhỏ dạy con cách đọc sâu hơn: nhìn tranh, nhớ lại chuyện của chính mình, rồi trả lời \"Rocky đang nghĩ gì?\", \"Ruby thấy thế nào?\".",
+  "story": "Hai anh em tóc đỏ Rocky và Ruby rủ con xem từng bức tranh: Ruby xách xô ra biển, Rocky rửa bát, hai anh em ôm bỏng ngô xem TV, Ruby nhận cúp. Sách hỏi con: con có từng như vậy không? Từ đó giới thiệu hai cách liên hệ khi đọc: text-to-self (sách làm con nhớ đến chuyện của mình) và text-to-text (sách làm con nhớ đến một cuốn sách khác).",
+  "gives": [
+    "Học kỹ năng đọc hiểu mà trường tiểu học ở Mỹ và Canada đang dạy: making connections.",
+    "Tập nói về cảm xúc và suy nghĩ của nhân vật bằng câu hỏi What, How.",
+    "Nối chuyện trong sách với đời sống của mình, nhớ lâu hơn và hiểu sâu hơn.",
+    "Trang cuối có gợi ý câu hỏi cho ba mẹ dùng được với mọi cuốn sách khác."
+  ],
+  "keywords": [
+    {
+      "word": "connection",
+      "ipa": "/kəˈnek.ʃən/",
+      "vi": "sự liên hệ, kết nối"
+    },
+    {
+      "word": "picture",
+      "ipa": "/ˈpɪk.tʃɚ/",
+      "vi": "bức tranh"
+    },
+    {
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "vi": "nghĩ"
+    },
+    {
+      "word": "feel",
+      "ipa": "/fiːl/",
+      "vi": "cảm thấy"
+    },
+    {
+      "word": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "vi": "gợi nhớ"
+    },
+    {
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "vi": "bãi biển"
+    },
+    {
+      "word": "trophy",
+      "ipa": "/ˈtroʊ.fi/",
+      "vi": "cúp"
+    },
+    {
+      "word": "watch TV",
+      "ipa": "/wɑːtʃ ˌtiːˈviː/",
+      "vi": "xem TV"
+    }
+  ],
+  "sound": "\"Think\" bắt đầu bằng /θ/: đặt đầu lưỡi giữa hai răng rồi thổi hơi, không đọc thành \"thinh\" hay \"sinh\". So với \"sink\" /sɪŋk/ (bồn rửa) là hiểu ngay khác nhau.",
+  "questions": [
+    {
+      "en": "What is Rocky thinking?",
+      "ipa": "/wʌt ɪz ˈrɑː.ki ˈθɪŋ.kɪŋ/",
+      "vi": "Rocky đang nghĩ gì?"
+    },
+    {
+      "en": "How does Ruby feel?",
+      "ipa": "/haʊ dʌz ˈruː.bi fiːl/",
+      "vi": "Ruby cảm thấy thế nào?"
+    },
+    {
+      "en": "Does this remind you of something?",
+      "ipa": "/dʌz ðɪs rɪˈmaɪnd juː əv ˈsʌm.θɪŋ/",
+      "vi": "Tranh này làm con nhớ đến điều gì?"
+    },
+    {
+      "en": "What might happen next?",
+      "ipa": "/wʌt maɪt ˈhæp.ən nekst/",
+      "vi": "Chuyện gì có thể xảy ra tiếp?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Chỉ đọc phần tranh tròn: mẹ hỏi \"What is Ruby doing?\" và \"Do you go to the beach?\". Con trả lời bằng một từ cũng được."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Đọc cả trang chữ, giải thích text-to-self và text-to-text. Sau đó lấy một cuốn sách con đã thích, cùng tìm một chỗ giống chuyện của con."
+    }
+  ],
+  "activities": [
+    "Sau mỗi cuốn sách đọc cùng con, hỏi một câu \"This reminds me of...\" rồi để con nói tiếp.",
+    "Vẽ một vòng tròn như trong sách, con vẽ vào đó một việc con hay làm ở nhà và kể bằng tiếng Anh.",
+    "Chơi đoán cảm xúc: mẹ làm mặt vui, buồn, ngạc nhiên, con nói happy, sad, surprised."
+  ]
+}
