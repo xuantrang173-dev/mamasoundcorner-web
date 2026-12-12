@@ -1,0 +1,140 @@
+{
+  "title": "We Are Together",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0004",
+  "series": "Britta Teckentrup",
+  "images": [
+    "/img/library/ML-0004/1.webp",
+    "/img/library/ML-0004/2.webp",
+    "/img/library/ML-0004/3.webp",
+    "/img/library/ML-0004/4.webp",
+    "/img/library/ML-0004/5.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Tình bạn",
+    "Làm việc nhóm",
+    "Thiên nhiên"
+  ],
+  "about": [
+    {
+      "label": "Tác giả và minh họa",
+      "value": "Britta Teckentrup"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "tiger tales (Mỹ); bản gốc của Little Tiger (Anh)"
+    },
+    {
+      "label": "Năm",
+      "value": "Xuất bản lần đầu 2019 ở Anh, 2020 ở Mỹ"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ nhỏ, chữ vần ngắn trên tranh tràn trang"
+    }
+  ],
+  "aboutText": "Britta Teckentrup là họa sĩ người Đức sống ở Berlin, đã làm hơn 100 cuốn tranh cho trẻ em, nổi tiếng với lối tranh cắt dán nhiều lớp màu và những cuốn sách nhẹ nhàng về cảm xúc như The Memory Tree, Bee, Tree. We Are Together là một bài thơ vần ngắn về sức mạnh của việc ở bên nhau. Bản Mama có là ấn bản bìa mềm khổ nhỏ của tiger tales, gọn tay cho bé tự cầm.",
+  "hook": "Một bài thơ tranh ngắn và ấm về việc ở bên nhau: một mình mình đã đặc biệt, nhưng nắm tay nhau thì thành một đội.",
+  "story": "Hai bạn nhỏ cùng nhau đi qua từng trang: thả diều trên đồi xanh, nhìn đàn chim bay thành bầy, lội qua cơn mưa lá thu, leo núi cùng bạn bè. Mỗi cảnh là vài câu thơ vần nói cùng một ý: \"On our own, we're special... but together, we're a team.\" Cuối sách, cả nhóm bạn tụ lại dưới một tán cây lớn.",
+  "gives": [
+    "Hiểu rằng mỗi người đều đặc biệt, và làm cùng nhau thì đi được xa hơn.",
+    "Nghe tiếng Anh có vần và nhịp, dễ thuộc, dễ đọc theo.",
+    "Làm quen từ vựng thiên nhiên qua tranh: kite, bird, rain, mountain, sun.",
+    "Mở đầu cho những cuộc trò chuyện về bạn bè, giúp đỡ nhau và không bỏ cuộc."
+  ],
+  "keywords": [
+    {
+      "word": "together",
+      "ipa": "/təˈɡeð.ɚ/",
+      "vi": "cùng nhau"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội, nhóm"
+    },
+    {
+      "word": "kite",
+      "ipa": "/kaɪt/",
+      "vi": "con diều"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɝːd/",
+      "vi": "con chim"
+    },
+    {
+      "word": "rain",
+      "ipa": "/reɪn/",
+      "vi": "mưa"
+    },
+    {
+      "word": "mountain",
+      "ipa": "/ˈmaʊn.tən/",
+      "vi": "ngọn núi"
+    },
+    {
+      "word": "hand in hand",
+      "ipa": "/ˌhænd ɪn ˈhænd/",
+      "vi": "tay trong tay"
+    }
+  ],
+  "sound": "\"Together\" có âm /ð/ ở giữa: đặt đầu lưỡi giữa hai hàm răng rồi rung nhẹ, không đọc thành \"tu-ghe-đơ\". Trọng âm rơi vào âm thứ hai: tə-GE-ðɚ.",
+  "questions": [
+    {
+      "en": "What are they doing together?",
+      "ipa": "/wʌt ɑːr ðeɪ ˈduː.ɪŋ təˈɡeð.ɚ/",
+      "vi": "Các bạn đang cùng nhau làm gì?"
+    },
+    {
+      "en": "How many kites can you see?",
+      "ipa": "/haʊ ˈmen.i kaɪts kæn juː siː/",
+      "vi": "Con thấy mấy con diều?"
+    },
+    {
+      "en": "Who helps you when it's hard?",
+      "ipa": "/huː helps juː wen ɪts hɑːrd/",
+      "vi": "Khi khó khăn, ai giúp con?"
+    },
+    {
+      "en": "What do you like to do with your friends?",
+      "ipa": "/wʌt duː juː laɪk tə duː wɪð jʊr frendz/",
+      "vi": "Con thích làm gì cùng bạn?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3 tuổi",
+      "how": "Mẹ đọc chậm theo nhịp thơ, chỉ tranh gọi tên kite, bird, rain, mountain. Ở mỗi trang, tìm hai bạn nhỏ áo vàng và áo xanh."
+    },
+    {
+      "age": "4–5 tuổi",
+      "how": "Đọc trọn bài thơ, để con nói theo từ cuối mỗi câu vần như team, sky, rain, top. Sau đó hỏi con một lần con và bạn cùng làm được việc gì."
+    }
+  ],
+  "activities": [
+    "Cả nhà nắm tay nhau đi một vòng quanh phòng, vừa đi vừa nói \"We are together!\".",
+    "Làm một con diều giấy nhỏ cùng con: mẹ cắt, con tô màu, rồi cùng nhau thả.",
+    "Chơi xếp hình hay xếp khối chung một công trình, cuối cùng nói \"We did it together!\"."
+  ]
+}
