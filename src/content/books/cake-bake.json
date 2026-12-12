@@ -1,0 +1,148 @@
+{
+  "title": "Cake Bake",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách mỏng đóng ghim, ruột sạch, đủ trang.",
+  "type": "Early reader",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0010",
+  "series": "Scholastic Decodable Readers · Book 41",
+  "images": [
+    "/img/library/ML-0010/1.webp",
+    "/img/library/ML-0010/2.webp",
+    "/img/library/ML-0010/3.webp",
+    "/img/library/ML-0010/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Phonics",
+    "Gia đình",
+    "Làm bánh"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Scholastic Decodable Readers, cuốn số 41"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Cindy Chapman"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Jamie Smith"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Scholastic (Mỹ)"
+    },
+    {
+      "label": "Âm trọng tâm",
+      "value": "Final e (a-e): bake, cake, Jake, made, makes, take"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm mỏng đóng ghim, khổ vuông nhỏ, ruột tranh đen trắng"
+    }
+  ],
+  "aboutText": "Decodable Readers là bộ sách tập đọc theo phonics của Scholastic dùng trong lớp học ở Mỹ. Mỗi cuốn chỉ dùng những âm đã học, cộng một âm mới, để con tự đánh vần được cả cuốn. Cuốn 41 dạy quy tắc \"e câm cuối từ\" (a-e): chữ e cuối làm chữ a đọc thành /eɪ/, như cap thành cape. Trang cuối liệt kê sẵn các từ luyện tập và từ thông dụng cho ba mẹ.",
+  "hook": "Một cuốn sách tập đọc phonics nhỏ xinh: cả nhà cùng làm bánh, và con tự đọc được những từ có e câm như bake, cake, make.",
+  "story": "Cả nhà Jake mở tiệm bánh. Ba làm một chiếc bánh và đặt lên trên cùng. Mẹ cũng làm bánh, một chiếc bánh thật to, rồi đặt lên trên nữa. Câu nào cũng ngắn, lặp lại, chỉ dùng những từ con đã đánh vần được, để cuối cuốn con tự đọc trọn vẹn một câu chuyện.",
+  "gives": [
+    "Nắm quy tắc phonics quan trọng: e câm cuối từ làm nguyên âm a đọc thành /eɪ/.",
+    "Tự đọc trọn một cuốn sách, tạo cảm giác \"con đọc được rồi\".",
+    "Ôn các từ thông dụng như can, his, her, on, too.",
+    "Trang cuối có danh sách từ để mẹ cho con luyện thêm."
+  ],
+  "keywords": [
+    {
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "vi": "bánh ngọt"
+    },
+    {
+      "word": "bake",
+      "ipa": "/beɪk/",
+      "vi": "nướng bánh"
+    },
+    {
+      "word": "make",
+      "ipa": "/meɪk/",
+      "vi": "làm"
+    },
+    {
+      "word": "take",
+      "ipa": "/teɪk/",
+      "vi": "lấy, cầm"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to"
+    },
+    {
+      "word": "top",
+      "ipa": "/tɑːp/",
+      "vi": "trên cùng"
+    },
+    {
+      "word": "Mom",
+      "ipa": "/mɑːm/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "Dad",
+      "ipa": "/dæd/",
+      "vi": "ba"
+    }
+  ],
+  "sound": "Âm /eɪ/ trong cake, bake đọc trượt từ \"ê\" sang \"i\": kêi-k, không đọc \"kéc\". Chữ e cuối câm hoàn toàn, nhưng âm /k/ cuối vẫn bật nhẹ.",
+  "questions": [
+    {
+      "en": "Who can bake?",
+      "ipa": "/huː kæn beɪk/",
+      "vi": "Ai biết làm bánh?"
+    },
+    {
+      "en": "Is Mom's cake big?",
+      "ipa": "/ɪz mɑːmz keɪk bɪɡ/",
+      "vi": "Bánh của mẹ có to không?"
+    },
+    {
+      "en": "Where does Dad set his cake?",
+      "ipa": "/wer dʌz dæd set hɪz keɪk/",
+      "vi": "Ba đặt bánh ở đâu?"
+    },
+    {
+      "en": "What cake do you like?",
+      "ipa": "/wʌt keɪk duː juː laɪk/",
+      "vi": "Con thích bánh gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, chỉ tay theo từng chữ. Chơi đổi từ: cap thành cape, can thành cane, để con nghe chữ e đổi âm."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Để con tự đọc cả cuốn. Sau đó dùng danh sách ở trang cuối, con đọc to từng từ bake, made, takes."
+    }
+  ],
+  "activities": [
+    "Cùng con làm bánh quy hoặc bánh bông lan đơn giản, vừa làm vừa nói \"We can bake a cake!\".",
+    "Viết các từ cap, can, tap lên giấy, con thêm chữ e vào cuối và đọc to từ mới.",
+    "Xếp chồng gối hoặc khối gỗ làm \"bánh tầng\", mỗi lần đặt lên nói \"on top!\"."
+  ]
+}
