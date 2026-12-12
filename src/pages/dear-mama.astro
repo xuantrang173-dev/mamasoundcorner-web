@@ -13,7 +13,9 @@ const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
   <div class="dm-list">
     {episodes.map((e) => (
       <article class="card dm" id={e.date}>
-        <video src={e.video} poster={e.poster} controls playsinline preload="none" width="1080" height="1920"></video>
+        {e.youtube
+          ? <iframe src={`https://www.youtube-nocookie.com/embed/${e.youtube}?rel=0&playsinline=1`} title={e.title} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          : <video src={e.video} poster={e.poster} controls playsinline preload="none" width="1080" height="1920"></video>}
         <p class="mute dm-date">{fmt(e.date)}</p>
         <h2>{e.title}</h2>
         {e.outro && <p class="dm-outro">“{e.outro}”</p>}
@@ -28,7 +30,7 @@ const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
 <style>
   .dm-list{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
   .dm{display:flex;flex-direction:column;gap:4px}
-  .dm video{width:100%;height:auto;aspect-ratio:9/16;border-radius:10px;background:var(--roseBg);margin-bottom:8px}
+  .dm video,.dm iframe{border:0;display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:10px;background:var(--roseBg);margin-bottom:8px}
   .dm-date{margin:0;font-size:14px}
   .dm h2{font-size:22px;margin:0}
   .dm-outro{font-family:Lora,Georgia,serif;font-style:italic;margin:0 0 6px}
