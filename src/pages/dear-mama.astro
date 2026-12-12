@@ -12,7 +12,7 @@ const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
 <section class="band"><div class="wrap">
   <div class="dm-list">
     {episodes.map((e) => (
-      <article class="card dm" id={e.date}>
+      <article class="card dm" id={`${e.date}-${e.slug}`}>
         {e.youtube
           ? <iframe src={`https://www.youtube-nocookie.com/embed/${e.youtube}?rel=0&playsinline=1`} title={e.title} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           : <video src={e.video} poster={e.poster} controls playsinline preload="none" width="1080" height="1920"></video>}
