@@ -1,0 +1,144 @@
+{
+  "title": "Peppa Is Kind",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa có một nếp gấp dọc; ruột sạch, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0012",
+  "series": "Peppa Pig · Scholastic",
+  "images": [
+    "/img/library/ML-0012/1.webp",
+    "/img/library/ML-0012/2.webp",
+    "/img/library/ML-0012/3.webp",
+    "/img/library/ML-0012/4.webp",
+    "/img/library/ML-0012/5.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Lòng tốt",
+    "Tình bạn",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Dựa theo",
+      "value": "Phim hoạt hình Peppa Pig của Neville Astley và Mark Baker (Anh)"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Scholastic (Mỹ), bản quyền Entertainment One / Hasbro"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ vuông, đóng ghim, tranh màu theo phim, bản gốc kèm một tờ poster"
+    },
+    {
+      "label": "Độ tuổi nhà xuất bản ghi",
+      "value": "3+"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-338-58468-4"
+    }
+  ],
+  "aboutText": "Peppa Pig là bộ phim hoạt hình Anh rất quen với trẻ nhỏ Việt Nam, và sách Peppa của Scholastic dùng chính tranh trong phim nên con nhận ra nhân vật ngay. Cuốn này thuộc nhóm sách nói về đức tính: mỗi trang là một cách Peppa tử tế với mọi người, câu ngắn và rõ, hợp để bắt đầu đọc tiếng Anh cùng con.",
+  "hook": "Peppa chỉ cho con thấy tử tế là gì qua những việc rất nhỏ: rót nước mời hàng xóm, cho vịt ăn, đi thăm bạn ốm, xem TV cùng em George.",
+  "story": "\"Kindness means you are nice to others.\" Từ câu mở đầu đó, Peppa đi qua từng trang với một cách tử tế khác nhau: cùng Zoe mời hàng xóm nước trái cây ngày hè, cùng George cho đàn vịt ăn, cả lớp vào bệnh viện thăm Pedro, tổ chức tiệc trà với Suzy Sheep. Sách khép lại bằng lời nhắc con cũng có thể tử tế mỗi ngày.",
+  "gives": [
+    "Hiểu từ kind và kindness qua những ví dụ cụ thể, gần gũi.",
+    "Gặp lại các nhân vật quen trong phim, con hào hứng đọc tiếng Anh hơn.",
+    "Mẫu câu đơn giản lặp lại: \"Peppa is kind to...\", dễ bắt chước.",
+    "Mở đầu cho thói quen nói về việc tốt con đã làm trong ngày."
+  ],
+  "keywords": [
+    {
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "vi": "tốt bụng, tử tế"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "neighbor",
+      "ipa": "/ˈneɪ.bɚ/",
+      "vi": "hàng xóm"
+    },
+    {
+      "word": "juice",
+      "ipa": "/dʒuːs/",
+      "vi": "nước ép"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "vi": "con vịt"
+    },
+    {
+      "word": "hospital",
+      "ipa": "/ˈhɑː.spɪ.t̬əl/",
+      "vi": "bệnh viện"
+    },
+    {
+      "word": "visit",
+      "ipa": "/ˈvɪz.ɪt/",
+      "vi": "thăm"
+    },
+    {
+      "word": "nice",
+      "ipa": "/naɪs/",
+      "vi": "tốt, dễ thương"
+    }
+  ],
+  "sound": "\"Kind\" đọc /kaɪnd/ có âm \"ai\" như \"khai-nd\", không đọc \"kin\". Âm /d/ cuối chạm nhẹ đầu lưỡi lên lợi.",
+  "questions": [
+    {
+      "en": "How is Peppa kind?",
+      "ipa": "/haʊ ɪz ˈpep.ə kaɪnd/",
+      "vi": "Peppa tử tế thế nào?"
+    },
+    {
+      "en": "Who do they visit at the hospital?",
+      "ipa": "/huː duː ðeɪ ˈvɪz.ɪt æt ðə ˈhɑː.spɪ.t̬əl/",
+      "vi": "Các bạn vào bệnh viện thăm ai?"
+    },
+    {
+      "en": "What do the ducks eat?",
+      "ipa": "/wʌt duː ðə dʌks iːt/",
+      "vi": "Đàn vịt ăn gì?"
+    },
+    {
+      "en": "How were you kind today?",
+      "ipa": "/haʊ wɝː juː kaɪnd təˈdeɪ/",
+      "vi": "Hôm nay con đã tử tế thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3 tuổi",
+      "how": "Mẹ chỉ tranh, gọi tên Peppa, George, duck, juice. Đọc câu \"Peppa is kind\" ở mỗi trang để con nói theo."
+    },
+    {
+      "age": "4–5 tuổi",
+      "how": "Đọc trọn từng trang. Sau mỗi việc tốt của Peppa, hỏi con \"Can you do that too?\"."
+    }
+  ],
+  "activities": [
+    "Làm bảng \"Kind things\" dán tủ lạnh, mỗi ngày con dán một ngôi sao khi làm việc tốt.",
+    "Pha nước cam cùng con rồi mời ông bà, nói \"Would you like some juice?\".",
+    "Vẽ thiệp tặng một người bạn đang ốm hoặc buồn, viết \"Get well soon!\"."
+  ]
+}
