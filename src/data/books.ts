@@ -21,7 +21,7 @@ export type Book = {
   status: 'cho-viet' | 'cho-duyet' | 'dang-ban' | 'an'; pages?: number;
   stock: Stock;             // nhãn Còn / Đang giữ / Đã bán
   combo?: { slug: string; title: string }; // cuốn nằm trong combo nào (thì chỉ bán theo combo)
-  qty: number; waiting?: number; price?: number; condition: Condition; conditionNote?: string;
+  qty: number; waiting?: number; price?: number; oldPrice?: number; condition: Condition; conditionNote?: string;
   images: string[];
   ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: (typeof BOOK_TYPES)[number]; topics: string[];
   about?: [string, string][];  // thông tin xuất bản: [nhãn, giá trị]
@@ -67,7 +67,7 @@ async function load() {
       const stock: Stock = cb ? cb.stock : qty <= 0 ? 'da-ban' : d.held ? 'dang-giu' : 'con';
       return {
       sku: str(d.sku), slug: id, title: d.title, series: d.series ?? undefined,
-      status: d.status, qty: stock === 'da-ban' ? 0 : qty, price: d.price ?? undefined, stock,
+      status: d.status, qty: stock === 'da-ban' ? 0 : qty, price: d.price ?? undefined, oldPrice: d.oldPrice ?? undefined, stock,
       combo: cb ? { slug: cb.slug, title: cb.title } : undefined,
       condition: (d.condition ?? 'tot') as Condition, conditionNote: d.conditionNote ?? undefined,
       images: d.images?.length ? d.images : list(d.photos),

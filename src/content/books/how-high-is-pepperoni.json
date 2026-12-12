@@ -1,14 +1,15 @@
 {
   "title": "How High Is Pepperoni?",
   "photos": [],
-  "price": null,
+  "price": 20000,
+  "oldPrice": 40000,
   "qty": 1,
   "condition": "tot",
   "conditionNote": "",
   "type": "Sách tương tác",
   "pages": null,
   "note": "",
-  "status": "cho-viet",
+  "status": "dang-ban",
   "sku": "ML-0003",
   "images": [
     "/img/library/ML-0003/1.webp",

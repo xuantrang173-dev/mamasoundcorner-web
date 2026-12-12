@@ -24,7 +24,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
       <p class="lead">{b.hook}</p>
       <div class="buy card">
         <div class="row" style="justify-content:space-between;align-items:baseline">
-          <span class="price" style="font-size:26px;color:var(--rose)">{b.combo ? "Bán trong Mama Picks" : b.price ? vnd(b.price) : 'Giá đang cập nhật'}</span>
+          <span class="price" style="font-size:26px;color:var(--rose)">{b.combo ? "Bán trong Mama Picks" : b.price ? vnd(b.price) : 'Giá đang cập nhật'}{!b.combo && b.price && b.oldPrice && b.oldPrice > b.price ? <s class="mute" style="font-size:16px;margin-left:8px">{vnd(b.oldPrice)}</s> : null}</span>
           <span class:list={['stock', b.stock !== 'con' && 'off']}>{b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock]}</span>
         </div>
         <p style="margin:8px 0"><b>Tình trạng: {c.label}.</b> {c.desc} {b.conditionNote}</p>

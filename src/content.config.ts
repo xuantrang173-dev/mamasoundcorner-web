@@ -14,6 +14,7 @@ const books = defineCollection({
     title: z.string(),
     photos: z.array(z.string()).nullish(),
     price: num,
+    oldPrice: num,
     qty: num,
     condition: z.preprocess((v) => (v === '' ? null : v), z.enum(['nhu-moi', 'tot', 'kha']).nullish()),
     conditionNote: s, type: s, pages: num, note: s,

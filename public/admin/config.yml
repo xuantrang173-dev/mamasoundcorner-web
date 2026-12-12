@@ -54,6 +54,7 @@ collections:
         multiple: true
         hint: "Ảnh đầu tiên là bìa trước. Thêm bìa sau, 2-3 trang bên trong. Claude sẽ tách nền và căn chỉnh."
       - { name: price, label: "Giá bán (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Ví dụ 30000" }
+      - { name: oldPrice, label: "Giá gốc trước giảm (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Chỉ điền khi giảm giá. Web hiện giá này gạch ngang cạnh Giá bán." }
       - { name: qty, label: "Số lượng còn", widget: number, value_type: int, min: 0, default: 1, hint: "Bán hết thì đổi về 0, web tự chuyển sang nút Nhắn Mama giữ sách." }
       - { name: held, label: "Có mẹ đang giữ", widget: boolean, default: false, required: false, hint: "Bật khi có mẹ hẹn lấy, web hiện nhãn Đang giữ. Bán xong thì đổi Số lượng về 0." }
       - name: condition
