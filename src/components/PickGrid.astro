@@ -1,11 +1,11 @@
 ---
-// Lưới sản phẩm có bộ lọc bên trái, dùng chung cho Mama Picks và Your Picks.
+// Lưới sản phẩm có bộ lọc bên trái, dùng chung cho danh mục Mama's Library và Mama Picks.
 import AddToCart from './AddToCart.astro';
 import { AGES, KID_LEVELS, BOOK_TYPES } from '../data/books';
 import { vnd } from '../data/site';
 export type PickItem = {
   href: string; img: string; title: string; meta: string; badge: string; out: boolean;
-  price?: number; retail?: number;
+  price?: number; retail?: number; priceText?: string;
   cart?: { k: string; t: string; sub: string; p: number };
   age: string[]; lv: string[]; type: string[]; topic: string[];
 };
@@ -36,7 +36,7 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
             <span class="mute m">{it.meta}</span>
           </a>
           <div class="bk-foot">
-            <span><span class="price">{it.price ? vnd(it.price) : 'Giá đang cập nhật'}</span>{it.price && it.retail && it.retail > it.price ? <s class="mute rt">{vnd(it.retail)}</s> : null}</span>
+            <span><span class:list={['price', it.priceText && 'ptxt']}>{it.priceText ?? (it.price ? vnd(it.price) : 'Giá đang cập nhật')}</span>{it.price && it.retail && it.retail > it.price ? <s class="mute rt">{vnd(it.retail)}</s> : null}</span>
             {it.cart && <AddToCart icon {...it.cart} col="#b5646d" />}
           </div>
         </div>
@@ -68,6 +68,7 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
   .badge.out{color:var(--mute)}
   .price{color:var(--rose);font-weight:600}
   .rt{margin-left:6px;font-size:13px}
+  .price.ptxt{white-space:normal;font-size:14px}
   .bk-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;min-height:40px}
   .bk-foot :global(.cart-ico){width:40px;height:40px;min-height:0;padding:0;border-radius:50%;justify-content:center;flex:0 0 40px}
   @media (max-width:760px){

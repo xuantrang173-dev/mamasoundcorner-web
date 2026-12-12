@@ -106,8 +106,8 @@ async function load() {
 
 export const getBooks = async () => (await loadLibrary()).books;
 const shown = (s: Book['status']) => s === 'dang-ban';
-/** Kệ sách lẻ: sách Đang bán, không nằm trong combo nào. */
-export const looseBooks = async () => (await getBooks()).filter((b) => shown(b.status) && !b.combo);
+/** Danh mục Mama's Library: mọi sách Đang bán, kể cả cuốn nằm trong set Mama Picks. */
+export const listedBooks = async () => (await getBooks()).filter((b) => shown(b.status));
 /** Combo hiện trong danh mục. */
 export const listedCombos = async () => (await loadLibrary()).combos.filter((c) => shown(c.status));
 /** Combo có trang riêng (Chờ duyệt: trang ẩn để Trang duyệt). */

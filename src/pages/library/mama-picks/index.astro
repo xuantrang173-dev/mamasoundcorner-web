@@ -16,13 +16,13 @@ const items: PickItem[] = (await listedCombos()).map((c) => ({
   <p><a href="/library">← Mama's Library</a></p>
   <h1 style="margin-top:6px">Mama Picks</h1>
   <p class="lead">Set sách Mama chọn sẵn cho con. Mỗi set 6–8 cuốn cùng một chủ đề, hợp một độ tuổi, kèm bộ hướng dẫn đọc: từ khóa có IPA, câu hỏi mẹ hỏi con và trò chơi tiếp nối. Mỗi set chỉ có một bộ.</p>
-  <div class="row" style="align-items:center"><a class="btn" href="/library/your-picks">Xem Your Picks, mẹ tự chọn từng cuốn</a></div>
+  <div class="row" style="align-items:center"><a class="btn" href="/library#tat-ca">Xem tất cả sách trong Mama's Library</a></div>
 </div></section>
 <section class="band"><div class="wrap">
   {items.length ? (
-    <PickGrid items={items} unit="set" wide empty={'Chưa có set nào khớp. Mẹ bỏ bớt bộ lọc, hoặc <a href="/library/your-picks">tự chọn từng cuốn ở Your Picks</a>.'} />
+    <PickGrid items={items} unit="set" wide empty={'Chưa có set nào khớp. Mẹ bỏ bớt bộ lọc, hoặc <a href="/library#tat-ca">xem tất cả sách</a>.'} />
   ) : (
-    <div class="card"><p style="margin:0">Set Mama Picks đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12. Trong lúc chờ, mẹ <a href="/library/your-picks">tự chọn từng cuốn ở Your Picks</a> nhé.</p></div>
+    <div class="card"><p style="margin:0">Set Mama Picks đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12. Trong lúc chờ, mẹ <a href="/library#tat-ca">xem tất cả sách</a> nhé.</p></div>
   )}
 </div></section>
 </Base>

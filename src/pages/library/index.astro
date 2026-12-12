@@ -1,12 +1,18 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { looseBooks, listedCombos, LOOSE_MIN } from '../../data/books';
-const books = await looseBooks();
+import PickGrid, { type PickItem } from '../../components/PickGrid.astro';
+import AddToCart from '../../components/AddToCart.astro';
+import { listedBooks, listedCombos, STOCK, LOOSE_MIN, CONDITION } from '../../data/books';
+import { vnd } from '../../data/site';
 const combos = await listedCombos();
-const all = [...combos.flatMap((c) => c.books), ...books];
-const covers = (list: { images: string[] }[]) => list.map((x) => x.images[0]).filter(Boolean).slice(0, 3);
-const picksImgs = combos.length ? covers(combos) : covers(all);
-const yourImgs = covers(books);
+const items: PickItem[] = (await listedBooks()).map((b) => ({
+  href: `/library/${b.slug}`, img: b.images[0], title: b.title,
+  meta: `${b.ages.join(', ')} tuổi · ${b.kidLevels.join(', ')} · ${CONDITION[b.condition].label}`,
+  badge: b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock], out: b.stock !== 'con',
+  price: b.price, priceText: b.combo ? 'Trong set Mama Picks' : undefined,
+  cart: !b.combo && b.stock === 'con' && b.price ? { k: b.sku, t: b.title, sub: `Mama's Library · ${b.sku}`, p: b.price } : undefined,
+  age: b.ages, lv: b.kidLevels, type: [b.type], topic: b.topics,
+}));
 ---
 <Base title="Mama's Library" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con: từ khóa có IPA, câu hỏi mẹ hỏi con, cách đọc theo tuổi.">
 <section class="band hero"><div class="wrap">
@@ -15,34 +21,55 @@ const yourImgs = covers(books);
   <p class="lead">Mỗi cuốn Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Sách cũ nên mỗi tựa thường chỉ có một vài cuốn, hết là hết.</p>
   <div class="row" style="align-items:center"><a class="btn" href="/library/chon-sach-theo-level">Cách xếp level của con</a><span class="mute">Đợt sách mới lên kệ mỗi tối thứ 6, 20h.</span></div>
 </div></section>
-<section class="band"><div class="wrap ways">
-  <a class="card way" href="/library/mama-picks">
-    <div class="fan">{picksImgs.map((src) => <img src={src} alt="" loading="lazy" />)}</div>
-    <span class="tag s">Mama chọn sẵn cho con</span>
-    <h2>Mama Picks</h2>
-    <p>Set 6–8 cuốn cùng một chủ đề, hợp một độ tuổi. Kèm bộ hướng dẫn đọc chung: từ khóa có IPA, lịch đọc, câu hỏi mẹ hỏi con. Mẹ khỏi phải lựa, giá tốt hơn mua từng cuốn.</p>
-    <span class="go">{combos.length ? `Xem ${combos.length} set` : 'Set đầu tiên lên kệ 18/12'} →</span>
-  </a>
-  <a class="card way" href="/library/your-picks">
-    <div class="fan">{yourImgs.map((src) => <img src={src} alt="" loading="lazy" />)}</div>
-    <span class="tag s">Mẹ tự chọn từng cuốn</span>
-    <h2>Your Picks</h2>
-    <p>Mẹ tự chọn từng cuốn theo tuổi, level và chủ đề con thích. Mỗi cuốn kèm thẻ 5 từ khóa có IPA. Đơn tối thiểu {LOOSE_MIN} cuốn.</p>
-    <span class="go">Xem {books.length} cuốn →</span>
-  </a>
+
+<section class="band" id="mama-picks"><div class="wrap">
+  <div class="head">
+    <div>
+      <h2 style="margin:0">Mama Picks <span class="mute h2s">set Mama chọn sẵn cho con</span></h2>
+      <p class="mute" style="margin:6px 0 0">Mỗi set 6–8 cuốn cùng chủ đề, hợp một độ tuổi, kèm bộ hướng dẫn đọc chung. Giá tốt hơn mua từng cuốn, mỗi set chỉ có một bộ.</p>
+    </div>
+    {combos.length > 0 && <a class="btn" href="/library/mama-picks">Xem tất cả set →</a>}
+  </div>
+  {combos.length ? (
+    <div class="sets">
+      {combos.slice(0, 6).map((c) => (
+        <div class="card set">
+          <a class="set-link" href={`/library/mama-picks/${c.slug}`}>
+            <div class="shot set-img"><img src={c.images[0]} alt={`Mama Picks ${c.title}`} loading="lazy" /><span class:list={['badge', c.stock !== 'con' && 'out']}>{STOCK[c.stock]}</span></div>
+            <b class="set-t">{c.title}</b>
+            <span class="mute small">{c.books.length} cuốn · {c.ages.join(', ')} tuổi</span>
+          </a>
+          <div class="set-foot">
+            <span><span class="price">{c.price ? vnd(c.price) : 'Giá đang cập nhật'}</span>{c.price && c.retail > c.price ? <s class="mute small" style="margin-left:6px">{vnd(c.retail)}</s> : null}</span>
+            {c.stock === 'con' && c.price ? <AddToCart icon k={`combo:${c.slug}`} t={`Mama Picks: ${c.title}`} sub={`Mama Picks · ${c.books.length} cuốn`} p={c.price} col="#b5646d" /> : null}
+          </div>
+        </div>
+      ))}
+    </div>
+  ) : (
+    <div class="card" style="margin-top:14px"><p style="margin:0">Set Mama Picks đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12.</p></div>
+  )}
+</div></section>
+
+<section class="band" id="tat-ca" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:6px">Tất cả sách</h2>
+  <p class="mute" style="margin-top:0">Cuốn nằm trong set Mama Picks thì bán theo set, bấm vào để xem set. Sách mua lẻ: đơn tối thiểu {LOOSE_MIN} cuốn.</p>
+  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào khớp. Mẹ bỏ bớt bộ lọc, hoặc <a href="/library/chon-sach-theo-level">xem cách chọn sách theo level</a>.'} />
 </div></section>
 </Base>
 <style>
-  .ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-  .way{display:flex;flex-direction:column;gap:8px;padding:20px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
-  .way:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(58,36,48,.1)}
-  .way h2{margin:4px 0 0}
-  .way p{margin:0}
-  .go{margin-top:auto;padding-top:6px;color:var(--rose);font-weight:600}
-  .fan{position:relative;height:220px;margin-bottom:10px;border-radius:12px;background:#f6efe6}
-  .fan img{position:absolute;bottom:18px;height:170px;width:136px;object-fit:cover;border-radius:6px;box-shadow:0 8px 18px rgba(58,36,48,.18);left:50%}
-  .fan img:nth-child(1){transform:translateX(-50%);z-index:3}
-  .fan img:nth-child(2){transform:translateX(-118%) rotate(-8deg);z-index:2}
-  .fan img:nth-child(3){transform:translateX(18%) rotate(8deg);z-index:1}
-  @media (max-width:760px){.ways{grid-template-columns:minmax(0,1fr)}.fan{height:180px}.fan img{height:136px;width:109px}}
+  .h2s{font-family:inherit;font-size:16px;font-weight:400;margin-left:6px}
+  .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .sets{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,300px);gap:16px;overflow-x:auto;padding:14px 2px 8px;scroll-snap-type:x mandatory}
+  .set{display:flex;flex-direction:column;gap:6px;padding:12px;scroll-snap-align:start}
+  .set-link{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;flex:1}
+  .set-img{position:relative;aspect-ratio:4/3;margin-bottom:4px}
+  .set-img img{object-fit:cover}
+  .set-t{font-family:Lora,serif;font-size:18px}
+  .set .price{color:var(--rose);font-weight:600}
+  .set-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
+  .set-foot :global(.cart-ico){width:40px;height:40px;min-height:0;padding:0;border-radius:50%;justify-content:center;flex:0 0 40px}
+  .badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.94);border-radius:999px;font-size:12px;font-weight:600;padding:3px 10px;color:var(--rose)}
+  .badge.out{color:var(--mute)}
+  @media (max-width:760px){.sets{grid-auto-columns:78%}}
 </style>

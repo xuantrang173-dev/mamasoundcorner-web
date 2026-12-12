@@ -204,7 +204,7 @@ collections:
           - { label: "Chờ viết bài", value: cho-viet }
           - { label: "Chờ duyệt", value: cho-duyet }
           - { label: "Đang bán", value: dang-ban }
-          - { label: "Ẩn (tách các cuốn về Your Picks)", value: an }
+          - { label: "Ẩn (các cuốn bán lẻ trở lại)", value: an }
 
       # ---- Phần 2: Claude viết, Trang sửa nếu muốn ----
       - { name: hook, label: "Câu mở đầu", widget: text, required: false }
