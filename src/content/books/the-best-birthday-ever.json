@@ -1,0 +1,148 @@
+{
+  "title": "The Best Birthday Ever",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách mỏng đóng ghim, ruột sạch, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0011",
+  "series": "Making Connections Learning Series",
+  "images": [
+    "/img/library/ML-0011/1.webp",
+    "/img/library/ML-0011/2.webp",
+    "/img/library/ML-0011/3.webp",
+    "/img/library/ML-0011/4.webp",
+    "/img/library/ML-0011/5.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Sinh nhật",
+    "Lòng tốt",
+    "Chia sẻ"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Making Connections Learning Series (5 cuốn)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Susan Chanko"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Lisa Galvan, họa sĩ phụ Madison Babula"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Greater Essex County District School Board (Ontario, Canada)"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm đóng ghim, tranh màu nước, có trang gợi ý cho ba mẹ"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-9810440-7-1"
+    }
+  ],
+  "aboutText": "Cùng bộ với Making Connections with Rocky and Ruby, đây là bộ sách do một sở giáo dục công lập ở Ontario, Canada làm cho học sinh tiểu học, dạy kỹ năng đọc hiểu \"making connections\" và các đức tính tốt. Sách in số lượng nhỏ cho trường học, ít gặp ngoài Canada. Mua kèm cuốn Rocky and Ruby thì con có trọn phần giới thiệu kỹ năng và một câu chuyện để luyện.",
+  "hook": "Một câu chuyện sinh nhật đặc biệt: cậu bé Jack chọn xin bạn bè mang đồ hộp tặng người khó khăn thay cho quà, và đó là sinh nhật tuyệt nhất của cậu.",
+  "story": "Sắp đến sinh nhật, Jack mong được tặng thêm mô hình nhân vật siêu anh hùng. Nhưng một hôm đi chợ cùng mẹ, Jack thấy một người đàn ông không có đủ thức ăn. Jack hỏi mẹ: thay vì quà, các bạn mang đồ hộp đến để tặng người cần được không? Mẹ đồng ý, và rủ cả nhóm bạn tổ chức tiệc ở sân trượt băng, ai cũng khoác áo choàng như siêu anh hùng.",
+  "gives": [
+    "Một bài học nhẹ nhàng về lòng tốt và sẻ chia với người khó khăn.",
+    "Tiếng Anh hội thoại tự nhiên giữa mẹ và con, nhiều câu hỏi Can we...?",
+    "Ôn kỹ năng đọc hiểu: liên hệ câu chuyện với sinh nhật của chính con.",
+    "Mở ra cuộc trò chuyện về việc con có thể giúp ai, bằng cách nào."
+  ],
+  "keywords": [
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɝːθ.deɪ/",
+      "vi": "sinh nhật"
+    },
+    {
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "vi": "tốt bụng"
+    },
+    {
+      "word": "donate",
+      "ipa": "/ˈdoʊ.neɪt/",
+      "vi": "quyên góp"
+    },
+    {
+      "word": "food",
+      "ipa": "/fuːd/",
+      "vi": "thức ăn"
+    },
+    {
+      "word": "present",
+      "ipa": "/ˈprez.ənt/",
+      "vi": "món quà"
+    },
+    {
+      "word": "skating",
+      "ipa": "/ˈskeɪ.t̬ɪŋ/",
+      "vi": "trượt băng"
+    },
+    {
+      "word": "instead of",
+      "ipa": "/ɪnˈsted əv/",
+      "vi": "thay vì"
+    },
+    {
+      "word": "in need",
+      "ipa": "/ɪn niːd/",
+      "vi": "đang cần giúp"
+    }
+  ],
+  "sound": "\"Birthday\" có âm /θ/: đầu lưỡi giữa hai răng rồi thổi hơi, không đọc \"bớt-đây\". Âm /ɝː/ giọng Mỹ cong lưỡi nhẹ như \"ơ\" có r.",
+  "questions": [
+    {
+      "en": "What does Jack want for his birthday?",
+      "ipa": "/wʌt dʌz dʒæk wɑːnt fɔːr hɪz ˈbɝːθ.deɪ/",
+      "vi": "Jack muốn gì cho sinh nhật?"
+    },
+    {
+      "en": "Why does Jack ask for cans of food?",
+      "ipa": "/waɪ dʌz dʒæk æsk fɔːr kænz əv fuːd/",
+      "vi": "Vì sao Jack xin đồ hộp?"
+    },
+    {
+      "en": "Where is the party?",
+      "ipa": "/wer ɪz ðə ˈpɑːr.t̬i/",
+      "vi": "Bữa tiệc ở đâu?"
+    },
+    {
+      "en": "How can you be kind to others?",
+      "ipa": "/haʊ kæn juː biː kaɪnd tuː ˈʌð.ɚz/",
+      "vi": "Con có thể tốt với người khác thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6 tuổi",
+      "how": "Mẹ đọc, dừng ở trang Jack hỏi mẹ, hỏi con \"What would you do?\". Giải thích donate là cho đi đồ mình có."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Để con tự đọc lời thoại, mẹ đóng vai Mama. Cuối sách cùng con nghĩ một việc tốt nhỏ cả nhà làm được trong tuần."
+    }
+  ],
+  "activities": [
+    "Cùng con chọn vài món đồ chơi hoặc sách cũ còn tốt để tặng, nói \"We can donate this\".",
+    "Làm áo choàng siêu anh hùng bằng khăn tắm, con đặt tên \"Kind Hero\" cho mình.",
+    "Lên kế hoạch sinh nhật tiếp theo của con bằng tiếng Anh: \"For my birthday, I want to...\"."
+  ]
+}
