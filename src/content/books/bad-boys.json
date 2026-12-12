@@ -1,0 +1,146 @@
+{
+  "title": "Bad Boys",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Bìa có vài vết ố nhỏ; một trang đôi ở giữa bị rách dọc gần gáy (xem ảnh cuối), vẫn đọc được, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0013",
+  "series": "Margie Palatini · Henry Cole",
+  "images": [
+    "/img/library/ML-0013/1.webp",
+    "/img/library/ML-0013/2.webp",
+    "/img/library/ML-0013/3.webp",
+    "/img/library/ML-0013/4.webp",
+    "/img/library/ML-0013/5.webp",
+    "/img/library/ML-0013/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Hài hước",
+    "Truyện cổ tích biến tấu",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Margie Palatini"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Henry Cole"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Bản gốc Katherine Tegen Books, HarperCollins (2003); bản này của Scholastic"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ lớn, ấn bản Scholastic chỉ phát hành qua kênh trường học"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-439-67957-5"
+    }
+  ],
+  "aboutText": "Margie Palatini là tác giả sách tranh Mỹ nổi tiếng với lối viết chơi chữ dí dỏm, như Piggie Pie! và The Web Files. Bad Boys là câu chuyện biến tấu từ cổ tích sói và cừu, tranh của Henry Cole sống động, đầy chi tiết buồn cười. Sách có phần tiếp theo là Bad Boys Get Henpecked!",
+  "hook": "Hai chú sói xấu tính Willy và Wally giả làm cừu để trà trộn vào đàn, nhưng bà cừu già Betty Mutton đâu dễ bị lừa. Một cuốn sách khiến cả nhà cười vì những câu chơi chữ.",
+  "story": "Bị truy đuổi vì đã quấy rối ba chú heo và cô bé quàng khăn đỏ, hai anh sói Willy và Wally cần một chỗ trốn. Ruộng ngô cạnh đồng cừu thật hoàn hảo: vừa kín, vừa sẵn đồ ăn! Hai anh lôi túi đồ nghề ra, mặc váy hoa, đội tóc xoăn bông, chuốt mascara và biến thành hai cô cừu Willimina và Wallanda. Hai cô cừu trẻ tin ngay, nhưng bà Betty Mutton thấy có gì đó rất lạ...",
+  "gives": [
+    "Cười thật to với tranh và tình huống hài, tạo hứng thú đọc tiếng Anh.",
+    "Làm quen cách chơi chữ: ewe và you, baa-aad và bad, pull the wool over their eyes.",
+    "Nối với các truyện cổ tích con đã biết: Ba chú heo con, Cô bé quàng khăn đỏ.",
+    "Bài học nhẹ nhàng: không phải ai ăn mặc giống mình cũng là bạn, hãy để ý kỹ."
+  ],
+  "keywords": [
+    {
+      "word": "wolf",
+      "ipa": "/wʊlf/",
+      "vi": "con sói"
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "vi": "con cừu"
+    },
+    {
+      "word": "ewe",
+      "ipa": "/juː/",
+      "vi": "cừu cái"
+    },
+    {
+      "word": "flock",
+      "ipa": "/flɑːk/",
+      "vi": "đàn (cừu, chim)"
+    },
+    {
+      "word": "fence",
+      "ipa": "/fens/",
+      "vi": "hàng rào"
+    },
+    {
+      "word": "hide-out",
+      "ipa": "/ˈhaɪd.aʊt/",
+      "vi": "chỗ trốn"
+    },
+    {
+      "word": "bad",
+      "ipa": "/bæd/",
+      "vi": "xấu, hư"
+    },
+    {
+      "word": "trick",
+      "ipa": "/trɪk/",
+      "vi": "mánh, trò lừa"
+    }
+  ],
+  "sound": "\"Ewe\" (cừu cái) đọc giống hệt \"you\" /juː/, nên \"you two ewes\" nghe như \"you two yous\", đó là chỗ buồn cười. \"Sheep\" /ʃiːp/ kéo dài âm \"i\", khác \"ship\" /ʃɪp/ (con tàu) đọc ngắn.",
+  "questions": [
+    {
+      "en": "Who are Willy and Wally?",
+      "ipa": "/huː ɑːr ˈwɪl.i ænd ˈwɑː.li/",
+      "vi": "Willy và Wally là ai?"
+    },
+    {
+      "en": "Why do they dress up like sheep?",
+      "ipa": "/waɪ duː ðeɪ dres ʌp laɪk ʃiːp/",
+      "vi": "Vì sao hai chú giả làm cừu?"
+    },
+    {
+      "en": "Who knows they are wolves?",
+      "ipa": "/huː noʊz ðeɪ ɑːr wʊlvz/",
+      "vi": "Ai biết họ là sói?"
+    },
+    {
+      "en": "What would you do if you were a sheep?",
+      "ipa": "/wʌt wʊd juː duː ɪf juː wɝː ə ʃiːp/",
+      "vi": "Nếu là cừu, con sẽ làm gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể bằng lời mình theo tranh, nhấn các từ wolf, sheep, fence. Cho con chỉ ra chỗ hai chú sói lộ đuôi."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Đọc nguyên văn, dừng ở các câu chơi chữ để giải thích. Hỏi con vì sao bà Betty Mutton nghi ngờ."
+    }
+  ],
+  "activities": [
+    "Chơi \"Who is the wolf?\": một người giả làm sói lẫn trong nhóm, con phải đoán ra qua một chi tiết lạ.",
+    "Kể lại Ba chú heo con bằng tiếng Anh rồi so sánh với hai chú sói trong cuốn này.",
+    "Làm mặt nạ cừu bằng đĩa giấy và bông gòn, tập kêu \"Baa!\"."
+  ]
+}
