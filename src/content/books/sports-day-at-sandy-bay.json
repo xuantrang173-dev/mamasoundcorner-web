@@ -1,0 +1,153 @@
+{
+  "title": "Sports day at Sandy Bay",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Giấy ố vàng theo thời gian, bìa có nếp nhăn nhẹ; nội dung còn tốt, chữ và tranh rõ, đủ trang.",
+  "type": "Early reader",
+  "pages": 16,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0016",
+  "series": "Sound Start · Yellow Booster",
+  "images": [
+    "/img/library/ML-0016/1.webp",
+    "/img/library/ML-0016/2.webp",
+    "/img/library/ML-0016/3.webp",
+    "/img/library/ML-0016/4.webp",
+    "/img/library/ML-0016/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Phonics",
+    "Thể thao",
+    "Trường học"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Sound Start, cấp Yellow (Booster), chương trình tập đọc theo phonics"
+    },
+    {
+      "label": "Tác giả",
+      "value": "John Jackman và Hilary Frost"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Chris Masters"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Nelson Thornes (Anh)"
+    },
+    {
+      "label": "Âm trọng tâm",
+      "value": "Nguyên âm ngắn trong từ ba chữ cái CVC: hot, sun, run, sit, mat, dad"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm mỏng đóng ghim, 16 trang, tranh màu"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-7487-3931-8"
+    }
+  ],
+  "aboutText": "Sound Start là chương trình tập đọc theo phonics dùng trong trường tiểu học ở Anh. Cấp Yellow luyện nguyên âm ngắn trong các từ ba chữ cái (cat, sun, hot) và mở rộng vài từ nhìn thuộc lòng như the, like, help. Các cuốn cùng cấp gồm Gran and the big red crab, Rob wins the cup!, Gran's hat, Little Jack, The fox and the hens, Am I fat?",
+  "hook": "Một cuốn tập đọc phonics cho bé mới đánh vần: ngày hội thể thao ở trường Sandy Bay, các bạn chạy đua, và chú chó Spot giành chiến thắng!",
+  "story": "Hôm nay là ngày hội thể thao ở Sandy Bay. Kim và Tim giúp cô Miss Sim mang ghế, bóng bay ra sân. Trời nắng nóng, ba mẹ và bà ngồi xem. Đến lượt chạy đua, Rob xin cô: \"Miss Sim, can Spot run?\". Cô bảo không, nhưng chú chó Spot vẫn lao vào đường chạy, và... Spot wins!",
+  "gives": [
+    "Luyện đánh vần các từ ba chữ cái có nguyên âm ngắn: hot, sun, run, sit, dad, mat.",
+    "Câu cực ngắn, lặp lại, con tự đọc được cả cuốn và thấy mình giỏi.",
+    "Làm quen từ vựng thể thao, trường học: run, win, help, sports day.",
+    "Bóng thoại ngắn giúp con tập đọc có ngữ điệu: \"Can we help?\", \"No Rob, no!\"."
+  ],
+  "keywords": [
+    {
+      "word": "run",
+      "ipa": "/rʌn/",
+      "vi": "chạy"
+    },
+    {
+      "word": "win",
+      "ipa": "/wɪn/",
+      "vi": "thắng"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp"
+    },
+    {
+      "word": "hot",
+      "ipa": "/hɑːt/",
+      "vi": "nóng"
+    },
+    {
+      "word": "sun",
+      "ipa": "/sʌn/",
+      "vi": "mặt trời"
+    },
+    {
+      "word": "sit down",
+      "ipa": "/sɪt daʊn/",
+      "vi": "ngồi xuống"
+    },
+    {
+      "word": "mat",
+      "ipa": "/mæt/",
+      "vi": "tấm đệm"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    }
+  ],
+  "sound": "Nguyên âm ngắn là trọng tâm của cuốn: /æ/ trong mat, dad mở miệng rộng như \"e\" bẹt; /ʌ/ trong run, sun như \"ă\"; /ɪ/ trong sit, win ngắn gọn như \"i\" nhanh. Phụ âm cuối t, n, p bật nhẹ, không nuốt mất.",
+  "questions": [
+    {
+      "en": "Who helps Miss Sim?",
+      "ipa": "/huː helps mɪs sɪm/",
+      "vi": "Ai giúp cô Miss Sim?"
+    },
+    {
+      "en": "Is it hot?",
+      "ipa": "/ɪz ɪt hɑːt/",
+      "vi": "Trời có nóng không?"
+    },
+    {
+      "en": "Can Spot run?",
+      "ipa": "/kæn spɑːt rʌn/",
+      "vi": "Spot có chạy được không?"
+    },
+    {
+      "en": "Who wins?",
+      "ipa": "/huː wɪnz/",
+      "vi": "Ai thắng?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, chỉ tay từng chữ. Dừng ở từ ngắn như hot, sun, run để con đánh vần theo: h-o-t, hot."
+    },
+    {
+      "age": "6–7 tuổi",
+      "how": "Để con tự đọc cả cuốn. Đọc xong, mẹ viết các từ hot, sun, run, sit lên giấy cho con đọc lại không cần tranh."
+    }
+  ],
+  "activities": [
+    "Tổ chức \"sports day\" mini ở nhà: chạy, nhảy, ai về trước hô \"I win!\".",
+    "Chơi đổi một chữ cái: hot thành hat thành hit, con đọc to từng từ mới.",
+    "Cho thú bông \"chạy đua\", con làm trọng tài nói \"Ready, set, go!\"."
+  ]
+}
