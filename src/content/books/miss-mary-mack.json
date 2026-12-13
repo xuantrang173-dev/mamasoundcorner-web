@@ -1,0 +1,146 @@
+{
+  "title": "Miss Mary Mack",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa mòn nhẹ, gáy có dán băng keo trong, bìa trước có nhãn trắng nhỏ. Trang 5 có đóng dấu của một trường học cũ. Ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": 16,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0032",
+  "series": "Scholastic Beginning Literacy",
+  "images": [
+    "/img/library/ML-0032/1.webp",
+    "/img/library/ML-0032/2.webp",
+    "/img/library/ML-0032/3.webp",
+    "/img/library/ML-0032/4.webp",
+    "/img/library/ML-0032/5.webp",
+    "/img/library/ML-0032/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Bài vè",
+    "Vần điệu",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Scholastic Beginning Literacy, Stage A (cùng bộ với Bo and Peter)"
+    },
+    {
+      "label": "Nội dung",
+      "value": "A Traditional Chant, bài vè vỗ tay truyền thống của trẻ em Mỹ"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Evan Polenghi"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic Inc., New York"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ ngang, 16 trang"
+    }
+  ],
+  "aboutText": "Miss Mary Mack là bài vè vỗ tay (hand-clapping chant) mà trẻ em Mỹ thuộc lòng từ hơn trăm năm nay. Mỗi câu kết thúc bằng một từ lặp ba lần như \"Mack, Mack, Mack\" hay \"black, black, black\", nên bé nghe vài lần là đọc theo được. Bộ Beginning Literacy Stage A là sách tập đọc cấp đầu tiên của Scholastic dành cho lớp học.",
+  "hook": "\"Miss Mary Mack, Mack, Mack, all dressed in black, black, black...\" Bài vè vỗ tay nổi tiếng nhất nước Mỹ, nay thành cuốn sách tranh vui nhộn có chú voi nhảy qua hàng rào!",
+  "story": "Cô bé Mary Mack mặc váy đen có hàng cúc bạc dọc lưng. Cô xin mẹ 50 xu để đi xem voi nhảy qua hàng rào. Chú voi nhảy cao, cao mãi tới tận bầu trời... và không quay về cho đến ngày Quốc khánh 4 tháng 7, giữa pháo hoa rực rỡ!",
+  "gives": [
+    "Vần điệu và từ lặp lại giúp con nhớ từ vựng thật nhanh.",
+    "Kết hợp vỗ tay theo nhịp, rèn cảm giác nhịp điệu tiếng Anh.",
+    "Bé tự \"đọc\" được ngay từ lần thứ hai nhờ cấu trúc lặp.",
+    "Làm quen văn hóa trẻ em Mỹ qua bài vè truyền thống."
+  ],
+  "keywords": [
+    {
+      "word": "dressed",
+      "ipa": "/drest/",
+      "vi": "mặc (quần áo)"
+    },
+    {
+      "word": "black",
+      "ipa": "/blæk/",
+      "vi": "màu đen"
+    },
+    {
+      "word": "silver",
+      "ipa": "/ˈsɪl.vɚ/",
+      "vi": "màu bạc"
+    },
+    {
+      "word": "buttons",
+      "ipa": "/ˈbʌt.ənz/",
+      "vi": "cúc áo"
+    },
+    {
+      "word": "mother",
+      "ipa": "/ˈmʌð.ɚ/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "cents",
+      "ipa": "/sents/",
+      "vi": "xu (tiền)"
+    },
+    {
+      "word": "elephant",
+      "ipa": "/ˈel.ə.fənt/",
+      "vi": "con voi"
+    },
+    {
+      "word": "fence",
+      "ipa": "/fens/",
+      "vi": "hàng rào"
+    }
+  ],
+  "sound": "\"Buttons\" giọng Mỹ đọc /ˈbʌt.ənz/, âm \"tt\" gần như nuốt vào cổ họng (\"bắt-n\"), không bật mạnh \"bát-tơn\".",
+  "questions": [
+    {
+      "en": "What color is her dress?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz hɚ dres/",
+      "vi": "Váy cô bé màu gì?"
+    },
+    {
+      "en": "How many cents did she ask for?",
+      "ipa": "/haʊ ˈmen.i sents dɪd ʃiː æsk fɔːr/",
+      "vi": "Cô bé xin bao nhiêu xu?"
+    },
+    {
+      "en": "What did the elephant jump over?",
+      "ipa": "/wʌt dɪd ði ˈel.ə.fənt dʒʌmp ˈoʊ.vɚ/",
+      "vi": "Chú voi nhảy qua cái gì?"
+    },
+    {
+      "en": "Can you clap with me?",
+      "ipa": "/kæn juː klæp wɪð miː/",
+      "vi": "Con vỗ tay cùng mẹ nhé?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc theo nhịp và vỗ tay ở mỗi từ lặp, con vỗ theo và hô to \"Mack, Mack, Mack!\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc cả cuốn, rồi chơi vỗ tay đôi với bạn hoặc mẹ theo đúng kiểu trẻ em Mỹ."
+    }
+  ],
+  "activities": [
+    "Tìm video \"Miss Mary Mack hand clapping game\" và tập vỗ tay đôi cùng con.",
+    "Vẽ chiếc váy của Mary Mack và dán thật nhiều cúc áo bạc, vừa dán vừa đếm.",
+    "Đổi lời bài vè với màu khác: \"all dressed in red, red, red...\"."
+  ]
+}
