@@ -15,7 +15,7 @@ const { items, unit, empty, wide } = Astro.props;
 // Chỉ hiện lựa chọn có ít nhất một sách; mỗi nhóm chọn một (bấm lựa chọn khác là đổi, bấm lại là bỏ).
 const has = (k: 'age' | 'lv' | 'type' | 'need', opts: readonly string[]) => opts.filter((o) => items.some((i) => i[k].includes(o)));
 const cam = Object.fromEntries(LEVELS.map(([s, , c]) => [s, c]));
-const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đang cần', has('need', NEEDS)], ['lv', 'Con đang ở mức nào', has('lv', LEVELS.map((l) => l[0]))], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
+const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đang cần', has('need', NEEDS)], ['lv', 'Trình độ của con', has('lv', LEVELS.map((l) => l[0]))], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
 ---
 <div class="lib" data-unit={unit}>
   <aside class="side"><details class="fbox" open><summary>Bộ lọc</summary>

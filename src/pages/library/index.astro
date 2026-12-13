@@ -23,39 +23,16 @@ const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).m
 <section class="band hero"><div class="wrap">
   <span class="tag s">Sách ngoại văn cũ tuyển chọn</span>
   <h1 style="margin-top:10px">Mama's Library</h1>
-  <p class="lead">Mỗi cuốn ở đây đều do Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Vì là sách cũ nên mỗi tựa thường chỉ có một vài cuốn thôi, hết là hết đó mẹ nha.</p>
-  <h2 class="how-h">Mama hướng dẫn mẹ chọn sách nha</h2>
-  <p class="how-p">Mẹ có thể tự chọn sách cho con bằng ô tìm kiếm hay bộ lọc, hoặc gửi nhu cầu để Mama chọn giúp. Cách nào tiện thì mẹ làm cách đó nhé.</p>
-  <div class="how">
-    <a class="card hw" href="#tat-ca" data-focus=".q"><span class="vn">1</span><b>Mẹ tự tìm theo tên sách</b><span>Mẹ gõ tên sách, tên nhân vật hay điều con thích, ví dụ dinosaur, tàu hỏa, Peppa, là ra ngay nha.</span></a>
-    <a class="card hw" href="#tat-ca"><span class="vn">2</span><b>Mẹ tự lọc theo tuổi và nhu cầu</b><span>Mẹ chọn tuổi của con, con đang ở mức nào và điều mẹ đang cần, như làm quen, phát âm, tự đọc hay đọc trước giờ ngủ nhé.</span></a>
-    <a class="card hw" href="#mama-pick"><span class="vn">3</span><b>Mẹ gửi nhu cầu, Mama chọn giúp</b><span>Mẹ cho Mama biết con mấy tuổi, con thích gì và ngân sách của mẹ. Mama chọn sẵn một bộ từ những cuốn đang có trên kệ cho mẹ nha.</span></a>
-  </div>
-  <p class="ship"><b>Mẹ mua lẻ thoải mái nha,</b> một cuốn Mama cũng gửi. Mẹ chọn xong thì gửi giỏ qua Messenger, Mama báo phí ship và chốt đơn với mẹ nhé.</p>
-  <div class="row" style="align-items:center"><a class="btn" href="/library/chon-sach-theo-level">Con đang ở mức nào? Xem hướng dẫn</a><span class="mute">Sách mới lên kệ vào 20h mỗi tối thứ 6, mẹ nhớ ghé nha.</span></div>
+  <p class="lead">Mỗi cuốn ở đây đều do Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Mẹ có thể tự tìm sách ở bên dưới, hoặc cho Mama biết tuổi và sở thích của con để Mama chọn giúp.</p>
+  <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ Mama chọn sách</button><a class="btn" href="/library/chon-sach-theo-level">Trình độ của con</a></div>
+  <p class="mute small" style="margin:14px 0 0">Sách mới lên kệ vào 20h tối thứ 6 hằng tuần.</p>
 </div></section>
 
 <MamaPick books={pickable} />
 
 <section class="band" id="tat-ca"><div class="wrap">
-  <h2 style="margin-bottom:6px">Tất cả sách</h2>
-  <p class="mute" style="margin-top:0">Mẹ gõ tên sách vào ô tìm kiếm, hoặc chọn bộ lọc để Mama thu gọn danh sách cho mẹ nha.</p>
-  <PickGrid items={items} unit="cuốn" empty={'Tiếc quá, chưa có cuốn nào khớp rồi mẹ ơi. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick">nhờ Mama chọn giúp</a> nha.'} />
+  <h2 style="margin-bottom:6px">Mẹ tự tìm sách</h2>
+  <p class="mute" style="margin-top:0">Mẹ gõ tên sách, nhân vật hoặc chủ đề con thích vào ô tìm kiếm, hoặc dùng bộ lọc.</p>
+  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào phù hợp. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick" data-open-pick>nhờ Mama chọn giúp</a>.'} />
 </div></section>
 </Base>
-<style>
-  .how-h{font-size:20px;margin:26px 0 12px}
-  .how-p{margin:0 0 14px;max-width:680px}
-  .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-  .hw{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
-  .hw b{font-family:Lora,serif;font-size:18px}
-  .hw span:last-child{font-size:14px;color:var(--mute)}
-  .hw:hover{border-color:var(--rose)}
-  .vn{font-family:Lora,serif;font-size:30px;color:var(--rose);line-height:1}
-  .ship{background:rgba(255,255,255,.7);border-radius:12px;padding:12px 16px;margin:16px 0}
-  @media (max-width:760px){.how{grid-template-columns:minmax(0,1fr);gap:8px}.hw{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:10px;row-gap:2px;padding:12px 14px}.hw .vn{grid-row:span 2;font-size:26px}.hw b{font-size:16px}.hw span:last-child{font-size:13px}}
-</style>
-<script>
-  // Bấm "Tìm theo tên" thì đặt sẵn con trỏ vào ô tìm kiếm.
-  document.querySelectorAll<HTMLAnchorElement>('[data-focus]').forEach((a) => a.addEventListener('click', () => setTimeout(() => document.querySelector<HTMLInputElement>(a.dataset.focus!)?.focus({ preventScroll: true }), 400)));
-</script>
