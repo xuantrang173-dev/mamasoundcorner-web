@@ -1,0 +1,138 @@
+{
+  "title": "Shimmer and Shine: The Cupcake Mistake",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, ruột sạch, màu tươi, đủ trang. Sách thuộc bộ Me Reader, chỉ có sách, không kèm máy đọc.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0033",
+  "series": "Nickelodeon Me Reader",
+  "images": [
+    "/img/library/ML-0033/1.webp",
+    "/img/library/ML-0033/2.webp",
+    "/img/library/ML-0033/3.webp",
+    "/img/library/ML-0033/4.webp",
+    "/img/library/ML-0033/5.webp",
+    "/img/library/ML-0033/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Phép thuật",
+    "Làm bánh",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Shimmer and Shine, hai cô thần đèn sinh đôi của kênh Nickelodeon"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), dòng Me Reader"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
+    }
+  ],
+  "aboutText": "Shimmer and Shine là phim hoạt hình của Nickelodeon về cô bé Leah và hai bạn thần đèn tập sự Shimmer, Shine. Mỗi ngày Leah được ước ba điều, nhưng các thần đèn hay làm sai phép nên chuyện gì cũng rối tung. Dòng Me Reader của pi kids có câu ngắn, chữ rõ, rất hợp để bé tập đọc.",
+  "hook": "Leah muốn nướng bánh cupcake cho cả nhà, và nhờ hai thần đèn giúp. Nhưng phép thuật của Shimmer và Shine lại làm căn bếp đầy sữa, đầy trứng... Liệu ba bạn có kịp sửa sai?",
+  "story": "Leah và bạn Zac nướng chín mẻ bánh mà không mẻ nào thành công. Zac đói bụng đi về, Leah gọi hai thần đèn ra giúp. Điều ước đầu tiên làm bò và gà xuất hiện ngay trong bếp, sữa và trứng tràn khắp nơi! Sau vài lần sai phép, cả ba cùng dọn dẹp và làm lại từ đầu. \"We fixed our mistakes, and the day turned out great!\" Leah nói.",
+  "gives": [
+    "Bài học nhẹ nhàng: ai cũng mắc lỗi, quan trọng là cùng nhau sửa sai.",
+    "Từ vựng về nấu ăn và nhà bếp: bake, batch, milk, eggs, kitchen.",
+    "Câu ngắn, nhiều hội thoại, hợp cho bé đang tập đọc.",
+    "Nhân vật quen thuộc giúp bé hứng thú mở sách."
+  ],
+  "keywords": [
+    {
+      "word": "cupcake",
+      "ipa": "/ˈkʌp.keɪk/",
+      "vi": "bánh cupcake"
+    },
+    {
+      "word": "bake",
+      "ipa": "/beɪk/",
+      "vi": "nướng bánh"
+    },
+    {
+      "word": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "vi": "lỗi sai"
+    },
+    {
+      "word": "wish",
+      "ipa": "/wɪʃ/",
+      "vi": "điều ước"
+    },
+    {
+      "word": "genie",
+      "ipa": "/ˈdʒiː.ni/",
+      "vi": "thần đèn"
+    },
+    {
+      "word": "milk",
+      "ipa": "/mɪlk/",
+      "vi": "sữa"
+    },
+    {
+      "word": "eggs",
+      "ipa": "/eɡz/",
+      "vi": "trứng"
+    },
+    {
+      "word": "fix",
+      "ipa": "/fɪks/",
+      "vi": "sửa"
+    }
+  ],
+  "sound": "\"Mistake\" nhấn âm thứ hai: /mɪˈsteɪk/ (\"mi-STÂY-k\"), không nhấn \"MÍT-tếch\".",
+  "questions": [
+    {
+      "en": "What does Leah want to bake?",
+      "ipa": "/wʌt dʌz ˈliː.ə wɑːnt tə beɪk/",
+      "vi": "Leah muốn nướng bánh gì?"
+    },
+    {
+      "en": "Who are Shimmer and Shine?",
+      "ipa": "/huː ɑːr ˈʃɪm.ɚ ænd ʃaɪn/",
+      "vi": "Shimmer và Shine là ai?"
+    },
+    {
+      "en": "What went wrong in the kitchen?",
+      "ipa": "/wʌt went rɑːŋ ɪn ðə ˈkɪtʃ.ən/",
+      "vi": "Trong bếp đã xảy ra chuyện gì?"
+    },
+    {
+      "en": "What do you do when you make a mistake?",
+      "ipa": "/wʌt duː juː duː wen juː meɪk ə mɪˈsteɪk/",
+      "vi": "Khi làm sai, con sẽ làm gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, con chỉ vào con bò, con gà, quả trứng, cốc sữa và gọi tên bằng tiếng Anh."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc các câu thoại, rồi kể lại một lần con mắc lỗi và đã sửa thế nào bằng câu \"I made a mistake, then I...\"."
+    }
+  ],
+  "activities": [
+    "Cùng con làm bánh cupcake đơn giản, vừa làm vừa nói các bước bằng tiếng Anh: mix, pour, bake.",
+    "Chơi trò \"Three wishes\": mỗi người nói ba điều ước bắt đầu bằng \"I wish...\".",
+    "Vẽ một chiếc cupcake và trang trí thật nhiều màu, rồi đặt tên cho chiếc bánh."
+  ]
+}
