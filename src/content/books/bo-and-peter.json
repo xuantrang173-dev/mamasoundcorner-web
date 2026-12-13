@@ -1,0 +1,146 @@
+{
+  "title": "Bo and Peter",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa mòn nhẹ, gáy có dán băng keo trong. Trang tên sách có đóng dấu của một trường học cũ. Ruột sạch, tranh màu tươi, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": 16,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0031",
+  "series": "Scholastic Beginning Literacy",
+  "images": [
+    "/img/library/ML-0031/1.webp",
+    "/img/library/ML-0031/2.webp",
+    "/img/library/ML-0031/3.webp",
+    "/img/library/ML-0031/4.webp",
+    "/img/library/ML-0031/5.webp",
+    "/img/library/ML-0031/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Tình bạn",
+    "Trường học",
+    "Hòa nhập"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Scholastic Beginning Literacy, Stage A (sách tập đọc cấp độ đầu tiên)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Betsy Franco"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Stacey Schuett"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic Inc., New York"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ ngang, 16 trang, mỗi trang một câu ngắn"
+    }
+  ],
+  "aboutText": "Beginning Literacy là bộ sách tập đọc Scholastic làm riêng cho lớp học ở Mỹ. Stage A là cấp đầu tiên: mỗi trang chỉ một câu ngắn, lặp lại cấu trúc, tranh lớn giúp bé đoán nghĩa. Bé vừa học chữ cái xong là có thể tự đọc trọn cuốn.",
+  "hook": "Bo và Peter là đôi bạn thân. Peter ngồi xe lăn, nhưng hai bạn vẫn cùng huýt sáo, ném bóng rổ, đổi thẻ bóng chày... và luôn là bạn thân nhất.",
+  "story": "\"Bo and Peter are best friends.\" Hai bạn cùng đi học, cùng huýt sáo, cùng ném bóng vào rổ, cùng đổi thẻ bóng chày trong lớp. Peter ngồi xe lăn, nhưng điều đó không làm tình bạn khác đi chút nào. Đến trang cuối, trời chiều tím hồng: \"They are always best friends.\"",
+  "gives": [
+    "Sách tập đọc đầu tiên: mỗi trang một câu, con tự đọc được ngay.",
+    "Mẫu câu \"They like to...\" lặp lại, giúp con nhớ cấu trúc và tự đặt câu mới.",
+    "Câu chuyện nhẹ nhàng về tình bạn và sự hòa nhập với bạn khuyết tật.",
+    "Tranh vẽ chân thực, nhiều chi tiết sinh hoạt ở trường học Mỹ."
+  ],
+  "keywords": [
+    {
+      "word": "best friends",
+      "ipa": "/best frendz/",
+      "vi": "bạn thân nhất"
+    },
+    {
+      "word": "whistle",
+      "ipa": "/ˈwɪs.əl/",
+      "vi": "huýt sáo"
+    },
+    {
+      "word": "shoot baskets",
+      "ipa": "/ʃuːt ˈbæs.kɪts/",
+      "vi": "ném bóng rổ"
+    },
+    {
+      "word": "trade",
+      "ipa": "/treɪd/",
+      "vi": "trao đổi"
+    },
+    {
+      "word": "cards",
+      "ipa": "/kɑːrdz/",
+      "vi": "thẻ, tấm thiệp"
+    },
+    {
+      "word": "wheelchair",
+      "ipa": "/ˈwiːl.tʃer/",
+      "vi": "xe lăn"
+    },
+    {
+      "word": "school",
+      "ipa": "/skuːl/",
+      "vi": "trường học"
+    },
+    {
+      "word": "always",
+      "ipa": "/ˈɑːl.weɪz/",
+      "vi": "luôn luôn"
+    }
+  ],
+  "sound": "\"Whistle\" đọc /ˈwɪs.əl/ (\"uýt-sồ\"), chữ \"t\" câm, không đọc \"uýt-tồ\". Giống như \"castle\" /ˈkæs.əl/.",
+  "questions": [
+    {
+      "en": "Who is your best friend?",
+      "ipa": "/huː ɪz jʊr best frend/",
+      "vi": "Bạn thân nhất của con là ai?"
+    },
+    {
+      "en": "What do Bo and Peter like to do?",
+      "ipa": "/wʌt duː boʊ ænd ˈpiː.t̬ɚ laɪk tə duː/",
+      "vi": "Bo và Peter thích làm gì?"
+    },
+    {
+      "en": "Can you whistle?",
+      "ipa": "/kæn juː ˈwɪs.əl/",
+      "vi": "Con huýt sáo được không?"
+    },
+    {
+      "en": "What do you like to do with friends?",
+      "ipa": "/wʌt duː juː laɪk tə duː wɪð frendz/",
+      "vi": "Con thích chơi gì với bạn?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc từng câu, con chỉ tranh và làm động tác theo: huýt sáo, ném bóng, đưa thẻ."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc cả cuốn, rồi viết thêm một trang mới theo mẫu \"They like to...\" về con và bạn thân."
+    }
+  ],
+  "activities": [
+    "Làm cuốn sách nhỏ \"Me and my best friend\", mỗi trang vẽ một việc hai bạn thích làm cùng nhau.",
+    "Chơi ném bóng giấy vào thùng, vừa ném vừa đếm \"one basket, two baskets...\".",
+    "Tự làm vài tấm thẻ hình con vật để \"trade\" với ba mẹ, nói \"Can I trade with you?\"."
+  ]
+}
