@@ -26,6 +26,15 @@ const faq = [
   <BookShelf />
 </div></section>
 
+<section class="band intro"><div class="wrap">
+  <p class="intro-lead">Mama Sound Corner là góc nhỏ của một người mẹ đọc sách tiếng Anh cùng con. Ở đây mẹ học phát âm cho chắc, có sẵn truyện và câu nói để dùng với con mỗi ngày, và tìm được sách hợp tuổi, hợp trình độ của con.</p>
+  <div class="vals">
+    <a class="card val" href="/goc-hoc/lo-trinh-phat-am-30-ngay"><span class="vn">1</span><h3>Học cho mẹ</h3><p>Phát âm 44 âm IPA chuẩn Mỹ theo lộ trình 30 ngày, mỗi ngày một chút, mẹ tự tin đọc to cho con nghe.</p><span class="go">Xem lộ trình phát âm →</span></a>
+    <a class="card val" href="/goc-hoc"><span class="vn">2</span><h3>Thực hành cùng con</h3><p>Truyện Little Feelings, Little Voice và worksheet tô màu, có sẵn câu tiếng Anh kèm IPA để mẹ nói với con.</p><span class="go">Xem Góc học của mẹ →</span></a>
+    <a class="card val" href="/library"><span class="vn">3</span><h3>Tìm sách hợp với con</h3><p>Sách ngoại văn Mama tự chọn, ghi rõ tuổi và level của con, kèm cách đọc cùng con cho từng cuốn.</p><span class="go">Vào Mama's Library →</span></a>
+  </div>
+</div></section>
+
 <section class="band"><div class="wrap">
   <h2>Mẹ đang ở level nào?</h2>
   <div class="lv">
@@ -67,6 +76,16 @@ const faq = [
 
 <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })} />
 </Base>
+<style>
+  .intro-lead{font-family:Lora,Georgia,serif;font-size:clamp(19px,2.2vw,23px);line-height:1.55;max-width:820px;margin:0 0 22px}
+  .vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .val{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;padding:20px;transition:transform .2s,box-shadow .2s}
+  .val:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(58,36,48,.1)}
+  .val h3{margin:2px 0 0}.val p{margin:0}
+  .vn{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--roseBg);color:var(--rose);font-weight:700}
+  .val .go{margin-top:auto;padding-top:6px;color:var(--rose);font-weight:600;font-size:14px}
+  @media(max-width:760px){.vals{grid-template-columns:minmax(0,1fr);gap:10px}.val{padding:16px}}
+</style>
 <script>
   const fbs = document.getElementById('fbs')!;
   const mv = (d: number) => fbs.scrollBy({ left: d * ((fbs.firstElementChild as HTMLElement).offsetWidth + 16), behavior: 'smooth' });
