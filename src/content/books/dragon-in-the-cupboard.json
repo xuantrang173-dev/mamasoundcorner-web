@@ -1,0 +1,145 @@
+{
+  "title": "Dragon in the Cupboard",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa mòn nhẹ ở mép, bìa sau còn nhãn của đại lý sách; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": 32,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0022",
+  "series": "Usborne Young Puzzle Adventures",
+  "images": [
+    "/img/library/ML-0022/1.webp",
+    "/img/library/ML-0022/2.webp",
+    "/img/library/ML-0022/3.webp",
+    "/img/library/ML-0022/4.webp",
+    "/img/library/ML-0022/5.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Câu đố",
+    "Phiêu lưu",
+    "Rồng"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Usborne Young Puzzle Adventures (cùng bộ: Chocolate Island, Lucy and the Sea Monster, Molly's Magic Carpet, Spooks' Surprise, Wendy the Witch)"
+    },
+    {
+      "label": "Tác giả và minh họa",
+      "value": "Karen Dolby"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Usborne (Anh); bản phát hành ở Mỹ qua EDC Publishing"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm, 32 trang, mỗi trang đôi một câu đố tranh, có đáp án cuối sách"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-7945-0232-6"
+    }
+  ],
+  "aboutText": "Usborne là nhà xuất bản sách thiếu nhi nổi tiếng của Anh. Dòng Young Puzzle Adventures kết hợp truyện phiêu lưu với câu đố tranh: muốn đi tiếp, con phải giải câu đố ở mỗi trang, như tìm đường, tìm đồ vật, giải mê cung. Bé nhỏ đọc cùng ba mẹ, bé lớn tự đọc và tự giải. Đáp án nằm ở trang 31 và 32.",
+  "hook": "Một cuốn sách vừa là truyện vừa là trò chơi: George và Lottie phát hiện chú rồng con đói meo trong tủ bếp, và con phải giải câu đố ở từng trang để giúp rồng tìm đường về nhà.",
+  "story": "\"Crunch... Crackle... Munch... Slurp...\" Tiếng động phát ra từ chiếc tủ to ở góc bếp. George và Lottie mở cửa ra và thấy một chú rồng nhỏ, thân thiện và rất đói. Chú bị lạc và cần giúp đỡ để về Dragonland. Cùng bà phù thủy Granny Wendy, hai bạn lật sách bản đồ cổ, tìm lọ thuốc mỡ bị mất, đi qua hang mê cung, cưỡi kỳ lân bay... nhưng có lúc đến nhầm nước!",
+  "gives": [
+    "Rèn quan sát và tư duy: tìm đồ, tìm đường, đọc bản đồ, đi mê cung.",
+    "Đọc hiểu có mục đích: phải hiểu chữ mới giải được câu đố.",
+    "Từ vựng phong phú về phép thuật và phiêu lưu: dragon, spell, map, cave, unicorn.",
+    "Có mục lục và đáp án, con tự kiểm tra được kết quả."
+  ],
+  "keywords": [
+    {
+      "word": "dragon",
+      "ipa": "/ˈdræɡ.ən/",
+      "vi": "con rồng"
+    },
+    {
+      "word": "cupboard",
+      "ipa": "/ˈkʌb.ɚd/",
+      "vi": "tủ bếp"
+    },
+    {
+      "word": "hungry",
+      "ipa": "/ˈhʌŋ.ɡri/",
+      "vi": "đói"
+    },
+    {
+      "word": "lost",
+      "ipa": "/lɑːst/",
+      "vi": "bị lạc"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "vi": "bản đồ"
+    },
+    {
+      "word": "spell",
+      "ipa": "/spel/",
+      "vi": "câu thần chú"
+    },
+    {
+      "word": "maze",
+      "ipa": "/meɪz/",
+      "vi": "mê cung"
+    },
+    {
+      "word": "unicorn",
+      "ipa": "/ˈjuː.nə.kɔːrn/",
+      "vi": "kỳ lân"
+    }
+  ],
+  "sound": "\"Cupboard\" đọc /ˈkʌb.ɚd/ là \"cắp-bợd\", chữ \"p\" câm, không đọc \"cấp-bô\". Đây là từ người lớn cũng hay đọc sai.",
+  "questions": [
+    {
+      "en": "What is in the cupboard?",
+      "ipa": "/wʌt ɪz ɪn ðə ˈkʌb.ɚd/",
+      "vi": "Trong tủ có gì?"
+    },
+    {
+      "en": "Can you find Dragonland?",
+      "ipa": "/kæn juː faɪnd ˈdræɡ.ən.lænd/",
+      "vi": "Con tìm được Dragonland không?"
+    },
+    {
+      "en": "Which way should they go?",
+      "ipa": "/wɪtʃ weɪ ʃʊd ðeɪ ɡoʊ/",
+      "vi": "Các bạn nên đi đường nào?"
+    },
+    {
+      "en": "How would you help the dragon?",
+      "ipa": "/haʊ wʊd juː help ðə ˈdræɡ.ən/",
+      "vi": "Con sẽ giúp rồng thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc phần truyện, con giải câu đố bằng cách chỉ vào tranh. Mỗi tối đọc 2–3 trang đôi là vừa."
+    },
+    {
+      "age": "8 tuổi trở lên",
+      "how": "Con tự đọc và tự giải, chỉ mở trang đáp án khi bí. Sau đó kể lại hành trình của rồng bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Vẽ bản đồ Dragonland của riêng con, đặt tên các vùng bằng tiếng Anh.",
+    "Giấu một con rồng đồ chơi trong tủ, để lại manh mối \"Look under the...\" cho con đi tìm.",
+    "Tự vẽ một mê cung đơn giản cho cả nhà giải."
+  ]
+}
