@@ -1,0 +1,149 @@
+{
+  "title": "Thomas & Friends: Little Look and Find",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Bìa cứng còn đẹp, các trang tìm hình sạch, màu tươi. Riêng trang đôi thử thách cuối sách có vết rách đã được dán băng keo trong, vẫn đọc và chơi được bình thường (xem ảnh cuối).",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0027",
+  "series": "Little Look and Find",
+  "images": [
+    "/img/library/ML-0027/1.webp",
+    "/img/library/ML-0027/2.webp",
+    "/img/library/ML-0027/3.webp",
+    "/img/library/ML-0027/4.webp",
+    "/img/library/ML-0027/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Tàu hỏa",
+    "Tìm hình",
+    "Phương tiện giao thông"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Little Look and Find, dòng sách tìm hình khổ nhỏ"
+    },
+    {
+      "label": "Nhân vật",
+      "value": "Thomas & Friends, dựa trên The Railway Series của Reverend W. Awdry"
+    },
+    {
+      "label": "Minh họa",
+      "value": "S.I. International"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), 2015"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ nhỏ, 8 cảnh tìm hình trên đảo Sodor, cuối sách có thêm các thử thách tìm và đếm"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4508-9753-2"
+    }
+  ],
+  "aboutText": "Look and Find của pi kids là dòng sách tìm hình rất được các bé Mỹ yêu thích: mỗi trang đôi là một cảnh đông vui, kèm khung nhỏ liệt kê đồ vật cần tìm có tranh và chữ. Bản \"Little\" khổ nhỏ, bìa cứng, vừa tay bé, mang theo đi chơi rất tiện. Bé mê tàu hỏa sẽ gặp Thomas, Salty, Harvey, Cranky và cả đảo Sodor.",
+  "hook": "Cùng Thomas và các bạn tàu đi một vòng đảo Sodor: ga Knapford đông nghịt, cảng Brendam, nông trại, hội chợ, bãi biển... Con tìm được bao nhiêu món đồ giấu trong 8 cảnh?",
+  "story": "Thomas, Annie và Clarabel vừa đến ga Knapford để đón khách. Con giúp tìm vé tàu, bốt điện thoại, đồng hồ, bác khuân vác... Rồi cả đoàn đi qua cảng Brendam, mỏ đá đầy chuối của bọn Troublesome Trucks, nông trại của bác McColl, sân bay, hội chợ và bãi biển. Cuối sách còn nhiều thử thách khác: đếm 25 quả chuối, tìm số trong văn phòng ngài Topham Hatt và tìm chú cún con trốn trong mọi cảnh.",
+  "gives": [
+    "Rèn mắt quan sát, sự tập trung và kiên nhẫn.",
+    "Học từ vựng tiếng Anh qua hình: mỗi món đồ cần tìm đều có tranh minh họa kèm chữ.",
+    "Ôn đếm số, màu sắc và tên phương tiện giao thông.",
+    "Khổ nhỏ, bìa cứng, tiện mang theo khi đi xa hay ngồi chờ."
+  ],
+  "keywords": [
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "tàu hỏa"
+    },
+    {
+      "word": "station",
+      "ipa": "/ˈsteɪ.ʃən/",
+      "vi": "nhà ga"
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪk.ɪt/",
+      "vi": "vé"
+    },
+    {
+      "word": "clock",
+      "ipa": "/klɑːk/",
+      "vi": "đồng hồ"
+    },
+    {
+      "word": "driver",
+      "ipa": "/ˈdraɪ.vɚ/",
+      "vi": "người lái tàu"
+    },
+    {
+      "word": "crane",
+      "ipa": "/kreɪn/",
+      "vi": "cần cẩu"
+    },
+    {
+      "word": "boat",
+      "ipa": "/boʊt/",
+      "vi": "con thuyền"
+    },
+    {
+      "word": "puppy",
+      "ipa": "/ˈpʌp.i/",
+      "vi": "chú cún con"
+    }
+  ],
+  "sound": "\"Find\" đọc /faɪnd/, nhớ bật âm \"d\" nhẹ ở cuối. Nếu bỏ âm cuối, \"find\" sẽ nghe giống \"fine\" (khỏe, ổn).",
+  "questions": [
+    {
+      "en": "Can you find the clock?",
+      "ipa": "/kæn juː faɪnd ðə klɑːk/",
+      "vi": "Con tìm được cái đồng hồ không?"
+    },
+    {
+      "en": "How many bananas can you count?",
+      "ipa": "/haʊ ˈmen.i bəˈnæn.əz kæn juː kaʊnt/",
+      "vi": "Con đếm được bao nhiêu quả chuối?"
+    },
+    {
+      "en": "What color is Thomas?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ˈtɑː.məs/",
+      "vi": "Thomas màu gì?"
+    },
+    {
+      "en": "Where is the puppy?",
+      "ipa": "/wer ɪz ðə ˈpʌp.i/",
+      "vi": "Chú cún ở đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc tên từng món, con chỉ vào tranh mẫu rồi đi tìm trong cảnh lớn. Mỗi lần chơi 1–2 cảnh là đủ."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc khung chữ và tìm, rồi làm tiếp các thử thách cuối sách. Thi xem ai tìm nhanh hơn: con hay ba mẹ."
+    }
+  ],
+  "activities": [
+    "Chơi trò \"I spy\" trong nhà: \"I spy something red...\" giống như trong sách.",
+    "Xếp tàu hỏa bằng hộp giấy, đặt tên các toa theo nhân vật Thomas, Annie, Clarabel.",
+    "Giấu một chú cún đồ chơi ở chỗ khác nhau mỗi ngày cho con đi tìm, giống thử thách cuối sách."
+  ]
+}
