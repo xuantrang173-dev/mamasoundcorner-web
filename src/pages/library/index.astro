@@ -2,50 +2,51 @@
 import Base from '../../layouts/Base.astro';
 import PickGrid, { type PickItem } from '../../components/PickGrid.astro';
 import MamaPick from '../../components/MamaPick.astro';
-import { listedBooks, STOCK, SHIP_MIN, fold } from '../../data/books';
+import { listedBooks, STOCK, SHIP_MIN, fold, levelsOf } from '../../data/books';
 import { vnd } from '../../data/site';
 const books = await listedBooks();
 const items: PickItem[] = books.map((b) => ({
   href: `/library/${b.slug}`, img: b.images[0], title: b.title,
-  meta: `${b.ages.join(', ')} tuổi · ${b.kidLevels.join(', ')}`,
+  meta: `${b.ages.join(', ')} tuổi · ${levelsOf(b.kidLevels).map((l) => l[0]).join(', ')}`,
   badge: b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock], out: b.stock !== 'con',
   price: b.price, retail: b.oldPrice, priceText: b.combo ? 'Trong set Mama Picks' : undefined,
   cart: !b.combo && b.stock === 'con' && b.price ? { k: b.sku, t: b.title, sub: `Mama's Library · ${b.sku}`, p: b.price } : undefined,
-  age: b.ages, lv: b.kidLevels, type: [b.type], need: b.needs,
+  age: b.ages, lv: levelsOf(b.kidLevels).map((l) => l[0]), type: [b.type], need: b.needs,
   q: [b.title, b.series ?? '', b.sku, ...b.topics, ...b.needs, ...b.keywords.map((k) => `${k[0]} ${k[2]}`)].join(' '),
 }));
 // Mama pick chỉ gợi ý sách còn, có giá, mua lẻ được.
 const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).map((b) => ({
   k: b.sku, s: b.slug, t: b.title, img: b.images[0], p: b.price!, age: b.ages, need: b.needs, lv: b.kidLevels,
   tp: b.topics.map(fold), tpd: b.topics.map((t) => t.toLowerCase()),
-  ...((blob) => ({ b: fold(blob), bd: blob.toLowerCase() }))([b.title, b.series ?? '', ...b.topics, ...b.keywords.map((k) => `${k[0]} ${k[2]}`)].join(' · ').normalize('NFC')),
 }));
 ---
 <Base title="Mama's Library" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
 <section class="band hero"><div class="wrap">
   <span class="tag s">Sách ngoại văn cũ tuyển chọn</span>
   <h1 style="margin-top:10px">Mama's Library</h1>
-  <p class="lead">Mỗi cuốn Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Sách cũ nên mỗi tựa thường chỉ có một vài cuốn, hết là hết.</p>
-  <h2 class="how-h">Mẹ chọn sách theo cách nào cũng được</h2>
+  <p class="lead">Mỗi cuốn ở đây đều do Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Vì là sách cũ nên mỗi tựa thường chỉ có một vài cuốn thôi, hết là hết đó mẹ nha.</p>
+  <h2 class="how-h">Mama hướng dẫn mẹ chọn sách nha</h2>
+  <p class="how-p">Mẹ có thể tự chọn sách cho con bằng ô tìm kiếm hay bộ lọc, hoặc gửi nhu cầu để Mama chọn giúp. Cách nào tiện thì mẹ làm cách đó nhé.</p>
   <div class="how">
-    <a class="card hw" href="#tat-ca" data-focus=".q"><span class="vn">1</span><b>Tìm theo tên hoặc từ khóa</b><span>Gõ tên sách, nhân vật hay điều con thích: dinosaur, tàu hỏa, Peppa...</span></a>
-    <a class="card hw" href="#tat-ca"><span class="vn">2</span><b>Lọc theo tuổi và nhu cầu</b><span>Chọn tuổi của con và điều mẹ đang cần: làm quen, phát âm, tự đọc, đọc trước giờ ngủ...</span></a>
-    <a class="card hw" href="#mama-pick"><span class="vn">3</span><b>Nhờ Mama pick</b><span>Cho Mama biết tuổi, nhu cầu và ngân sách. Mama chọn sẵn một bộ từ kệ sách đang có.</span></a>
+    <a class="card hw" href="#tat-ca" data-focus=".q"><span class="vn">1</span><b>Mẹ tự tìm theo tên sách</b><span>Mẹ gõ tên sách, tên nhân vật hay điều con thích, ví dụ dinosaur, tàu hỏa, Peppa, là ra ngay nha.</span></a>
+    <a class="card hw" href="#tat-ca"><span class="vn">2</span><b>Mẹ tự lọc theo tuổi và nhu cầu</b><span>Mẹ chọn tuổi của con, con đang ở mức nào và điều mẹ đang cần, như làm quen, phát âm, tự đọc hay đọc trước giờ ngủ nhé.</span></a>
+    <a class="card hw" href="#mama-pick"><span class="vn">3</span><b>Mẹ gửi nhu cầu, Mama chọn giúp</b><span>Mẹ cho Mama biết con mấy tuổi, con thích gì và ngân sách của mẹ. Mama chọn sẵn một bộ từ những cuốn đang có trên kệ cho mẹ nha.</span></a>
   </div>
-  <p class="ship"><b>Mua lẻ, giữ đơn thoải mái.</b> Đơn từ {vnd(SHIP_MIN)} Mama ship. Chưa đủ thì mẹ cứ gửi giỏ, Mama giữ sách cho mẹ, lần sau chọn thêm cho đủ rồi ship một lần.</p>
-  <div class="row" style="align-items:center"><a class="btn" href="/library/chon-sach-theo-level">Cách xếp level của con</a><span class="mute">Đợt sách mới lên kệ mỗi tối thứ 6, 20h.</span></div>
+  <p class="ship"><b>Mẹ mua lẻ và giữ đơn thoải mái nha.</b> Đơn từ {vnd(SHIP_MIN)} là Mama ship cho mẹ. Nếu chưa đủ, mẹ cứ gửi giỏ, Mama giữ sách giúp mẹ, lần sau mẹ chọn thêm cho đủ rồi Mama ship một lần luôn nhé.</p>
+  <div class="row" style="align-items:center"><a class="btn" href="/library/chon-sach-theo-level">Con đang ở mức nào? Xem hướng dẫn</a><span class="mute">Sách mới lên kệ vào 20h mỗi tối thứ 6, mẹ nhớ ghé nha.</span></div>
 </div></section>
 
 <MamaPick books={pickable} />
 
 <section class="band" id="tat-ca"><div class="wrap">
   <h2 style="margin-bottom:6px">Tất cả sách</h2>
-  <p class="mute" style="margin-top:0">Mẹ gõ tìm hoặc lọc bên trái. Đơn từ {vnd(SHIP_MIN)} Mama ship, chưa đủ thì Mama giữ đơn cho mẹ.</p>
-  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào khớp. Mẹ bỏ bớt bộ lọc, thử từ khóa khác, hoặc <a href="#mama-pick">nhờ Mama pick</a>.'} />
+  <p class="mute" style="margin-top:0">Mẹ gõ tên sách vào ô tìm kiếm, hoặc chọn bộ lọc để Mama thu gọn danh sách cho mẹ nha. Đơn từ {vnd(SHIP_MIN)} là Mama ship, chưa đủ thì Mama giữ đơn cho mẹ nhé.</p>
+  <PickGrid items={items} unit="cuốn" empty={'Tiếc quá, chưa có cuốn nào khớp rồi mẹ ơi. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick">nhờ Mama chọn giúp</a> nha.'} />
 </div></section>
 </Base>
 <style>
   .how-h{font-size:20px;margin:26px 0 12px}
+  .how-p{margin:0 0 14px;max-width:680px}
   .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
   .hw{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
   .hw b{font-family:Lora,serif;font-size:18px}

@@ -1,7 +1,7 @@
 ---
 // Lưới sản phẩm có ô tìm kiếm và bộ lọc bên trái, dùng chung cho danh mục Mama's Library và Mama Picks.
 import AddToCart from './AddToCart.astro';
-import { AGES, KID_LEVELS, BOOK_TYPES, NEEDS, fold } from '../data/books';
+import { AGES, LEVELS, BOOK_TYPES, NEEDS, fold } from '../data/books';
 import { vnd } from '../data/site';
 export type PickItem = {
   href: string; img: string; title: string; meta: string; badge: string; out: boolean;
@@ -14,13 +14,14 @@ interface Props { items: PickItem[]; unit: string; empty: string; wide?: boolean
 const { items, unit, empty, wide } = Astro.props;
 // Chỉ hiện lựa chọn có ít nhất một sách; mỗi nhóm chọn một (bấm lựa chọn khác là đổi, bấm lại là bỏ).
 const has = (k: 'age' | 'lv' | 'type' | 'need', opts: readonly string[]) => opts.filter((o) => items.some((i) => i[k].includes(o)));
-const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đang cần', has('need', NEEDS)], ['lv', 'Level của con', has('lv', KID_LEVELS)], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
+const cam = Object.fromEntries(LEVELS.map(([s, , c]) => [s, c]));
+const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đang cần', has('need', NEEDS)], ['lv', 'Con đang ở mức nào', has('lv', LEVELS.map((l) => l[0]))], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
 ---
 <div class="lib" data-unit={unit}>
   <aside class="side"><details class="fbox" open><summary>Bộ lọc</summary>
   <div class="filters">
     {groups.filter(([, , opts]) => opts.length).map(([k, label, opts]) => (
-      <div class="fg"><b>{label}</b><div class="row">{opts.map((o) => <button type="button" class="chip" data-k={k} data-v={o}>{o}</button>)}</div></div>
+      <div class="fg"><b>{label}</b><div class="row">{opts.map((o) => <button type="button" class="chip" data-k={k} data-v={o}>{o}{k === 'lv' && cam[o] && <small class="cam"> · {cam[o]}</small>}</button>)}</div></div>
     ))}
     <label class="mute" style="display:flex;gap:6px;align-items:center"><input type="checkbox" class="onlyStock" /> Chỉ hiện {unit} còn</label>
     <button type="button" class="clear">Xóa bộ lọc</button>
@@ -57,6 +58,7 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
   .filters{display:grid;gap:18px}
   .fg b{display:block;font-size:14px;margin-bottom:6px}
   .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+  .chip .cam{opacity:.65;font-size:11px}
   .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
   .srch{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:46px;margin-bottom:4px;color:var(--mute)}
   .srch input{border:0;outline:0;background:none;font:inherit;font-size:15px;flex:1;min-width:0;color:var(--ink)}
