@@ -9,13 +9,13 @@ const more: [string, string][] = [
   ['Con tự đọc được truyện ngắn hay sách chia chương mỏng, hiểu chuyện gì đã xảy ra và vì sao.', 'Early reader, chapter book mỏng, truyện dài hơn'],
 ];
 ---
-<Base title="Chọn sách theo level của con" description="Mẹ nhìn xem con đang làm được gì để chọn sách vừa sức: mới làm quen, biết từ và câu đơn giản, đọc được truyện ngắn, đọc và hiểu nội dung.">
+<Base title="Chọn sách theo trình độ của con" description="Mẹ nhìn xem con đang làm được gì để chọn sách vừa sức: mới làm quen, biết từ và câu đơn giản, đọc được truyện ngắn, đọc và hiểu nội dung.">
 <article class="band"><div class="wrap narrow">
   <p><a href="/library">← Mama's Library</a></p>
-  <h1>Chọn sách theo level của con</h1>
-  <p class="lead">Tuổi chỉ là gợi ý thôi mẹ nha. Có bé 5 tuổi đã đọc được truyện ngắn, cũng có bé 8 tuổi vẫn đang làm quen. Mẹ nhìn xem con đang làm được gì, rồi chọn sách đúng mức đó hoặc nhỉnh hơn một chút là vừa đẹp nhé.</p>
-  <h2>Con đang ở mức nào?</h2>
-  <p>Mama chia sách thành 4 mức dễ hiểu. Mẹ nào đã quen thang Cambridge (Starters, Movers, Flyers) thì Mama để tên đó ngay bên cạnh để mẹ tiện đối chiếu nha.</p>
+  <h1>Chọn sách theo trình độ của con</h1>
+  <p class="lead">Tuổi chỉ là gợi ý. Có bé 5 tuổi đã đọc được truyện ngắn, cũng có bé 8 tuổi vẫn đang làm quen. Mẹ nhìn xem con đang làm được gì, rồi chọn sách đúng trình độ đó hoặc nhỉnh hơn một chút.</p>
+  <h2>Trình độ của con</h2>
+  <p>Mama chia sách theo 4 trình độ dễ hiểu. Mẹ nào đã quen thang Cambridge (Starters, Movers, Flyers) có thể đối chiếu với tên level ghi bên cạnh.</p>
   <div class="lvs">
     {LEVELS.map(([short, full, cam], i) => (
       <div class="card lvc">
@@ -24,22 +24,22 @@ const more: [string, string][] = [
           <h3>{full}. <span class="cam">{cam}</span></h3>
           <p>{more[i][0]}</p>
           <p class="mute small" style="margin:0"><b>Sách hợp:</b> {more[i][1]}</p>
-          <a class="small" href={`/library?lv=${encodeURIComponent(short)}#tat-ca`}>Xem sách ở mức này →</a>
+          <a class="small" href={`/library?lv=${encodeURIComponent(short)}#tat-ca`}>Xem sách ở trình độ này →</a>
         </div>
       </div>
     ))}
   </div>
   <h2>Mẹo kiểm tra nhanh tại nhà: quy tắc năm ngón tay</h2>
-  <p>Mẹ mở một trang bất kỳ ở giữa sách và cho con đọc thử nha. Gặp từ nào con chưa đọc được hoặc chưa hiểu thì mẹ con mình gập một ngón tay.</p>
+  <p>Mẹ mở một trang bất kỳ ở giữa sách và cho con đọc thử. Mỗi từ con chưa đọc được hoặc chưa hiểu thì gập một ngón tay.</p>
   <ul>
     <li><b>0 đến 1 ngón:</b> sách dễ, con đọc một mình cho vui là hợp nhất.</li>
     <li><b>2 đến 3 ngón:</b> vừa sức, con đọc và mẹ ngồi cạnh nghe, chỉnh giúp con.</li>
-    <li><b>4 đến 5 ngón:</b> còn hơi khó, mẹ đọc cho con nghe trước nhé.</li>
+    <li><b>4 đến 5 ngón:</b> còn khó, mẹ nên đọc cho con nghe trước.</li>
   </ul>
   <h2>Con chưa tự đọc thì sao?</h2>
-  <p>Không sao đâu mẹ. Lúc này mẹ là người đọc chính, cứ chọn sách theo tuổi và theo điều con thích nha. Level của con lúc này là level nghe: con hiểu được bao nhiêu khi mẹ đọc và chỉ tranh cho con.</p>
-  <p>Mẹ vẫn chưa chắc con ở mức nào? Mẹ nhờ Mama pick, hoặc nhắn Mama một câu, Mama chọn giúp mẹ nhé.</p>
-  <div class="row" style="margin-top:20px"><a class="btn p" href="/library#mama-pick">Nhờ Mama pick</a><a class="btn" href="/library#tat-ca">Xem tất cả sách</a></div>
+  <p>Lúc này mẹ là người đọc chính, mẹ chọn sách theo tuổi và theo điều con thích. Level của con lúc này là level nghe: con hiểu được bao nhiêu khi mẹ đọc và chỉ tranh cho con.</p>
+  <p>Nếu chưa chắc trình độ của con, mẹ có thể nhờ Mama chọn sách giúp.</p>
+  <div class="row" style="margin-top:20px"><a class="btn p" href="/library?pick=1">Nhờ Mama chọn sách</a><a class="btn" href="/library#tat-ca">Xem tất cả sách</a></div>
 </div></article>
 </Base>
 <style>

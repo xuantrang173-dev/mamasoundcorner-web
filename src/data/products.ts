@@ -61,13 +61,13 @@ export const FREE = [
 ];
 
 export const LEVELS = [
-  { n: 1, title: 'Mẹ chưa biết IPA', desc: 'Mẹ muốn bắt đầu từ gốc: học cách đọc phiên âm và phát âm cho đúng trước đã.',
-    guide: 'Mẹ đi theo lộ trình 30 ngày, có video 44 âm IPA và khẩu hình, mỗi ngày một chút thôi nha. Song song đó, mẹ đọc cho con bộ truyện có sẵn IPA phần mẹ đọc, và tô màu cùng con theo worksheet có Mama guideline nhé.',
+  { n: 1, title: 'Mẹ chưa nắm cách phát âm tiếng Anh theo phiên âm', desc: 'Mẹ bắt đầu từ gốc: học cách đọc phiên âm và phát âm đúng.',
+    guide: 'Mẹ đi theo lộ trình 30 ngày, có video 44 âm IPA và khẩu hình, mỗi ngày một chút. Song song, mẹ đọc cho con bộ truyện có sẵn IPA phần mẹ đọc, và tô màu cùng con theo worksheet có Mama guideline.',
     products: ['combo-dong-hanh-thang-12', 'lo-trinh-phat-am-30-ngay', 'little-feelings', 'little-voice', 'worksheet-84-trang'], library: false },
-  { n: 2, title: 'Mẹ biết IPA nhưng lâu không dùng', desc: 'Mẹ không cần học lại IPA từ đầu đâu, chỉ cần dùng lại thường xuyên là nhớ ngay.',
-    guide: "Mẹ đọc cho con những cuốn có sẵn IPA để ôn lại mỗi ngày nha: bộ truyện Little Feelings, Little Voice, và sách trong Mama's Library có kèm từ khóa IPA.",
+  { n: 2, title: 'Mẹ biết cách phát âm nhưng chưa tự tin', desc: 'Mẹ không cần học lại IPA từ đầu, chỉ cần luyện thường xuyên để tự tin hơn.',
+    guide: "Mẹ đọc cho con những cuốn có sẵn IPA để ôn lại mỗi ngày: bộ truyện Little Feelings, Little Voice, và sách trong Mama's Library có kèm từ khóa IPA.",
     products: ['little-feelings', 'little-voice'], library: true },
-  { n: 3, title: 'Mẹ ổn tiếng Anh, chưa biết cách đồng hành', desc: 'Mẹ đọc tốt rồi, chỉ chưa biết đọc cùng con thế nào cho con thích và tiến bộ.',
-    guide: "Mẹ chọn sách ngoại văn trong Mama's Library theo tuổi và mức đọc của con, hoặc nhờ Mama chọn giúp nha. Cuốn nào cũng có sẵn hướng dẫn: cách đọc theo tuổi, câu hỏi mẹ hỏi con, phần con đọc mẹ chỉnh.",
+  { n: 3, title: 'Mẹ có thể sử dụng tiếng Anh tự tin nhưng chưa biết cách đồng hành', desc: 'Mẹ đọc tốt, nhưng chưa biết đọc cùng con thế nào để con thích và tiến bộ.',
+    guide: "Mẹ chọn sách ngoại văn trong Mama's Library theo tuổi và trình độ của con, hoặc nhờ Mama chọn giúp. Cuốn nào cũng có sẵn hướng dẫn: cách đọc theo tuổi, câu hỏi mẹ hỏi con, phần con đọc mẹ chỉnh.",
     products: [], library: true },
 ];

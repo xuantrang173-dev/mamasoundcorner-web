@@ -12,7 +12,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
 ---
 <Base title={p.title} description={`${p.short} ${p.fit}`}>
 <section class="band"><div class="wrap">
-  <p><a href="/goc-hoc">← Góc học của mẹ</a></p>
+  <div class="crumb"><a href="/goc-hoc">← Góc học của mẹ</a><a class="pickbtn" href="/library?pick=1">Nhờ Mama chọn sách</a></div>
   <div class="detail">
     <div>
       {p.images?.length ? (<>
@@ -40,7 +40,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
           ))}
         </div>
       ) : (
-        <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)}{p.unit} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Mẹ nhắn Mama để hỏi giá nha'}</p>
+        <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)}{p.unit} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Nhắn Mama để báo giá'}</p>
       )}
       <div class="row">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}>Nhắn Mama hỏi thêm</a></div>
       {p.video && <>

@@ -29,33 +29,46 @@ for (const b of books) b.tp.forEach((x, i) => {
 const ages = AGES.filter((a) => books.some((b) => b.age.includes(a)));
 const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }).replace(/</g, '\\u003c');
 ---
-<section class="band mp" id="mama-pick"><div class="wrap">
-  <h2 style="margin:0 0 6px">Nhờ Mama pick sách giúp</h2>
-  <p class="mute" style="margin:0 0 18px">Mẹ chọn vài ý dưới đây là Mama chọn sẵn cho mẹ một bộ sách đang có trên kệ, hợp với con nha. Cuốn nào mẹ chưa ưng thì bỏ ra, rồi thêm cả bộ vào giỏ là xong nhé.</p>
-  <div class="card mp-form">
+<dialog class="mp-dlg" id="mpDlg" aria-labelledby="mpDlgT">
+  <div class="mp-head"><h2 id="mpDlgT">Nhờ Mama chọn sách</h2><button type="button" class="mp-x" id="mpClose" aria-label="Đóng">×</button></div>
+  <p class="mute" style="margin:0 0 16px">Mẹ chọn vài thông tin dưới đây, Mama sẽ gợi ý một bộ sách phù hợp với con từ những cuốn đang có trên kệ.</p>
+  <div class="mp-form">
     <div class="fg"><b>Con mấy tuổi?</b><div class="row">{ages.map((a) => <button type="button" class="chip" data-g="age" data-v={a}>{a} tuổi</button>)}</div></div>
     <div class="fg"><b>Bé trai hay bé gái? <span class="mute">không bắt buộc</span></b><div class="row">{['Bé trai', 'Bé gái'].map((g) => <button type="button" class="chip" data-g="sex" data-v={g}>{g}</button>)}</div></div>
     <div class="fg"><b>Con thích gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{interests.map(([l]) => <button type="button" class="chip" data-g="like" data-v={l}>{l}</button>)}<button type="button" class="chip" data-g="like" data-v="__rand">Ngẫu nhiên, Mama chọn giúp</button></div></div>
     <div class="fg"><b>Mẹ đang cần gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{NEEDS.map((n) => <button type="button" class="chip" data-g="need" data-v={n}>{n}</button>)}</div></div>
     <div class="fg"><b>Ngân sách của mẹ</b><div class="row">{BUDGETS.map(([l], i) => <button type="button" class:list={['chip', i === 1 && 'on']} data-g="budget" data-v={String(i)}>{l}</button>)}</div></div>
-    <div class="row"><button type="button" class="btn p" id="mpGo">Mama chọn giúp mình nha</button></div>
   </div>
-  <div class="mp-res" id="mpRes" hidden>
+  <div class="mp-foot"><button type="button" class="btn p" id="mpGo">Xem sách Mama chọn</button></div>
+</dialog>
+<section class="band mp" id="mama-pick" hidden><div class="wrap">
+  <div class="mp-res" id="mpRes">
+    <h2 style="margin:0 0 6px">Sách Mama chọn cho mẹ</h2>
     <p class="mp-sum" id="mpSum" aria-live="polite"></p>
     <div class="mp-list" id="mpList"></div>
     <p class="mp-note" id="mpNote" hidden></p>
     <div class="row">
       <button type="button" class="btn p" id="mpAdd">Thêm cả bộ vào giỏ</button>
       <button type="button" class="btn" id="mpAgain">Đổi bộ khác</button>
-      <a class="btn" id="mpMsg" href="#messenger">Nhắn Mama xem giúp bộ này</a>
+      <button type="button" class="btn" data-open-pick>Chọn lại</button>
+      <a class="btn" id="mpMsg" href="#messenger">Nhắn Mama xem giúp</a>
     </div>
-    <p class="small mute" style="margin:10px 0 0">Mama chọn dựa trên tuổi, nhu cầu và chủ đề Mama ghi cho từng cuốn, mẹ bấm vào tên sách để xem kỹ hơn trước khi đặt nha.</p>
+    <p class="small mute" style="margin:10px 0 0">Mẹ có thể bấm × để bỏ cuốn chưa phù hợp, hoặc bấm vào tên sách để xem chi tiết trước khi đặt.</p>
   </div>
 </div></section>
 <script type="application/json" id="mpData" set:html={data} />
 <style>
   .mp{background:#f6ece6}
-  .mp-form{display:grid;gap:18px;padding:20px}
+  .mp-dlg{border:0;border-radius:18px;padding:0;width:min(640px,94vw);max-height:90vh;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(58,36,48,.3)}
+  .mp-dlg::backdrop{background:rgba(58,36,48,.45)}
+  .mp-dlg[open]{display:flex;flex-direction:column}
+  .mp-dlg > *{padding-left:22px;padding-right:22px}
+  .mp-head{display:flex;justify-content:space-between;align-items:center;padding-top:18px}
+  .mp-head h2{margin:0;font-size:22px}
+  .mp-x{border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--mute);padding:4px 8px}
+  .mp-form{display:grid;gap:18px;overflow:auto;padding-bottom:8px}
+  .mp-foot{padding-top:12px;padding-bottom:18px;border-top:1px solid var(--line)}
+  .mp-foot .btn{width:100%}
   .fg b{display:block;font-size:15px;margin-bottom:8px}
   .fg b .mute{font-weight:400;font-size:13px}
   .row{gap:8px}
@@ -63,7 +76,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
   .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
   textarea{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font:inherit;font-size:15px;resize:vertical;background:#fff;color:var(--ink)}
   textarea:focus{outline:0;border-color:var(--rose)}
-  .mp-res{margin-top:22px;scroll-margin-top:90px}
+  .mp{scroll-margin-top:70px}
   .mp-sum{font-size:17px;margin:0 0 12px}
   .mp-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:14px}
   .mp-list :global(.mi){display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
@@ -73,12 +86,12 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
   .mp-list :global(.mi .pr){display:block;color:var(--rose);font-weight:600;font-size:14px;margin-top:2px}
   .mp-list :global(.mi button){border:0;background:none;font-size:22px;line-height:1;color:var(--mute);cursor:pointer;padding:6px}
   .mp-note{background:#f3e2b5;border-radius:10px;padding:10px 14px}
-  @media (max-width:760px){.mp-form{padding:14px;gap:14px}.chip{font-size:13px;padding:5px 11px}}
+  @media (max-width:760px){.mp-dlg{width:100vw;max-width:100vw;max-height:92vh;margin:auto 0 0;border-radius:18px 18px 0 0}.mp-dlg > *{padding-left:16px;padding-right:16px}.mp-form{gap:14px}.chip{font-size:13px;padding:5px 11px}}
 </style>
 <script>
   import { getCart, setCart, toast } from '../scripts/client';
   type B = { k: string; s: string; t: string; img: string; p: number; age: string[]; need: string[]; lv: string[]; tp: string[]; tpd: string[] };
-  const root = document.getElementById('mama-pick');
+  const root = document.getElementById('mpDlg') as HTMLDialogElement | null, sec = document.getElementById('mama-pick')!;
   const raw = document.getElementById('mpData');
   if (root && raw) {
     const { books, budgets, interests } = JSON.parse(raw.textContent!) as { books: B[]; budgets: [string, number, number][]; needs: string[]; interests: [string, string[]][] };
@@ -140,24 +153,30 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
       }
       const kid = sel.sex ? sel.sex.toLowerCase() : 'con', ageTxt = age ? `${kid} ${age} tuổi` : kid;
       $('mpSum').innerHTML = '';
-      $('mpSum').append(out.length ? `Mama chọn cho ${ageTxt} ${out.length} cuốn nè, tổng cộng ` : 'Tiếc quá, kệ sách hiện chưa có cuốn nào hợp rồi mẹ ơi. ');
+      $('mpSum').append(out.length ? `Mama chọn cho ${ageTxt} ${out.length} cuốn, tổng cộng ` : 'Hiện kệ sách chưa có cuốn phù hợp. ');
       if (out.length) { const b = document.createElement('b'); b.textContent = vnd(sum); $('mpSum').append(b, '.'); }
       const note = $('mpNote');
       const short = sum < lo;
       note.hidden = !short;
-      note.textContent = short ? (out.length ? `Kệ sách đang có ${out.length} cuốn hợp thôi, chưa tới mức ${bl}. Mẹ muốn chờ đợt sách mới thì nhắn Mama nhé.` : `Mẹ thử bỏ bớt vài ý hoặc chọn độ tuổi khác, hay nhắn Mama nha. Tối thứ 6 nào cũng có sách mới lên kệ đó.`) : '';
+      note.textContent = short ? (out.length ? `Kệ sách hiện có ${out.length} cuốn phù hợp, chưa đến mức ${bl}. Mẹ có thể nhắn Mama để chờ đợt sách mới.` : `Mẹ thử bỏ bớt vài lựa chọn, chọn độ tuổi khác, hoặc nhắn Mama. Sách mới lên kệ vào tối thứ 6 hằng tuần.`) : '';
       ($('mpAdd') as HTMLButtonElement).disabled = !out.length;
       ask = `Chào Mama, mình nhờ Mama pick sách: ${ageTxt}${likes.length ? ', thích ' + likes.join(', ').toLowerCase() : rand ? ', sở thích để Mama chọn ngẫu nhiên' : ''}${need.size ? ', cần ' + [...need].join(', ').toLowerCase() : ''}, ngân sách ${bl}.` +
         (out.length ? `\nWeb gợi ý:\n${out.map((b, i) => `${i + 1}. ${b.t} (${b.k}) – ${vnd(b.p)}`).join('\n')}\nTổng: ${vnd(sum)}` : '') + '\nMama xem giúp mình bộ này hợp chưa nhé.';
       ($('mpMsg') as HTMLAnchorElement).href = cfg?.fanpage ? `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(ask)}` : '#messenger';
-      $('mpRes').hidden = false;
     };
-    $('mpGo').addEventListener('click', () => { drop = new Set(); jitter = 0.5; run(); $('mpRes').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
-    $('mpAgain').addEventListener('click', () => { drop = new Set(shown.map((b) => b.k)); jitter = 2.5; run(); if (!shown.length) { drop = new Set(); run(); toast('Kệ sách hết cuốn hợp khác rồi, Mama đưa lại bộ cũ cho mẹ nhé'); } });
+    $('mpGo').addEventListener('click', () => { drop = new Set(); jitter = 0.5; run(); root.close(); sec.hidden = false; sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    // Nút "Nhờ Mama chọn sách" ở bất kỳ đâu trên trang mở bảng câu hỏi
+    const open = () => { if (!root.open) root.showModal(); };
+    document.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('[data-open-pick]')) { e.preventDefault(); open(); } });
+    $('mpClose').addEventListener('click', () => root.close());
+    root.addEventListener('click', (e) => { if (e.target === root) root.close(); });
+    // Đến từ trang sách khác (/library?pick=1) thì mở luôn
+    if (new URLSearchParams(location.search).has('pick') || location.hash === '#mama-pick') open();
+    $('mpAgain').addEventListener('click', () => { drop = new Set(shown.map((b) => b.k)); jitter = 2.5; run(); if (!shown.length) { drop = new Set(); run(); toast('Kệ sách chưa có thêm cuốn phù hợp, Mama giữ lại bộ cũ'); } });
     $('mpAdd').addEventListener('click', () => {
       const c = getCart(); let n = 0;
       for (const b of shown) if (!c.some((x) => x.k === b.k)) { c.push({ k: b.k, t: b.t, sub: `Mama's Library · ${b.k} · Mama pick`, p: b.p, col: '#b5646d' }); n++; }
-      setCart(c); toast(n ? `Mama đã thêm ${n} cuốn vào giỏ cho mẹ rồi nha (${c.length} món)` : 'Mấy cuốn này có trong giỏ của mẹ rồi nha');
+      setCart(c); toast(n ? `Đã thêm ${n} cuốn vào giỏ (${c.length} món)` : 'Các cuốn này đã có trong giỏ');
     });
   }
 </script>
