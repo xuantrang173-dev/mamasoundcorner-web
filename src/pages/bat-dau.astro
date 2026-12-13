@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { LEVELS, PRODUCTS } from '../data/products';
+import { vnd } from '../data/site';
 const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
 ---
 <Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
@@ -19,7 +20,7 @@ const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
         {l.products.length > 0 && <>
           <p style="margin:14px 0 6px"><b>Học liệu cho mẹ</b> (bấm để xem chi tiết)</p>
           <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px">
-            {l.products.map((s) => <a class="card pl" href={`/goc-hoc/${s}`}><b>{P[s].title}</b><span class="go">Xem chi tiết →</span></a>)}
+            {l.products.map((s) => <a class:list={['card pl', P[s].oldPrice && 'deal']} href={`/goc-hoc/${s}`}>{P[s].oldPrice && <span class="tag s">Ưu đãi tháng 12 · tiết kiệm {vnd(P[s].oldPrice! - P[s].price!)}</span>}<b>{P[s].title}</b>{P[s].oldPrice && <span class="small"><b style="color:var(--rose)">{vnd(P[s].price!)}</b> <s class="mute">{vnd(P[s].oldPrice!)}</s></span>}<span class="go">Xem chi tiết →</span></a>)}
           </div></>}
         <p style="margin:16px 0 6px"><b>Chọn sách cho con</b></p>
         <p style="margin-top:0">Vào Mama's Library, lọc theo tuổi và level của con. <a href="/library/chon-sach-theo-level">Chưa rõ con ở trình độ nào? Đọc bài chọn sách theo level của con</a></p>
@@ -28,7 +29,7 @@ const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
     ))}
   </div>
 </div></section>
-<style>.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}</style>
+<style>.pl.deal{border-color:var(--rose);background:color-mix(in srgb,var(--roseBg) 45%,var(--card))}.pl .tag{align-self:flex-start}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}</style>
 </Base>
 <script>
   const cfg = (window as any).__MSC__;

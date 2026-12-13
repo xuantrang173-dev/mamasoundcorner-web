@@ -48,7 +48,7 @@ export const PRODUCTS: Product[] = [
     steps: ['In 1 trang, mẹ con cùng ngồi tô.', 'Mẹ đọc từ khóa có IPA và chỉ vào hình.', 'Dùng câu trong Mama guideline, tick câu mẹ đã nói được.', 'Khen con: "Good job, baby!"'],
     color: '#6f9a55',
     sentences: [['What is this, sweetie?', '/wɒt ɪz ðɪs, ˈswiː.ti/', 'Đây là gì con nhỉ?'], ['Color the dog brown!', '/ˈkʌl.ər ðə dɒɡ braʊn/', 'Tô con chó màu nâu đi!'], ['Can you say woof woof?', '/kæn juː seɪ wʊf wʊf/', 'Con nói gâu gâu được không?']] },
-  { slug: 'combo-dong-hanh-thang-12', facts: { who: 'Mẹ level 1–2', age: 'Bé 1–6 tuổi', result: 'Mẹ học phát âm, có sẵn truyện và worksheet dùng cùng con', format: 'PDF trọn bộ + lộ trình 30 ngày' }, images: ['/img/sp/lv-twinkle-1.webp', '/img/sp/lf-benny-1.webp', '/img/sp/ws-1.webp', '/img/sp/dt-1.webp'], title: 'Combo Đồng hành tháng 12', short: 'Lộ trình phát âm + 20 cuốn truyện + worksheet. Ưu đãi đến hết 31/12.', level: 'Level 1–2',
+  { slug: 'combo-dong-hanh-thang-12', facts: { who: 'Mẹ level 1, chưa biết IPA', age: 'Bé 1–6 tuổi', result: 'Mẹ học phát âm, có sẵn truyện và worksheet dùng cùng con', format: 'PDF trọn bộ + lộ trình 30 ngày' }, images: ['/img/sp/lv-twinkle-1.webp', '/img/sp/lf-benny-1.webp', '/img/sp/ws-1.webp', '/img/sp/dt-1.webp'], title: 'Combo Đồng hành tháng 12', short: 'Lộ trình phát âm + 20 cuốn truyện + worksheet. Ưu đãi đến hết 31/12.', level: 'Level 1',
     fit: 'Mẹ muốn vừa học phát âm vừa có sẵn truyện và worksheet để dùng cùng con.',
     inside: ['Lộ trình tự học phát âm 30 ngày', '10 cuốn Little Feelings', '10 cuốn Little Voice', 'Worksheet 84 trang', 'Ebook hướng dẫn phát âm'],
     steps: ['Mẹ học phát âm mỗi ngày theo lộ trình.', 'Tối đọc 1 cuốn truyện hoặc hát 1 bài cùng con.', 'Cuối tuần tô 1 trang worksheet.'], price: 325000, oldPrice: 640000, color: '#8a5a3c',
@@ -63,7 +63,7 @@ export const FREE = [
 export const LEVELS = [
   { n: 1, title: 'Mẹ chưa biết IPA', desc: 'Mẹ muốn bắt đầu từ gốc: học cách đọc phiên âm và phát âm đúng trước.',
     guide: 'Đi theo lộ trình 30 ngày với video 44 âm IPA và khẩu hình. Song song, đọc cho con bộ truyện có IPA phần mẹ đọc và tô màu cùng con theo worksheet có Mama guideline.',
-    products: ['lo-trinh-phat-am-30-ngay', 'little-feelings', 'little-voice', 'worksheet-84-trang'], library: false },
+    products: ['combo-dong-hanh-thang-12', 'lo-trinh-phat-am-30-ngay', 'little-feelings', 'little-voice', 'worksheet-84-trang'], library: false },
   { n: 2, title: 'Mẹ biết IPA nhưng lâu không dùng', desc: 'Mẹ không cần học lại IPA từ đầu, chỉ cần dùng lại thường xuyên.',
     guide: "Đọc sách có IPA sẵn để dùng lại hằng ngày: bộ truyện Little Feelings, Little Voice, và sách trong Mama's Library kèm từ khóa có IPA.",
     products: ['little-feelings', 'little-voice'], library: true },
