@@ -27,6 +27,13 @@ export const LEVELS: [string, string, string, string[]][] = [
   ['Đọc được truyện ngắn', 'Bé đọc được truyện ngắn', 'Movers', ['Movers']],
   ['Đọc và hiểu nội dung', 'Bé có thể đọc và hiểu nội dung', 'Flyers trở lên', ['Flyers', 'B1', 'B2']],
 ];
+/** Mô tả từng trình độ (cùng thứ tự LEVELS): [con thường làm được, sách hợp]. */
+export const LEVEL_INFO: [string, string][] = [
+  ['Con chưa đọc chữ. Con thích nghe mẹ đọc, chỉ vào tranh và nhắc lại vài từ đơn.', 'Sách bìa cứng, sách lật mở, sách có bài hát, chữ to và ít chữ'],
+  ['Con biết các từ quen thuộc như màu sắc, con vật, đồ vật, và hiểu những câu rất ngắn khi có tranh đi kèm.', 'Sách tranh ít chữ, câu lặp đi lặp lại, sách tập đọc phonics'],
+  ['Con hiểu một câu chuyện ngắn có tranh, tự đọc được vài câu và kể lại theo cách của con.', 'Sách tranh nhiều chữ hơn, truyện có vần, early reader'],
+  ['Con tự đọc được truyện ngắn hay sách chia chương mỏng, hiểu chuyện gì đã xảy ra và vì sao.', 'Early reader, chapter book mỏng, truyện dài hơn'],
+];
 /** Các nhóm level (theo LEVELS) của một cuốn, giữ thứ tự từ dễ đến khó. */
 export const levelsOf = (kid: string[]) => LEVELS.filter(([, , , vs]) => vs.some((v) => kid.includes(v)));
 
