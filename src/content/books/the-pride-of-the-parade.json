@@ -1,0 +1,150 @@
+{
+  "title": "Disney: The Pride of the Parade",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, bìa sau có dán nhãn mã vạch trắng; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0035",
+  "series": "Disney Mickey & Friends",
+  "images": [
+    "/img/library/ML-0035/1.webp",
+    "/img/library/ML-0035/2.webp",
+    "/img/library/ML-0035/3.webp",
+    "/img/library/ML-0035/4.webp",
+    "/img/library/ML-0035/5.webp",
+    "/img/library/ML-0035/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Lính cứu hỏa",
+    "Lễ hội",
+    "Lòng dũng cảm"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Mickey, Goofy, Donald và ba cháu Huey, Dewey, Louie"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Lucy Geist"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Sue DiCicco"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Dalmatian Press, Franklin, Tennessee (2011)"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách tranh bìa cứng khổ vuông, độ tuổi in trên sách: từ 3 tuổi"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4530-5073-6"
+    }
+  ],
+  "aboutText": "Truyện tranh Disney do Dalmatian Press phát hành ở Mỹ, kể về ngày hội Town Day của thị trấn nơi Mickey và các bạn sống. Truyện dài hơn sách tập đọc, có nhiều hội thoại, rất hợp để ba mẹ đọc to cho bé nghe hoặc để bé lớn tự đọc.",
+  "hook": "Cả thị trấn chuẩn bị cho lễ diễu hành Town Day. Goofy được giao lái chiếc xe cứu hỏa cổ, và chính Goofy lại trở thành niềm tự hào của cả buổi diễu hành!",
+  "story": "Mickey, Goofy và ba cháu của Donald sơn sửa chiếc xe cứu hỏa cổ để mang ra diễu hành. Trong lúc làm, Goofy kể chuyện ngày xưa đội cứu hỏa đã dập tắt đám cháy rừng. Ngày Town Day, cả thị trấn đổ ra đường, các bạn nhỏ được ngồi phía sau xe. Và khi có chuyện bất ngờ xảy ra, Goofy đã trở thành người hùng. Ông thị trưởng trao cho Goofy dải ruy băng xanh vì lòng dũng cảm: \"You were the pride of the parade!\"",
+  "gives": [
+    "Câu chuyện về lòng dũng cảm và tinh thần giúp đỡ cộng đồng.",
+    "Từ vựng về lính cứu hỏa và lễ hội: fire engine, parade, mayor, ribbon.",
+    "Nhiều hội thoại giữa các nhân vật Disney quen thuộc.",
+    "Tranh lớn, nhiều chi tiết để ba mẹ hỏi đáp cùng con."
+  ],
+  "keywords": [
+    {
+      "word": "parade",
+      "ipa": "/pəˈreɪd/",
+      "vi": "cuộc diễu hành"
+    },
+    {
+      "word": "fire engine",
+      "ipa": "/ˈfaɪɚ ˌen.dʒɪn/",
+      "vi": "xe cứu hỏa"
+    },
+    {
+      "word": "firefighter",
+      "ipa": "/ˈfaɪɚˌfaɪ.t̬ɚ/",
+      "vi": "lính cứu hỏa"
+    },
+    {
+      "word": "float",
+      "ipa": "/floʊt/",
+      "vi": "xe hoa diễu hành"
+    },
+    {
+      "word": "mayor",
+      "ipa": "/ˈmeɪ.ɚ/",
+      "vi": "thị trưởng"
+    },
+    {
+      "word": "hero",
+      "ipa": "/ˈhɪr.oʊ/",
+      "vi": "người hùng"
+    },
+    {
+      "word": "ribbon",
+      "ipa": "/ˈrɪb.ən/",
+      "vi": "ruy băng"
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "vi": "dũng cảm"
+    }
+  ],
+  "sound": "\"Parade\" nhấn âm thứ hai: /pəˈreɪd/ (\"pờ-RÂY-đ\"), âm đầu đọc nhẹ, nhớ bật \"d\" ở cuối.",
+  "questions": [
+    {
+      "en": "What does Goofy drive in the parade?",
+      "ipa": "/wʌt dʌz ˈɡuː.fi draɪv ɪn ðə pəˈreɪd/",
+      "vi": "Goofy lái gì trong buổi diễu hành?"
+    },
+    {
+      "en": "Who is the hero?",
+      "ipa": "/huː ɪz ðə ˈhɪr.oʊ/",
+      "vi": "Ai là người hùng?"
+    },
+    {
+      "en": "What does the mayor give Goofy?",
+      "ipa": "/wʌt dʌz ðə ˈmeɪ.ɚ ɡɪv ˈɡuː.fi/",
+      "vi": "Ông thị trưởng tặng Goofy cái gì?"
+    },
+    {
+      "en": "What do firefighters do?",
+      "ipa": "/wʌt duː ˈfaɪɚˌfaɪ.t̬ɚz duː/",
+      "vi": "Lính cứu hỏa làm những việc gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc tóm tắt từng trang, con chỉ và gọi tên: Mickey, Goofy, fire engine, parade."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc từng đoạn, rồi kể lại vì sao Goofy được gọi là \"the pride of the parade\"."
+    }
+  ],
+  "activities": [
+    "Làm xe cứu hỏa bằng hộp giấy, tổ chức một buổi \"parade\" nhỏ quanh nhà.",
+    "Làm ruy băng xanh bằng giấy tặng một người trong nhà vừa làm việc tốt, nói \"You are my hero!\".",
+    "Kể cho con nghe số điện thoại cứu hỏa 114 và cách giữ an toàn khi có cháy."
+  ]
+}
