@@ -1,0 +1,138 @@
+{
+  "title": "Blaze and the Monster Machines: Welcome to Axle City",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, góc bìa sau trầy nhẹ; ruột sạch, màu tươi, đủ trang. Sách thuộc bộ Me Reader, chỉ có sách, không kèm máy đọc.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0036",
+  "series": "Nickelodeon Me Reader",
+  "images": [
+    "/img/library/ML-0036/1.webp",
+    "/img/library/ML-0036/2.webp",
+    "/img/library/ML-0036/3.webp",
+    "/img/library/ML-0036/4.webp",
+    "/img/library/ML-0036/5.webp",
+    "/img/library/ML-0036/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Xe cộ",
+    "Đua xe",
+    "Khoa học"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Blaze and the Monster Machines, chú xe tải quái vật Blaze và cậu bé AJ của kênh Nickelodeon"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), dòng Me Reader"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
+    }
+  ],
+  "aboutText": "Blaze and the Monster Machines là phim hoạt hình của Nickelodeon dạy trẻ về khoa học, công nghệ, kỹ thuật và toán (STEM) qua những cuộc đua xe tải quái vật. Mỗi cuốn đều lồng một khái niệm khoa học; cuốn này giới thiệu từ \"trajectory\" (quỹ đạo). Bé mê xe sẽ rất thích.",
+  "hook": "Blaze và AJ đưa con đi một vòng thành phố Axle City: ghé tiệm sửa xe của Gabby, chào bạn bè, rồi lao vào cuộc đua lớn. Muốn thắng, Blaze phải chọn đúng quỹ đạo!",
+  "story": "Blaze và người bạn lái xe AJ giới thiệu thành phố Axle City. Ở tiệm Axle City Garage and Truck Wash, hai bạn ghé chào Gabby, cô thợ máy sửa được mọi thứ. Rồi cả thành phố kéo nhau đến đường đua: \"On your mark, get set, GO!\" Để vượt qua cú nhảy dốc, Blaze cần đi đúng trajectory, tức là đường bay của chiếc xe, để lao thẳng về vạch đích.",
+  "gives": [
+    "Làm quen khái niệm khoa học đơn giản (trajectory, quỹ đạo) qua câu chuyện đua xe.",
+    "Từ vựng về xe cộ và thành phố: garage, mechanic, race, finish line.",
+    "Câu ngắn, chữ rõ, hợp cho bé tập đọc.",
+    "Nhân vật được nhiều bé trai yêu thích, dễ tạo hứng thú đọc sách."
+  ],
+  "keywords": [
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "vi": "xe tải"
+    },
+    {
+      "word": "race",
+      "ipa": "/reɪs/",
+      "vi": "cuộc đua"
+    },
+    {
+      "word": "garage",
+      "ipa": "/ɡəˈrɑːʒ/",
+      "vi": "ga-ra, tiệm sửa xe"
+    },
+    {
+      "word": "mechanic",
+      "ipa": "/məˈkæn.ɪk/",
+      "vi": "thợ máy"
+    },
+    {
+      "word": "ramp",
+      "ipa": "/ræmp/",
+      "vi": "dốc nhảy"
+    },
+    {
+      "word": "trajectory",
+      "ipa": "/trəˈdʒek.tɚ.i/",
+      "vi": "quỹ đạo, đường bay"
+    },
+    {
+      "word": "finish line",
+      "ipa": "/ˈfɪn.ɪʃ laɪn/",
+      "vi": "vạch đích"
+    },
+    {
+      "word": "crowd",
+      "ipa": "/kraʊd/",
+      "vi": "đám đông"
+    }
+  ],
+  "sound": "\"Garage\" giọng Mỹ đọc /ɡəˈrɑːʒ/ (\"gờ-RÁZH\"), nhấn âm sau và kết thúc bằng âm /ʒ/ như trong \"vision\"; giọng Anh thường đọc /ˈɡær.ɑːʒ/.",
+  "questions": [
+    {
+      "en": "What color is Blaze?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz bleɪz/",
+      "vi": "Blaze màu gì?"
+    },
+    {
+      "en": "Who can fix anything?",
+      "ipa": "/huː kæn fɪks ˈen.i.θɪŋ/",
+      "vi": "Ai sửa được mọi thứ?"
+    },
+    {
+      "en": "What is a trajectory?",
+      "ipa": "/wʌt ɪz ə trəˈdʒek.tɚ.i/",
+      "vi": "Trajectory là gì?"
+    },
+    {
+      "en": "Who wins the race?",
+      "ipa": "/huː wɪnz ðə reɪs/",
+      "vi": "Ai thắng cuộc đua?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, con chỉ và gọi tên màu của từng chiếc xe, cùng hô \"On your mark, get set, GO!\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc, rồi làm thí nghiệm nhỏ: thả xe đồ chơi xuống dốc với độ cao khác nhau để xem \"trajectory\" thay đổi thế nào."
+    }
+  ],
+  "activities": [
+    "Làm dốc bằng bìa cứng, thả xe đồ chơi và đo xem xe bay xa bao nhiêu.",
+    "Chơi đua xe đồ chơi, cả nhà cùng hô \"On your mark, get set, GO!\".",
+    "Vẽ bản đồ thành phố Axle City của con: garage, race track, truck wash."
+  ]
+}
