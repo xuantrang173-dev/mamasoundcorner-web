@@ -1,0 +1,140 @@
+{
+  "title": "Let's Learn... ABCs",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "nhu-moi",
+  "conditionNote": "Sách bìa cứng gần như mới, ruột sạch, màu tươi.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0024",
+  "series": "Bendon · Let's Learn",
+  "images": [
+    "/img/library/ML-0024/1.webp",
+    "/img/library/ML-0024/2.webp",
+    "/img/library/ML-0024/3.webp",
+    "/img/library/ML-0024/4.webp",
+    "/img/library/ML-0024/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Bảng chữ cái",
+    "Động vật",
+    "Từ vựng đầu đời"
+  ],
+  "about": [
+    {
+      "label": "Minh họa",
+      "value": "Rebecca Strong"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Bendon (Ashland, Ohio, Mỹ)"
+    },
+    {
+      "label": "Năm",
+      "value": "2022"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ vuông, ruột giấy dày, mỗi chữ cái một tranh và một từ"
+    }
+  ],
+  "aboutText": "Bendon là nhà xuất bản Mỹ chuyên sách hoạt động và sách học sớm cho bé, bán rộng rãi ở các siêu thị và hiệu sách gia đình. Cuốn Let's Learn... ABCs đi qua 26 chữ cái, mỗi chữ in hoa và in thường cạnh một con vật hoặc đồ vật gần gũi, tranh phẳng màu tươi, rõ nét, rất hợp cho bé mới làm quen tiếng Anh.",
+  "hook": "Cuốn bảng chữ cái đầu tiên cho bé: 26 chữ cái in to, mỗi chữ một con vật dễ thương như cá sấu, chó đốm, cú mèo, chim cánh cụt, ngựa vằn.",
+  "story": "Từ A đến Z, mỗi trang là một chữ cái in hoa và in thường thật to, kèm một hình minh họa và một từ tiếng Anh: Dd là Dog, Ee là Elephant, Ff là Fish, Oo là Owl, Pp là Penguin, Yy là Yarn, Zz là Zebra. Không có cốt truyện, chỉ có chữ, tranh và từ, để mẹ và bé cùng chỉ, cùng gọi tên.",
+  "gives": [
+    "Nhận mặt 26 chữ cái, cả in hoa và in thường.",
+    "Học một từ tiếng Anh đầu tiên cho mỗi chữ cái.",
+    "Bìa cứng chắc chắn, bé tự cầm và lật được.",
+    "Tranh màu tươi, nét đơn giản, phù hợp mắt bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "letter",
+      "ipa": "/ˈlet̬.ɚ/",
+      "vi": "chữ cái"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    },
+    {
+      "word": "elephant",
+      "ipa": "/ˈel.ə.fənt/",
+      "vi": "con voi"
+    },
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "con cá"
+    },
+    {
+      "word": "owl",
+      "ipa": "/aʊl/",
+      "vi": "cú mèo"
+    },
+    {
+      "word": "penguin",
+      "ipa": "/ˈpeŋ.ɡwɪn/",
+      "vi": "chim cánh cụt"
+    },
+    {
+      "word": "yarn",
+      "ipa": "/jɑːrn/",
+      "vi": "cuộn len"
+    },
+    {
+      "word": "zebra",
+      "ipa": "/ˈziː.brə/",
+      "vi": "ngựa vằn"
+    }
+  ],
+  "sound": "Phân biệt tên chữ cái và âm của chữ: chữ \"A\" tên là /eɪ/ nhưng trong \"apple\" đọc /æ/. Khi đọc cùng con, mẹ nói cả hai: \"A says /æ/, /æ/, apple\". \"Owl\" đọc /aʊl/ như \"ao-l\", không đọc \"ô-oăn\".",
+  "questions": [
+    {
+      "en": "What letter is this?",
+      "ipa": "/wʌt ˈlet̬.ɚ ɪz ðɪs/",
+      "vi": "Đây là chữ gì?"
+    },
+    {
+      "en": "What animal starts with D?",
+      "ipa": "/wʌt ˈæn.ɪ.məl stɑːrts wɪð diː/",
+      "vi": "Con vật nào bắt đầu bằng chữ D?"
+    },
+    {
+      "en": "Can you find the owl?",
+      "ipa": "/kæn juː faɪnd ði aʊl/",
+      "vi": "Con tìm được cú mèo không?"
+    },
+    {
+      "en": "What is your favorite letter?",
+      "ipa": "/wʌt ɪz jʊr ˈfeɪ.vɚ.ɪt ˈlet̬.ɚ/",
+      "vi": "Con thích chữ cái nào nhất?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mỗi lần chỉ xem vài trang. Mẹ chỉ tranh và gọi tên: \"Dog! Woof woof!\". Cho bé tự lật trang bìa cứng."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Đọc tên chữ cái, âm của chữ, rồi từ: \"D, /d/, dog\". Sau đó cho con tìm đồ vật trong nhà bắt đầu bằng cùng chữ."
+    }
+  ],
+  "activities": [
+    "Hát bài ABC song, mỗi khi đến một chữ thì lật đúng trang chữ đó.",
+    "Dán chữ cái lên đồ vật trong nhà: D lên cửa (door), B lên bóng (ball).",
+    "Nặn chữ cái bằng đất nặn hoặc xếp bằng que, nói tên chữ và một từ đi kèm."
+  ]
+}
