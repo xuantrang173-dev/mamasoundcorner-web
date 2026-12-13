@@ -12,7 +12,7 @@ export type PickItem = {
 };
 interface Props { items: PickItem[]; unit: string; empty: string; wide?: boolean }
 const { items, unit, empty, wide } = Astro.props;
-// Chỉ hiện lựa chọn có ít nhất một sách; mỗi nhóm chọn một (bấm lựa chọn khác là đổi, bấm lại là bỏ).
+// Chỉ hiện lựa chọn có ít nhất một sách; mỗi nhóm chọn được nhiều (bấm lại là bỏ).
 const has = (k: 'age' | 'lv' | 'type' | 'need', opts: readonly string[]) => opts.filter((o) => items.some((i) => i[k].includes(o)));
 const cam = Object.fromEntries(LEVELS.map(([s, , c]) => [s, c]));
 const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đang cần', has('need', NEEDS)], ['lv', 'Trình độ của con', has('lv', LEVELS.map((l) => l[0]))], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
@@ -136,9 +136,10 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
       (root.querySelector('.emptyMsg') as HTMLElement).hidden = n > 0;
     };
     root.querySelectorAll<HTMLButtonElement>('.chip[data-k]').forEach((b) => b.addEventListener('click', () => {
-      const k = b.dataset.k!, v = b.dataset.v!, was = sel[k]?.has(v);
-      sel[k] = new Set(was ? [] : [v]);
-      root.querySelectorAll<HTMLButtonElement>(`.chip[data-k="${k}"]`).forEach((c) => { const on = !was && c === b; c.classList.toggle('on', on); c.setAttribute('aria-pressed', String(on)); });
+      // Chọn được nhiều lựa chọn trong một nhóm; sách khớp một trong các lựa chọn đã chọn là hiện
+      const k = b.dataset.k!, v = b.dataset.v!, set = (sel[k] ??= new Set());
+      set.has(v) ? set.delete(v) : set.add(v);
+      const on = set.has(v); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on));
       apply();
     }));
     only.addEventListener('change', apply);
