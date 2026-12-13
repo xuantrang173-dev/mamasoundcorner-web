@@ -1,0 +1,145 @@
+{
+  "title": "Baby Einstein: Silly Songs!",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, ruột sạch, màu tươi. Chỉ có sách, không kèm bàn phím nhạc Keyboard Composer; vẫn đọc và hát theo bình thường.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0028",
+  "series": "Baby Einstein",
+  "images": [
+    "/img/library/ML-0028/1.webp",
+    "/img/library/ML-0028/2.webp",
+    "/img/library/ML-0028/3.webp",
+    "/img/library/ML-0028/4.webp",
+    "/img/library/ML-0028/5.webp",
+    "/img/library/ML-0028/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Âm nhạc",
+    "Nhạc cụ",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Baby Einstein"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Derek Harmening"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), dòng Play-a-Song, 2018"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng, mỗi bài hát có khuông nhạc kèm nốt tô màu để đánh theo bàn phím Keyboard Composer"
+    },
+    {
+      "label": "Độ tuổi in trên sách",
+      "value": "Từ 18 tháng"
+    }
+  ],
+  "aboutText": "Baby Einstein là thương hiệu đồ chơi và sách giáo dục sớm nổi tiếng của Mỹ, chuyên giới thiệu nhạc cổ điển cho bé. Silly Songs! kể chuyện bạn hươu cao cổ Gigi một ngày vui chơi, và mỗi trang có một bài hát vui đặt lời mới trên giai điệu nhạc cổ điển, như bài cuối dùng giai điệu \"Eine kleine Nachtmusik\" của Mozart. Mỗi nốt nhạc có màu và tên chữ cái, bé lớn hơn có thể tập đánh theo trên đàn đồ chơi hay đàn piano.",
+  "hook": "Gigi là bạn hươu cao cổ một tuổi, cười khúc khích suốt ngày. Cùng Gigi chơi cầu trượt, gọi tên các nhạc cụ trong phòng, rồi hát vang những bài hát ngộ nghĩnh trên nền nhạc cổ điển.",
+  "story": "Gigi thích cười và chơi đùa cả ngày. Gigi chạy ra vườn có hoa hướng dương, quả táo và quả bóng, rồi vào phòng chơi trò mới: xếp hàng tất cả nhạc cụ và gọi tên từng món. Kèn clarinet, đàn guitar xanh lá, đàn xylophone cầu vồng, kẻng tam giác, đàn violin và kèn trombone mới bóng loáng. Cuối ngày, Gigi cùng các bạn hổ, ếch, cún và gấu trúc hát bài hát cuối cùng để chào tạm biệt.",
+  "gives": [
+    "Làm quen với âm nhạc và nhạc cổ điển ngay từ nhỏ.",
+    "Học tên tiếng Anh của các nhạc cụ quen thuộc.",
+    "Lời thơ có vần, câu ngắn, dễ hát theo và dễ nhớ.",
+    "Bé lớn có thể tập đọc nốt nhạc theo màu và chữ cái."
+  ],
+  "keywords": [
+    {
+      "word": "song",
+      "ipa": "/sɑːŋ/",
+      "vi": "bài hát"
+    },
+    {
+      "word": "giggle",
+      "ipa": "/ˈɡɪɡ.əl/",
+      "vi": "cười khúc khích"
+    },
+    {
+      "word": "guitar",
+      "ipa": "/ɡɪˈtɑːr/",
+      "vi": "đàn guitar"
+    },
+    {
+      "word": "violin",
+      "ipa": "/ˌvaɪəˈlɪn/",
+      "vi": "đàn violin"
+    },
+    {
+      "word": "xylophone",
+      "ipa": "/ˈzaɪ.lə.foʊn/",
+      "vi": "đàn mộc cầm"
+    },
+    {
+      "word": "triangle",
+      "ipa": "/ˈtraɪ.æŋ.ɡəl/",
+      "vi": "kẻng tam giác"
+    },
+    {
+      "word": "trombone",
+      "ipa": "/trɑːmˈboʊn/",
+      "vi": "kèn trombone"
+    },
+    {
+      "word": "sing",
+      "ipa": "/sɪŋ/",
+      "vi": "hát"
+    }
+  ],
+  "sound": "\"Xylophone\" đọc /ˈzaɪ.lə.foʊn/, chữ \"x\" ở đầu từ đọc là /z/ (\"zai-lơ-phôn\"), không đọc là \"xi\" hay \"ích\".",
+  "questions": [
+    {
+      "en": "What does Gigi love to do?",
+      "ipa": "/wʌt dʌz ˈdʒiː.dʒi lʌv tə duː/",
+      "vi": "Gigi thích làm gì?"
+    },
+    {
+      "en": "Can you find the violin?",
+      "ipa": "/kæn juː faɪnd ðə ˌvaɪəˈlɪn/",
+      "vi": "Con tìm được đàn violin không?"
+    },
+    {
+      "en": "What color is the guitar?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə ɡɪˈtɑːr/",
+      "vi": "Đàn guitar màu gì?"
+    },
+    {
+      "en": "Can you sing with me?",
+      "ipa": "/kæn juː sɪŋ wɪð miː/",
+      "vi": "Con hát cùng mẹ nhé?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "18 tháng – 2 tuổi",
+      "how": "Mẹ đọc chậm, chỉ vào từng nhạc cụ và giả tiếng kêu của nó. Hát nhẹ nhàng giai điệu quen thuộc cho con nghe."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con gọi tên nhạc cụ bằng tiếng Anh, rồi cùng mẹ hát theo lời trong sách. Nếu nhà có đàn đồ chơi, tập bấm theo các nốt màu."
+    }
+  ],
+  "activities": [
+    "Làm nhạc cụ tại nhà: hộp có hạt đậu thành maracas, nồi và thìa thành trống, rồi hát cùng Gigi.",
+    "Chơi trò \"Name that instrument\": mẹ giả tiếng một nhạc cụ, con đoán tên bằng tiếng Anh.",
+    "Mở bản nhạc \"Eine kleine Nachtmusik\" của Mozart cho con nghe, rồi hát lời \"One last song...\" theo."
+  ]
+}
