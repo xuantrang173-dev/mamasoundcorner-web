@@ -1,0 +1,142 @@
+{
+  "title": "A Bug's Life: Flik's Perfect Gift",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Bìa cứng có trầy xước và mòn ở mép, gáy và góc bìa; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0042",
+  "series": "Disney's First Readers, Level 2",
+  "images": [
+    "/img/library/ML-0042/1.webp",
+    "/img/library/ML-0042/2.webp",
+    "/img/library/ML-0042/3.webp",
+    "/img/library/ML-0042/4.webp",
+    "/img/library/ML-0042/5.webp",
+    "/img/library/ML-0042/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Côn trùng",
+    "Quà tặng",
+    "Sinh nhật"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Disney's First Readers, Level 2 (bản Book Club Edition của Grolier)"
+    },
+    {
+      "label": "Phim gốc",
+      "value": "A Bug's Life (Thung lũng kiến) của Disney Pixar"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách tập đọc bìa cứng, đầu sách có \"A Note to Parents\", cuối sách có trang câu hỏi \"After-Reading Fun\""
+    },
+    {
+      "label": "Biên soạn",
+      "value": "Có lời khuyên của Patricia Koppman, cựu Chủ tịch Hiệp hội Đọc Quốc tế (International Reading Association)"
+    }
+  ],
+  "aboutText": "Disney's First Readers là bộ sách tập đọc chia 3 cấp độ, kể chuyện bằng nhân vật Disney quen thuộc. Level 2 có câu dài hơn một chút và nhiều từ mới hơn, dành cho bé đã đọc được câu đơn giản. Cuối sách có câu hỏi đọc hiểu để ba mẹ trò chuyện cùng con.",
+  "hook": "Hôm nay là sinh nhật công chúa Atta. Chú kiến Flik muốn tìm một món quà thật hoàn hảo, nhưng tìm mãi chẳng thấy gì vừa ý. Món quà nào mới là quà hoàn hảo nhất?",
+  "story": "Flik muốn tặng Atta một món quà sinh nhật thật đặc biệt. Flik tìm trên cao, tìm dưới thấp, nhưng tìm quà hoàn hảo thật khó! Flik còn bị một chú châu chấu khổng lồ dọa và bị gió cuốn bay \"WHOOSH!\". Cuối cùng Flik mang về một bông hoa cúc nhỏ. \"Is it for me?\" Atta hỏi. Atta nhìn bông hoa rồi mỉm cười: món quà giản dị làm bằng tấm lòng mới là quà hoàn hảo nhất.",
+  "gives": [
+    "Sách tập đọc có cấp độ rõ ràng, hợp cho bé đang tự đọc.",
+    "Bài học: món quà quý nhất là món quà làm bằng tấm lòng.",
+    "Câu hỏi đọc hiểu cuối sách giúp ba mẹ kiểm tra con hiểu bài.",
+    "Từ đối nghĩa dễ nhớ: high, low; big, small."
+  ],
+  "keywords": [
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "vi": "món quà"
+    },
+    {
+      "word": "perfect",
+      "ipa": "/ˈpɝː.fɪkt/",
+      "vi": "hoàn hảo"
+    },
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɝːθ.deɪ/",
+      "vi": "sinh nhật"
+    },
+    {
+      "word": "ant",
+      "ipa": "/ænt/",
+      "vi": "con kiến"
+    },
+    {
+      "word": "high",
+      "ipa": "/haɪ/",
+      "vi": "cao"
+    },
+    {
+      "word": "low",
+      "ipa": "/loʊ/",
+      "vi": "thấp"
+    },
+    {
+      "word": "daisy",
+      "ipa": "/ˈdeɪ.zi/",
+      "vi": "hoa cúc"
+    },
+    {
+      "word": "smile",
+      "ipa": "/smaɪl/",
+      "vi": "mỉm cười"
+    }
+  ],
+  "sound": "\"Birthday\" có âm /θ/ ở giữa: đặt lưỡi giữa răng và thổi hơi, đọc /ˈbɝːθ.deɪ/ (\"bơ-th-đây\"), đừng đọc thành \"bớt-đây\".",
+  "questions": [
+    {
+      "en": "Whose birthday is it?",
+      "ipa": "/huːz ˈbɝːθ.deɪ ɪz ɪt/",
+      "vi": "Hôm nay là sinh nhật của ai?"
+    },
+    {
+      "en": "Where does Flik look for a gift?",
+      "ipa": "/wer dʌz flɪk lʊk fɔːr ə ɡɪft/",
+      "vi": "Flik tìm quà ở những đâu?"
+    },
+    {
+      "en": "What gift does Flik give Atta?",
+      "ipa": "/wʌt ɡɪft dʌz flɪk ɡɪv ˈæt̬.ə/",
+      "vi": "Flik tặng Atta món quà gì?"
+    },
+    {
+      "en": "What is the best gift you ever got?",
+      "ipa": "/wʌt ɪz ðə best ɡɪft juː ˈev.ɚ ɡɑːt/",
+      "vi": "Món quà tuyệt nhất con từng nhận là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, con chỉ tranh và làm động tác \"look high, look low\". Đếm số con côn trùng trên mỗi trang."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc, rồi trả lời các câu hỏi \"After-Reading Fun\" ở cuối sách bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Cùng con hái một bông hoa hoặc vẽ một tấm thiệp làm quà tặng người thân, nói \"This is for you!\".",
+    "Chơi \"Look high, look low\": giấu một món đồ, con đi tìm trên cao và dưới thấp.",
+    "Đi dạo vườn tìm kiến và các loài côn trùng, gọi tên bằng tiếng Anh."
+  ]
+}
