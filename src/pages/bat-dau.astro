@@ -7,7 +7,7 @@ const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
 <Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
 <section class="band"><div class="wrap">
   <h1>Bắt đầu từ đâu?</h1>
-  <p class="lead">Chỉ một câu hỏi: mẹ đang ở level nào? Mama gợi ý bước bắt đầu cho mẹ. Tuổi của con thì mẹ chọn khi lựa sách ở Mama's Library.</p>
+  <p class="lead">Mama chỉ hỏi mẹ một câu thôi: mẹ đang ở mức nào? Mẹ chọn xong là Mama gợi ý bước bắt đầu cho mẹ nha. Còn tuổi của con thì mẹ chọn khi lựa sách ở Mama's Library nhé.</p>
   <h3>Mẹ thấy mình đang ở đâu?</h3>
   <div class="lv">
     {LEVELS.map((l) => <div class="card" data-lv={l.n}><span class="n">{l.n}</span><h3>{l.title}</h3><p style="margin:0">{l.desc}</p><button class="btn" type="button" data-pick={l.n}>Đây là mình</button></div>)}
@@ -23,7 +23,7 @@ const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
             {l.products.map((s) => <a class:list={['card pl', P[s].oldPrice && 'deal']} href={`/goc-hoc/${s}`}>{P[s].oldPrice && <span class="tag s">Ưu đãi tháng 12 · tiết kiệm {vnd(P[s].oldPrice! - P[s].price!)}</span>}<b>{P[s].title}</b>{P[s].oldPrice && <span class="small"><b style="color:var(--rose)">{vnd(P[s].price!)}</b> <s class="mute">{vnd(P[s].oldPrice!)}</s></span>}<span class="go">Xem chi tiết →</span></a>)}
           </div></>}
         <p style="margin:16px 0 6px"><b>Chọn sách cho con</b></p>
-        <p style="margin-top:0">Vào Mama's Library, lọc theo tuổi và level của con. <a href="/library/chon-sach-theo-level">Chưa rõ con ở trình độ nào? Đọc bài chọn sách theo level của con</a></p>
+        <p style="margin-top:0">Mẹ vào Mama's Library, lọc theo tuổi và mức đọc của con, hoặc nhờ Mama chọn giúp nha. <a href="/library/chon-sach-theo-level">Mẹ chưa rõ con đang ở mức nào? Xem hướng dẫn ở đây nhé</a></p>
         <div class="row"><a class="btn p" href={`#messenger`} data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a>{l.products.length > 0 && <a class="btn" href="/goc-hoc">Xem cả Góc học của mẹ</a>}{l.library && <a class="btn" href="/library">Vào Mama's Library</a>}</div>
       </div>
     ))}

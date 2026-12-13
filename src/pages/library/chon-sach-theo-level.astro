@@ -1,29 +1,52 @@
 ---
 import Base from '../../layouts/Base.astro';
-const rows = [
-  ['Làm quen', 'Chưa đọc chữ. Nghe mẹ đọc, chỉ tranh, nhắc lại từ đơn.', 'Sách bìa cứng, lật mở, sách không chữ'],
-  ['Starters (Pre A1)', 'Biết các từ quen thuộc như màu sắc, con vật, đồ vật. Hiểu câu rất ngắn có tranh đi kèm.', 'Sách tranh ít chữ, câu lặp lại'],
-  ['Movers (A1)', 'Hiểu một câu chuyện ngắn có tranh, tự đọc được vài câu, kể lại đơn giản.', 'Sách tranh nhiều chữ hơn, sách vần'],
-  ['Flyers (A2)', 'Tự đọc sách tập đọc, truyện ngắn chia chương, hiểu chuyện xảy ra trong quá khứ.', 'Early reader, chapter book mỏng'],
-  ['B1', 'Đọc chapter book, nắm ý chính, không cần tranh nhiều.', 'Chapter book, tiểu thuyết thiếu nhi ngắn'],
-  ['B2', 'Đọc truyện dài, hiểu cảm xúc và ý ẩn của nhân vật.', 'Tiểu thuyết thiếu nhi'],
+import { LEVELS } from '../../data/books';
+// [con thường làm được, sách hợp] cho từng nhóm trong LEVELS
+const more: [string, string][] = [
+  ['Con chưa đọc chữ. Con thích nghe mẹ đọc, chỉ vào tranh và nhắc lại vài từ đơn.', 'Sách bìa cứng, sách lật mở, sách có bài hát, chữ to và ít chữ'],
+  ['Con biết các từ quen thuộc như màu sắc, con vật, đồ vật, và hiểu những câu rất ngắn khi có tranh đi kèm.', 'Sách tranh ít chữ, câu lặp đi lặp lại, sách tập đọc phonics'],
+  ['Con hiểu một câu chuyện ngắn có tranh, tự đọc được vài câu và kể lại theo cách của con.', 'Sách tranh nhiều chữ hơn, truyện có vần, early reader'],
+  ['Con tự đọc được truyện ngắn hay sách chia chương mỏng, hiểu chuyện gì đã xảy ra và vì sao.', 'Early reader, chapter book mỏng, truyện dài hơn'],
 ];
 ---
-<Base title="Chọn sách theo level của con" description="Cách xếp level đọc tiếng Anh của con theo Starters, Movers, Flyers, B1, B2 và quy tắc năm ngón tay để chọn sách vừa sức.">
+<Base title="Chọn sách theo level của con" description="Mẹ nhìn xem con đang làm được gì để chọn sách vừa sức: mới làm quen, biết từ và câu đơn giản, đọc được truyện ngắn, đọc và hiểu nội dung.">
 <article class="band"><div class="wrap narrow">
   <p><a href="/library">← Mama's Library</a></p>
   <h1>Chọn sách theo level của con</h1>
-  <p class="lead">Tuổi chỉ là gợi ý. Có bé 5 tuổi đã đọc được truyện ngắn, có bé 8 tuổi vẫn đang làm quen. Mẹ nhìn vào việc con đang làm được gì, rồi chọn sách đúng level đó hoặc nhỉnh hơn một chút.</p>
-  <h2>Các level trong Mama's Library</h2>
-  <p>Mama dùng thang Cambridge cho trẻ em (Starters, Movers, Flyers) và khung châu Âu (B1, B2), vì nhiều mẹ đã quen tên các level này qua chứng chỉ của con.</p>
-  <div class="scroll"><table><thead><tr><th>Level</th><th>Con thường làm được</th><th>Sách hợp</th></tr></thead><tbody>
-    {rows.map(([a, b, c]) => <tr><td style="font-weight:600;white-space:nowrap">{a}</td><td>{b}</td><td>{c}</td></tr>)}
-  </tbody></table></div>
-  <h2>Kiểm tra nhanh tại nhà: quy tắc năm ngón tay</h2>
-  <p>Mở một trang bất kỳ giữa sách, cho con đọc. Mỗi từ con không đọc được hoặc không hiểu thì gập một ngón tay.</p>
-  <p>Từ 0 đến 1 ngón: sách dễ, hợp để con đọc một mình cho vui. Từ 2 đến 3 ngón: vừa sức, hợp nhất để con đọc và mẹ nghe, chỉnh. Từ 4 đến 5 ngón: còn khó, nên để mẹ đọc cho con nghe.</p>
-  <h2>Với con chưa tự đọc</h2>
-  <p>Mẹ là người đọc chính. Chọn sách theo tuổi và theo điều con thích. Level của con lúc này là level nghe: con hiểu được bao nhiêu khi mẹ đọc và chỉ tranh.</p>
+  <p class="lead">Tuổi chỉ là gợi ý thôi mẹ nha. Có bé 5 tuổi đã đọc được truyện ngắn, cũng có bé 8 tuổi vẫn đang làm quen. Mẹ nhìn xem con đang làm được gì, rồi chọn sách đúng mức đó hoặc nhỉnh hơn một chút là vừa đẹp nhé.</p>
+  <h2>Con đang ở mức nào?</h2>
+  <p>Mama chia sách thành 4 mức dễ hiểu. Mẹ nào đã quen thang Cambridge (Starters, Movers, Flyers) thì Mama để tên đó ngay bên cạnh để mẹ tiện đối chiếu nha.</p>
+  <div class="lvs">
+    {LEVELS.map(([short, full, cam], i) => (
+      <div class="card lvc">
+        <span class="n">{i + 1}</span>
+        <div>
+          <h3>{full}. <span class="cam">{cam}</span></h3>
+          <p>{more[i][0]}</p>
+          <p class="mute small" style="margin:0"><b>Sách hợp:</b> {more[i][1]}</p>
+          <a class="small" href={`/library?lv=${encodeURIComponent(short)}#tat-ca`}>Xem sách ở mức này →</a>
+        </div>
+      </div>
+    ))}
+  </div>
+  <h2>Mẹo kiểm tra nhanh tại nhà: quy tắc năm ngón tay</h2>
+  <p>Mẹ mở một trang bất kỳ ở giữa sách và cho con đọc thử nha. Gặp từ nào con chưa đọc được hoặc chưa hiểu thì mẹ con mình gập một ngón tay.</p>
+  <ul>
+    <li><b>0 đến 1 ngón:</b> sách dễ, con đọc một mình cho vui là hợp nhất.</li>
+    <li><b>2 đến 3 ngón:</b> vừa sức, con đọc và mẹ ngồi cạnh nghe, chỉnh giúp con.</li>
+    <li><b>4 đến 5 ngón:</b> còn hơi khó, mẹ đọc cho con nghe trước nhé.</li>
+  </ul>
+  <h2>Con chưa tự đọc thì sao?</h2>
+  <p>Không sao đâu mẹ. Lúc này mẹ là người đọc chính, cứ chọn sách theo tuổi và theo điều con thích nha. Level của con lúc này là level nghe: con hiểu được bao nhiêu khi mẹ đọc và chỉ tranh cho con.</p>
+  <p>Mẹ vẫn chưa chắc con ở mức nào? Mẹ nhờ Mama pick, hoặc nhắn Mama một câu, Mama chọn giúp mẹ nhé.</p>
   <div class="row" style="margin-top:20px"><a class="btn p" href="/library#mama-pick">Nhờ Mama pick</a><a class="btn" href="/library#tat-ca">Xem tất cả sách</a></div>
 </div></article>
 </Base>
+<style>
+  .lvs{display:grid;gap:12px;margin:16px 0 8px}
+  .lvc{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+  .lvc .n{font-family:Lora,serif;font-size:34px;color:var(--rose);line-height:1}
+  .lvc h3{margin:0 0 6px;font-size:18px}
+  .lvc p{margin:0 0 6px}
+  .cam{font-family:"Be Vietnam Pro",sans-serif;font-size:13px;font-weight:500;color:var(--mute);background:var(--roseBg);border-radius:999px;padding:2px 9px;white-space:nowrap;vertical-align:middle}
+</style>

@@ -21,6 +21,16 @@ export const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g
 export const AGES = ['0–2', '3–5', '6–8', '9+'] as const;
 export const BOOK_TYPES = ['Bìa mềm', 'Bìa cứng', 'Board book', 'Sách tương tác', 'Early reader', 'Chapter book'] as const;
 export const KID_LEVELS = ['Làm quen', 'Starters', 'Movers', 'Flyers', 'B1', 'B2'] as const;
+/** Cách web hiện level của con: tên dễ hiểu cho mẹ, tên Cambridge để bên cạnh cho mẹ nào quen.
+ *  [tên ngắn trên nút lọc, tên đầy đủ, tên Cambridge, các giá trị Level trong /admin thuộc nhóm này] */
+export const LEVELS: [string, string, string, string[]][] = [
+  ['Mới làm quen', 'Bé mới làm quen với tiếng Anh', 'Pre-Starters', ['Làm quen']],
+  ['Biết từ, câu đơn giản', 'Bé đã biết từ vựng và câu đơn giản', 'Starters', ['Starters']],
+  ['Đọc được truyện ngắn', 'Bé đọc được truyện ngắn', 'Movers', ['Movers']],
+  ['Đọc và hiểu nội dung', 'Bé có thể đọc và hiểu nội dung', 'Flyers trở lên', ['Flyers', 'B1', 'B2']],
+];
+/** Các nhóm level (theo LEVELS) của một cuốn, giữ thứ tự từ dễ đến khó. */
+export const levelsOf = (kid: string[]) => LEVELS.filter(([, , , vs]) => vs.some((v) => kid.includes(v)));
 
 export type Book = {
   sku: string; slug: string; title: string; series?: string; author?: string;
