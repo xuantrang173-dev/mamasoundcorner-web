@@ -1,0 +1,138 @@
+{
+  "title": "Disney Pixar: Cars",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, mép bìa trầy nhẹ; ruột sạch, màu tươi, đủ trang. Sách thuộc bộ Me Reader, chỉ có sách, không kèm máy đọc.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0041",
+  "series": "Disney Me Reader",
+  "images": [
+    "/img/library/ML-0041/1.webp",
+    "/img/library/ML-0041/2.webp",
+    "/img/library/ML-0041/3.webp",
+    "/img/library/ML-0041/4.webp",
+    "/img/library/ML-0041/5.webp",
+    "/img/library/ML-0041/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Xe cộ",
+    "Đua xe",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Phim gốc",
+      "value": "Cars (Vương quốc xe hơi) của Disney Pixar"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), dòng Me Reader, 2023"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
+    }
+  ],
+  "aboutText": "Truyện kể ở thị trấn Radiator Springs với Lightning McQueen, chiếc xe đua đỏ nổi tiếng của phim Cars. Bản Me Reader của pi kids có câu ngắn, chữ rõ trong khung, tranh vẽ theo phim. Bé mê xe ô tô sẽ rất thích tự đọc.",
+  "hook": "Lightning McQueen có một ý tưởng lớn: xây đường đua ngay tại thị trấn Radiator Springs! Cả thị trấn cùng chung tay, và một cuộc đua thật sôi động đang chờ đợi.",
+  "story": "Lightning McQueen muốn giúp thị trấn Radiator Springs đông vui hơn nữa. \"Let's build a racetrack right here!\" Lightning nói với Doc, và Doc gật đầu: \"That's not a bad idea, kid!\" Một tay đua từ Đức tên Otto ghé thăm, được Lightning dẫn đi tham quan khắp thị trấn. Rồi ngày đua đến, đám đông reo hò, các xe lao vào vòng cuối cùng. Lightning về đích đầu tiên!",
+  "gives": [
+    "Từ vựng về xe cộ và cuộc đua: race, racetrack, lap, finish line.",
+    "Câu chuyện về làm việc chung và giúp đỡ cộng đồng.",
+    "Câu ngắn trong khung, chữ to, hợp cho bé tập đọc.",
+    "Nhân vật Lightning McQueen quen thuộc giúp bé hào hứng đọc sách."
+  ],
+  "keywords": [
+    {
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "vi": "xe ô tô"
+    },
+    {
+      "word": "race",
+      "ipa": "/reɪs/",
+      "vi": "cuộc đua"
+    },
+    {
+      "word": "racetrack",
+      "ipa": "/ˈreɪs.træk/",
+      "vi": "đường đua"
+    },
+    {
+      "word": "town",
+      "ipa": "/taʊn/",
+      "vi": "thị trấn"
+    },
+    {
+      "word": "idea",
+      "ipa": "/aɪˈdiː.ə/",
+      "vi": "ý tưởng"
+    },
+    {
+      "word": "lap",
+      "ipa": "/læp/",
+      "vi": "vòng đua"
+    },
+    {
+      "word": "crowd",
+      "ipa": "/kraʊd/",
+      "vi": "đám đông"
+    },
+    {
+      "word": "win",
+      "ipa": "/wɪn/",
+      "vi": "chiến thắng"
+    }
+  ],
+  "sound": "\"Idea\" có ba âm tiết: /aɪˈdiː.ə/ (\"ai-ĐI-ờ\"), nhấn âm giữa, không đọc thành \"ai-đia\".",
+  "questions": [
+    {
+      "en": "What is Lightning's idea?",
+      "ipa": "/wʌt ɪz ˈlaɪt.nɪŋz aɪˈdiː.ə/",
+      "vi": "Ý tưởng của Lightning là gì?"
+    },
+    {
+      "en": "Where is Otto from?",
+      "ipa": "/wer ɪz ˈɑː.t̬oʊ frʌm/",
+      "vi": "Otto đến từ đâu?"
+    },
+    {
+      "en": "Who wins the race?",
+      "ipa": "/huː wɪnz ðə reɪs/",
+      "vi": "Ai thắng cuộc đua?"
+    },
+    {
+      "en": "What is your favorite car?",
+      "ipa": "/wʌt ɪz jʊr ˈfeɪ.vɚ.ɪt kɑːr/",
+      "vi": "Chiếc xe con thích nhất là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, con chỉ và gọi màu từng chiếc xe, cùng hô \"Ka-chow!\" khi Lightning về đích."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc khung chữ, rồi vẽ đường đua của riêng con và giới thiệu bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Dán băng keo giấy xuống sàn làm đường đua, đua xe đồ chơi và đếm số vòng \"lap one, lap two...\".",
+    "Vẽ thị trấn Radiator Springs của con với nhà, cây xăng, đường đua.",
+    "Chơi trò bình luận viên: con tả cuộc đua bằng tiếng Anh \"Lightning is fast!\"."
+  ]
+}
