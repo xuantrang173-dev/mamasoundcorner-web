@@ -1,0 +1,138 @@
+{
+  "title": "Disney Pixar: Monsters, Inc.",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, ruột sạch, màu tươi, đủ trang. Sách thuộc bộ Me Reader, chỉ có sách, không kèm máy đọc.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0038",
+  "series": "Disney Me Reader",
+  "images": [
+    "/img/library/ML-0038/1.webp",
+    "/img/library/ML-0038/2.webp",
+    "/img/library/ML-0038/3.webp",
+    "/img/library/ML-0038/4.webp",
+    "/img/library/ML-0038/5.webp",
+    "/img/library/ML-0038/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Quái vật",
+    "Tình bạn",
+    "Nỗi sợ"
+  ],
+  "about": [
+    {
+      "label": "Phim gốc",
+      "value": "Monsters, Inc. (Công ty Quái vật) của Disney Pixar"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), dòng Me Reader, 2023"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
+    }
+  ],
+  "aboutText": "Sách kể lại bộ phim hoạt hình nổi tiếng Monsters, Inc. của Pixar bằng câu văn ngắn gọn, tranh vẽ lại theo phim. Bản Me Reader của pi kids in đẹp, bìa cứng chắc, hợp cho bé đã xem phim và muốn đọc lại câu chuyện bằng tiếng Anh.",
+  "hook": "Sulley là quái vật dọa trẻ giỏi nhất công ty Monsters, Inc. Nhưng khi một cô bé tí hon lọt vào thế giới quái vật, Sulley và Mike phát hiện ra tiếng cười của trẻ con còn mạnh hơn tiếng hét!",
+  "story": "James P. Sullivan, gọi tắt là Sulley, là chuyên gia dọa trẻ số một ở Monsters, Inc. Cùng trợ lý kiêm bạn thân Mike, Sulley lẻn qua cửa tủ quần áo của trẻ em để dọa và thu tiếng hét vào bình. Một ngày, cô bé Boo theo Sulley về thế giới quái vật. Sulley học được rằng trẻ con chẳng hề độc hại. Từ đó Scare Floor trở thành Laugh Floor, nhờ cô bé hay cười khúc khích mà Sulley gọi là Boo.",
+  "gives": [
+    "Câu chuyện quen thuộc giúp bé dễ hiểu khi đọc bằng tiếng Anh.",
+    "Bài học về tình bạn và vượt qua nỗi sợ.",
+    "Từ vựng về cảm xúc: scare, scream, laugh, giggle.",
+    "Tranh đẹp theo phong cách phim Pixar."
+  ],
+  "keywords": [
+    {
+      "word": "monster",
+      "ipa": "/ˈmɑːn.stɚ/",
+      "vi": "quái vật"
+    },
+    {
+      "word": "scare",
+      "ipa": "/sker/",
+      "vi": "dọa, làm sợ"
+    },
+    {
+      "word": "scream",
+      "ipa": "/skriːm/",
+      "vi": "tiếng hét"
+    },
+    {
+      "word": "laugh",
+      "ipa": "/læf/",
+      "vi": "cười"
+    },
+    {
+      "word": "giggle",
+      "ipa": "/ˈɡɪɡ.əl/",
+      "vi": "cười khúc khích"
+    },
+    {
+      "word": "closet",
+      "ipa": "/ˈklɑː.zɪt/",
+      "vi": "tủ quần áo"
+    },
+    {
+      "word": "door",
+      "ipa": "/dɔːr/",
+      "vi": "cánh cửa"
+    },
+    {
+      "word": "best friend",
+      "ipa": "/best frend/",
+      "vi": "bạn thân"
+    }
+  ],
+  "sound": "\"Laugh\" đọc /læf/ (\"lép-f\"), chữ \"gh\" ở đây đọc là /f/, giống trong \"enough\" và \"tough\".",
+  "questions": [
+    {
+      "en": "Who is the top Scarer?",
+      "ipa": "/huː ɪz ðə tɑːp ˈsker.ɚ/",
+      "vi": "Ai là quái vật dọa giỏi nhất?"
+    },
+    {
+      "en": "What is Mike's job?",
+      "ipa": "/wʌt ɪz maɪks dʒɑːb/",
+      "vi": "Mike làm công việc gì?"
+    },
+    {
+      "en": "What does Sulley call the little girl?",
+      "ipa": "/wʌt dʌz ˈsʌl.i kɑːl ðə ˈlɪt̬.əl ɡɝːl/",
+      "vi": "Sulley gọi cô bé là gì?"
+    },
+    {
+      "en": "What makes you laugh?",
+      "ipa": "/wʌt meɪks juː læf/",
+      "vi": "Điều gì làm con cười?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc ngắn từng trang, con chỉ Sulley, Mike, Boo và bắt chước tiếng \"Roar!\" rồi cười \"Hee hee!\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc, sau đó so sánh: Scare Floor và Laugh Floor khác nhau thế nào? Vì sao tiếng cười tốt hơn?"
+    }
+  ],
+  "activities": [
+    "Làm \"laugh canister\" bằng chai nhựa, mỗi lần con cười thì bỏ vào một hạt đậu.",
+    "Vẽ quái vật của riêng con và đặt tên tiếng Anh, mô tả: \"My monster has... eyes\".",
+    "Chơi trò dọa vui sau cánh cửa: ai làm người kia cười trước thì thắng."
+  ]
+}
