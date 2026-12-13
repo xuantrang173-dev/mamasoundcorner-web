@@ -1,0 +1,147 @@
+{
+  "title": "Dora the Explorer: Meet Diego!",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa mòn nhẹ ở mép và gáy, ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": 24,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0030",
+  "series": "Dora the Explorer",
+  "images": [
+    "/img/library/ML-0030/1.webp",
+    "/img/library/ML-0030/2.webp",
+    "/img/library/ML-0030/3.webp",
+    "/img/library/ML-0030/4.webp",
+    "/img/library/ML-0030/5.webp",
+    "/img/library/ML-0030/6.webp",
+    "/img/library/ML-0030/7.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Động vật",
+    "Rừng nhiệt đới"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Dora the Explorer (Nick Jr.)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Leslie Valdes, dựa trên kịch bản của Eric Weiner"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Susan Hall"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Simon Spotlight/Nick Jr., Simon & Schuster, New York (2003)"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách tranh bìa mềm khổ vuông, 24 trang, bản thuộc bộ sách đóng gói"
+    }
+  ],
+  "aboutText": "Dora the Explorer là bộ phim hoạt hình nổi tiếng của kênh Nick Jr., nơi cô bé Dora rủ các bạn nhỏ cùng tham gia hành trình bằng những câu hỏi tương tác. Cuốn này giới thiệu Diego, anh họ của Dora, người nói chuyện được với động vật và chuyên đi cứu thú gặp nạn. Truyện xen lẫn vài từ tiếng Tây Ban Nha như ¡Hola!, ¡Vámonos!, rất vui tai.",
+  "hook": "Dora gặp anh họ Diego, cậu bé nói chuyện được với động vật. Baby Jaguar đang gặp nguy ở thác nước, và con được mời cùng đi giải cứu!",
+  "story": "Dora và khỉ Boots đến Trung tâm Cứu hộ Động vật của Diego. Bỗng có tiếng kêu cứu: Baby Jaguar sắp rơi xuống thác nước! Bản đồ Map chỉ đường: phải đi qua rừng mưa, qua hang động rồi mới tới thác. Cả nhóm đi dây trượt trên ngọn cây, tìm sáu bậc thang bị mất, rồi cưỡi chim kền kền bay tới thác. Cuối cùng Baby Jaguar được cứu và cả gia đình báo đốm lại đoàn tụ.",
+  "gives": [
+    "Câu chuyện tương tác: nhân vật hỏi, con trả lời, giúp con chủ động nói tiếng Anh.",
+    "Học tên các con vật và cảnh rừng nhiệt đới.",
+    "Rèn kỹ năng đếm, tìm đồ vật và đọc bản đồ đơn giản.",
+    "Bài học về lòng tốt và giúp đỡ động vật."
+  ],
+  "keywords": [
+    {
+      "word": "rescue",
+      "ipa": "/ˈres.kjuː/",
+      "vi": "giải cứu"
+    },
+    {
+      "word": "animal",
+      "ipa": "/ˈæn.ə.məl/",
+      "vi": "động vật"
+    },
+    {
+      "word": "jaguar",
+      "ipa": "/ˈdʒæɡ.wɑːr/",
+      "vi": "báo đốm"
+    },
+    {
+      "word": "waterfall",
+      "ipa": "/ˈwɑː.t̬ɚ.fɑːl/",
+      "vi": "thác nước"
+    },
+    {
+      "word": "rain forest",
+      "ipa": "/ˈreɪn ˌfɔːr.ɪst/",
+      "vi": "rừng mưa"
+    },
+    {
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "vi": "hang động"
+    },
+    {
+      "word": "ladder",
+      "ipa": "/ˈlæd.ɚ/",
+      "vi": "cái thang"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    }
+  ],
+  "sound": "\"Jaguar\" giọng Mỹ đọc /ˈdʒæɡ.wɑːr/ (\"jéc-goa\"), có âm \"w\" ở giữa; giọng Anh đọc /ˈdʒæɡ.ju.ər/ (\"jéc-giu-ơ\").",
+  "questions": [
+    {
+      "en": "Who can talk to animals?",
+      "ipa": "/huː kæn tɑːk tə ˈæn.ə.məlz/",
+      "vi": "Ai nói chuyện được với động vật?"
+    },
+    {
+      "en": "Who needs help?",
+      "ipa": "/huː niːdz help/",
+      "vi": "Ai đang cần giúp đỡ?"
+    },
+    {
+      "en": "Can you count the rungs?",
+      "ipa": "/kæn juː kaʊnt ðə rʌŋz/",
+      "vi": "Con đếm được các bậc thang không?"
+    },
+    {
+      "en": "How can you help an animal?",
+      "ipa": "/haʊ kæn juː help ən ˈæn.ə.məl/",
+      "vi": "Con có thể giúp một con vật bằng cách nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc và dừng lại ở các câu hỏi để con trả lời, chỉ tay vào tranh, đếm bậc thang cùng Dora."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc, rồi vẽ lại bản đồ hành trình: rain forest, cave, waterfall, và kể lại bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Vẽ bản đồ ba chặng giống Map, giấu một chú báo đồ chơi ở chặng cuối cho con đi tìm.",
+    "Chơi trò \"Animal Rescue\": con là Diego, đi cứu các thú bông trong nhà và gọi tên từng con bằng tiếng Anh.",
+    "Vỗ tay đếm \"one, two, three...\" khi leo cầu thang trong nhà, giống tìm sáu bậc thang trong truyện."
+  ]
+}
