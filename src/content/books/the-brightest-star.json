@@ -1,0 +1,138 @@
+{
+  "title": "Dora the Explorer: The Brightest Star",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, mép bìa mòn nhẹ; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0039",
+  "series": "Dora the Explorer Book Club",
+  "images": [
+    "/img/library/ML-0039/1.webp",
+    "/img/library/ML-0039/2.webp",
+    "/img/library/ML-0039/3.webp",
+    "/img/library/ML-0039/4.webp",
+    "/img/library/ML-0039/5.webp",
+    "/img/library/ML-0039/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Ngôi sao",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Dora the Explorer Book Club (Nick Jr.)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic Inc., bản phát hành qua câu lạc bộ sách của Scholastic"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ vuông, đầu sách có trang \"A Note to Parents\" gợi ý kỹ năng giải quyết vấn đề"
+    }
+  ],
+  "aboutText": "Dora the Explorer Book Club là bộ sách bìa cứng Scholastic làm riêng cho câu lạc bộ đọc sách ở Mỹ. Mỗi cuốn tập trung vào một kỹ năng học tập; cuốn này là problem solving (giải quyết vấn đề). Truyện dài hơn sách tranh thường, nhiều hội thoại, xen vài từ tiếng Tây Ban Nha.",
+  "hook": "Bố mẹ Dora đang chuẩn bị một bữa tiệc lớn. Dora muốn có một món quà bất ngờ: bắt ngôi sao sáng nhất trên núi Star Mountain! Cùng Dora và Boots leo đồi, vượt sông và tìm ngôi sao Luz.",
+  "story": "Một buổi chiều nắng đẹp, bố mẹ Dora chuẩn bị cho bữa tiệc lớn. Dora và Boots cũng có kế hoạch riêng: lên Star Mountain bắt Luz, ngôi sao sáng nhất và là bạn thân của Dora, làm quà bất ngờ cho tối nay. Hai bạn vượt qua ba ngọn đồi, nhờ đàn rái cá giúp qua sông, rồi tìm được Luz. Tối đó ở nhà Dora, khi bữa tiệc bắt đầu, Luz tỏa sáng rực rỡ làm cả nhà bất ngờ.",
+  "gives": [
+    "Rèn kỹ năng giải quyết vấn đề: lên kế hoạch, vượt từng chặng đường.",
+    "Từ so sánh hơn nhất rất tự nhiên: high, higher, the highest; bright, the brightest.",
+    "Truyện dài vừa phải, nhiều hội thoại, hợp để đọc to.",
+    "Bài học về tình bạn và niềm vui tặng quà cho gia đình."
+  ],
+  "keywords": [
+    {
+      "word": "star",
+      "ipa": "/stɑːr/",
+      "vi": "ngôi sao"
+    },
+    {
+      "word": "brightest",
+      "ipa": "/ˈbraɪ.t̬ɪst/",
+      "vi": "sáng nhất"
+    },
+    {
+      "word": "mountain",
+      "ipa": "/ˈmaʊn.t̬ən/",
+      "vi": "ngọn núi"
+    },
+    {
+      "word": "hill",
+      "ipa": "/hɪl/",
+      "vi": "ngọn đồi"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪv.ɚ/",
+      "vi": "con sông"
+    },
+    {
+      "word": "otter",
+      "ipa": "/ˈɑː.t̬ɚ/",
+      "vi": "con rái cá"
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːr.t̬i/",
+      "vi": "bữa tiệc"
+    },
+    {
+      "word": "surprise",
+      "ipa": "/sɚˈpraɪz/",
+      "vi": "điều bất ngờ"
+    }
+  ],
+  "sound": "\"Mountain\" giọng Mỹ đọc /ˈmaʊn.t̬ən/, âm \"t\" ở giữa gần như nuốt vào (\"mao-n\"), không đọc rõ \"mao-tên\".",
+  "questions": [
+    {
+      "en": "Where does Luz live?",
+      "ipa": "/wer dʌz luːz lɪv/",
+      "vi": "Luz sống ở đâu?"
+    },
+    {
+      "en": "Which hill is the highest?",
+      "ipa": "/wɪtʃ hɪl ɪz ðə ˈhaɪ.ɪst/",
+      "vi": "Ngọn đồi nào cao nhất?"
+    },
+    {
+      "en": "Who helps Dora cross the river?",
+      "ipa": "/huː helps ˈdɔːr.ə krɑːs ðə ˈrɪv.ɚ/",
+      "vi": "Ai giúp Dora qua sông?"
+    },
+    {
+      "en": "What surprise would you give your family?",
+      "ipa": "/wʌt sɚˈpraɪz wʊd juː ɡɪv jʊr ˈfæm.əl.i/",
+      "vi": "Con muốn tặng gia đình bất ngờ gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc rút gọn từng trang, con đếm ba ngọn đồi và chỉ ngôi sao Luz."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc, rồi tập so sánh với \"big, bigger, the biggest\" dùng đồ chơi trong nhà."
+    }
+  ],
+  "activities": [
+    "Cắt ngôi sao giấy dán dạ quang, dán lên trần phòng con và đặt tên \"Luz\".",
+    "Xếp ba chồng sách cao thấp khác nhau, con chỉ và nói \"high, higher, the highest\".",
+    "Cùng con lên kế hoạch một món quà bất ngờ nhỏ tặng bố hoặc mẹ."
+  ]
+}
