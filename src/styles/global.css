@@ -93,11 +93,11 @@ form .ck input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(
 .fab{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 8px 20px -8px rgba(0,0,0,.45)}
 .toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .3s;max-width:90vw;z-index:40}
 .toast.on{opacity:1}
-footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute);padding-bottom:96px!important}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
 footer .wrap{align-items:center}
 footer .ft-name b{color:var(--ink);font-weight:600}
-footer .ft-links{display:flex;align-items:center;gap:12px}
+footer .ft-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
 footer a{color:var(--ink)}
 footer a.soc{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);text-decoration:none}
 footer a.soc:hover{color:var(--rose);border-color:var(--rose)}
