@@ -1,0 +1,148 @@
+{
+  "title": "LEGO Legends of Chima: Tribes of Chima",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa mòn nhẹ ở mép; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": 32,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0020",
+  "series": "DK Readers · Level 2 (Beginning to Read Alone)",
+  "images": [
+    "/img/library/ML-0020/1.webp",
+    "/img/library/ML-0020/2.webp",
+    "/img/library/ML-0020/3.webp",
+    "/img/library/ML-0020/4.webp",
+    "/img/library/ML-0020/5.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "LEGO",
+    "Động vật",
+    "Phiêu lưu"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "DK Readers, Level 2: Beginning to Read Alone"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Ruth Amos"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "DK (Dorling Kindersley), New York, Mỹ, theo bản quyền của LEGO Group"
+    },
+    {
+      "label": "Năm",
+      "value": "2013"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm, 32 trang, ảnh chụp mô hình LEGO thật, có câu đố và chỉ mục cuối sách"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4654-0863-1"
+    }
+  ],
+  "aboutText": "DK Readers là dòng sách tập đọc nổi tiếng của nhà xuất bản DK, chia 5 cấp từ mới làm quen đến đọc thành thạo, được thiết kế cùng chuyên gia giáo dục Mỹ. Cấp 2 dành cho bé bắt đầu tự đọc: câu dài hơn, vốn từ rộng hơn, có hộp thông tin và chỉ mục. Cuốn này lấy chủ đề LEGO Legends of Chima, dòng đồ chơi và phim hoạt hình về các bộ tộc động vật tranh giành nguồn năng lượng CHI.",
+  "hook": "Bé mê LEGO sẽ mê cuốn này: gặp các bộ tộc Sư tử, Đại bàng, Cá sấu, Quạ, Sói của vùng đất Chima qua ảnh chụp mô hình LEGO thật, và tập tự đọc tiếng Anh.",
+  "story": "Chima là vùng đất của các bộ tộc động vật, cùng chia nhau nguồn năng lượng quý gọi là CHI. Bộ tộc Sư tử công bằng, giữ gìn CHI và chia cho mọi loài mỗi tháng. Bộ tộc Quạ ranh mãnh, thích ăn trộm đồ, sống trong những tổ rối như mê cung. Còn có Đại bàng, Cá sấu, Sói... ai là bạn, ai là thù? Cuối sách có câu đố 5 câu để con kiểm tra mình nhớ được gì.",
+  "gives": [
+    "Con tự đọc được những đoạn văn dài hơn, có câu ghép, đúng trình độ bé bắt đầu đọc độc lập.",
+    "Từ vựng mô tả tính cách: fair, noble, sly, deceitful, brave.",
+    "Ảnh LEGO thật hấp dẫn bé trai và bé mê xếp hình, dễ khơi hứng thú đọc.",
+    "Làm quen cách đọc sách thông tin: tiêu đề, chú thích ảnh, câu đố, chỉ mục."
+  ],
+  "keywords": [
+    {
+      "word": "tribe",
+      "ipa": "/traɪb/",
+      "vi": "bộ tộc"
+    },
+    {
+      "word": "lion",
+      "ipa": "/ˈlaɪ.ən/",
+      "vi": "sư tử"
+    },
+    {
+      "word": "eagle",
+      "ipa": "/ˈiː.ɡəl/",
+      "vi": "đại bàng"
+    },
+    {
+      "word": "raven",
+      "ipa": "/ˈreɪ.vən/",
+      "vi": "con quạ"
+    },
+    {
+      "word": "crocodile",
+      "ipa": "/ˈkrɑː.kə.daɪl/",
+      "vi": "cá sấu"
+    },
+    {
+      "word": "steal",
+      "ipa": "/stiːl/",
+      "vi": "ăn trộm"
+    },
+    {
+      "word": "fair",
+      "ipa": "/fer/",
+      "vi": "công bằng"
+    },
+    {
+      "word": "enemy",
+      "ipa": "/ˈen.ə.mi/",
+      "vi": "kẻ thù"
+    }
+  ],
+  "sound": "\"Tribe\" đọc /traɪb/: cụm /tr/ đọc liền như \"tr\" nhẹ, âm \"ai\" kéo dài, /b/ cuối mím môi khẽ. \"Eagle\" kéo dài âm /iː/ như \"i-gồ\", không đọc \"ê-gồ\".",
+  "questions": [
+    {
+      "en": "Which tribe is the noblest?",
+      "ipa": "/wɪtʃ traɪb ɪz ðə ˈnoʊ.blɪst/",
+      "vi": "Bộ tộc nào cao quý nhất?"
+    },
+    {
+      "en": "What do the Ravens love to do?",
+      "ipa": "/wʌt duː ðə ˈreɪ.vənz lʌv tə duː/",
+      "vi": "Bộ tộc Quạ thích làm gì?"
+    },
+    {
+      "en": "Who are friends and who are foes?",
+      "ipa": "/huː ɑːr frendz ænd huː ɑːr foʊz/",
+      "vi": "Ai là bạn, ai là thù?"
+    },
+    {
+      "en": "Which tribe would you join?",
+      "ipa": "/wɪtʃ traɪb wʊd juː dʒɔɪn/",
+      "vi": "Con muốn vào bộ tộc nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6 tuổi",
+      "how": "Mẹ đọc phần văn, con đọc chú thích tên nhân vật dưới ảnh. Cùng con gọi tên các con vật: lion, eagle, crocodile."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Để con tự đọc từng bộ tộc, mỗi tối một bộ tộc. Cuối sách làm phần Quiz và tra Index để tìm lại nhân vật."
+    }
+  ],
+  "activities": [
+    "Xếp LEGO một nhân vật bộ tộc của riêng con, đặt tên và giới thiệu bằng tiếng Anh: \"This is ... He is brave.\".",
+    "Chơi \"Friend or foe?\": mẹ đọc tên bộ tộc, con trả lời bạn hay thù và giải thích một câu.",
+    "Vẽ huy hiệu cho bộ tộc của gia đình mình và viết một từ mô tả: fair, brave, kind."
+  ]
+}
