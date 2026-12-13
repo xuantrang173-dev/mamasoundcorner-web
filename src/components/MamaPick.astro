@@ -5,14 +5,25 @@ import { vnd } from '../data/site';
 export type PickBook = { k: string; s: string; t: string; img: string; p: number; age: string[]; need: string[]; lv: string[]; b: string; tp: string[]; bd: string; tpd: string[] };
 interface Props { books: PickBook[] }
 const { books } = Astro.props;
+// Sở thích của con -> chủ đề sách (so với ô Chủ đề của từng cuốn, không dấu)
+const INTERESTS: [string, string[]][] = [
+  ['Động vật', ['dong vat', 'cho', 'thu cung', 'ngua', 'con trung', 'bien', 'dai duong', 'nong trai']],
+  ['Xe cộ, tàu hỏa', ['xe co', 'dua xe', 'tau hoa', 'phuong tien', 'linh cuu hoa']],
+  ['Phép thuật, cổ tích', ['phep thuat', 'co tich', 'rong', 'quai vat']],
+  ['Phiêu lưu, siêu anh hùng', ['phieu luu', 'long dung cam', 'khong gian', 'star wars', 'lego']],
+  ['Âm nhạc, bài hát', ['am nhac', 'bai hat', 'bai ve', 'van dieu', 'nhac cu', 'tho van']],
+  ['Lễ hội, làm bánh', ['giang sinh', 'sinh nhat', 'halloween', 'le hoi', 'lam banh', 'mua thu']],
+];
 const ages = AGES.filter((a) => books.some((b) => b.age.includes(a)));
-const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS }).replace(/</g, '\\u003c');
+const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests: INTERESTS }).replace(/</g, '\\u003c');
 ---
 <section class="band mp" id="mama-pick"><div class="wrap">
   <h2 style="margin:0 0 6px">Nhờ Mama pick</h2>
   <p class="mute" style="margin:0 0 18px">Mẹ chọn vài ý dưới đây, Mama chọn sẵn một bộ sách đang có trên kệ hợp với con. Mẹ bỏ bớt cuốn nào không ưng rồi thêm cả bộ vào giỏ.</p>
   <div class="card mp-form">
     <div class="fg"><b>Con mấy tuổi?</b><div class="row">{ages.map((a) => <button type="button" class="chip" data-g="age" data-v={a}>{a} tuổi</button>)}</div></div>
+    <div class="fg"><b>Bé trai hay bé gái? <span class="mute">không bắt buộc</span></b><div class="row">{['Bé trai', 'Bé gái'].map((g) => <button type="button" class="chip" data-g="sex" data-v={g}>{g}</button>)}</div></div>
+    <div class="fg"><b>Con thích gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{INTERESTS.map(([l]) => <button type="button" class="chip" data-g="like" data-v={l}>{l}</button>)}</div></div>
     <div class="fg"><b>Mẹ đang cần gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{NEEDS.map((n) => <button type="button" class="chip" data-g="need" data-v={n}>{n}</button>)}</div></div>
     <div class="fg"><b>Ngân sách</b><div class="row">{BUDGETS.map(([l], i) => <button type="button" class:list={['chip', i === 0 && 'on']} data-g="budget" data-v={String(i)}>{l}</button>)}</div></div>
     <div class="fg"><label for="mpText"><b>Hoặc kể Mama nghe</b></label>
@@ -60,7 +71,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS }).replace(/
   const root = document.getElementById('mama-pick');
   const raw = document.getElementById('mpData');
   if (root && raw) {
-    const { books, budgets, needs: NEEDS } = JSON.parse(raw.textContent!) as { books: B[]; budgets: [string, number, number][]; needs: string[] };
+    const { books, budgets, interests } = JSON.parse(raw.textContent!) as { books: B[]; budgets: [string, number, number][]; needs: string[]; interests: [string, string[]][] };
     const fold = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
     const vnd = (n: number) => n.toLocaleString('vi-VN') + 'đ';
     const $ = (id: string) => document.getElementById(id)!;
@@ -83,13 +94,13 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS }).replace(/
     const has = (t: string, w: string) => new RegExp(`(^|[^\\p{L}\\p{N}])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^\\p{L}\\p{N}]|$)`, 'u').test(t);
     const ageOf = (n: number) => (n <= 2 ? '0–2' : n <= 5 ? '3–5' : n <= 8 ? '6–8' : '9+');
 
-    const sel = { age: '', need: new Set<string>(), budget: 0 };
+    const sel = { age: '', sex: '', need: new Set<string>(), like: new Set<string>(), budget: 0 };
     root.querySelectorAll<HTMLButtonElement>('.chip[data-g]').forEach((b) => b.addEventListener('click', () => {
       const g = b.dataset.g!, v = b.dataset.v!;
-      if (g === 'need') { sel.need.has(v) ? sel.need.delete(v) : sel.need.add(v); b.classList.toggle('on'); }
+      if (g === 'need' || g === 'like') { const st = sel[g]; st.has(v) ? st.delete(v) : st.add(v); b.classList.toggle('on'); }
       else {
-        const was = g === 'age' ? sel.age === v : String(sel.budget) === v;
-        if (g === 'age') sel.age = was ? '' : v; else sel.budget = Number(v);
+        const was = g === 'age' ? sel.age === v : g === 'sex' ? sel.sex === v : String(sel.budget) === v;
+        if (g === 'age') sel.age = was ? '' : v; else if (g === 'sex') sel.sex = was ? '' : v; else sel.budget = Number(v);
         root.querySelectorAll<HTMLButtonElement>(`.chip[data-g="${g}"]`).forEach((c) => c.classList.toggle('on', c === b && (g === 'budget' || !was)));
       }
       root.querySelectorAll<HTMLButtonElement>('.chip[data-g]').forEach((c) => c.setAttribute('aria-pressed', String(c.classList.contains('on'))));
@@ -113,10 +124,11 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS }).replace(/
 
       const pool = books.filter((b) => !drop.has(b.k) && (!age || b.age.includes(age)));
       const scored = pool.map((b) => {
+        const lk = interests.filter(([l, ts]) => sel.like.has(l) && ts.some((t) => b.tp.some((x) => has(x, t)))).map(([l]) => l);
         const nm = b.need.filter((n) => need.has(n)), hit = words.filter((w) => has(acc ? b.bd : b.b, w)), top = (acc ? b.tpd : b.tp).filter((t) => has(src, t));
-        return { ...b, why: nm, score: nm.length * 3 + hit.length * 2 + top.length * 6 + Math.random() * jitter, rel: nm.length > 0 || hit.length > 0 };
+        return { ...b, why: [...lk, ...nm], score: lk.length * 5 + nm.length * 3 + hit.length * 2 + top.length * 6 + Math.random() * jitter, rel: lk.length > 0 || nm.length > 0 || hit.length > 0 };
       }).sort((a, b) => b.score - a.score);
-      const wanted = need.size > 0 || words.length > 0;
+      const wanted = need.size > 0 || sel.like.size > 0 || words.length > 0;
       const out: typeof scored = []; let sum = 0;
       for (const b of scored) if ((!wanted || b.rel) && sum + b.p <= hi) { out.push(b); sum += b.p; }
       if (sum < lo) for (const b of scored) if (!out.includes(b) && sum + b.p <= hi) { out.push(b); sum += b.p; if (sum >= lo) break; }
@@ -135,7 +147,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS }).replace(/
         x.addEventListener('click', () => { drop.add(b.k); run(); });
         d.append(img, mid, x); list.append(d);
       }
-      const ageTxt = age ? `con ${age} tuổi` : 'con';
+      const kid = sel.sex ? sel.sex.toLowerCase() : 'con', ageTxt = age ? `${kid} ${age} tuổi` : kid;
       $('mpSum').innerHTML = '';
       $('mpSum').append(out.length ? `Mama pick cho ${ageTxt}: ${out.length} cuốn, tổng ` : 'Kệ sách hiện chưa có cuốn nào hợp. ');
       if (out.length) { const b = document.createElement('b'); b.textContent = vnd(sum); $('mpSum').append(b, '.'); }
@@ -146,7 +158,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS }).replace(/
         ? `Kệ sách đang có ít cuốn hợp với lựa chọn này, chưa đủ ${vnd(100000)}. Mẹ bỏ bớt nhu cầu hoặc chọn độ tuổi khác, hay nhắn Mama, đợt sách mới lên kệ tối thứ 6.`
         : `Kệ sách đang có ${out.length} cuốn hợp, chưa chạm mức ${bl}. Mẹ nhắn Mama nếu muốn chờ đợt sách mới nhé.`) : '';
       ($('mpAdd') as HTMLButtonElement).disabled = !out.length;
-      ask = `Chào Mama, mình nhờ Mama pick sách: ${ageTxt}${need.size ? ', cần ' + [...need].join(', ').toLowerCase() : ''}, ngân sách ${bl}.` +
+      ask = `Chào Mama, mình nhờ Mama pick sách: ${ageTxt}${sel.like.size ? ', thích ' + [...sel.like].join(', ').toLowerCase() : ''}${need.size ? ', cần ' + [...need].join(', ').toLowerCase() : ''}, ngân sách ${bl}.` +
         (out.length ? `\nWeb gợi ý:\n${out.map((b, i) => `${i + 1}. ${b.t} (${b.k}) – ${vnd(b.p)}`).join('\n')}\nTổng: ${vnd(sum)}` : '') + '\nMama xem giúp mình bộ này hợp chưa nhé.';
       ($('mpMsg') as HTMLAnchorElement).href = cfg?.fanpage ? `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(ask)}` : '#messenger';
       $('mpRes').hidden = false;
