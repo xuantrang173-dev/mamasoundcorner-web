@@ -1,0 +1,138 @@
+{
+  "title": "Blue's Clues & You! Where Will Blue Skidoo?",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, ruột sạch, màu tươi, đủ trang. Sách thuộc bộ Me Reader, chỉ có sách, không kèm máy đọc.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0034",
+  "series": "Nickelodeon Me Reader",
+  "images": [
+    "/img/library/ML-0034/1.webp",
+    "/img/library/ML-0034/2.webp",
+    "/img/library/ML-0034/3.webp",
+    "/img/library/ML-0034/4.webp",
+    "/img/library/ML-0034/5.webp",
+    "/img/library/ML-0034/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Đi tìm manh mối",
+    "Nông trại",
+    "Âm nhạc"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Blue's Clues & You!, chú chó xanh Blue và anh Josh của kênh Nickelodeon"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), dòng Me Reader"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
+    }
+  ],
+  "aboutText": "Blue's Clues là chương trình thiếu nhi kinh điển của Mỹ: chú chó Blue để lại dấu chân trên ba manh mối, và các bạn nhỏ cùng Josh đoán xem Blue muốn gì. Cách kể tương tác này giúp bé tập quan sát và suy luận. Bản Me Reader của pi kids câu ngắn, tranh tươi, hợp để bé tập đọc.",
+  "hook": "Blue muốn \"skidoo\" nhảy vào một bức tranh, nhưng là bức nào? Cùng Josh tìm ba dấu chân xanh, ngồi lên Thinking Chair và đoán xem Blue sẽ đi đâu!",
+  "story": "Blue để lại dấu chân trên ba manh mối. Josh ghi từng manh mối vào cuốn sổ Handy Dandy Notebook. Một chiếc mũ, một bức tranh, rồi đến chuồng trại có dấu chân của Magenta... Ngồi vào Thinking Chair, Josh và các bạn đoán ra: Blue muốn skidoo vào một nông trại! Cả nhóm cùng hát bài \"Old MacDonald\" với điệp khúc E-I-E-I-O.",
+  "gives": [
+    "Rèn quan sát và suy luận qua trò chơi tìm ba manh mối.",
+    "Từ vựng về nông trại và đồ vật trong nhà.",
+    "Câu hỏi tương tác giúp con chủ động trả lời bằng tiếng Anh.",
+    "Kết thúc bằng bài hát quen thuộc E-I-E-I-O, cả nhà hát theo được."
+  ],
+  "keywords": [
+    {
+      "word": "clue",
+      "ipa": "/kluː/",
+      "vi": "manh mối"
+    },
+    {
+      "word": "paw print",
+      "ipa": "/ˈpɑː prɪnt/",
+      "vi": "dấu chân (thú)"
+    },
+    {
+      "word": "notebook",
+      "ipa": "/ˈnoʊt.bʊk/",
+      "vi": "cuốn sổ"
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "vi": "cái mũ"
+    },
+    {
+      "word": "picture",
+      "ipa": "/ˈpɪk.tʃɚ/",
+      "vi": "bức tranh"
+    },
+    {
+      "word": "barn",
+      "ipa": "/bɑːrn/",
+      "vi": "chuồng trại"
+    },
+    {
+      "word": "farm",
+      "ipa": "/fɑːrm/",
+      "vi": "nông trại"
+    },
+    {
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "vi": "suy nghĩ"
+    }
+  ],
+  "sound": "\"Think\" bắt đầu bằng âm /θ/: đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi ra. Đừng đọc thành \"tink\" hay \"sink\".",
+  "questions": [
+    {
+      "en": "Where are Blue's paw prints?",
+      "ipa": "/wer ɑːr bluːz ˈpɑː prɪnts/",
+      "vi": "Dấu chân của Blue ở đâu?"
+    },
+    {
+      "en": "What is the first clue?",
+      "ipa": "/wʌt ɪz ðə fɝːst kluː/",
+      "vi": "Manh mối đầu tiên là gì?"
+    },
+    {
+      "en": "What animals live on a farm?",
+      "ipa": "/wʌt ˈæn.ə.məlz lɪv ɑːn ə fɑːrm/",
+      "vi": "Những con vật nào sống ở nông trại?"
+    },
+    {
+      "en": "Where would you like to skidoo?",
+      "ipa": "/wer wʊd juː laɪk tə skɪˈduː/",
+      "vi": "Con muốn skidoo đến đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, con tìm dấu chân xanh trên mỗi trang và gọi tên đồ vật có dấu chân bằng tiếng Anh."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc, ghi ba manh mối vào một cuốn sổ nhỏ giống Josh, rồi đoán trước khi lật trang cuối."
+    }
+  ],
+  "activities": [
+    "Cắt ba dấu chân bằng giấy xanh, dán lên ba đồ vật trong nhà cho con tìm và đoán.",
+    "Làm một cuốn \"Handy Dandy Notebook\" nhỏ để con vẽ manh mối mỗi khi chơi.",
+    "Cả nhà hát \"Old MacDonald Had a Farm\" và thay tên các con vật."
+  ]
+}
