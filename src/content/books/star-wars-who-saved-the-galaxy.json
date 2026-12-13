@@ -1,0 +1,145 @@
+{
+  "title": "Star Wars: Who Saved the Galaxy?",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa mòn nhẹ ở mép và gáy; ruột sạch, đủ trang.",
+  "type": "Bìa mềm",
+  "pages": 32,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0021",
+  "series": "DK Readers · Level 1 (Beginning to Read)",
+  "images": [
+    "/img/library/ML-0021/1.webp",
+    "/img/library/ML-0021/2.webp",
+    "/img/library/ML-0021/3.webp",
+    "/img/library/ML-0021/4.webp",
+    "/img/library/ML-0021/5.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Star Wars",
+    "Lòng dũng cảm",
+    "Không gian"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "DK Readers, Level 1: Beginning to Read"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Catherine Saunders"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "DK (Dorling Kindersley), London, Anh, theo bản quyền Lucasfilm / Disney"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm, 32 trang, ảnh thật từ phim, có Glossary và Index cuối sách"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4093-7481-7"
+    }
+  ],
+  "aboutText": "DK Readers là dòng sách tập đọc của nhà xuất bản DK, chia 5 cấp từ mới làm quen đến đọc thành thạo. Cấp 1 dùng câu đơn giản, có bảng giải nghĩa và chỉ mục. Cuốn này dùng ảnh thật trong các phim Star Wars để giới thiệu những người hùng đã bảo vệ dải ngân hà: Yoda, Obi-Wan Kenobi, Luke Skywalker, Công chúa Leia, Han Solo, R2-D2, C-3PO.",
+  "hook": "Ai đã cứu cả dải ngân hà? Cùng con gặp những người hùng Star Wars qua ảnh thật trong phim, câu ngắn rõ ràng để bé tập tự đọc.",
+  "story": "Dải ngân hà đã trải qua nhiều thời kỳ nguy hiểm. Hầu hết mọi người muốn hòa bình, nhưng có kẻ muốn gây chiến. Ai có thể giữ cho dải ngân hà an toàn? Từng trang giới thiệu một người hùng: các hiệp sĩ Jedi như Yoda và Obi-Wan, Luke Skywalker bắn phát súng phá hủy Death Star và đứng lên chống lại Darth Vader, Công chúa Leia dũng cảm, và cả hai chú robot R2-D2, C-3PO. Cuối sách con tự trả lời: ai thật sự đã cứu dải ngân hà?",
+  "gives": [
+    "Bé mê Star Wars sẽ hào hứng tự đọc tiếng Anh về nhân vật mình thích.",
+    "Từ vựng về lòng dũng cảm và phẩm chất: brave, courage, strength, peace.",
+    "Làm quen sách thông tin: tiêu đề, bảng giải nghĩa (Glossary), chỉ mục (Index).",
+    "Mở cuộc trò chuyện: người hùng là ai, và con có thể dũng cảm thế nào."
+  ],
+  "keywords": [
+    {
+      "word": "galaxy",
+      "ipa": "/ˈɡæl.ək.si/",
+      "vi": "dải ngân hà"
+    },
+    {
+      "word": "hero",
+      "ipa": "/ˈhɪr.oʊ/",
+      "vi": "người hùng"
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "vi": "dũng cảm"
+    },
+    {
+      "word": "courage",
+      "ipa": "/ˈkɝː.ɪdʒ/",
+      "vi": "lòng can đảm"
+    },
+    {
+      "word": "peace",
+      "ipa": "/piːs/",
+      "vi": "hòa bình"
+    },
+    {
+      "word": "dangerous",
+      "ipa": "/ˈdeɪn.dʒɚ.əs/",
+      "vi": "nguy hiểm"
+    },
+    {
+      "word": "robot",
+      "ipa": "/ˈroʊ.bɑːt/",
+      "vi": "người máy"
+    },
+    {
+      "word": "save",
+      "ipa": "/seɪv/",
+      "vi": "cứu"
+    }
+  ],
+  "sound": "\"Galaxy\" đọc /ˈɡæl.ək.si/ ba âm tiết, trọng âm ở đầu: GA-lơk-xi, không đọc \"ga-lắc-xi\" đều nhau. \"Courage\" giọng Mỹ /ˈkɝː.ɪdʒ/ có âm \"ơ\" cong lưỡi, cuối là /dʒ/ như \"dz\".",
+  "questions": [
+    {
+      "en": "Who saved the galaxy?",
+      "ipa": "/huː seɪvd ðə ˈɡæl.ək.si/",
+      "vi": "Ai đã cứu dải ngân hà?"
+    },
+    {
+      "en": "Is Luke brave?",
+      "ipa": "/ɪz luːk breɪv/",
+      "vi": "Luke có dũng cảm không?"
+    },
+    {
+      "en": "Which robot do you like?",
+      "ipa": "/wɪtʃ ˈroʊ.bɑːt duː juː laɪk/",
+      "vi": "Con thích robot nào?"
+    },
+    {
+      "en": "How can you be brave?",
+      "ipa": "/haʊ kæn juː biː breɪv/",
+      "vi": "Con có thể dũng cảm thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc cùng con, mỗi lần một nhân vật. Con chỉ ảnh và đọc tên: Yoda, Luke, Leia, R2-D2."
+    },
+    {
+      "age": "8 tuổi trở lên",
+      "how": "Để con tự đọc, tra Glossary khi gặp từ khó như Jedi, lightsaber, obedient. Cuối sách hỏi con chọn ai là người hùng và vì sao."
+    }
+  ],
+  "activities": [
+    "Làm thanh kiếm ánh sáng bằng ống giấy, mỗi lần \"vung kiếm\" nói một từ về lòng dũng cảm.",
+    "Vẽ người hùng của riêng con và viết \"My hero is ... because ...\".",
+    "Chơi robot: một người làm R2-D2 chỉ nói \"beep\", người kia đoán ý."
+  ]
+}
