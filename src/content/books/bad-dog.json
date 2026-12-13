@@ -1,0 +1,157 @@
+{
+  "title": "Bad Dog!",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Ruột sạch, đủ trang; bìa trước có dán một nhãn tên đã bôi đen.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0019",
+  "series": "Ruth Miskin's Superphonics · Blue Storybook",
+  "images": [
+    "/img/library/ML-0019/1.webp",
+    "/img/library/ML-0019/2.webp",
+    "/img/library/ML-0019/3.webp",
+    "/img/library/ML-0019/4.webp",
+    "/img/library/ML-0019/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Phonics",
+    "Động vật",
+    "Truyện ngắn"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Ruth Miskin's Superphonics Storybooks, cấp Blue (dễ nhất trong 4 cấp)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Gill Munton"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Steve Cox"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Hodder Children's Books (Anh)"
+    },
+    {
+      "label": "Năm",
+      "value": "2002"
+    },
+    {
+      "label": "Âm trọng tâm",
+      "value": "5 nguyên âm ngắn: a (cat), e (wet), i (bin), o (fox), u (bug)"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm, gồm nhiều truyện ngắn và bài vần, tranh màu"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-340-77350-5"
+    }
+  ],
+  "aboutText": "Ruth Miskin là chuyên gia dạy đọc người Anh, người sáng lập phương pháp phonics được rất nhiều trường tiểu học ở Anh dùng (sau này là Read Write Inc.). Bộ Superphonics Storybooks chia 4 cấp màu từ dễ đến khó; cấp Blue luyện 5 nguyên âm ngắn trong các từ đơn giản như cat, wet, bin, fox, bug. Cuốn này gồm nhiều truyện và bài vần ngắn, câu nào cũng đánh vần được.",
+  "hook": "Một tập truyện phonics nhỏ vui nhộn: chú chó đốm nghịch ngợm, chuột đội mũ trên xe buýt, mèo Tom và chiếc hộp thiếc. Con tập đánh vần 5 nguyên âm ngắn qua từng câu chuyện.",
+  "story": "Cuốn sách gồm nhiều truyện ngắn và bài vần. Có chú chó đốm Bad Dog ngậm dép chạy khắp nhà. Có chuyến xe buýt chở \"a rat in a hat and a big fat cat\", mười anh gầy, một con cáo và một con gà mái. Có mèo Tom với chiếc hộp thiếc đựng đủ thứ: cây bút, kẹo cao su, xe buýt, chuối, bánh và hộp đỏ nhỏ. Và có chú chuột Nat leo rèm làm Tom phải dậy giữa đêm.",
+  "gives": [
+    "Luyện 5 nguyên âm ngắn qua các từ ba chữ cái: cat, hat, hen, pin, fox, bus.",
+    "Câu ngắn, có vần, lặp lại nên con dễ tự đọc và dễ thuộc.",
+    "Nhiều truyện nhỏ trong một cuốn, mỗi tối đọc một truyện là vừa.",
+    "Tranh hài hước, nhiều chi tiết để mẹ hỏi con gọi tên đồ vật."
+  ],
+  "keywords": [
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "vi": "con mèo"
+    },
+    {
+      "word": "rat",
+      "ipa": "/ræt/",
+      "vi": "con chuột"
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "vi": "cái mũ"
+    },
+    {
+      "word": "bus",
+      "ipa": "/bʌs/",
+      "vi": "xe buýt"
+    },
+    {
+      "word": "hen",
+      "ipa": "/hen/",
+      "vi": "gà mái"
+    },
+    {
+      "word": "tin",
+      "ipa": "/tɪn/",
+      "vi": "hộp thiếc"
+    },
+    {
+      "word": "box",
+      "ipa": "/bɑːks/",
+      "vi": "cái hộp"
+    }
+  ],
+  "sound": "Năm nguyên âm ngắn là trọng tâm: /æ/ trong cat mở miệng bẹt như \"e\" rộng; /e/ trong hen như \"e\"; /ɪ/ trong tin là \"i\" ngắn; /ɑː/ trong fox (giọng Mỹ) như \"a\" mở; /ʌ/ trong bus như \"ă\". Phụ âm cuối t, n, s đọc rõ, không nuốt.",
+  "questions": [
+    {
+      "en": "What is on the bus?",
+      "ipa": "/wʌt ɪz ɑːn ðə bʌs/",
+      "vi": "Trên xe buýt có gì?"
+    },
+    {
+      "en": "Is the cat big or little?",
+      "ipa": "/ɪz ðə kæt bɪɡ ɔːr ˈlɪt̬.əl/",
+      "vi": "Con mèo to hay nhỏ?"
+    },
+    {
+      "en": "What is in Tom's tin?",
+      "ipa": "/wʌt ɪz ɪn tɑːmz tɪn/",
+      "vi": "Trong hộp của Tom có gì?"
+    },
+    {
+      "en": "Why is the dog bad?",
+      "ipa": "/waɪ ɪz ðə dɑːɡ bæd/",
+      "vi": "Vì sao chú chó hư?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc và chỉ tranh, nhấn các từ ngắn cat, hat, bus, hen. Cho con tìm đồ vật trong hộp của Tom."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Để con tự đọc từng truyện. Sau đó mẹ viết các từ cat, hen, tin, fox, bus cho con đọc lại và tìm từ cùng vần."
+    }
+  ],
+  "activities": [
+    "Làm \"hộp của Tom\": con bỏ đồ chơi nhỏ vào hộp, lấy ra từng món và nói tên tiếng Anh.",
+    "Chơi tìm từ cùng vần: cat, hat, rat, mat; hen, ten, pen.",
+    "Xếp ghế thành xe buýt, mỗi thú bông lên xe con nói \"A ... on the bus!\"."
+  ]
+}
