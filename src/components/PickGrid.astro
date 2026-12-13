@@ -11,8 +11,9 @@ export type PickItem = {
 };
 interface Props { items: PickItem[]; unit: string; empty: string; wide?: boolean }
 const { items, unit, empty, wide } = Astro.props;
-const topics = [...new Set(items.flatMap((i) => i.topic))];
-const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con', [...KID_LEVELS]], ['type', 'Loại sách', [...BOOK_TYPES]], ['topic', 'Chủ đề', topics]] as const;
+// Chỉ hiện lựa chọn có ít nhất một sách; mỗi nhóm chọn một (bấm lựa chọn khác là đổi, bấm lại là bỏ).
+const has = (k: 'age' | 'lv' | 'type', opts: readonly string[]) => opts.filter((o) => items.some((i) => i[k].includes(o)));
+const groups = [['age', 'Tuổi của con', has('age', AGES)], ['lv', 'Level của con', has('lv', KID_LEVELS)], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
 ---
 <div class="lib" data-unit={unit}>
   <aside class="side"><details class="fbox" open><summary>Bộ lọc</summary>
@@ -96,9 +97,10 @@ const groups = [['age', 'Tuổi của con', [...AGES]], ['lv', 'Level của con'
       (root.querySelector('.emptyMsg') as HTMLElement).hidden = n > 0;
     };
     root.querySelectorAll<HTMLButtonElement>('.chip[data-k]').forEach((b) => b.addEventListener('click', () => {
-      const k = b.dataset.k!, v = b.dataset.v!; (sel[k] ??= new Set());
-      sel[k].has(v) ? sel[k].delete(v) : sel[k].add(v); b.classList.toggle('on');
-      b.setAttribute('aria-pressed', String(b.classList.contains('on'))); apply();
+      const k = b.dataset.k!, v = b.dataset.v!, was = sel[k]?.has(v);
+      sel[k] = new Set(was ? [] : [v]);
+      root.querySelectorAll<HTMLButtonElement>(`.chip[data-k="${k}"]`).forEach((c) => { const on = !was && c === b; c.classList.toggle('on', on); c.setAttribute('aria-pressed', String(on)); });
+      apply();
     }));
     only.addEventListener('change', apply);
     root.querySelector('.clear')!.addEventListener('click', () => { Object.values(sel).forEach((v) => v.clear()); root.querySelectorAll('.chip.on').forEach((c) => c.classList.remove('on')); only.checked = false; apply(); });
