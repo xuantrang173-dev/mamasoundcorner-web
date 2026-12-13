@@ -10,12 +10,10 @@ export const CONDITION: Record<Condition, { label: string; desc: string }> = {
 };
 export type Stock = 'con' | 'dang-giu' | 'da-ban';
 export const STOCK: Record<Stock, string> = { con: 'Còn', 'dang-giu': 'Đang giữ', 'da-ban': 'Đã bán' };
-/** Sách lẻ: đơn từ bao nhiêu tiền thì Mama ship. Chưa đủ thì mẹ giữ đơn, chọn thêm sau. */
-export const SHIP_MIN = 100000;
 /** Nhu cầu của mẹ, dùng cho bộ lọc và Mama pick. Mỗi cuốn gắn nhãn ở ô "Nhu cầu" trong /admin. */
 export const NEEDS = ['Con mới làm quen', 'Học từ vựng', 'Phát âm, vần điệu', 'Con tập tự đọc', 'Đọc trước giờ ngủ', 'Cảm xúc, kỹ năng sống', 'Nhân vật con mê', 'Vừa đọc vừa chơi', 'Làm quà tặng'] as const;
-/** Mức ngân sách cho Mama pick: [nhãn, từ, đến] (đồng). Thấp nhất 100k. */
-export const BUDGETS: [string, number, number][] = [['100–150k', 100000, 150000], ['150–250k', 150000, 250000], ['250–350k', 250000, 350000], ['Trên 350k', 350000, 600000]];
+/** Mức ngân sách cho Mama pick: [nhãn, từ, đến] (đồng). */
+export const BUDGETS: [string, number, number][] = [['Dưới 100k', 0, 99000], ['100–150k', 100000, 150000], ['150–250k', 150000, 250000], ['250–350k', 250000, 350000], ['Trên 350k', 350000, 600000]];
 /** Bỏ dấu, viết thường: mẹ gõ "khung long" hay "khủng long" đều ra. */
 export const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
 export const AGES = ['0–2', '3–5', '6–8', '9+'] as const;

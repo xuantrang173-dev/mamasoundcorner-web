@@ -1,7 +1,6 @@
 ---
 // Mama pick: mẹ cho biết tuổi, sở thích, nhu cầu, ngân sách, web chọn một bộ từ kệ sách đang còn.
-import { AGES, NEEDS, BUDGETS, SHIP_MIN } from '../data/books';
-import { vnd } from '../data/site';
+import { AGES, NEEDS, BUDGETS } from '../data/books';
 export type PickBook = { k: string; s: string; t: string; img: string; p: number; age: string[]; need: string[]; lv: string[]; tp: string[]; tpd: string[] };
 interface Props { books: PickBook[] }
 const { books } = Astro.props;
@@ -38,7 +37,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
     <div class="fg"><b>Bé trai hay bé gái? <span class="mute">không bắt buộc</span></b><div class="row">{['Bé trai', 'Bé gái'].map((g) => <button type="button" class="chip" data-g="sex" data-v={g}>{g}</button>)}</div></div>
     <div class="fg"><b>Con thích gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{interests.map(([l]) => <button type="button" class="chip" data-g="like" data-v={l}>{l}</button>)}<button type="button" class="chip" data-g="like" data-v="__rand">Ngẫu nhiên, Mama chọn giúp</button></div></div>
     <div class="fg"><b>Mẹ đang cần gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{NEEDS.map((n) => <button type="button" class="chip" data-g="need" data-v={n}>{n}</button>)}</div></div>
-    <div class="fg"><b>Ngân sách của mẹ</b><div class="row">{BUDGETS.map(([l], i) => <button type="button" class:list={['chip', i === 0 && 'on']} data-g="budget" data-v={String(i)}>{l}</button>)}</div></div>
+    <div class="fg"><b>Ngân sách của mẹ</b><div class="row">{BUDGETS.map(([l], i) => <button type="button" class:list={['chip', i === 1 && 'on']} data-g="budget" data-v={String(i)}>{l}</button>)}</div></div>
     <div class="row"><button type="button" class="btn p" id="mpGo">Mama chọn giúp mình nha</button></div>
   </div>
   <div class="mp-res" id="mpRes" hidden>
@@ -50,7 +49,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
       <button type="button" class="btn" id="mpAgain">Đổi bộ khác</button>
       <a class="btn" id="mpMsg" href="#messenger">Nhắn Mama xem giúp bộ này</a>
     </div>
-    <p class="small mute" style="margin:10px 0 0">Đơn từ {vnd(SHIP_MIN)} là Mama ship cho mẹ. Mama chọn dựa trên tuổi, nhu cầu và chủ đề Mama ghi cho từng cuốn, mẹ bấm vào tên sách để xem kỹ hơn trước khi đặt nha.</p>
+    <p class="small mute" style="margin:10px 0 0">Mama chọn dựa trên tuổi, nhu cầu và chủ đề Mama ghi cho từng cuốn, mẹ bấm vào tên sách để xem kỹ hơn trước khi đặt nha.</p>
   </div>
 </div></section>
 <script type="application/json" id="mpData" set:html={data} />
@@ -89,7 +88,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
 
     const has = (t: string, w: string) => new RegExp(`(^|[^\\p{L}\\p{N}])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^\\p{L}\\p{N}]|$)`, 'u').test(t);
 
-    const sel = { age: '', sex: '', need: new Set<string>(), like: new Set<string>(), budget: 0 };
+    const sel = { age: '', sex: '', need: new Set<string>(), like: new Set<string>(), budget: 1 };
     root.querySelectorAll<HTMLButtonElement>('.chip[data-g]').forEach((b) => b.addEventListener('click', () => {
       const g = b.dataset.g!, v = b.dataset.v!;
       if (g === 'like') {
@@ -146,9 +145,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
       const note = $('mpNote');
       const short = sum < lo;
       note.hidden = !short;
-      note.textContent = short ? (sum < 100000
-        ? `Kệ sách đang có ít cuốn hợp với lựa chọn này, chưa đủ ${vnd(100000)} mẹ ơi. Mẹ thử bỏ bớt vài ý, chọn độ tuổi khác, hoặc nhắn Mama nha. Tối thứ 6 nào cũng có sách mới lên kệ đó.`
-        : `Kệ sách đang có ${out.length} cuốn hợp thôi, chưa tới mức ${bl}. Mẹ muốn chờ đợt sách mới thì nhắn Mama nhé.`) : '';
+      note.textContent = short ? (out.length ? `Kệ sách đang có ${out.length} cuốn hợp thôi, chưa tới mức ${bl}. Mẹ muốn chờ đợt sách mới thì nhắn Mama nhé.` : `Mẹ thử bỏ bớt vài ý hoặc chọn độ tuổi khác, hay nhắn Mama nha. Tối thứ 6 nào cũng có sách mới lên kệ đó.`) : '';
       ($('mpAdd') as HTMLButtonElement).disabled = !out.length;
       ask = `Chào Mama, mình nhờ Mama pick sách: ${ageTxt}${likes.length ? ', thích ' + likes.join(', ').toLowerCase() : rand ? ', sở thích để Mama chọn ngẫu nhiên' : ''}${need.size ? ', cần ' + [...need].join(', ').toLowerCase() : ''}, ngân sách ${bl}.` +
         (out.length ? `\nWeb gợi ý:\n${out.map((b, i) => `${i + 1}. ${b.t} (${b.k}) – ${vnd(b.p)}`).join('\n')}\nTổng: ${vnd(sum)}` : '') + '\nMama xem giúp mình bộ này hợp chưa nhé.';
