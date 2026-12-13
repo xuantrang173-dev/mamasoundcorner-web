@@ -1,0 +1,148 @@
+{
+  "title": "Penguin Pete's New Friends",
+  "photos": [],
+  "price": 15000,
+  "oldPrice": 25000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Bìa ố vàng, có nếp gấp và vài vết bẩn ở bìa sau; trang lót có tên chủ cũ viết tay. Ruột còn nguyên vẹn, đủ trang, tranh màu nước vẫn đẹp.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0029",
+  "series": "Penguin Pete",
+  "images": [
+    "/img/library/ML-0029/1.webp",
+    "/img/library/ML-0029/2.webp",
+    "/img/library/ML-0029/3.webp",
+    "/img/library/ML-0029/4.webp",
+    "/img/library/ML-0029/5.webp",
+    "/img/library/ML-0029/6.webp",
+    "/img/library/ML-0029/7.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Động vật",
+    "Tình bạn",
+    "Biển"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Penguin Pete (cùng bộ: Penguin Pete, Penguin Pete and Pat, Penguin Pete and Little Tim)"
+    },
+    {
+      "label": "Tác giả và minh họa",
+      "value": "Marcus Pfister, tác giả của The Rainbow Fish (Cá Cầu Vồng)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic, bản phát hành qua trường học; bản gốc của North-South Books"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ vuông, tranh màu nước"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-439-26123-6"
+    }
+  ],
+  "aboutText": "Marcus Pfister là họa sĩ người Thụy Sĩ, nổi tiếng khắp thế giới với The Rainbow Fish. Bộ Penguin Pete kể về chú chim cánh cụt nhỏ tròn xoe, tranh màu nước dịu nhẹ, câu chuyện ngắn và ấm áp. Bản này của Scholastic phát hành riêng cho trường học ở Mỹ.",
+  "hook": "Chú chim cánh cụt Pete muốn chứng tỏ mình đã lớn, một mình bơi đi câu cá thật xa. Pete không câu được con cá nào, nhưng lại có thêm những người bạn mới.",
+  "story": "\"Tớ sẽ cho các bạn thấy tớ đã lớn rồi!\" Pete nói rồi lộn một vòng nhảy xuống biển. Bơi mãi mệt quá, Pete trèo lên một hòn đảo nhỏ để nghỉ... nhưng hòn đảo bỗng phun nước lên trời! Hóa ra đó là lưng của cá voi Walter. Hai bạn làm quen, rồi Pete gặp thêm một cậu bé vùng băng giá và được đi xe trượt tuyết do đàn chó kéo. Tối đến, Pete ngồi trên lưng Walter về nhà. Không câu được con cá nào, nhưng đó vẫn là một chuyến đi tuyệt vời.",
+  "gives": [
+    "Câu chuyện nhẹ nhàng về sự tự lập và kết bạn mới.",
+    "Tranh màu nước của tác giả Cá Cầu Vồng, rất đẹp để ngắm cùng con.",
+    "Câu văn ngắn, nhiều hội thoại, hợp để mẹ đọc to.",
+    "Từ vựng về biển và vùng băng giá: whale, island, sleigh, fishing."
+  ],
+  "keywords": [
+    {
+      "word": "penguin",
+      "ipa": "/ˈpeŋ.ɡwɪn/",
+      "vi": "chim cánh cụt"
+    },
+    {
+      "word": "whale",
+      "ipa": "/weɪl/",
+      "vi": "cá voi"
+    },
+    {
+      "word": "island",
+      "ipa": "/ˈaɪ.lənd/",
+      "vi": "hòn đảo"
+    },
+    {
+      "word": "fishing",
+      "ipa": "/ˈfɪʃ.ɪŋ/",
+      "vi": "câu cá"
+    },
+    {
+      "word": "tired",
+      "ipa": "/taɪrd/",
+      "vi": "mệt"
+    },
+    {
+      "word": "sleigh",
+      "ipa": "/sleɪ/",
+      "vi": "xe trượt tuyết"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "nhà"
+    }
+  ],
+  "sound": "\"Island\" đọc /ˈaɪ.lənd/ (\"ai-lần\"), chữ \"s\" câm, không đọc \"is-lân\". \"Sleigh\" đọc giống hệt \"slay\" /sleɪ/, chữ \"gh\" cũng câm.",
+  "questions": [
+    {
+      "en": "Where did Pete rest?",
+      "ipa": "/wer dɪd piːt rest/",
+      "vi": "Pete nghỉ ở đâu?"
+    },
+    {
+      "en": "What is the whale's name?",
+      "ipa": "/wʌt ɪz ðə weɪlz neɪm/",
+      "vi": "Cá voi tên là gì?"
+    },
+    {
+      "en": "Did Pete catch any fish?",
+      "ipa": "/dɪd piːt kætʃ ˈen.i fɪʃ/",
+      "vi": "Pete có câu được cá không?"
+    },
+    {
+      "en": "How do you make new friends?",
+      "ipa": "/haʊ duː juː meɪk nuː frendz/",
+      "vi": "Con làm quen bạn mới thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm, dừng lại ở trang \"hòn đảo\" phun nước để con đoán đó là gì. Chỉ tranh và gọi tên: penguin, whale, dog."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc những câu thoại ngắn, rồi kể lại chuyến đi của Pete theo thứ tự: bơi, nghỉ, gặp cá voi, đi xe trượt tuyết, về nhà."
+    }
+  ],
+  "activities": [
+    "Đi lạch bạch như chim cánh cụt quanh nhà, vừa đi vừa nói \"I'm Penguin Pete!\".",
+    "Vẽ cá voi Walter và chú chim cánh cụt ngồi trên lưng, rồi tô màu nước giống tranh trong sách.",
+    "Xếp gối làm \"hòn đảo\", con nhảy lên và cả nhà hô \"Hello up there, little fellow!\"."
+  ]
+}
