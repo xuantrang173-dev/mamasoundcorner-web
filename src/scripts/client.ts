@@ -11,7 +11,7 @@ export const toast = (t: string) => {
 // Nút Messenger khi chưa có tên Fanpage
 document.addEventListener('click', (e) => {
   const a = (e.target as HTMLElement).closest('a[href="#messenger"]');
-  if (a) { e.preventDefault(); toast('Chưa gắn link Fanpage. Mama sẽ cập nhật sớm.'); }
+  if (a) { e.preventDefault(); toast('Mama chưa gắn link Fanpage, Mama cập nhật sớm nha.'); }
 });
 
 // Giỏ hàng lưu trên máy của mẹ
@@ -29,8 +29,8 @@ document.addEventListener('click', (e) => {
   if (!b) return;
   const it: Item = JSON.parse(b.dataset.add || '{}');
   const c = getCart();
-  if (c.some((x) => x.k === it.k)) { toast('Món này đã có trong giỏ'); return; }
-  c.push(it); setCart(c); toast(`Đã thêm vào giỏ (${c.length} món)`);
+  if (c.some((x) => x.k === it.k)) { toast('Món này có trong giỏ của mẹ rồi nha'); return; }
+  c.push(it); setCart(c); toast(`Mama thêm vào giỏ cho mẹ rồi nha (${c.length} món)`);
 });
 
 // Form nhận quà: số Zalo bắt buộc, email tùy chọn, ô đồng ý bắt buộc
@@ -41,7 +41,7 @@ document.querySelectorAll<HTMLFormElement>('form.lead').forEach((f) => {
     const er = f.querySelectorAll('.err');
     const zv = z.value.replace(/[\s.-]/g, ''), mv = m.value.trim();
     let ok = true;
-    er[0].textContent = /^(0|\+84)\d{9}$/.test(zv) ? '' : ((ok = false), 'Mẹ nhập số Zalo 10 số, ví dụ 0901234567.');
+    er[0].textContent = /^(0|\+84)\d{9}$/.test(zv) ? '' : ((ok = false), 'Mẹ nhập số Zalo 10 số giúp Mama nha, ví dụ 0901234567.');
     er[1].textContent = !mv || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mv) ? '' : ((ok = false), 'Email chưa đúng, mẹ kiểm tra lại giúp Mama.');
     er[2].textContent = c.checked ? '' : ((ok = false), 'Mẹ tick đồng ý để Mama gửi quà nhé.');
     if (!ok) return;
