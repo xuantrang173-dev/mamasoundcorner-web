@@ -166,3 +166,6 @@ footer a.soc:hover{color:var(--rose);border-color:var(--rose)}
 .crumb{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 16px;flex-wrap:wrap}
 .pickbtn{font-size:14px;font-weight:600;color:var(--rose);text-decoration:none;border:1.5px solid var(--rose);border-radius:999px;padding:6px 14px;white-space:nowrap}
 .pickbtn:hover{background:var(--roseBg)}
+
+/* Phần tử có thuộc tính hidden luôn ẩn, kể cả khi CSS khác đặt display */
+[hidden]{display:none!important}

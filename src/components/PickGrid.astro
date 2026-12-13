@@ -25,6 +25,7 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
     ))}
     <label class="mute" style="display:flex;gap:6px;align-items:center"><input type="checkbox" class="onlyStock" /> Chỉ hiện {unit} còn</label>
     <button type="button" class="clear">Bỏ hết bộ lọc</button>
+    <button type="button" class="btn p seeRes">Xem kết quả</button>
   </div></details></aside>
   {groups.some(([k, , o]) => k === 'lv' && o.length) && (
     <dialog class="lvdlg">
@@ -92,10 +93,13 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
   .lvi p{margin:0 0 6px;font-size:14px}
   .cam2{font-weight:500;font-size:12px;color:var(--mute);background:var(--roseBg);border-radius:999px;padding:1px 8px;margin-left:4px;white-space:nowrap}
   .lvpick{min-height:36px;padding:0 14px;font-size:14px;margin-top:2px}
+  .seeRes{display:none}
+  .resCount{scroll-margin-top:80px}
   .clear{background:none;border:0;padding:0;color:var(--rose);font:inherit;font-size:14px;cursor:pointer;text-align:left}
   .main .grid.items{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
   .main .grid.items.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
   .item{display:flex;flex-direction:column;gap:6px;padding:12px}
+  .item[hidden]{display:none}
   .bk-link{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;flex:1}
   .bk-img{aspect-ratio:4/5;position:relative;margin-bottom:6px}
   .bk-img img{object-fit:cover}
@@ -109,6 +113,7 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
   .bk-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:2px;min-height:40px}
   .bk-foot :global(.cart-ico){width:40px;height:40px;min-height:0;padding:0;border-radius:50%;justify-content:center;flex:0 0 40px}
   @media (max-width:760px){
+    .seeRes{display:inline-flex;width:100%}
     .lib{grid-template-columns:minmax(0,1fr);gap:16px}.side{position:static}
     .fbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.fbox summary{margin:0}.fbox[open] summary{margin-bottom:12px}.fbox summary::after{content:" ▾"}
     .main .grid.items,.main .grid.items.wide{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -133,6 +138,7 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
         c.hidden = !ok; if (ok) n++;
       });
       root.querySelector('.resCount')!.textContent = `${n} ${unit}`;
+      root.querySelector('.seeRes')!.textContent = n ? `Xem ${n} ${unit}` : 'Chưa có kết quả';
       (root.querySelector('.emptyMsg') as HTMLElement).hidden = n > 0;
     };
     root.querySelectorAll<HTMLButtonElement>('.chip[data-k]').forEach((b) => b.addEventListener('click', () => {
@@ -143,6 +149,8 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
       apply();
     }));
     only.addEventListener('change', apply);
+    // Điện thoại: bấm Xem kết quả thì gập bộ lọc và cuộn tới danh sách sách
+    root.querySelector('.seeRes')!.addEventListener('click', () => { root.querySelector('.fbox')?.removeAttribute('open'); root.querySelector('.resCount')!.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     qIn.addEventListener('input', apply);
     root.querySelector('.clear')!.addEventListener('click', () => { Object.values(sel).forEach((v) => v.clear()); root.querySelectorAll('.chip.on').forEach((c) => c.classList.remove('on')); only.checked = false; qIn.value = ''; apply(); });
     // Hướng dẫn trình độ: mở bảng giải thích, bấm "Chọn trình độ này" là lọc luôn
