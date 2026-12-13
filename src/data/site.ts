@@ -6,6 +6,8 @@ export const SITE = {
   fanpage: '61570196709078',
   sentenceApp: 'https://practice.mamasoundcorner.com', // link web app luyện mẫu câu
   facebookGroup: '', // link nhóm Góc Đọc Của Mẹ
+  facebook: 'https://www.facebook.com/profile.php?id=61570196709078', // Fanpage, nút ở footer
+  youtube: '', // link kênh YouTube This is Trang, nút ở footer (để trống thì ẩn)
   // Google Apps Script web app nhận form (lưu Google Sheet). Để trống: form chỉ hiện thông báo thành công.
   leadEndpoint: '',
   comboDeadline: '2026-12-31T23:59:59+07:00',
