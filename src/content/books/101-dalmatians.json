@@ -1,0 +1,137 @@
+{
+  "title": "Disney: 101 Dalmatians",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, mép bìa mòn nhẹ; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0040",
+  "series": "Disney Wonderful World of Reading",
+  "images": [
+    "/img/library/ML-0040/1.webp",
+    "/img/library/ML-0040/2.webp",
+    "/img/library/ML-0040/3.webp",
+    "/img/library/ML-0040/4.webp",
+    "/img/library/ML-0040/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Chó",
+    "Gia đình",
+    "Giải cứu"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Disney's Wonderful World of Reading, phát hành qua chương trình Early Moments (Sharing the gift of reading)"
+    },
+    {
+      "label": "Phim gốc",
+      "value": "101 Dalmatians (101 chú chó đốm) của Disney"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách tranh bìa cứng, cuối sách có trò chơi tìm điểm khác nhau \"Seeing Spots\" kèm đáp án"
+    }
+  ],
+  "aboutText": "Wonderful World of Reading là dòng sách bìa cứng kể lại các phim Disney kinh điển, do Early Moments phát hành cho các gia đình ở Mỹ. Câu văn đầy đủ, giàu từ vựng hơn sách tập đọc, rất hợp để ba mẹ đọc to. Cuối sách có trang trò chơi tìm điểm khác nhau.",
+  "hook": "Pongo và Perdita có 15 chú chó con đáng yêu. Nhưng mụ Cruella De Vil độc ác lại bắt cóc các chú! Liệu hai bố mẹ chó đốm có kịp cứu đàn con, và còn cứu thêm thật nhiều bạn nữa?",
+  "story": "Vào một ngày xuân đẹp trời, chú chó đốm Pongo nhìn thấy cô nàng Perdita xinh đẹp dạo bước trong công viên. Hai bạn về chung một nhà và sinh được 15 chú cún con. Mụ Cruella De Vil muốn có bộ lông đốm nên đã cho người bắt cóc lũ cún. Pongo và Perdita lên đường giải cứu, nhờ các loài vật khắp vùng giúp sức, và cuối cùng đưa về nhà không chỉ 15 mà tới 99 chú cún!",
+  "gives": [
+    "Câu chuyện kinh điển về tình yêu gia đình và lòng dũng cảm.",
+    "Câu văn giàu từ vựng, hợp để ba mẹ đọc to cho bé nghe.",
+    "Ôn số đếm qua đàn cún đông đúc: 15, 99, 101.",
+    "Trò chơi tìm điểm khác nhau cuối sách rèn khả năng quan sát."
+  ],
+  "keywords": [
+    {
+      "word": "puppy",
+      "ipa": "/ˈpʌp.i/",
+      "vi": "chó con"
+    },
+    {
+      "word": "spots",
+      "ipa": "/spɑːts/",
+      "vi": "đốm"
+    },
+    {
+      "word": "park",
+      "ipa": "/pɑːrk/",
+      "vi": "công viên"
+    },
+    {
+      "word": "beautiful",
+      "ipa": "/ˈbjuː.t̬ə.fəl/",
+      "vi": "xinh đẹp"
+    },
+    {
+      "word": "rescue",
+      "ipa": "/ˈres.kjuː/",
+      "vi": "giải cứu"
+    },
+    {
+      "word": "parents",
+      "ipa": "/ˈper.ənts/",
+      "vi": "bố mẹ"
+    },
+    {
+      "word": "steal",
+      "ipa": "/stiːl/",
+      "vi": "đánh cắp"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "nhà"
+    }
+  ],
+  "sound": "\"Dalmatian\" đọc /dælˈmeɪ.ʃən/ (\"đeo-MÂY-shần\"), nhấn âm thứ hai; chữ \"tian\" đọc là /ʃən/ như trong \"station\".",
+  "questions": [
+    {
+      "en": "How many puppies do Pongo and Perdita have?",
+      "ipa": "/haʊ ˈmen.i ˈpʌp.iz duː ˈpɑːŋ.ɡoʊ ænd pɚˈdiː.t̬ə hæv/",
+      "vi": "Pongo và Perdita có bao nhiêu chú cún con?"
+    },
+    {
+      "en": "Who takes the puppies?",
+      "ipa": "/huː teɪks ðə ˈpʌp.iz/",
+      "vi": "Ai bắt các chú cún đi?"
+    },
+    {
+      "en": "Can you count the spots?",
+      "ipa": "/kæn juː kaʊnt ðə spɑːts/",
+      "vi": "Con đếm được bao nhiêu đốm?"
+    },
+    {
+      "en": "How do you take care of a pet?",
+      "ipa": "/haʊ duː juː teɪk ker əv ə pet/",
+      "vi": "Con chăm sóc thú cưng thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc rút gọn, con đếm cún và đếm đốm trên mỗi chú. Chơi trò tìm điểm khác nhau ở cuối sách."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc từng trang, rồi kể lại cuộc giải cứu bằng tiếng Anh theo thứ tự: first, then, finally."
+    }
+  ],
+  "activities": [
+    "Vẽ chú chó đốm và chấm thật nhiều đốm bằng đầu ngón tay, vừa chấm vừa đếm bằng tiếng Anh.",
+    "Chơi \"Find the puppy\": giấu thú bông chó khắp nhà, con đi tìm và đếm.",
+    "Xem lại phim hoạt hình 101 Dalmatians bản tiếng Anh sau khi đọc xong sách."
+  ]
+}
