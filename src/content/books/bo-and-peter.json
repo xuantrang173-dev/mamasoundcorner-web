@@ -32,6 +32,10 @@
     "Trường học",
     "Hòa nhập"
   ],
+  "needs": [
+    "Cảm xúc, kỹ năng sống",
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Bộ sách",

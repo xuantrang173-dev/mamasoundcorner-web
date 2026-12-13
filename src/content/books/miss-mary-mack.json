@@ -32,6 +32,10 @@
     "Vần điệu",
     "Động vật"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Vừa đọc vừa chơi"
+  ],
   "about": [
     {
       "label": "Bộ sách",

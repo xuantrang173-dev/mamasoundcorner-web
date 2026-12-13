@@ -30,6 +30,11 @@
     "Gia đình",
     "Làm bánh"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con tập tự đọc",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Bộ sách",

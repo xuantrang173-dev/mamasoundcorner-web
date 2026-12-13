@@ -31,6 +31,10 @@
     "Chơi chữ",
     "Hài hước"
   ],
+  "needs": [
+    "Vừa đọc vừa chơi",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Bộ sách",

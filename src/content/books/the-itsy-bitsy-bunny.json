@@ -30,6 +30,11 @@
     "Bài hát",
     "Động vật"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con mới làm quen",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Tác giả",

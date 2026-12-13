@@ -10,8 +10,14 @@ export const CONDITION: Record<Condition, { label: string; desc: string }> = {
 };
 export type Stock = 'con' | 'dang-giu' | 'da-ban';
 export const STOCK: Record<Stock, string> = { con: 'Còn', 'dang-giu': 'Đang giữ', 'da-ban': 'Đã bán' };
-/** Kệ sách lẻ: đơn tối thiểu bao nhiêu cuốn. */
-export const LOOSE_MIN = 3;
+/** Sách lẻ: đơn từ bao nhiêu tiền thì Mama ship. Chưa đủ thì mẹ giữ đơn, chọn thêm sau. */
+export const SHIP_MIN = 100000;
+/** Nhu cầu của mẹ, dùng cho bộ lọc và Mama pick. Mỗi cuốn gắn nhãn ở ô "Nhu cầu" trong /admin. */
+export const NEEDS = ['Con mới làm quen', 'Học từ vựng', 'Phát âm, vần điệu', 'Con tập tự đọc', 'Đọc trước giờ ngủ', 'Cảm xúc, kỹ năng sống', 'Nhân vật con mê', 'Vừa đọc vừa chơi', 'Làm quà tặng'] as const;
+/** Mức ngân sách cho Mama pick: [nhãn, từ, đến] (đồng). Thấp nhất 100k. */
+export const BUDGETS: [string, number, number][] = [['100–150k', 100000, 150000], ['150–250k', 150000, 250000], ['250–350k', 250000, 350000], ['Trên 350k', 350000, 600000]];
+/** Bỏ dấu, viết thường: mẹ gõ "khung long" hay "khủng long" đều ra. */
+export const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
 export const AGES = ['0–2', '3–5', '6–8', '9+'] as const;
 export const BOOK_TYPES = ['Bìa mềm', 'Bìa cứng', 'Board book', 'Sách tương tác', 'Early reader', 'Chapter book'] as const;
 export const KID_LEVELS = ['Làm quen', 'Starters', 'Movers', 'Flyers', 'B1', 'B2'] as const;
@@ -23,7 +29,7 @@ export type Book = {
   combo?: { slug: string; title: string }; // cuốn nằm trong combo nào (thì chỉ bán theo combo)
   qty: number; waiting?: number; price?: number; oldPrice?: number; condition: Condition; conditionNote?: string;
   images: string[];
-  ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: (typeof BOOK_TYPES)[number]; topics: string[];
+  ages: (typeof AGES)[number][]; kidLevels: (typeof KID_LEVELS)[number][]; type: (typeof BOOK_TYPES)[number]; topics: string[]; needs: string[];
   about?: [string, string][];  // thông tin xuất bản: [nhãn, giá trị]
   aboutText?: string;          // vài câu giới thiệu về bộ sách, nguồn gốc, đánh giá
   hook: string;              // 1 câu: vì sao mẹ nên có cuốn này
@@ -73,7 +79,7 @@ async function load() {
       images: d.images?.length ? d.images : list(d.photos),
       pages: d.pages ?? undefined,
       ages: list(d.ages) as Book['ages'], kidLevels: list(d.kidLevels) as Book['kidLevels'],
-      type: (d.type ?? 'Bìa mềm') as Book['type'], topics: list(d.topics),
+      type: (d.type ?? 'Bìa mềm') as Book['type'], topics: list(d.topics), needs: list(d.needs),
       about: [...list(d.about).map((r) => [str(r.label), str(r.value)] as [string, string]), ...(d.pages && !list(d.about).some((r) => r.label === 'Số trang') ? [['Số trang', `${d.pages} trang`] as [string, string]] : [])],
       aboutText: d.aboutText ?? undefined, hook: str(d.hook), story: str(d.story), gives: list(d.gives),
       keywords: kw(d.keywords),

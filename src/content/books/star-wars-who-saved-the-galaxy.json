@@ -31,6 +31,10 @@
     "Lòng dũng cảm",
     "Không gian"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Bộ sách",

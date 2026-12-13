@@ -31,6 +31,11 @@
     "Gia đình",
     "Giác quan"
   ],
+  "needs": [
+    "Làm quà tặng",
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Bộ sách",

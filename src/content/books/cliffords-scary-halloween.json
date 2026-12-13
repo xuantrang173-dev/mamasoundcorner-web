@@ -29,6 +29,11 @@
     "Tình bạn",
     "Nỗi sợ"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Cảm xúc, kỹ năng sống",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Nhân vật",

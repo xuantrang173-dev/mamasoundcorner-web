@@ -1,75 +1,61 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PickGrid, { type PickItem } from '../../components/PickGrid.astro';
-import AddToCart from '../../components/AddToCart.astro';
-import { listedBooks, listedCombos, STOCK, LOOSE_MIN } from '../../data/books';
+import MamaPick from '../../components/MamaPick.astro';
+import { listedBooks, STOCK, SHIP_MIN, fold } from '../../data/books';
 import { vnd } from '../../data/site';
-const combos = await listedCombos();
-const items: PickItem[] = (await listedBooks()).map((b) => ({
+const books = await listedBooks();
+const items: PickItem[] = books.map((b) => ({
   href: `/library/${b.slug}`, img: b.images[0], title: b.title,
   meta: `${b.ages.join(', ')} tuổi · ${b.kidLevels.join(', ')}`,
   badge: b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock], out: b.stock !== 'con',
   price: b.price, retail: b.oldPrice, priceText: b.combo ? 'Trong set Mama Picks' : undefined,
   cart: !b.combo && b.stock === 'con' && b.price ? { k: b.sku, t: b.title, sub: `Mama's Library · ${b.sku}`, p: b.price } : undefined,
-  age: b.ages, lv: b.kidLevels, type: [b.type], topic: b.topics,
+  age: b.ages, lv: b.kidLevels, type: [b.type], need: b.needs,
+  q: [b.title, b.series ?? '', b.sku, ...b.topics, ...b.needs, ...b.keywords.map((k) => `${k[0]} ${k[2]}`)].join(' '),
+}));
+// Mama pick chỉ gợi ý sách còn, có giá, mua lẻ được.
+const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).map((b) => ({
+  k: b.sku, s: b.slug, t: b.title, img: b.images[0], p: b.price!, age: b.ages, need: b.needs, lv: b.kidLevels,
+  tp: b.topics.map(fold), tpd: b.topics.map((t) => t.toLowerCase()),
+  ...((blob) => ({ b: fold(blob), bd: blob.toLowerCase() }))([b.title, b.series ?? '', ...b.topics, ...b.keywords.map((k) => `${k[0]} ${k[2]}`)].join(' · ').normalize('NFC')),
 }));
 ---
-<Base title="Mama's Library" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con: từ khóa có IPA, câu hỏi mẹ hỏi con, cách đọc theo tuổi.">
+<Base title="Mama's Library" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
 <section class="band hero"><div class="wrap">
   <span class="tag s">Sách ngoại văn cũ tuyển chọn</span>
   <h1 style="margin-top:10px">Mama's Library</h1>
   <p class="lead">Mỗi cuốn Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Sách cũ nên mỗi tựa thường chỉ có một vài cuốn, hết là hết.</p>
+  <h2 class="how-h">Mẹ chọn sách theo cách nào cũng được</h2>
+  <div class="how">
+    <a class="card hw" href="#tat-ca" data-focus=".q"><span class="vn">1</span><b>Tìm theo tên hoặc từ khóa</b><span>Gõ tên sách, nhân vật hay điều con thích: dinosaur, tàu hỏa, Peppa...</span></a>
+    <a class="card hw" href="#tat-ca"><span class="vn">2</span><b>Lọc theo tuổi và nhu cầu</b><span>Chọn tuổi của con và điều mẹ đang cần: làm quen, phát âm, tự đọc, đọc trước giờ ngủ...</span></a>
+    <a class="card hw" href="#mama-pick"><span class="vn">3</span><b>Nhờ Mama pick</b><span>Cho Mama biết tuổi, nhu cầu và ngân sách. Mama chọn sẵn một bộ từ kệ sách đang có.</span></a>
+  </div>
+  <p class="ship"><b>Mua lẻ, giữ đơn thoải mái.</b> Đơn từ {vnd(SHIP_MIN)} Mama ship. Chưa đủ thì mẹ cứ gửi giỏ, Mama giữ sách cho mẹ, lần sau chọn thêm cho đủ rồi ship một lần.</p>
   <div class="row" style="align-items:center"><a class="btn" href="/library/chon-sach-theo-level">Cách xếp level của con</a><span class="mute">Đợt sách mới lên kệ mỗi tối thứ 6, 20h.</span></div>
 </div></section>
 
-<section class="band" id="mama-picks"><div class="wrap">
-  <div class="head">
-    <div>
-      <h2 style="margin:0">Mama Picks <span class="mute h2s">set Mama chọn sẵn cho con</span></h2>
-      <p class="mute" style="margin:6px 0 0">Mỗi set 6–8 cuốn cùng chủ đề, hợp một độ tuổi, kèm bộ hướng dẫn đọc chung. Giá tốt hơn mua từng cuốn, mỗi set chỉ có một bộ.</p>
-    </div>
-    {combos.length > 0 && <a class="btn" href="/library/mama-picks">Xem tất cả set →</a>}
-  </div>
-  {combos.length ? (
-    <div class="sets">
-      {combos.slice(0, 6).map((c) => (
-        <div class="card set">
-          <a class="set-link" href={`/library/mama-picks/${c.slug}`}>
-            <div class="shot set-img"><img src={c.images[0]} alt={`Mama Picks ${c.title}`} loading="lazy" /><span class:list={['badge', c.stock !== 'con' && 'out']}>{STOCK[c.stock]}</span></div>
-            <b class="set-t">{c.title}</b>
-            <span class="mute small">{c.books.length} cuốn · {c.ages.join(', ')} tuổi</span>
-          </a>
-          <div class="set-foot">
-            <span><span class="price">{c.price ? vnd(c.price) : 'Giá đang cập nhật'}</span>{c.price && c.retail > c.price ? <s class="mute small" style="margin-left:6px">{vnd(c.retail)}</s> : null}</span>
-            {c.stock === 'con' && c.price ? <AddToCart icon k={`combo:${c.slug}`} t={`Mama Picks: ${c.title}`} sub={`Mama Picks · ${c.books.length} cuốn`} p={c.price} col="#b5646d" /> : null}
-          </div>
-        </div>
-      ))}
-    </div>
-  ) : (
-    <div class="card" style="margin-top:14px"><p style="margin:0">Set Mama Picks đầu tiên đang được Mama xếp, lên kệ cùng đợt sách 18/12.</p></div>
-  )}
-</div></section>
+<MamaPick books={pickable} />
 
-<section class="band" id="tat-ca" style="padding-top:0"><div class="wrap">
+<section class="band" id="tat-ca"><div class="wrap">
   <h2 style="margin-bottom:6px">Tất cả sách</h2>
-  <p class="mute" style="margin-top:0">Cuốn nằm trong set Mama Picks thì bán theo set, bấm vào để xem set. Sách mua lẻ: đơn tối thiểu {LOOSE_MIN} cuốn.</p>
-  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào khớp. Mẹ bỏ bớt bộ lọc, hoặc <a href="/library/chon-sach-theo-level">xem cách chọn sách theo level</a>.'} />
+  <p class="mute" style="margin-top:0">Mẹ gõ tìm hoặc lọc bên trái. Đơn từ {vnd(SHIP_MIN)} Mama ship, chưa đủ thì Mama giữ đơn cho mẹ.</p>
+  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào khớp. Mẹ bỏ bớt bộ lọc, thử từ khóa khác, hoặc <a href="#mama-pick">nhờ Mama pick</a>.'} />
 </div></section>
 </Base>
 <style>
-  .h2s{font-family:inherit;font-size:16px;font-weight:400;margin-left:6px}
-  .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
-  .sets{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,300px);gap:16px;overflow-x:auto;padding:14px 2px 8px;scroll-snap-type:x mandatory}
-  .set{display:flex;flex-direction:column;gap:6px;padding:12px;scroll-snap-align:start}
-  .set-link{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;flex:1}
-  .set-img{position:relative;aspect-ratio:4/3;margin-bottom:4px}
-  .set-img img{object-fit:cover}
-  .set-t{font-family:Lora,serif;font-size:18px}
-  .set .price{color:var(--rose);font-weight:600}
-  .set-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
-  .set-foot :global(.cart-ico){width:40px;height:40px;min-height:0;padding:0;border-radius:50%;justify-content:center;flex:0 0 40px}
-  .badge{position:absolute;left:8px;top:8px;background:rgba(255,255,255,.94);border-radius:999px;font-size:12px;font-weight:600;padding:3px 10px;color:var(--rose)}
-  .badge.out{color:var(--mute)}
-  @media (max-width:760px){.sets{grid-auto-columns:78%}}
+  .how-h{font-size:20px;margin:26px 0 12px}
+  .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .hw{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
+  .hw b{font-family:Lora,serif;font-size:18px}
+  .hw span:last-child{font-size:14px;color:var(--mute)}
+  .hw:hover{border-color:var(--rose)}
+  .vn{font-family:Lora,serif;font-size:30px;color:var(--rose);line-height:1}
+  .ship{background:rgba(255,255,255,.7);border-radius:12px;padding:12px 16px;margin:16px 0}
+  @media (max-width:760px){.how{grid-template-columns:minmax(0,1fr);gap:8px}.hw{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:10px;row-gap:2px;padding:12px 14px}.hw .vn{grid-row:span 2;font-size:26px}.hw b{font-size:16px}.hw span:last-child{font-size:13px}}
 </style>
+<script>
+  // Bấm "Tìm theo tên" thì đặt sẵn con trỏ vào ô tìm kiếm.
+  document.querySelectorAll<HTMLAnchorElement>('[data-focus]').forEach((a) => a.addEventListener('click', () => setTimeout(() => document.querySelector<HTMLInputElement>(a.dataset.focus!)?.focus({ preventScroll: true }), 400)));
+</script>

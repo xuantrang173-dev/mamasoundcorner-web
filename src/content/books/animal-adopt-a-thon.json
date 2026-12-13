@@ -31,6 +31,10 @@
     "Nhận nuôi thú cưng",
     "Phép thuật"
   ],
+  "needs": [
+    "Cảm xúc, kỹ năng sống",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Nhân vật",

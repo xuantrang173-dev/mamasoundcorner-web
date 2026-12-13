@@ -23,6 +23,7 @@ const books = defineCollection({
     sku: s, series: s,
     images: z.array(z.string()).nullish(),
     ages: z.array(z.string()).nullish(), kidLevels: z.array(z.string()).nullish(), topics: z.array(z.string()).nullish(),
+    needs: z.array(z.string()).nullish(),
     about: z.array(pair('label', 'value')).nullish(),
     aboutText: s, hook: s, story: s,
     gives: z.array(z.string()).nullish(),

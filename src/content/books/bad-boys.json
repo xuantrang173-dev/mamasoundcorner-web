@@ -32,6 +32,10 @@
     "Truyện cổ tích biến tấu",
     "Động vật"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ",
+    "Vừa đọc vừa chơi"
+  ],
   "about": [
     {
       "label": "Tác giả",

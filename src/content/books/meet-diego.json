@@ -33,6 +33,10 @@
     "Động vật",
     "Rừng nhiệt đới"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Bộ sách",

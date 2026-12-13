@@ -31,6 +31,11 @@
     "Gia đình",
     "Giải cứu"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Đọc trước giờ ngủ",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Bộ sách",

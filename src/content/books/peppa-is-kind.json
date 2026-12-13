@@ -30,6 +30,11 @@
     "Tình bạn",
     "Gia đình"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Cảm xúc, kỹ năng sống",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Dựa theo",

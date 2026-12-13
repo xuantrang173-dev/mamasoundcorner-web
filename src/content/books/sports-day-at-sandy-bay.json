@@ -31,6 +31,10 @@
     "Thể thao",
     "Trường học"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Bộ sách",

@@ -32,6 +32,10 @@
     "Toán vui",
     "Số đếm"
   ],
+  "needs": [
+    "Vừa đọc vừa chơi",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Bộ sách",

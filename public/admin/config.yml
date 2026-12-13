@@ -101,6 +101,13 @@ collections:
         required: false
         options: ["Làm quen", "Starters", "Movers", "Flyers", "B1", "B2"]
       - { name: topics, label: "Chủ đề", widget: list, required: false }
+      - name: needs
+        label: "Nhu cầu"
+        widget: select
+        multiple: true
+        required: false
+        hint: "Cuốn này hợp mẹ cần gì. Dùng cho bộ lọc Nhu cầu và Mama pick."
+        options: ["Con mới làm quen", "Học từ vựng", "Phát âm, vần điệu", "Con tập tự đọc", "Đọc trước giờ ngủ", "Cảm xúc, kỹ năng sống", "Nhân vật con mê", "Vừa đọc vừa chơi", "Làm quà tặng"]
       - name: about
         label: "Về cuốn sách (thông tin xuất bản)"
         widget: list

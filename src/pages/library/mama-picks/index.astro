@@ -8,7 +8,7 @@ const items: PickItem[] = (await listedCombos()).map((c) => ({
   meta: `${c.books.length} cuốn · ${c.ages.join(', ')} tuổi`,
   badge: STOCK[c.stock], out: c.stock !== 'con', price: c.price, retail: c.retail,
   cart: c.stock === 'con' && c.price ? { k: `combo:${c.slug}`, t: `Mama Picks: ${c.title}`, sub: `Mama Picks · ${c.books.length} cuốn`, p: c.price } : undefined,
-  age: c.ages, lv: uniq(c.books.flatMap((b) => b.kidLevels)), type: uniq(c.books.map((b) => b.type)), topic: uniq(c.books.flatMap((b) => b.topics)),
+  age: c.ages, lv: uniq(c.books.flatMap((b) => b.kidLevels)), type: uniq(c.books.map((b) => b.type)), need: uniq(c.books.flatMap((b) => b.needs)), q: [c.title, ...c.books.flatMap((b) => [b.title, ...b.topics])].join(' '),
 }));
 ---
 <Base title="Mama Picks · Mama's Library" description="Set sách ngoại văn cũ Mama chọn sẵn theo chủ đề và độ tuổi, 6–8 cuốn một set, kèm bộ hướng dẫn đọc cùng con có IPA.">

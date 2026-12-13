@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Gallery from '../../components/Gallery.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { pagedBooks, CONDITION, STOCK, LOOSE_MIN } from '../../data/books';
+import { pagedBooks, CONDITION, STOCK, SHIP_MIN } from '../../data/books';
 import { messenger, vnd } from '../../data/site';
 export const getStaticPaths = async () => (await pagedBooks()).map((b) => ({ params: { slug: b.slug }, props: { b } }));
 const { b } = Astro.props;
@@ -33,7 +33,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
           <div class="row"><a class="btn p" href={`/library/mama-picks/${b.combo.slug}`}>Xem set {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi Mama Picks ${b.combo.title}.`)}>Nhắn Mama</a></div>
         </>) : b.stock === 'con' ? (<>
           <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Mama's Library · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
-          <p class="small mute" style="margin:10px 0 0">Mua lẻ: đơn tối thiểu {LOOSE_MIN} cuốn, mẹ chọn thêm ở <a href="/library#tat-ca">Mama's Library</a>, hoặc xem <a href="/library/mama-picks">set Mama Picks</a>. Kèm thẻ 5 từ khóa có IPA.</p>
+          <p class="small mute" style="margin:10px 0 0">Đơn từ {vnd(SHIP_MIN)} Mama ship. Chưa đủ thì Mama giữ đơn, mẹ chọn thêm ở <a href="/library#tat-ca">Mama's Library</a> hoặc <a href="/library#mama-pick">nhờ Mama pick</a>. Kèm thẻ 5 từ khóa có IPA.</p>
         </>) : b.stock === 'dang-giu' ? (<>
           <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ cuốn này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
           <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama xếp hàng chờ</a>
