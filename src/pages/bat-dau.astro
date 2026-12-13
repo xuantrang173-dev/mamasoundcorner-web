@@ -23,7 +23,6 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
         </div>
         {l.n === 1 && combo?.oldPrice && <p class="deal"><a href={`/goc-hoc/${combo.slug}`}><b>{combo.title}</b></a> gồm trọn bộ học liệu cho level này, ưu đãi {vnd(combo.price!)} <s class="mute">{vnd(combo.oldPrice)}</s> đến hết 31/12.</p>}
         <div class="row">{l.links.map(([t, h], i) => <a class:list={['btn', i === 0 && 'p']} href={h}>{t}</a>)}</div>
-        {(l as any).extras && <div class="ex"><span>Đọc và tô màu cùng con:</span>{(l as any).extras.map(([t, h]: [string, string]) => <a class="chip" href={h}>{t}</a>)}</div>}
         <p class="ask">Chưa chắc chọn gì? <a href="#messenger" data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a></p>
       </div>
     ))}
