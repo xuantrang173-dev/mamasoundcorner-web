@@ -33,6 +33,10 @@
     "Gia đình",
     "Thú cưng"
   ],
+  "needs": [
+    "Con tập tự đọc",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Bộ sách",

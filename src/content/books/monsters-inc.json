@@ -32,6 +32,11 @@
     "Tình bạn",
     "Nỗi sợ"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Cảm xúc, kỹ năng sống",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Phim gốc",

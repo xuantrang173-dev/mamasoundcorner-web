@@ -31,6 +31,10 @@
     "Phim Disney",
     "Đại dương"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Bộ sách",

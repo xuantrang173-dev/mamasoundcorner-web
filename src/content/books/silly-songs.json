@@ -31,6 +31,11 @@
     "Nhạc cụ",
     "Động vật"
   ],
+  "needs": [
+    "Con mới làm quen",
+    "Phát âm, vần điệu",
+    "Vừa đọc vừa chơi"
+  ],
   "about": [
     {
       "label": "Thương hiệu",

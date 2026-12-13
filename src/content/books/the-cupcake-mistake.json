@@ -32,6 +32,11 @@
     "Làm bánh",
     "Tình bạn"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Đọc trước giờ ngủ",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Nhân vật",

@@ -30,6 +30,11 @@
     "Truyện Kinh Thánh",
     "Thơ vần"
   ],
+  "needs": [
+    "Làm quà tặng",
+    "Phát âm, vần điệu",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Bộ sách",

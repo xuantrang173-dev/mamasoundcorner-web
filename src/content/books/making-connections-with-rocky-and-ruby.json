@@ -31,6 +31,10 @@
     "Cảm xúc",
     "Tính cách"
   ],
+  "needs": [
+    "Cảm xúc, kỹ năng sống",
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Bộ sách",

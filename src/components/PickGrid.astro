@@ -1,19 +1,20 @@
 ---
-// Lưới sản phẩm có bộ lọc bên trái, dùng chung cho danh mục Mama's Library và Mama Picks.
+// Lưới sản phẩm có ô tìm kiếm và bộ lọc bên trái, dùng chung cho danh mục Mama's Library và Mama Picks.
 import AddToCart from './AddToCart.astro';
-import { AGES, KID_LEVELS, BOOK_TYPES } from '../data/books';
+import { AGES, KID_LEVELS, BOOK_TYPES, NEEDS, fold } from '../data/books';
 import { vnd } from '../data/site';
 export type PickItem = {
   href: string; img: string; title: string; meta: string; badge: string; out: boolean;
   price?: number; retail?: number; priceText?: string;
   cart?: { k: string; t: string; sub: string; p: number };
-  age: string[]; lv: string[]; type: string[]; topic: string[];
+  age: string[]; lv: string[]; type: string[]; need: string[];
+  q: string; // chữ để ô tìm kiếm dò: tên sách, bộ sách, chủ đề, từ khóa
 };
 interface Props { items: PickItem[]; unit: string; empty: string; wide?: boolean }
 const { items, unit, empty, wide } = Astro.props;
 // Chỉ hiện lựa chọn có ít nhất một sách; mỗi nhóm chọn một (bấm lựa chọn khác là đổi, bấm lại là bỏ).
-const has = (k: 'age' | 'lv' | 'type', opts: readonly string[]) => opts.filter((o) => items.some((i) => i[k].includes(o)));
-const groups = [['age', 'Tuổi của con', has('age', AGES)], ['lv', 'Level của con', has('lv', KID_LEVELS)], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
+const has = (k: 'age' | 'lv' | 'type' | 'need', opts: readonly string[]) => opts.filter((o) => items.some((i) => i[k].includes(o)));
+const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đang cần', has('need', NEEDS)], ['lv', 'Level của con', has('lv', KID_LEVELS)], ['type', 'Loại bìa', has('type', BOOK_TYPES)]] as const;
 ---
 <div class="lib" data-unit={unit}>
   <aside class="side"><details class="fbox" open><summary>Bộ lọc</summary>
@@ -25,10 +26,11 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['lv', 'Level c�
     <button type="button" class="clear">Xóa bộ lọc</button>
   </div></details></aside>
   <div class="main">
+    <label class="srch"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" class="q" placeholder="Tìm tên sách hoặc từ khóa: dinosaur, tàu hỏa, Peppa..." aria-label="Tìm sách" /></label>
     <p class="mute resCount"></p>
     <div class:list={['grid', 'items', wide && 'wide']}>
       {items.map((it) => (
-        <div class="card item" data-age={it.age.join('|')} data-lv={it.lv.join('|')} data-type={it.type.join('|')} data-topic={it.topic.join('|')} data-stock={it.out ? '0' : '1'}>
+        <div class="card item" data-age={it.age.join('|')} data-lv={it.lv.join('|')} data-type={it.type.join('|')} data-need={it.need.join('|')} data-q={fold(it.q)} data-stock={it.out ? '0' : '1'}>
           <a class="bk-link" href={it.href}>
             <div class="shot bk-img"><img src={it.img} alt={it.title} loading="lazy" width="480" height="600" />
               <span class:list={['badge', it.out && 'out']}>{it.badge}</span>
@@ -56,6 +58,9 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['lv', 'Level c�
   .fg b{display:block;font-size:14px;margin-bottom:6px}
   .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
   .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .srch{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:46px;margin-bottom:4px;color:var(--mute)}
+  .srch input{border:0;outline:0;background:none;font:inherit;font-size:15px;flex:1;min-width:0;color:var(--ink)}
+  .srch:focus-within{border-color:var(--rose)}
   .clear{background:none;border:0;padding:0;color:var(--rose);font:inherit;font-size:14px;cursor:pointer;text-align:left}
   .main .grid.items{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
   .main .grid.items.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
@@ -87,10 +92,13 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['lv', 'Level c�
     const sel: Record<string, Set<string>> = {};
     const cards = [...root.querySelectorAll<HTMLElement>('.item')];
     const only = root.querySelector<HTMLInputElement>('.onlyStock')!;
+    const qIn = root.querySelector<HTMLInputElement>('.q')!;
+    const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();
     const apply = () => {
       let n = 0;
+      const words = fold(qIn.value).split(/\s+/).filter(Boolean);
       cards.forEach((c) => {
-        const ok = Object.entries(sel).every(([k, vs]) => !vs.size || (c.dataset[k] || '').split('|').some((v) => vs.has(v))) && (!only.checked || c.dataset.stock === '1');
+        const ok = Object.entries(sel).every(([k, vs]) => !vs.size || (c.dataset[k] || '').split('|').some((v) => vs.has(v))) && (!only.checked || c.dataset.stock === '1') && words.every((w) => (c.dataset.q || '').includes(w));
         c.hidden = !ok; if (ok) n++;
       });
       root.querySelector('.resCount')!.textContent = `${n} ${unit}`;
@@ -103,10 +111,11 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['lv', 'Level c�
       apply();
     }));
     only.addEventListener('change', apply);
-    root.querySelector('.clear')!.addEventListener('click', () => { Object.values(sel).forEach((v) => v.clear()); root.querySelectorAll('.chip.on').forEach((c) => c.classList.remove('on')); only.checked = false; apply(); });
+    qIn.addEventListener('input', apply);
+    root.querySelector('.clear')!.addEventListener('click', () => { Object.values(sel).forEach((v) => v.clear()); root.querySelectorAll('.chip.on').forEach((c) => c.classList.remove('on')); only.checked = false; qIn.value = ''; apply(); });
     if (matchMedia('(max-width:760px)').matches) root.querySelector('.fbox')?.removeAttribute('open');
-    // nhận ?age=3–5&lv=Starters từ trang Bắt đầu
-    new URLSearchParams(location.search).forEach((v, k) => root.querySelector<HTMLButtonElement>(`.chip[data-k="${k}"][data-v="${CSS.escape(v)}"]`)?.click());
+    // nhận ?age=3–5&lv=Starters&q=... từ trang Bắt đầu
+    new URLSearchParams(location.search).forEach((v, k) => k === 'q' ? (qIn.value = v) : root.querySelector<HTMLButtonElement>(`.chip[data-k="${k}"][data-v="${CSS.escape(v)}"]`)?.click());
     apply();
   });
 </script>

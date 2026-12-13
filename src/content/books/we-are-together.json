@@ -30,6 +30,10 @@
     "Làm việc nhóm",
     "Thiên nhiên"
   ],
+  "needs": [
+    "Cảm xúc, kỹ năng sống",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả và minh họa",

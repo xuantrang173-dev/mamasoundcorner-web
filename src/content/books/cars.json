@@ -32,6 +32,10 @@
     "Đua xe",
     "Tình bạn"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Phim gốc",

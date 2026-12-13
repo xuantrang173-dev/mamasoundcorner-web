@@ -31,6 +31,10 @@
     "Phiêu lưu",
     "Rồng"
   ],
+  "needs": [
+    "Vừa đọc vừa chơi",
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Bộ sách",

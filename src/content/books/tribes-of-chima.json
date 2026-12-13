@@ -30,6 +30,10 @@
     "Động vật",
     "Phiêu lưu"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Bộ sách",

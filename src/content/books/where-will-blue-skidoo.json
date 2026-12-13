@@ -32,6 +32,11 @@
     "Nông trại",
     "Âm nhạc"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Nhân vật",

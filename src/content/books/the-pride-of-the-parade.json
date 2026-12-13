@@ -32,6 +32,10 @@
     "Lễ hội",
     "Lòng dũng cảm"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Cảm xúc, kỹ năng sống"
+  ],
   "about": [
     {
       "label": "Nhân vật",

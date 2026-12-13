@@ -32,6 +32,10 @@
     "Đua xe",
     "Khoa học"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Nhân vật",

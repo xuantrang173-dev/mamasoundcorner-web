@@ -31,6 +31,10 @@
     "Khu vườn",
     "Khoa học"
   ],
+  "needs": [
+    "Học từ vựng",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Bộ sách",

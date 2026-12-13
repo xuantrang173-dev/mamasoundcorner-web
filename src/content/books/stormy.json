@@ -32,6 +32,10 @@
     "Tình bạn",
     "Thể thao"
   ],
+  "needs": [
+    "Con tập tự đọc",
+    "Cảm xúc, kỹ năng sống"
+  ],
   "about": [
     {
       "label": "Bộ sách",
