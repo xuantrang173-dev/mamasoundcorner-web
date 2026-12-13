@@ -1,0 +1,138 @@
+{
+  "title": "Mickey Mouse Clubhouse: Farmer Mickey Has a Farm",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng còn đẹp, mép bìa mòn nhẹ; ruột sạch, màu tươi, đủ trang. Sách thuộc bộ My First Music Fun, chỉ có sách, không kèm bàn phím nhạc.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0037",
+  "series": "Disney Mickey Mouse Clubhouse",
+  "images": [
+    "/img/library/ML-0037/1.webp",
+    "/img/library/ML-0037/2.webp",
+    "/img/library/ML-0037/3.webp",
+    "/img/library/ML-0037/4.webp",
+    "/img/library/ML-0037/5.webp",
+    "/img/library/ML-0037/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Nông trại",
+    "Âm nhạc",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Mickey Mouse Clubhouse (Disney Junior): Mickey, Minnie, Goofy, Donald, Pluto"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Phoenix International Publications (pi kids), 2014"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa cứng, cuối sách có bài hát kèm khuông nhạc tô màu để đánh trên bàn phím My First Music Fun (không kèm theo)"
+    }
+  ],
+  "aboutText": "Mickey Mouse Clubhouse là phim hoạt hình dành cho bé mẫu giáo của Disney Junior. Cuốn sách này thuộc dòng My First Music Fun: đọc truyện xong, bé có thể hát bài \"Sing! Sing! The Gang's All Here!\" theo khuông nhạc có nốt màu. Không có bàn phím, ba mẹ vẫn hát cùng con được.",
+  "hook": "Hôm nay Mickey và các bạn ra giúp nông trại Clubhouse Farm. Bao nhiêu việc phải làm, lại còn có chuyện bất ngờ xảy ra! Farmer Mickey phải nhanh chân lên thôi!",
+  "story": "Mickey và các bạn đến giúp nông trại. Mỗi người một việc: Minnie hái táo, Goofy lái máy kéo, Pluto chạy theo đàn gà. Đang làm thì bỗng có chuyện: bò Clarabelle bị kẹt trên cao! Nhờ chiếc khinh khí cầu Blimpy Blazer, cô được đưa xuống đất an toàn. Đàn gà của Clarabelle chui ra từ bãi cỏ cao và kêu cục ta cục tác. \"What a farm-tastic day!\" Cả nhóm cùng hát mừng.",
+  "gives": [
+    "Từ vựng về nông trại: farm, tractor, chickens, cow, apples.",
+    "Bé làm quen âm nhạc với bài hát cuối sách và khuông nhạc có màu.",
+    "Câu chuyện vui về làm việc nhóm và giúp đỡ bạn bè.",
+    "Nhân vật Disney quen thuộc, tranh to, màu sáng, hợp với bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "farm",
+      "ipa": "/fɑːrm/",
+      "vi": "nông trại"
+    },
+    {
+      "word": "farmer",
+      "ipa": "/ˈfɑːr.mɚ/",
+      "vi": "nông dân"
+    },
+    {
+      "word": "tractor",
+      "ipa": "/ˈtræk.tɚ/",
+      "vi": "máy kéo"
+    },
+    {
+      "word": "chores",
+      "ipa": "/tʃɔːrz/",
+      "vi": "việc vặt"
+    },
+    {
+      "word": "chicken",
+      "ipa": "/ˈtʃɪk.ɪn/",
+      "vi": "con gà"
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "vi": "con bò"
+    },
+    {
+      "word": "apple",
+      "ipa": "/ˈæp.əl/",
+      "vi": "quả táo"
+    },
+    {
+      "word": "sing",
+      "ipa": "/sɪŋ/",
+      "vi": "hát"
+    }
+  ],
+  "sound": "\"Farmer\" giọng Mỹ đọc /ˈfɑːr.mɚ/, cong lưỡi rõ ở cả hai chữ \"r\" (\"phar-mơr\"); giọng Anh thì không đọc âm \"r\".",
+  "questions": [
+    {
+      "en": "Who drives the tractor?",
+      "ipa": "/huː draɪvz ðə ˈtræk.tɚ/",
+      "vi": "Ai lái máy kéo?"
+    },
+    {
+      "en": "What animals live on the farm?",
+      "ipa": "/wʌt ˈæn.ə.məlz lɪv ɑːn ðə fɑːrm/",
+      "vi": "Những con vật nào sống ở nông trại?"
+    },
+    {
+      "en": "What does a chicken say?",
+      "ipa": "/wʌt dʌz ə ˈtʃɪk.ɪn seɪ/",
+      "vi": "Con gà kêu thế nào?"
+    },
+    {
+      "en": "Can you sing with Mickey?",
+      "ipa": "/kæn juː sɪŋ wɪð ˈmɪk.i/",
+      "vi": "Con hát cùng Mickey nhé?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–3 tuổi",
+      "how": "Mẹ chỉ tranh và bắt chước tiếng kêu của các con vật: cluck-cluck, moo, woof."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc truyện, rồi cả nhà hát bài cuối sách. Con kể lại mỗi bạn làm việc gì ở nông trại."
+    }
+  ],
+  "activities": [
+    "Chơi \"Farmer says\": mẹ nói tên con vật, con bắt chước tiếng kêu và dáng đi.",
+    "Xếp đồ chơi thành một nông trại nhỏ, gọi tên từng con vật bằng tiếng Anh.",
+    "Cùng con hát \"Old MacDonald Had a Farm\" và đổi tên thành \"Farmer Mickey\"."
+  ]
+}
