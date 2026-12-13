@@ -1,11 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Cover from '../../components/Cover.astro';
+import OfferDetails from '../../components/OfferDetails.astro';
 import AddToCart from '../../components/AddToCart.astro';
 import { PRODUCTS, fromPrice } from '../../data/products';
-import { messenger, vnd } from '../../data/site';
+import { messenger, vnd, SITE } from '../../data/site';
 export const getStaticPaths = () => PRODUCTS.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 const { p } = Astro.props;
+const isOffer = p.slug === 'combo-dong-hanh-thang-12' && !!p.oldPrice;
 const others = PRODUCTS.filter((x) => x !== p).slice(0, 3);
 const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: p.short, brand: 'Mama Sound Corner', ...(p.images ? { image: p.images.map((x) => new URL(x, Astro.site).href) } : {}),
   ...(fromPrice(p) ? { offers: { '@type': 'Offer', price: fromPrice(p), priceCurrency: 'VND', availability: 'https://schema.org/InStock' } } : {}) };
@@ -24,9 +26,9 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       </>) : <div style="aspect-ratio:4/5"><Cover title={p.title} sub="Mama Sound Corner" color={p.color} big /></div>}
     </div>
     <div>
-      <span class="tag s">{p.level}</span>
+      {isOffer ? <span class="tag offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span> : <span class="tag s">{p.level}</span>}
       <h1 style="margin-top:10px">{p.title}</h1>
-      <p class="lead">{p.short}</p>
+      <p class="lead">{isOffer ? 'Trọn bộ học liệu của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.' : p.short}</p>
       {p.versions ? (
         <div id="phien-ban" class="vers">
           {p.versions.map((v, i) => (
@@ -42,11 +44,23 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       ) : (
         <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)}{p.unit} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Nhắn Mama để báo giá'}</p>
       )}
+      {isOffer && <>
+        <p class="save">Tiết kiệm {vnd(p.oldPrice! - p.price!)}</p>
+        <div class="cd" id="cd" data-end={SITE.comboDeadline}><span class="cd-l">Ưu đãi kết thúc sau</span>
+          <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
+        </div>
+      </>}
       <div class="row">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}>Nhắn Mama hỏi thêm</a></div>
+      {isOffer && <>
+        <OfferDetails combo={p} />
+        <p class="mute" style="margin-top:16px;font-size:14px">Ưu đãi kết thúc 23:59 ngày 31/12/2026. Mẹ nhận file qua Messenger sau khi xác nhận đơn.</p>
+        <div class="row"><AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} /></div>
+      </>}
       {p.video && <>
         <h3 style="margin-top:26px">{p.video.title}</h3>
         <button type="button" class="yt" data-yt={p.video.id} aria-label={`Phát ${p.video.title}`} style={`background-image:url(https://i.ytimg.com/vi/${p.video.id}/hqdefault.jpg)`}><span class="yt-play">▶</span></button>
       </>}
+      {!isOffer && <>
       <h3 style="margin-top:26px">Phù hợp với</h3><p>{p.fit}</p>
       <h3>Bên trong có gì</h3><ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
       <h3>Mẹ sẽ làm gì với con</h3><ol>{p.steps.map((x) => <li>{x}</li>)}</ol>
@@ -54,6 +68,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       <div class="scroll"><table><thead><tr><th>Tiếng Anh</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>
         {p.sentences.map(([en, ipa, vi]) => <tr><td>{en}</td><td class="ipa">{ipa}</td><td>{vi}</td></tr>)}
       </tbody></table></div>
+      </>}
     </div>
   </div>
   <h2 style="margin-top:40px">Học liệu khác</h2>
@@ -79,5 +94,26 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
   th.forEach((b, i) => b.addEventListener('click', () => show(i)));
   document.querySelectorAll<HTMLButtonElement>('.shot.main .nav').forEach((b) => b.addEventListener('click', () => show(cur + Number(b.dataset.step))));
   th[0]?.classList.add('on');
+  const cd = document.getElementById('cd');
+  if (cd) {
+    const end = Date.parse(cd.dataset.end!);
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const tick = () => {
+      const t = Math.max(0, end - Date.now());
+      const v = { d: Math.floor(t / 864e5), h: Math.floor(t / 36e5) % 24, m: Math.floor(t / 6e4) % 60, s: Math.floor(t / 1e3) % 60 };
+      cd.querySelectorAll<HTMLElement>('[data-u]').forEach((el) => (el.textContent = pad(v[el.dataset.u as keyof typeof v])));
+      if (t === 0) cd.querySelector('.cd-l')!.textContent = 'Ưu đãi đã kết thúc';
+      return t > 0;
+    };
+    if (tick()) setInterval(tick, 1000);
+  }
 </script>
+<style>
+  .offer-tag{background:var(--rose);color:#fff}
+  .save{margin:-4px 0 10px;font-weight:600;color:var(--rose)}
+  .cd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 4px}
+  .cd-l{font-size:14px;color:var(--mute);margin-right:4px;width:100%}
+  .cd-u{display:flex;flex-direction:column;align-items:center;min-width:52px;padding:6px 4px;background:#fff;border:1px solid var(--line);border-radius:10px}
+  .cd-u b{font-size:20px;line-height:1.1}.cd-u i{font-style:normal;font-size:11px;color:var(--mute)}
+</style>
 </Base>

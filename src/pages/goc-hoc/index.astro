@@ -1,18 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
+import OfferDetails from '../../components/OfferDetails.astro';
 import AddToCart from '../../components/AddToCart.astro';
 import { PRODUCTS, FREE, fromPrice } from '../../data/products';
 import { SITE, vnd } from '../../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
 const items = PRODUCTS.filter((p) => p !== combo);
-const pr = (slug: string) => { const p = PRODUCTS.find((x) => x.slug === slug); return p ? fromPrice(p) : null; };
-const comboParts: [string, string, number | null][] = [
-  ['Lộ trình tự học phát âm 30 ngày', '44 âm IPA chuẩn Mỹ, video khẩu hình, Daily Tracker 30 ngày', pr('lo-trinh-phat-am-30-ngay')],
-  ['10 cuốn Little Feelings', 'Truyện cảm xúc cho bé, phần mẹ đọc có IPA', pr('little-feelings')],
-  ['10 cuốn Little Voice', 'Minh họa 10 bài hát tiếng Anh quen thuộc, có IPA', pr('little-voice')],
-  ['Worksheet tô màu 84 trang', 'Kèm Mama guideline: câu mẹ nói với con khi tô', pr('worksheet-84-trang')],
-  ['Ebook hướng dẫn phát âm', 'Khẩu hình từng âm, nối âm, bài tập', null],
-];
 ---
 <Base title="Góc học của mẹ" description="Học liệu tiếng Anh cho mẹ: lộ trình phát âm IPA 30 ngày, truyện Little Feelings, Little Voice, worksheet tô màu. Có quà và ebook miễn phí.">
 <section class="band"><div class="wrap">
@@ -37,19 +30,7 @@ const comboParts: [string, string, number | null][] = [
       <span class="offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span>
       <h2 id="op-t">{combo.title}</h2>
       <p class="op-lead">Trọn bộ học liệu của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.</p>
-      <h3>Mẹ nhận được</h3>
-      <ul class="op-list">
-        {comboParts.map(([t, d, v]) => <li><b>{t}</b><span>{d}</span>{!v && <em>Tặng kèm</em>}</li>)}
-      </ul>
-      <p class="op-sum">Tổng giá trị <s>{vnd(combo.oldPrice)}</s>, mẹ chỉ trả <b>{vnd(combo.price)}</b></p>
-      <h3>Vì sao hợp với mẹ level 1</h3>
-      <ul class="op-why">
-        <li>Mẹ chưa biết đọc phiên âm cũng bắt đầu được: lộ trình đi từ 44 âm cơ bản, mỗi ngày một bài ngắn có video khẩu hình.</li>
-        <li>Học âm nào, dùng ngay âm đó: phần mẹ đọc trong truyện và bài hát đều có sẵn IPA, mẹ không phải tự tra.</li>
-        <li>Mẹ không cần nói giỏi mới đồng hành: worksheet có Mama guideline ghi sẵn câu mẹ nói với con khi tô màu.</li>
-      </ul>
-      <h3>Một ngày của mẹ với combo</h3>
-      <ol class="op-steps">{combo.steps!.map((t) => <li>{t}</li>)}</ol>
+      <OfferDetails combo={combo} />
       <p class="op-end">Ưu đãi kết thúc 23:59 ngày 31/12/2026. <a href={`/goc-hoc/${combo.slug}`}>Xem trang chi tiết combo</a></p>
       <div class="op-buy"><p><b>{vnd(combo.price)}</b><s>{vnd(combo.oldPrice)}</s></p><AddToCart k={combo.slug} t={combo.title} sub="Học liệu" p={combo.price} col={combo.color} /></div>
     </dialog>
@@ -119,13 +100,6 @@ const comboParts: [string, string, number | null][] = [
   .offer-pop h3{font-size:17px;margin:20px 0 8px}
   .op-x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:var(--ink)}
   .op-lead{margin:0;color:var(--mute)}
-  .op-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:#fff}
-  .op-list li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 14px;border-top:1px solid var(--line)}
-  .op-list li:first-child{border-top:0}
-  .op-list span{grid-column:1;font-size:14px;color:var(--mute)}
-  .op-list em{grid-column:2;grid-row:1;font-style:normal;font-weight:600;color:var(--mute);white-space:nowrap}
-  .op-sum{margin:10px 0 0;font-size:16px}.op-sum b{color:var(--rose);font-size:20px}
-  .op-why,.op-steps{margin:0;padding-left:20px}.op-why li,.op-steps li{margin:4px 0}
   .op-buy{position:sticky;bottom:-24px;margin:0 -24px -24px;padding:14px 24px;background:var(--bg);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
   .op-buy p{margin:0;display:flex;flex-direction:column;line-height:1.2}.op-buy b{color:var(--rose);font-size:20px}.op-buy s{font-size:13px;color:var(--mute)}
   @media(max-width:560px){.op-buy{bottom:-20px;margin:0 -16px -20px;padding:12px 16px}}

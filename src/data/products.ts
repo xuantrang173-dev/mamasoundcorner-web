@@ -72,7 +72,7 @@ export const LEVELS = [
     guide: "Mẹ đọc cho con những cuốn có sẵn IPA để ôn lại mỗi ngày: bộ truyện Little Feelings, Little Voice, và sách trong Mama's Library có kèm từ khóa IPA.",
     learn: 'Mẹ không cần học lại IPA từ đầu. Mẹ ôn lại những âm hay nhầm và luyện nói các mẫu câu dùng hằng ngày với con.',
     practice: "Mẹ đọc cho con những cuốn có sẵn IPA phần mẹ đọc: bộ truyện Little Feelings, Little Voice và sách trong Mama's Library kèm từ khóa có IPA. Mỗi lần đọc cùng con là một lần mẹ luyện phát âm.",
-    result: 'Mẹ đọc trôi chảy, không còn ngập ngừng trước từ mới, và chủ động nói tiếng Anh với con trong sinh hoạt hằng ngày.',
+    result: 'Mẹ đọc trôi chảy, không còn ngập ngừng trước từ mới, tự tin đọc sách ngoại văn cùng con mà không cần nhờ phiên âm, và chủ động nói tiếng Anh với con trong sinh hoạt hằng ngày.',
     links: [['Xem Góc học của mẹ', '/goc-hoc'], ["Vào Mama's Library", '/library']],
     products: ['little-feelings', 'little-voice'], library: true, },
   { n: 3, title: 'Mẹ có thể sử dụng tiếng Anh tự tin nhưng chưa biết cách đồng hành', desc: 'Mẹ đọc tốt, nhưng chưa biết đọc cùng con thế nào để con thích và tiến bộ.',
