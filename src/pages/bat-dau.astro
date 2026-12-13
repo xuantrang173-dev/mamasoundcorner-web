@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { LEVELS, PRODUCTS } from '../data/products';
 import { vnd } from '../data/site';
-const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
+const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
 ---
 <Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
 <section class="band"><div class="wrap">
@@ -15,21 +15,19 @@ const P = Object.fromEntries(PRODUCTS.map((p) => [p.slug, p]));
   <div id="goi-y" style="margin-top:24px">
     {LEVELS.map((l) => (
       <div class="card res" data-res={l.n} hidden={l.n !== 1}>
-        <h3>Gợi ý cho level {l.n}: {l.title}</h3>
-        <p>{l.guide}</p>
-        {l.products.length > 0 && <>
-          <p style="margin:14px 0 6px"><b>Học liệu cho mẹ</b> (bấm để xem chi tiết)</p>
-          <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px">
-            {l.products.map((s) => <a class:list={['card pl', P[s].oldPrice && 'deal']} href={`/goc-hoc/${s}`}>{P[s].oldPrice && <span class="tag s">Ưu đãi tháng 12 · tiết kiệm {vnd(P[s].oldPrice! - P[s].price!)}</span>}<b>{P[s].title}</b>{P[s].oldPrice && <span class="small"><b style="color:var(--rose)">{vnd(P[s].price!)}</b> <s class="mute">{vnd(P[s].oldPrice!)}</s></span>}<span class="go">Xem chi tiết →</span></a>)}
-          </div></>}
-        <p style="margin:16px 0 6px"><b>Chọn sách cho con</b></p>
-        <p style="margin-top:0">Mẹ vào Mama's Library, lọc theo tuổi và trình độ của con, hoặc nhờ Mama chọn giúp. <a href="/library/chon-sach-theo-level">Mẹ chưa rõ trình độ của con? Xem hướng dẫn</a></p>
-        <div class="row"><a class="btn p" href={`#messenger`} data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a>{l.products.length > 0 && <a class="btn" href="/goc-hoc">Xem cả Góc học của mẹ</a>}{l.library && <a class="btn" href="/library">Vào Mama's Library</a>}</div>
+        <h3>Hành trình cho level {l.n}: {l.title}</h3>
+        <div class="jn">
+          <div><b>Mẹ sẽ học gì</b><p>{l.learn}</p></div>
+          <div><b>Luyện tập cùng con</b><p>{l.practice}</p></div>
+          <div><b>Kết quả</b><p>{l.result}</p></div>
+        </div>
+        {l.n === 1 && combo?.oldPrice && <p class="deal"><a href={`/goc-hoc/${combo.slug}`}><b>{combo.title}</b></a> gồm trọn bộ học liệu cho level này, ưu đãi {vnd(combo.price!)} <s class="mute">{vnd(combo.oldPrice)}</s> đến hết 31/12.</p>}
+        <div class="row">{l.links.map(([t, h], i) => <a class:list={['btn', i === 0 && 'p']} href={h}>{t}</a>)}<a class="btn" href={`#messenger`} data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a></div>
       </div>
     ))}
   </div>
 </div></section>
-<style>.pl.deal{border-color:var(--rose);background:color-mix(in srgb,var(--roseBg) 45%,var(--card))}.pl .tag{align-self:flex-start}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}</style>
+<style>.jn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 6px}.jn b{display:block;color:var(--rose);margin-bottom:4px}.jn p{margin:0}.deal{background:color-mix(in srgb,var(--roseBg) 45%,var(--card));border-radius:12px;padding:10px 14px;margin:14px 0}@media(max-width:760px){.jn{grid-template-columns:minmax(0,1fr);gap:12px}}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}</style>
 </Base>
 <script>
   const cfg = (window as any).__MSC__;
