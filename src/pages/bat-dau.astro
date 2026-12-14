@@ -31,7 +31,7 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
             <div><b>{h}</b><p>{t}</p>{g && <div class="go">{g.map(([x, u]) => <a href={u}>{x} →</a>)}</div>}</div>
           ))}
         </div>
-        {l.n === 1 && combo?.oldPrice && <p class="deal"><a href={`/goc-hoc/${combo.slug}`}><b>{combo.title}</b></a> gồm trọn bộ học liệu cho level này, ưu đãi {vnd(combo.price!)} <s class="mute">{vnd(combo.oldPrice)}</s> đến hết 31/12.</p>}
+        {l.n === 1 && combo?.oldPrice && <p class="deal"><a href={`/goc-hoc/${combo.slug}`}><b>{combo.title}</b></a> có đủ mọi học liệu mẹ cần ở level này, ưu đãi {vnd(combo.price!)} <s class="mute">{vnd(combo.oldPrice)}</s> đến hết 31/12.</p>}
         <p class="ask">Chưa chắc chọn gì? <a href="#messenger" data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a></p>
       </div>
     ))}
