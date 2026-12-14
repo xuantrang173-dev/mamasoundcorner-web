@@ -6,11 +6,21 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
 ---
 <Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
 <section class="band"><div class="wrap">
-  <h1>Bắt đầu từ đâu?</h1>
-  <p class="lead">Mẹ chọn trình độ tiếng Anh hiện tại của mình, Mama gợi ý bước bắt đầu phù hợp. Tuổi của con mẹ chọn khi lựa sách ở Mama's Library.</p>
-  <h3>Mẹ thấy mình đang ở đâu?</h3>
+  <div class="hero">
+    <p class="eb">Hành trình đồng hành cùng con</p>
+    <h1>Bắt đầu từ đâu?</h1>
+    <p class="lead">Mỗi mẹ bắt đầu từ một điểm khác nhau. Có mẹ chưa từng học phiên âm, có mẹ phát âm được nhưng còn ngại nói, cũng có mẹ đọc tốt nhưng chưa biết đọc cùng con thế nào. Mẹ chỉ cần chọn trình độ gần với mình nhất, Mama sẽ gợi ý mẹ nên học gì, luyện tập cùng con ra sao và kết quả mẹ có thể đạt được.</p>
+    <ol class="steps">
+      <li><span>1</span><div><b>Chọn trình độ của mẹ</b><p>Ba trình độ, từ chưa biết phiên âm đến đã dùng tiếng Anh tự tin.</p></div></li>
+      <li><span>2</span><div><b>Xem hành trình gợi ý</b><p>Mẹ sẽ học gì, luyện tập cùng con thế nào và đạt được gì.</p></div></li>
+      <li><span>3</span><div><b>Bắt đầu cùng con</b><p>Mở học liệu phù hợp, hoặc chọn sách theo tuổi của con ở Mama's Library.</p></div></li>
+    </ol>
+    <a class="btn p" href="#trinh-do">Chọn trình độ của mẹ</a>
+  </div>
+  <h2 id="trinh-do" class="lvh">Mẹ thấy mình đang ở đâu?</h2>
+  <p class="mute lvsub">Mẹ chọn một trình độ, phần hành trình bên dưới sẽ thay đổi theo.</p>
   <div class="lv">
-    {LEVELS.map((l) => <div class="card" data-lv={l.n}><span class="n">{l.n}</span><h3>{l.title}</h3><p style="margin:0">{l.desc}</p><button class="btn" type="button" data-pick={l.n}>Đây là mình</button></div>)}
+    {LEVELS.map((l) => <div class="card" data-lv={l.n}><span class="n">{l.n}</span><h3>{l.title}</h3><p style="margin:0">{l.desc}</p><button class="btn" type="button" data-pick={l.n}><span class="t0">Đây là mình</span><span class="t1">Đang xem hành trình này</span></button></div>)}
   </div>
   <div id="goi-y" style="margin-top:24px">
     {LEVELS.map((l) => (
@@ -27,7 +37,7 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
     ))}
   </div>
 </div></section>
-<style>.ex{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}.ex span{font-size:14px;color:var(--mute);margin-right:2px}.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;color:var(--ink);text-decoration:none}.chip:hover{border-color:var(--rose);color:var(--rose)}.ask{margin:14px 0 0;font-size:14px;color:var(--mute)}.ask a{color:var(--rose);font-weight:600}@media(max-width:560px){.ex span{width:100%}}.jn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 6px}.jn b{display:block;color:var(--rose);margin-bottom:4px}.jn p{margin:0}.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go a{display:inline-block;padding:7px 14px;border:1px solid var(--rose);border-radius:999px;color:var(--rose);font-size:14px;font-weight:600;text-decoration:none;background:var(--card)}.go a:hover{background:var(--rose);color:#fff}.deal{background:color-mix(in srgb,var(--roseBg) 45%,var(--card));border-radius:12px;padding:10px 14px;margin:14px 0}@media(max-width:760px){.jn{grid-template-columns:minmax(0,1fr);gap:12px}}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}</style>
+<style>.ex{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}.ex span{font-size:14px;color:var(--mute);margin-right:2px}.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;color:var(--ink);text-decoration:none}.chip:hover{border-color:var(--rose);color:var(--rose)}.ask{margin:14px 0 0;font-size:14px;color:var(--mute)}.ask a{color:var(--rose);font-weight:600}@media(max-width:560px){.ex span{width:100%}}.jn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 6px}.jn b{display:block;color:var(--rose);margin-bottom:4px}.jn p{margin:0}.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go a{display:inline-block;padding:7px 14px;border:1px solid var(--rose);border-radius:999px;color:var(--rose);font-size:14px;font-weight:600;text-decoration:none;background:var(--card)}.go a:hover{background:var(--rose);color:#fff}.deal{background:color-mix(in srgb,var(--roseBg) 45%,var(--card));border-radius:12px;padding:10px 14px;margin:14px 0}@media(max-width:760px){.jn{grid-template-columns:minmax(0,1fr);gap:12px}}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}.lv .card .t1,.lv .card.sel .t0{display:none}.lv .card.sel .t1{display:inline}.lv .card.sel .btn{background:var(--rose);border-color:var(--rose);color:#fff}.hero{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px);margin-bottom:36px}.hero h1{margin:4px 0 12px}.hero .lead{max-width:44em;margin:0}.eb{margin:0;color:var(--rose);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase}.steps{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.steps li{display:flex;gap:12px;align-items:flex-start;background:color-mix(in srgb,var(--roseBg) 40%,var(--card));border-radius:14px;padding:14px 16px}.steps span{flex:none;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-weight:700}.steps b{display:block;margin-bottom:2px}.steps p{margin:0;font-size:14px;color:var(--mute)}.lvh{margin:0 0 4px;scroll-margin-top:80px}.lvsub{margin:0 0 16px}@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:10px}}</style>
 </Base>
 <script>
   const cfg = (window as any).__MSC__;
