@@ -83,6 +83,6 @@ export const LEVELS = [
     learn: 'Mẹ học cách đọc cùng con: chọn sách đúng trình độ, đặt câu hỏi gợi mở, để con đọc và mẹ lắng nghe, chỉnh nhẹ nhàng.',
     practice: "Mỗi cuốn trong Mama's Library có sẵn hướng dẫn: cách đọc theo tuổi, câu hỏi mẹ hỏi con và hoạt động sau khi đọc. Mẹ chỉ cần làm theo, mỗi tuần thêm vài cuốn mới. Khi con còn nhỏ, mẹ có thêm truyện Little Feelings, bài hát Little Voice và worksheet tô màu ở Tài liệu thực hành.",
     result: 'Con thích giờ đọc sách, hiểu và kể lại được câu chuyện, vốn tiếng Anh của con tăng dần theo từng cuốn.',
-    go: { learn: [['Chọn sách theo trình độ của con', '/library/chon-sach-theo-level']], practice: [["Mama's Library", '/library'], ['Nhờ Mama chọn sách', '/library?pick=1'], ['Tài liệu thực hành', '/luyen-tap']] },
+    go: { learn: [['Chọn sách theo trình độ của con', '/library/chon-sach-theo-level']], practice: [["Mama's Library", '/library'], ['Tài liệu thực hành', '/luyen-tap']] },
     products: [], library: true, },
 ];
