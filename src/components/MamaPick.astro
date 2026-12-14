@@ -31,26 +31,30 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
 ---
 <dialog class="mp-dlg" id="mpDlg" aria-labelledby="mpDlgT">
   <div class="mp-head"><h2 id="mpDlgT">Nhờ Mama chọn sách</h2><button type="button" class="mp-x" id="mpClose" aria-label="Đóng">×</button></div>
-  <p class="mute" style="margin:0 0 16px">Mẹ chọn vài thông tin dưới đây, Mama sẽ gợi ý một bộ sách phù hợp với con từ những cuốn đang có trên kệ.</p>
+  <p class="mute" style="margin:0 0 16px">Mẹ chỉ cần chọn tuổi của con và ngân sách, Mama sẽ gợi ý một bộ sách từ những cuốn đang có trên kệ.</p>
   <div class="mp-form">
     <div class="fg"><b>Con mấy tuổi?</b><div class="row">{ages.map((a) => <button type="button" class="chip" data-g="age" data-v={a}>{a} tuổi</button>)}</div></div>
-    <div class="fg"><b>Bé trai hay bé gái? <span class="mute">không bắt buộc</span></b><div class="row">{['Bé trai', 'Bé gái'].map((g) => <button type="button" class="chip" data-g="sex" data-v={g}>{g}</button>)}</div></div>
+    <div class="fg"><b>Ngân sách của mẹ</b><div class="row">{BUDGETS.map(([l], i) => <button type="button" class:list={['chip', i === 1 && 'on']} data-g="budget" data-v={String(i)}>{l}</button>)}</div></div>
+    <details class="mp-more"><summary>Thêm chi tiết để Mama chọn sát hơn <span class="mute">(không bắt buộc)</span></summary>
+      <div class="mp-form">
+    <div class="fg"><b>Bé trai hay bé gái?</b><div class="row">{['Bé trai', 'Bé gái'].map((g) => <button type="button" class="chip" data-g="sex" data-v={g}>{g}</button>)}</div></div>
     <div class="fg"><b>Con thích gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{interests.map(([l]) => <button type="button" class="chip" data-g="like" data-v={l}>{l}</button>)}<button type="button" class="chip" data-g="like" data-v="__rand">Ngẫu nhiên, Mama chọn giúp</button></div></div>
     <div class="fg"><b>Mẹ đang cần gì? <span class="mute">chọn một hay nhiều</span></b><div class="row">{NEEDS.map((n) => <button type="button" class="chip" data-g="need" data-v={n}>{n}</button>)}</div></div>
-    <div class="fg"><b>Ngân sách của mẹ</b><div class="row">{BUDGETS.map(([l], i) => <button type="button" class:list={['chip', i === 1 && 'on']} data-g="budget" data-v={String(i)}>{l}</button>)}</div></div>
+      </div>
+    </details>
   </div>
   <div class="mp-foot"><button type="button" class="btn p" id="mpGo">Xem sách Mama chọn</button></div>
 </dialog>
 <section class="band mp" id="mama-pick" hidden><div class="wrap">
   <div class="mp-res" id="mpRes">
     <h2 style="margin:0 0 6px">Sách Mama chọn cho mẹ</h2>
+    <div class="mp-picked"><span id="mpPicked"></span><button type="button" class="mp-edit" data-open-pick>Đổi lựa chọn</button></div>
     <p class="mp-sum" id="mpSum" aria-live="polite"></p>
     <div class="mp-list" id="mpList"></div>
     <p class="mp-note" id="mpNote" hidden></p>
     <div class="row">
       <button type="button" class="btn p" id="mpAdd">Thêm cả bộ vào giỏ</button>
       <button type="button" class="btn" id="mpAgain">Đổi bộ khác</button>
-      <button type="button" class="btn" data-open-pick>Chọn lại</button>
       <a class="btn" id="mpMsg" href="#messenger">Nhắn Mama xem giúp</a>
     </div>
     <p class="small mute" style="margin:10px 0 0">Mẹ có thể bấm × để bỏ cuốn chưa phù hợp, hoặc bấm vào tên sách để xem chi tiết trước khi đặt.</p>
@@ -78,6 +82,16 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
   textarea:focus{outline:0;border-color:var(--rose)}
   .mp{scroll-margin-top:70px}
   .mp-sum{font-size:17px;margin:0 0 12px}
+  .mp-picked{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 10px;font-size:14px}
+  .mp-picked :global(.pk){background:var(--roseBg);border-radius:999px;padding:3px 10px}
+  .mp-edit{border:0;background:none;padding:0;color:var(--rose);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline}
+  .mp-more{border-top:1px solid var(--line);padding-top:12px}
+  .mp-more summary{cursor:pointer;font-weight:600;list-style:none}
+  .mp-more summary::-webkit-details-marker{display:none}
+  .mp-more summary::before{content:"+ ";color:var(--rose)}
+  .mp-more[open] summary::before{content:"− "}
+  .mp-more[open] summary{margin-bottom:14px}
+  .mp-more .mp-form{overflow:visible;padding:0}
   .mp-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:14px}
   .mp-list :global(.mi){display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
   .mp-list :global(.mi img){width:64px;height:80px;object-fit:cover;border-radius:8px;background:var(--roseBg)}
@@ -152,6 +166,8 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
         d.append(img, mid, x); list.append(d);
       }
       const kid = sel.sex ? sel.sex.toLowerCase() : 'con', ageTxt = age ? `${kid} ${age} tuổi` : kid;
+      const pk = [age ? `${age} tuổi` : 'Mọi độ tuổi', bl, ...(sel.sex ? [sel.sex] : []), ...(rand ? ['Sở thích ngẫu nhiên'] : likes), ...need];
+      $('mpPicked').replaceChildren(...pk.map((t) => { const x = document.createElement('span'); x.className = 'pk'; x.textContent = t; return x; }));
       $('mpSum').innerHTML = '';
       $('mpSum').append(out.length ? `Mama chọn cho ${ageTxt} ${out.length} cuốn, tổng cộng ` : 'Hiện kệ sách chưa có cuốn phù hợp. ');
       if (out.length) { const b = document.createElement('b'); b.textContent = vnd(sum); $('mpSum').append(b, '.'); }
