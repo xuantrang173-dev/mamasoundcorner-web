@@ -3,13 +3,21 @@ import Base from '../layouts/Base.astro';
 import episodes from '../data/dear-mama.json';
 const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
 ---
-<Base title="Dear Mama" description="Mỗi ngày một lời nhắn gửi mẹ, có video, chữ tiếng Anh để đọc theo và bản dịch tiếng Việt.">
-<section class="band hero"><div class="wrap narrow">
+<Base title="Dear Mama" description="Dear Mama là chuyên mục để mẹ luyện phát âm tiếng Anh mỗi ngày qua một lời nhắn ngắn, kèm phiên âm IPA và bản dịch, đồng thời nhận những thông điệp nhẹ nhàng cho hành trình làm mẹ.">
+<section class="band hero"><div class="wrap">
+  <p class="eb">Mỗi ngày một lời nhắn</p>
   <h1>Dear Mama</h1>
-  <p class="lead">Mỗi ngày một lời nhắn gửi mẹ, có video, chữ tiếng Anh để đọc theo và bản dịch tiếng Việt.</p>
-  <div class="row"><a class="btn p" href="/qua">Nhận quà dùng thử</a><a class="btn" href="/goc-hoc">Xem Góc học của mẹ</a></div>
+  <p class="lead">Dear Mama là góc nhỏ để mẹ luyện phát âm tiếng Anh mỗi ngày, đồng thời nhận một lời nhắn dành riêng cho hành trình làm mẹ. Mỗi lời nhắn chỉ vài câu ngắn, đủ để mẹ đọc theo trong vài phút, và cũng đủ để mẹ thấy mình được thấu hiểu, được tiếp thêm sức trong những ngày bận rộn cùng con.</p>
+  <ol class="dm-how">
+    <li><span>1</span><div><b>Nghe Mama đọc</b><p>Mẹ xem video để nghe cách đọc từng câu, chú ý khẩu hình và ngữ điệu.</p></div></li>
+    <li><span>2</span><div><b>Đọc theo cùng Mama</b><p>Mỗi câu có chữ tiếng Anh kèm phiên âm IPA, mẹ đọc to theo vài lần cho quen miệng.</p></div></li>
+    <li><span>3</span><div><b>Giữ lại lời nhắn cho mình</b><p>Bản dịch tiếng Việt giúp mẹ hiểu trọn thông điệp và mang theo trong ngày.</p></div></li>
+  </ol>
+  <div class="row"><a class="btn p" href="#loi-nhan">Xem lời nhắn hôm nay</a><a class="btn" href="/qua">Nhận quà dùng thử</a></div>
 </div></section>
-<section class="band"><div class="wrap">
+<section class="band" id="loi-nhan"><div class="wrap">
+  <h2 style="margin:0 0 6px">Lời nhắn gửi mẹ</h2>
+  <p class="mute" style="margin:0 0 18px">Lời nhắn mới nhất ở đầu danh sách. Bấm "Đọc lời nhắn" để xem chữ tiếng Anh, phiên âm và bản dịch.</p>
   <div class="dm-list">
     {episodes.map((e) => (
       <article class="card dm" id={`${e.date}-${e.slug}`}>
@@ -28,6 +36,14 @@ const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
   </div>
 </div></section>
 <style>
+  .eb{margin:0 0 4px;color:var(--rose);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+  .dm-how{list-style:none;padding:0;margin:22px 0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .dm-how li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:14px;padding:14px 16px}
+  .dm-how span{flex:none;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-weight:700}
+  .dm-how b{display:block;margin-bottom:2px}
+  .dm-how p{margin:0;font-size:14px;color:var(--mute)}
+  #loi-nhan{scroll-margin-top:70px}
+  @media(max-width:760px){.dm-how{grid-template-columns:minmax(0,1fr);gap:10px}}
   .dm-list{display:grid;gap:14px;grid-template-columns:repeat(6,minmax(0,1fr));align-items:start}
   .dm{display:flex;flex-direction:column;gap:2px;padding:10px}
   .dm:has(details[open]){grid-column:span 2}
