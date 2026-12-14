@@ -55,6 +55,9 @@ export const PRODUCTS: Product[] = [
     sentences: [['How do you feel?', '/haʊ duː juː fiːl/', 'Con thấy thế nào?']] },
 ];
 
+// Mã giỏ hàng của các bản học liệu đã nằm trong Trọn bộ học liệu cho mẹ (bản in sẵn không thuộc trọn bộ).
+export const BUNDLE = { k: 'combo-dong-hanh-thang-12', items: ['lo-trinh-phat-am-30-ngay-0', 'lo-trinh-phat-am-30-ngay-1', 'little-feelings-0', 'little-voice-0', 'worksheet-84-trang'] };
+
 export const FREE = [
   { slug: 'qua', title: 'Quà dùng thử', short: 'Ngày 1–3 của lộ trình phát âm, 1 trang worksheet và 1 cuốn Little Feelings mẫu.', cta: 'Nhận quà' },
   { slug: 'ebook-phat-am', title: 'Ebook hướng dẫn phát âm', short: '44 âm tiếng Anh chuẩn Mỹ theo IPA, hướng dẫn khẩu hình từng âm, cụm phụ âm, quy luật nối âm và bài tập.', cta: 'Nhận ebook' },

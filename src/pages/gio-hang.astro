@@ -1,11 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
+import { BUNDLE, PRODUCTS } from '../data/products';
+const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.title };
 ---
 <Base title="Giỏ hàng" description="Giỏ học liệu và sách của mẹ. Gửi danh sách cho Mama qua Messenger để kiểm tra sách và chốt đơn.">
 <section class="band"><div class="wrap narrow">
   <h1>Giỏ của mẹ</h1>
   <p class="lead">Mẹ chọn xong thì gửi danh sách cho Mama qua Messenger. Mama sẽ kiểm tra sách, báo phí ship và chốt đơn với mẹ trong tin nhắn.</p>
-  <div id="cartList"></div>
+  <div id="cartList" data-bundle={JSON.stringify(bundle)}></div>
   <div id="cartFoot" hidden>
     <p style="display:flex;justify-content:space-between;font-size:18px;margin:16px 0"><span id="sumLabel">Tạm tính</span><b class="price" id="sum"></b></p>
     <p class="small mute">Sách cũ thường mỗi cuốn chỉ có một bản. Mama giữ sách cho mẹ ngay khi nhận được tin nhắn.</p>
@@ -22,9 +24,13 @@ import Base from '../layouts/Base.astro';
   const cfg = (window as any).__MSC__;
   const vnd = (n: number) => n.toLocaleString('vi-VN') + 'đ';
   const list = document.getElementById('cartList')!, foot = document.getElementById('cartFoot')!;
+  // Trong giỏ có Trọn bộ thì các học liệu lẻ đã nằm trong trọn bộ tính 0đ, tránh trả tiền hai lần
+  const bundle = JSON.parse(list.dataset.bundle!) as { k: string; title: string; items: string[] };
+  const inBundle = (c: { k: string }[], k: string) => c.some((x) => x.k === bundle.k) && bundle.items.includes(k);
+  const price = (c: { k: string; p: number }[], x: { k: string; p: number }) => (inBundle(c, x.k) ? 0 : x.p);
   const text = () => {
-    const c = getCart(), sum = c.reduce((a, x) => a + x.p, 0);
-    return 'Chào Mama, mình muốn hỏi và đặt:\n' + c.map((x, i) => `${i + 1}. ${x.t}${x.k.startsWith('ML-') ? ' (' + x.k + ')' : ''}${x.p ? ' – ' + vnd(x.p) : ''}`).join('\n') +
+    const c = getCart(), sum = c.reduce((a, x) => a + price(c, x), 0);
+    return 'Chào Mama, mình muốn hỏi và đặt:\n' + c.map((x, i) => `${i + 1}. ${x.t}${x.k.startsWith('ML-') ? ' (' + x.k + ')' : ''}${inBundle(c, x.k) ? ' – 0đ (đã có trong ' + bundle.title + ')' : x.p ? ' – ' + vnd(x.p) : ''}`).join('\n') +
       (sum ? `\nTạm tính: ${vnd(sum)} (chưa gồm ship)` : '') + '\nMama kiểm tra giúp mình còn hàng không nhé.';
   };
   const render = () => {
@@ -38,12 +44,14 @@ import Base from '../layouts/Base.astro';
       const row = document.createElement('div'); row.className = 'ci';
       const mid = document.createElement('div'); const b = document.createElement('b'); b.textContent = x.t; const s = document.createElement('div'); s.className = 'tiny mute'; s.textContent = x.sub; mid.append(b, s);
       const right = document.createElement('div'); right.style.cssText = 'display:flex;gap:10px;align-items:center';
-      const pr = document.createElement('span'); pr.className = 'price'; pr.textContent = x.p ? vnd(x.p) : 'Báo giá';
+      const pr = document.createElement('span'); pr.className = 'price';
+      if (inBundle(c, x.k)) { pr.innerHTML = `0đ <s class="mute" style="font-weight:400;font-size:13px">${vnd(x.p)}</s>`; const n = document.createElement('div'); n.className = 'tiny'; n.style.color = 'var(--rose)'; n.textContent = `Đã có trong ${bundle.title}, không tính thêm tiền`; mid.append(n); }
+      else pr.textContent = x.p ? vnd(x.p) : 'Báo giá';
       const rm = document.createElement('button'); rm.className = 'x2'; rm.type = 'button'; rm.textContent = '×'; rm.setAttribute('aria-label', 'Bỏ ' + x.t);
       rm.addEventListener('click', () => { setCart(getCart().filter((y) => y.k !== x.k)); render(); });
       right.append(pr, rm); row.append(mid, right); list.append(row);
     }
-    const sum = c.reduce((a, x) => a + x.p, 0);
+    const sum = c.reduce((a, x) => a + price(c, x), 0);
     document.getElementById('sum')!.textContent = vnd(sum);
     document.getElementById('sumLabel')!.textContent = c.some((x) => !x.p) ? 'Tạm tính (chưa gồm món báo giá)' : 'Tạm tính';
     document.getElementById('msgprev')!.textContent = text();
