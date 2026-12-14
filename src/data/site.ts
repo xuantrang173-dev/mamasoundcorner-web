@@ -8,8 +8,8 @@ export const SITE = {
   facebookGroup: '', // link nhóm Góc Đọc Của Mẹ
   facebook: 'https://www.facebook.com/profile.php?id=61570196709078', // Fanpage, nút ở footer
   youtube: 'https://www.youtube.com/@mamasoundcorner', // link kênh YouTube This is Trang, nút ở footer (để trống thì ẩn)
-  // Google Apps Script web app nhận form (lưu Google Sheet). Để trống: form chỉ hiện thông báo thành công.
-  leadEndpoint: '',
+  // Google Apps Script web app nhận form, lưu vào Google Sheet "Khách nhận quà" của Trang và báo email. Để trống: form chỉ hiện thông báo thành công.
+  leadEndpoint: 'https://script.google.com/macros/s/AKfycbzfrxbZv1RQ38KKqQXJZRfhZI9izNvWthcr-V-ALVvNHUtCPtfzfAnLr6uBNhHgeYBm/exec',
   comboDeadline: '2026-12-31T23:59:59+07:00',
 };
 
