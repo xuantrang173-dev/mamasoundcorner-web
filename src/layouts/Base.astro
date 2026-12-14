@@ -7,7 +7,13 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const canonical = new URL(path, Astro.site).href;
 const full = path === '/' ? `${SITE.name} – ${SITE.tagline}` : `${title} | ${SITE.name}`;
 const nav = [
-  ['/bat-dau', 'Bắt đầu'], ['/goc-hoc', 'Góc học của mẹ'], ['/library', "Mama's Library"], ['/dear-mama', 'Dear Mama'], ['/trang', 'This is Trang'],
+  ['/bat-dau', 'Bắt đầu', 'Mama gợi ý theo level của mẹ'],
+  ['/goc-hoc/lo-trinh-phat-am-30-ngay', 'Mẹ học', 'Khóa tự học phát âm IPA 30 ngày'],
+  ['/luyen-tap', 'Mẹ luyện tập', 'Truyện tiếng Anh có IPA: Little Feelings, Little Voice'],
+  ['/goc-hoc/worksheet-84-trang', 'Mẹ thực hành', 'Worksheet tô màu cho bé'],
+  ['/library', 'Mẹ đọc', "Mama's Library: sách ngoại văn kèm hướng dẫn"],
+  ['/dear-mama', 'Mẹ nói', 'Dear Mama: mỗi ngày một lời nhắn'],
+  ['/trang', 'Về Mama Sound Corner', 'Câu chuyện của Trang'],
 ];
 const cur = (h: string) => (path === h || path.startsWith(h + '/') ? 'page' : undefined);
 ---
@@ -36,12 +42,12 @@ const cur = (h: string) => (path === h || path.startsWith(h + '/') ? 'page' : un
 <a class="skip" href="#main">Bỏ qua menu</a>
 <nav class="top" aria-label="Menu chính"><div class="wrap">
   <a class="logo" href="/">Mama Sound <span>Corner</span></a>
-  {nav.map(([h, t]) => <a class:list={['l', h !== '/bat-dau' && 'm-hide']} href={h} aria-current={cur(h)}>{t}</a>)}
+  {nav.map(([h, t, d]) => <a class:list={['l', h !== '/bat-dau' && 'm-hide']} href={h} title={d} aria-current={cur(h)}>{t}</a>)}
   <a class="l" href="/gio-hang" aria-current={cur('/gio-hang')} aria-label="Giỏ hàng">Giỏ <span class="cnt" data-cnt>0</span></a>
   <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mmenu" aria-label="Mở menu"><span></span><span></span><span></span></button>
 </div>
 <div class="mmenu" id="mmenu" hidden>
-  {nav.filter(([h]) => h !== '/bat-dau').map(([h, t]) => <a href={h} aria-current={cur(h)}>{t}</a>)}
+  {nav.filter(([h]) => h !== '/bat-dau').map(([h, t, d]) => <a href={h} aria-current={cur(h)}>{t}<small>{d}</small></a>)}
 </div></nav>
 <script is:inline>
   (() => {

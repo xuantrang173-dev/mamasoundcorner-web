@@ -1,11 +1,19 @@
 ---
-import dearMama from '../data/dear-mama.json';
 import Base from '../layouts/Base.astro';
 import BookShelf from '../components/BookShelf.astro';
-import { LEVELS, PRODUCTS } from '../data/products';
+import { PRODUCTS } from '../data/products';
+import { listedBooks } from '../data/books';
 import { messenger, vnd } from '../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12')!;
-const dm = (dearMama as { title: string; outro?: string; lines: { en: string }[] }[])[0];
+const books = await listedBooks();
+const bookImg = books.find((b) => b.images?.length)?.images[0] ?? '/img/bia/lv-twinkle-twinkle-little-star.webp';
+const journey: [string, string, string, string, string, string][] = [
+  ['1', 'Mẹ học', 'Tự học phát âm 44 âm IPA trong 30 ngày, mỗi ngày một bài ngắn.', '/img/sp/dt-1.webp', '/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa tự học'],
+  ['2', 'Mẹ luyện tập', 'Đọc truyện, hát cùng con với 2 bộ Little có sẵn IPA phần mẹ đọc.', '/img/sp/lf-set.webp', '/luyen-tap', 'Little Feelings, Little Voice'],
+  ['3', 'Mẹ thực hành', 'Vừa tô màu vừa nói tiếng Anh với con.', '/img/sp/ws-1.webp', '/goc-hoc/worksheet-84-trang', 'Worksheet cho bé'],
+  ['4', 'Mẹ đọc', 'Sách ngoại văn chọn theo tuổi con, kèm từ khóa IPA và cách đọc.', bookImg, '/library', "Mama's Library"],
+  ['5', 'Mẹ nói', 'Mỗi ngày một lời nhắn ngắn để mẹ nghe và nói theo.', '/img/bia/lv-twinkle-twinkle-little-star.webp', '/dear-mama', 'Dear Mama'],
+];
 const faq = [
   ['Mẹ phát âm chưa chuẩn có nên đọc sách tiếng Anh cho con không?', 'Có. Điều con cần nhất là có mẹ ngồi cạnh. Mỗi học liệu và mỗi cuốn sách của Mama đều có IPA cho phần mẹ đọc, nên mẹ vừa đọc cho con vừa chỉnh dần phát âm của mình.'],
   ['Mẹ chưa biết bắt đầu từ đâu?', 'Mẹ ghé trang Bắt đầu, chọn trình độ tiếng Anh của mình, Mama sẽ gợi ý học liệu và sách phù hợp.'],
@@ -28,39 +36,27 @@ const faq = [
   <BookShelf />
 </div></section>
 
-<section class="band intro"><div class="wrap">
-  <p class="intro-lead">Mama Sound Corner đi cùng mẹ trọn hành trình đồng hành tiếng Anh với con: mẹ học phát âm cho chắc, nói tiếng Anh với con trong sinh hoạt hằng ngày, cùng con hát, tô màu, chơi, và đọc sách.</p>
-  <div class="vals">
-    <a class="card val" href="/goc-hoc/lo-trinh-phat-am-30-ngay"><span class="vn">1</span><h3>Học cho mẹ</h3><p>Phát âm 44 âm IPA chuẩn Mỹ theo lộ trình 30 ngày, mỗi ngày một chút, mẹ tự tin đọc to cho con nghe.</p><span class="go">Xem lộ trình phát âm →</span></a>
-    <a class="card val" href="/goc-hoc"><span class="vn">2</span><h3>Thực hành cùng con</h3><p>Truyện Little Feelings, Little Voice và worksheet tô màu, có sẵn câu tiếng Anh kèm IPA để mẹ nói với con.</p><span class="go">Xem Góc học của mẹ →</span></a>
-    <a class="card val" href="/library"><span class="vn">3</span><h3>Tìm sách hợp với con</h3><p>Sách ngoại văn Mama tự tay chọn, ghi rõ tuổi và trình độ của con, kèm cách đọc cùng con cho từng cuốn. Mẹ tự chọn hoặc nhờ Mama chọn giúp.</p><span class="go">Vào Mama's Library →</span></a>
-  </div>
-</div></section>
-
 <section class="band"><div class="wrap">
-  <h2>Mẹ đang ở level nào?</h2>
-  <div class="lv">
-    {LEVELS.map((l) => (
-      <div class="card"><span class="n">{l.n}</span><h3>{l.title}</h3><p style="margin:0">{l.desc}</p>
-      <a class="btn" href={`/bat-dau?level=${l.n}#goi-y`}>Xem gợi ý</a></div>
+  <h2>Hành trình của mẹ</h2>
+  <p class="lead" style="margin-top:0">Năm bước nhỏ, mẹ bắt đầu ở bước nào cũng được.</p>
+  <div class="jr">
+    {journey.map(([n, t, d, img, h, cta], i) => (
+      <a class:list={['card', 'jc', i < 2 && 'big']} href={h}>
+        <span class="shot"><img src={img} alt="" loading={i < 2 ? 'eager' : 'lazy'} width="720" height="540" /></span>
+        <span class="jn">{n}</span>
+        <h3>{t}</h3><p>{d}</p><span class="go">{cta} →</span>
+      </a>
     ))}
   </div>
 </div></section>
 
-<section class="band hero"><div class="wrap grid" style="align-items:center;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px">
-  <div>
-    <span class="tag" style="background:var(--rose);color:#fff;font-weight:600">Ưu đãi tháng 12 · dành cho mẹ level 1</span>
-    <h2 style="margin-top:8px">{combo.title}</h2>
-    <p>Tất cả học liệu trong Góc học của mẹ gộp chung một gói, giá ưu đãi đến hết 31/12. Mẹ có đủ mọi thứ để học phát âm và dùng cùng con mỗi ngày.</p>
-    <p><span class="price" style="font-size:28px;color:var(--rose)">{vnd(combo.price!)}</span> <s class="mute">{vnd(combo.oldPrice!)}</s> · tiết kiệm {vnd(combo.oldPrice! - combo.price!)}</p>
-    <div class="row"><a class="btn p" href={`/goc-hoc/${combo.slug}`}>Xem chi tiết</a></div>
-  </div>
-  <div class="card">
-    <p class="small mute" style="margin:0">Dear Mama hôm nay</p>
-    <p style="font-family:Lora,serif;font-size:21px;margin:6px 0">{dm.outro ?? dm.lines[0]?.en}</p>
-    <p style="margin:0 0 12px">{dm.title}</p>
-    <a class="btn" href="/dear-mama#hom-nay">Đọc cùng Mama</a>
-  </div>
+<section class="band"><div class="wrap">
+  <a class="deal" href={`/goc-hoc/${combo.slug}`}>
+    <span class="tag">Ưu đãi tháng 12 · mẹ level 1</span>
+    <b>{combo.title}</b>
+    <span>Trọn bộ học liệu <s>{vnd(combo.oldPrice!)}</s> <strong>{vnd(combo.price!)}</strong> đến hết 31/12</span>
+    <span class="btn p">Xem chi tiết</span>
+  </a>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -73,21 +69,29 @@ const faq = [
 
 <section class="band hero"><div class="wrap">
   <h2>Mẹ hỏi, Mama trả lời</h2>
-  <div class="faq">{faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+  <div class="faq">{faq.slice(0, 4).map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    <details class="more"><summary>Xem thêm câu hỏi</summary>{faq.slice(4).map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</details></div>
   <p style="margin-top:18px">Mẹ còn thắc mắc khác? <a class="btn p" style="margin-left:6px" href={messenger('Chào Mama, mình có câu hỏi ạ.')}>Nhắn Mama</a></p>
 </div></section>
 
 <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })} />
 </Base>
 <style>
-  .intro-lead{font-family:Lora,Georgia,serif;font-size:clamp(19px,2.2vw,23px);line-height:1.55;margin:0 0 22px}
-  .vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-  .val{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;padding:20px;transition:transform .2s,box-shadow .2s}
-  .val:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(58,36,48,.1)}
-  .val h3{margin:2px 0 0}.val p{margin:0}
-  .vn{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--roseBg);color:var(--rose);font-weight:700}
-  .val .go{margin-top:auto;padding-top:6px;color:var(--rose);font-weight:600;font-size:14px}
-  @media(max-width:760px){.vals{grid-template-columns:minmax(0,1fr);gap:10px}.val{padding:16px}}
+  .jr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:18px}
+  .jc{grid-column:span 2;position:relative;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;padding:14px;transition:transform .2s,box-shadow .2s}
+  .jc.big{grid-column:span 3}
+  .jc:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(58,36,48,.1)}
+  .jc .shot{aspect-ratio:4/3;margin-bottom:8px}.jc .shot img{width:100%;height:100%;object-fit:cover}
+  .jn{position:absolute;top:22px;left:22px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;font-weight:700}
+  .jc h3{margin:0}.jc p{margin:0}
+  .jc .go{margin-top:auto;padding-top:6px;color:var(--rose);font-weight:600;font-size:14px}
+  .deal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:18px 22px;border-radius:18px;text-decoration:none;color:inherit;background:linear-gradient(120deg,var(--roseBg),#f6eadf);border:1px solid color-mix(in srgb,var(--rose) 30%,transparent)}
+  .deal .tag{background:var(--rose);color:#fff;font-weight:600}
+  .deal b{font-family:Lora,serif;font-size:22px}
+  .deal strong{color:var(--rose);font-size:20px}
+  .deal .btn{margin-left:auto}
+  .faq .more>summary{color:var(--rose)}
+  @media(max-width:760px){.jr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.jc,.jc.big{grid-column:span 1;padding:10px}.jc.big:first-child{grid-column:span 2}.jc p{font-size:14px}.jc h3{font-size:17px}.jn{top:16px;left:16px;width:28px;height:28px}.deal .btn{margin-left:0}}
 </style>
 <script>
   const fbs = document.getElementById('fbs')!;
