@@ -134,22 +134,44 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
       root.querySelectorAll<HTMLButtonElement>('.chip[data-g]').forEach((c) => c.setAttribute('aria-pressed', String(c.classList.contains('on'))));
     }));
 
-    let shown: (B & { why: string[] })[] = [], drop = new Set<string>(), jitter = 0.5, ask = '';
-    const run = () => {
+    let shown: (B & { why: string[] })[] = [], drop = new Set<string>(), ask = '';
+    // mode: 'new' lần đầu; 'change' đổi bộ khác (ưu tiên tựa mới, giữ số cuốn và tổng tiền gần bộ trước); 'keep' sau khi mẹ bỏ 1 cuốn (giữ các cuốn còn lại, bù cuốn khác)
+    const run = (mode: 'new' | 'change' | 'keep' = 'new') => {
       const age = sel.age, need = sel.need;
       const [bl, lo, hi] = budgets[sel.budget];
       const rand = sel.like.has('__rand'), likes = [...sel.like].filter((l) => l !== '__rand');
-      const jit = rand ? Math.max(jitter, 6) : jitter;
-      const pool = books.filter((b) => !drop.has(b.k) && (!age || b.age.includes(age)));
-      const scored = pool.map((b) => {
+      const wanted = need.size > 0 || likes.length > 0;
+      const prev = new Set(shown.map((b) => b.k)), prevN = shown.length, prevSum = shown.reduce((a, b) => a + b.p, 0);
+      const scored = books.filter((b) => !drop.has(b.k) && (!age || b.age.includes(age))).map((b) => {
         const lk = interests.filter(([l, ts]) => sel.like.has(l) && ts.some((t) => b.tp.some((x) => has(x, t)))).map(([l]) => l);
         const nm = b.need.filter((n) => need.has(n));
-        return { ...b, why: [...lk, ...nm], score: lk.length * 5 + nm.length * 3 + Math.random() * jit, rel: lk.length > 0 || nm.length > 0 };
-      }).sort((a, b) => b.score - a.score);
-      const wanted = need.size > 0 || likes.length > 0;
-      const out: typeof scored = []; let sum = 0;
-      for (const b of scored) if ((!wanted || b.rel) && sum + b.p <= hi) { out.push(b); sum += b.p; }
-      if (sum < lo) for (const b of scored) if (!out.includes(b) && sum + b.p <= hi) { out.push(b); sum += b.p; if (sum >= lo) break; }
+        return { ...b, why: [...lk, ...nm], rel: lk.length + nm.length };
+      });
+      // Thử nhiều bộ ngẫu nhiên, mỗi bộ nhét sách cho tới sát ngân sách, rồi chọn bộ tốt nhất:
+      // tổng tiền sát mức trên của ngân sách, nhiều cuốn, đúng sở thích/nhu cầu; khi đổi bộ thì thêm điểm cho tựa mới.
+      type T = { out: typeof scored; sum: number; fresh: number; rel: number };
+      const trials: T[] = [];
+      for (let t = 0; t < 400; t++) {
+        const order = scored.map((b) => {
+          let w = 1 + (wanted ? b.rel * (rand ? 1 : 3) : 0);
+          if (mode === 'change') w *= prev.has(b.k) ? 0.35 : 2.5;
+          if (mode === 'keep' && prev.has(b.k)) w *= 50;
+          return { b, key: Math.pow(Math.random(), 1 / w) };
+        }).sort((x, y) => y.key - x.key).map((x) => x.b);
+        const out: typeof scored = []; let sum = 0;
+        if (wanted && !rand) for (const b of order) if (b.rel && sum + b.p <= hi) { out.push(b); sum += b.p; }
+        for (const b of order) if (!out.includes(b) && sum + b.p <= hi) { out.push(b); sum += b.p; }
+        trials.push({ out, sum, fresh: out.filter((b) => !prev.has(b.k)).length, rel: out.reduce((a, b) => a + (b.rel ? 1 : 0), 0) });
+      }
+      const val = (x: T) => x.sum + x.out.length * 3000 + x.rel * 4000 + (mode === 'change' ? x.fresh * 6000 : 0) + (mode === 'keep' ? (x.out.length - x.fresh) * 20000 : 0);
+      let cand = trials;
+      if (mode === 'change' && prevN) {
+        // Không đưa ra bộ chênh lệch nhiều về số cuốn hay tổng tiền so với bộ trước
+        const near = trials.filter((x) => Math.abs(x.out.length - prevN) <= 1 && x.sum >= Math.min(prevSum, hi) - Math.max(15000, hi * 0.08));
+        if (near.length) cand = near;
+      }
+      const best = cand.reduce((a, b) => (val(b) > val(a) ? b : a));
+      const out = best.out.sort((a, b) => b.rel - a.rel || a.p - b.p); const sum = best.sum;
       shown = out;
 
       const list = $('mpList'); list.replaceChildren();
@@ -162,7 +184,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
         const pr = document.createElement('span'); pr.className = 'pr'; pr.textContent = vnd(b.p);
         mid.append(a, w, pr);
         const x = document.createElement('button'); x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', `Bỏ ${b.t}`);
-        x.addEventListener('click', () => { drop.add(b.k); run(); });
+        x.addEventListener('click', () => { drop.add(b.k); run('keep'); });
         d.append(img, mid, x); list.append(d);
       }
       const kid = sel.sex ? sel.sex.toLowerCase() : 'con', ageTxt = age ? `${kid} ${age} tuổi` : kid;
@@ -180,7 +202,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
         (out.length ? `\nWeb gợi ý:\n${out.map((b, i) => `${i + 1}. ${b.t} (${b.k}) – ${vnd(b.p)}`).join('\n')}\nTổng: ${vnd(sum)}` : '') + '\nMama xem giúp mình bộ này hợp chưa nhé.';
       ($('mpMsg') as HTMLAnchorElement).href = cfg?.fanpage ? `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(ask)}` : '#messenger';
     };
-    $('mpGo').addEventListener('click', () => { drop = new Set(); jitter = 0.5; run(); root.close(); sec.hidden = false; sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    $('mpGo').addEventListener('click', () => { drop = new Set(); shown = []; run(); root.close(); sec.hidden = false; sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     // Nút "Nhờ Mama chọn sách" ở bất kỳ đâu trên trang mở bảng câu hỏi
     const open = () => { if (!root.open) root.showModal(); };
     document.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('[data-open-pick]')) { e.preventDefault(); open(); } });
@@ -188,7 +210,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
     root.addEventListener('click', (e) => { if (e.target === root) root.close(); });
     // Đến từ trang sách khác (/library?pick=1) thì mở luôn
     if (new URLSearchParams(location.search).has('pick') || location.hash === '#mama-pick') open();
-    $('mpAgain').addEventListener('click', () => { drop = new Set(shown.map((b) => b.k)); jitter = 2.5; run(); if (!shown.length) { drop = new Set(); run(); toast('Kệ sách chưa có thêm cuốn phù hợp, Mama giữ lại bộ cũ'); } });
+    $('mpAgain').addEventListener('click', () => { const before = new Set(shown.map((b) => b.k)); run('change'); if (shown.every((b) => before.has(b.k))) toast('Kệ sách chưa có thêm cuốn phù hợp, Mama giữ lại bộ cũ'); });
     $('mpAdd').addEventListener('click', () => {
       const c = getCart(); let n = 0;
       for (const b of shown) if (!c.some((x) => x.k === b.k)) { c.push({ k: b.k, t: b.t, sub: `Mama's Library · ${b.k} · Mama pick`, p: b.p, col: '#b5646d' }); n++; }
