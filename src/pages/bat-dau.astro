@@ -17,18 +17,17 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
       <div class="card res" data-res={l.n} hidden={l.n !== 1}>
         <h3>Hành trình cho level {l.n}: {l.title}</h3>
         <div class="jn">
-          <div><b>Mẹ sẽ học gì</b><p>{l.learn}</p></div>
-          <div><b>Luyện tập cùng con</b><p>{l.practice}</p></div>
-          <div><b>Kết quả</b><p>{l.result}</p></div>
+          {([['Mẹ sẽ học gì', l.learn, l.go.learn], ['Luyện tập cùng con', l.practice, l.go.practice], ['Kết quả', l.result, (l.go as any).result]] as [string, string, [string, string][] | undefined][]).map(([h, t, g]) => (
+            <div><b>{h}</b><p>{t}</p>{g && <div class="go">{g.map(([x, u]) => <a href={u}>{x} →</a>)}</div>}</div>
+          ))}
         </div>
         {l.n === 1 && combo?.oldPrice && <p class="deal"><a href={`/goc-hoc/${combo.slug}`}><b>{combo.title}</b></a> gồm trọn bộ học liệu cho level này, ưu đãi {vnd(combo.price!)} <s class="mute">{vnd(combo.oldPrice)}</s> đến hết 31/12.</p>}
-        <div class="row">{l.links.map(([t, h], i) => <a class:list={['btn', i === 0 && 'p']} href={h}>{t}</a>)}</div>
         <p class="ask">Chưa chắc chọn gì? <a href="#messenger" data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a></p>
       </div>
     ))}
   </div>
 </div></section>
-<style>.ex{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}.ex span{font-size:14px;color:var(--mute);margin-right:2px}.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;color:var(--ink);text-decoration:none}.chip:hover{border-color:var(--rose);color:var(--rose)}.ask{margin:14px 0 0;font-size:14px;color:var(--mute)}.ask a{color:var(--rose);font-weight:600}@media(max-width:560px){.ex span{width:100%}}.jn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 6px}.jn b{display:block;color:var(--rose);margin-bottom:4px}.jn p{margin:0}.deal{background:color-mix(in srgb,var(--roseBg) 45%,var(--card));border-radius:12px;padding:10px 14px;margin:14px 0}@media(max-width:760px){.jn{grid-template-columns:minmax(0,1fr);gap:12px}}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}</style>
+<style>.ex{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}.ex span{font-size:14px;color:var(--mute);margin-right:2px}.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;color:var(--ink);text-decoration:none}.chip:hover{border-color:var(--rose);color:var(--rose)}.ask{margin:14px 0 0;font-size:14px;color:var(--mute)}.ask a{color:var(--rose);font-weight:600}@media(max-width:560px){.ex span{width:100%}}.jn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 6px}.jn b{display:block;color:var(--rose);margin-bottom:4px}.jn p{margin:0}.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go a{display:inline-block;padding:7px 14px;border:1px solid var(--rose);border-radius:999px;color:var(--rose);font-size:14px;font-weight:600;text-decoration:none;background:var(--card)}.go a:hover{background:var(--rose);color:#fff}.deal{background:color-mix(in srgb,var(--roseBg) 45%,var(--card));border-radius:12px;padding:10px 14px;margin:14px 0}@media(max-width:760px){.jn{grid-template-columns:minmax(0,1fr);gap:12px}}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}</style>
 </Base>
 <script>
   const cfg = (window as any).__MSC__;
