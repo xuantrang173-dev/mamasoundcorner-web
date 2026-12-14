@@ -8,7 +8,6 @@ import { messenger, vnd, SITE } from '../../data/site';
 export const getStaticPaths = () => PRODUCTS.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 const { p } = Astro.props;
 const isOffer = p.slug === 'combo-dong-hanh-thang-12' && !!p.oldPrice;
-const others = PRODUCTS.filter((x) => x !== p).slice(0, 3);
 const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: p.short, brand: 'Mama Sound Corner', ...(p.images ? { image: p.images.map((x) => new URL(x, Astro.site).href) } : {}),
   ...(fromPrice(p) ? { offers: { '@type': 'Offer', price: fromPrice(p), priceCurrency: 'VND', availability: 'https://schema.org/InStock' } } : {}) };
 ---
@@ -71,8 +70,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       </>}
     </div>
   </div>
-  <h2 style="margin-top:40px">Học liệu khác</h2>
-  <div class="grid">{others.map((x) => <a class="card pl" href={`/goc-hoc/${x.slug}`}>{x.images && <span class="shot card-img"><img src={x.images[0]} alt={x.title} loading="lazy" width="720" height="540" /></span>}<span class="tag s" style="align-self:flex-start">{x.level}</span><b>{x.title}</b><span class="go">Xem chi tiết →</span></a>)}</div>
 </div></section>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 <script>

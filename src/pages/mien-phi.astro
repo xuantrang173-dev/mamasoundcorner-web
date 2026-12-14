@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+const items: { t: string; d: string; img: string; h: string; cta: string; ext?: boolean }[] = [
+  { t: 'Quà dùng thử', d: '3 ngày đầu lộ trình phát âm, 1 trang worksheet và 1 truyện mẫu.', img: '/img/sp/dt-1.webp', h: '/qua', cta: 'Nhận quà' },
+  { t: 'Ebook hướng dẫn phát âm', d: '44 âm IPA chuẩn Mỹ, khẩu hình từng âm, nối âm và bài tập.', img: '/img/sp/eb-1.webp', h: '/ebook-phat-am', cta: 'Nhận ebook' },
+  { t: 'Đọc thử truyện cảm xúc', d: 'Benny the Little Bunny Loves Mama, đọc ngay trên web.', img: '/img/doc-thu/benny/01.webp', h: '/doc-thu/little-feelings', cta: 'Đọc thử' },
+  { t: 'Đọc thử truyện bài hát', d: 'The Itsy Bitsy Spider, đọc và hát cùng con.', img: '/img/doc-thu/itsy/01.webp', h: '/doc-thu/little-voice', cta: 'Đọc thử' },
+  { t: 'Dear Mama mỗi ngày', d: 'Một lời nhắn ngắn có IPA để mẹ nghe và nói theo.', img: '/img/bia/lv-twinkle-twinkle-little-star.webp', h: '/dear-mama', cta: 'Nghe hôm nay' },
+  ...(SITE.sentenceApp ? [{ t: 'Web app luyện mẫu câu', d: 'Mẹ luyện nói những câu dùng hằng ngày với con.', img: '/img/sp/ws-1.webp', h: SITE.sentenceApp, cta: 'Mở web app ↗', ext: true }] : []),
+];
+---
+<Base title="Tài liệu miễn phí" description="Quà dùng thử, ebook hướng dẫn phát âm, đọc thử truyện có IPA, lời nhắn Dear Mama và web app luyện mẫu câu. Tất cả miễn phí cho mẹ.">
+<section class="band"><div class="wrap">
+  <h1>Tài liệu miễn phí</h1>
+  <p class="lead">Mẹ dùng thử trước, thấy hợp rồi hãy đi tiếp cùng Mama.</p>
+  <div class="fr">
+    {items.map((x) => (
+      <a class="card fi" href={x.h} {...(x.ext ? { target: '_blank', rel: 'noopener' } : {})}>
+        <span class="shot"><img src={x.img} alt="" width="720" height="540" loading="lazy" /></span>
+        <h2>{x.t}</h2><p>{x.d}</p><span class="btn p">{x.cta}</span>
+      </a>
+    ))}
+  </div>
+</div></section>
+<style>
+  .fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+  .fi{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
+  .fi .shot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .fi h2{font-size:20px;margin:8px 0 0}.fi p{margin:0}
+  .fi .btn{align-self:flex-start;margin-top:auto}
+  @media(max-width:900px){.fr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:560px){.fr{grid-template-columns:minmax(0,1fr)}}
+</style>
+</Base>

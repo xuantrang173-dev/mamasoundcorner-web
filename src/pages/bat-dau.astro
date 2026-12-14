@@ -3,19 +3,24 @@ import Base from '../layouts/Base.astro';
 import { LEVELS, PRODUCTS } from '../data/products';
 import { vnd } from '../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
+const MENU: Record<string, { h: string; img: string; cta: string }> = {
+  'Mẹ học': { h: '/goc-hoc/lo-trinh-phat-am-30-ngay', img: '/img/sp/dt-1.webp', cta: 'Khóa tự học 30 ngày' },
+  'Mẹ luyện tập': { h: '/luyen-tap', img: '/img/sp/lf-set.webp', cta: 'Truyện và worksheet có IPA' },
+  'Mẹ đọc': { h: '/library', img: '/img/bia/lf-benny-the-little-bunny-loves-mama.webp', cta: "Mama's Library" },
+  'Mẹ nói': { h: '/dear-mama', img: '/img/bia/lv-twinkle-twinkle-little-star.webp', cta: 'Dear Mama' },
+};
+const paths: Record<number, [string, string][]> = {
+  1: [['Mẹ học', 'Học đọc phiên âm và phát âm đúng 44 âm, mỗi ngày một bài ngắn.'], ['Mẹ luyện tập', 'Âm nào học xong, dùng ngay khi đọc truyện, hát, tô màu cùng con.'], ['Mẹ nói', 'Mỗi ngày nghe và nói theo một lời nhắn ngắn.']],
+  2: [['Mẹ luyện tập', 'Đọc truyện, hát cùng con để ôn những âm hay nhầm.'], ['Mẹ đọc', 'Đọc sách ngoại văn cùng con, có từ khóa IPA khi cần.'], ['Mẹ nói', 'Mỗi ngày nói theo một lời nhắn để quen miệng.']],
+  3: [['Mẹ đọc', 'Chọn sách theo tuổi con, làm theo hướng dẫn đọc và câu hỏi gợi mở.'], ['Mẹ luyện tập', 'Con còn nhỏ thì đọc truyện, hát, tô màu cùng con.'], ['Mẹ nói', 'Mỗi ngày một lời nhắn cho hành trình làm mẹ.']],
+};
 ---
 <Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
 <section class="band"><div class="wrap">
   <div class="hero">
     <p class="eb">Hành trình đồng hành cùng con</p>
     <h1>Bắt đầu từ đâu?</h1>
-    <p class="lead">Mỗi mẹ bắt đầu từ một điểm khác nhau. Có mẹ chưa từng học phiên âm, có mẹ phát âm được nhưng còn ngại nói, cũng có mẹ đọc tốt nhưng chưa biết đọc cùng con thế nào. Mẹ chỉ cần chọn trình độ gần với mình nhất, Mama sẽ gợi ý mẹ nên học gì, luyện tập cùng con ra sao và kết quả mẹ có thể đạt được.</p>
-    <ol class="steps">
-      <li><span>1</span><div><b>Chọn trình độ của mẹ</b><p>Ba trình độ, từ chưa biết phiên âm đến đã dùng tiếng Anh tự tin.</p></div></li>
-      <li><span>2</span><div><b>Xem hành trình gợi ý</b><p>Mẹ sẽ học gì, luyện tập cùng con thế nào và đạt được gì.</p></div></li>
-      <li><span>3</span><div><b>Bắt đầu cùng con</b><p>Mở học liệu phù hợp, hoặc chọn sách theo tuổi của con ở Mama's Library.</p></div></li>
-    </ol>
-    <a class="btn p" href="#trinh-do">Chọn trình độ của mẹ</a>
+    <p class="lead">Mẹ chọn trình độ gần với mình nhất, Mama gợi ý nên bắt đầu từ đâu.</p>
   </div>
   <h2 id="trinh-do" class="lvh">Mẹ thấy mình đang ở đâu?</h2>
   <p class="mute lvsub">Mẹ chọn một trình độ, phần hành trình bên dưới sẽ thay đổi theo.</p>
@@ -25,11 +30,13 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
   <div id="goi-y" style="margin-top:24px">
     {LEVELS.map((l) => (
       <div class="card res" data-res={l.n} hidden={l.n !== 1}>
-        <h3>Hành trình cho level {l.n}: {l.title}</h3>
-        <div class="jn">
-          {([['Mẹ sẽ học gì', l.learn, l.go.learn], ['Luyện tập cùng con', l.practice, l.go.practice], ['Kết quả', l.result, (l.go as any).result]] as [string, string, [string, string][] | undefined][]).map(([h, t, g]) => (
-            <div><b>{h}</b><p>{t}</p>{g && <div class="go">{g.map(([x, u]) => <a href={u}>{x} →</a>)}</div>}</div>
-          ))}
+        <h3>Hành trình gợi ý cho level {l.n}</h3>
+        <p class="out"><b>Kết quả:</b> {l.result}</p>
+        <div class="path">
+          {paths[l.n].map(([k, d], i) => { const m = MENU[k]; return (
+            <a class="card pc" href={m.h}><span class="shot"><img src={m.img} alt="" loading="lazy" width="720" height="540" /></span>
+              <span class="pn">Bước {i + 1}</span><b>{k}</b><p>{d}</p><span class="go">{m.cta} →</span></a>
+          ); })}
         </div>
         {l.n === 1 && combo?.oldPrice && <p class="deal"><a href={`/goc-hoc/${combo.slug}`}><b>{combo.title}</b></a> có đủ mọi học liệu mẹ cần ở level này, ưu đãi {vnd(combo.price!)} <s class="mute">{vnd(combo.oldPrice)}</s> đến hết 31/12.</p>}
         <p class="ask">Chưa chắc chọn gì? <a href="#messenger" data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a></p>
@@ -37,7 +44,7 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
     ))}
   </div>
 </div></section>
-<style>.ex{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}.ex span{font-size:14px;color:var(--mute);margin-right:2px}.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;color:var(--ink);text-decoration:none}.chip:hover{border-color:var(--rose);color:var(--rose)}.ask{margin:14px 0 0;font-size:14px;color:var(--mute)}.ask a{color:var(--rose);font-weight:600}@media(max-width:560px){.ex span{width:100%}}.jn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 6px}.jn b{display:block;color:var(--rose);margin-bottom:4px}.jn p{margin:0}.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go a{display:inline-block;padding:7px 14px;border:1px solid var(--rose);border-radius:999px;color:var(--rose);font-size:14px;font-weight:600;text-decoration:none;background:var(--card)}.go a:hover{background:var(--rose);color:#fff}.deal{background:color-mix(in srgb,var(--roseBg) 45%,var(--card));border-radius:12px;padding:10px 14px;margin:14px 0}@media(max-width:760px){.jn{grid-template-columns:minmax(0,1fr);gap:12px}}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}.lv .card .t1,.lv .card.sel .t0{display:none}.lv .card.sel .t1{display:inline}.lv .card.sel .btn{background:var(--rose);border-color:var(--rose);color:#fff}.hero{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px);margin-bottom:36px}.hero h1{margin:4px 0 12px}.hero .lead{margin:0}.eb{margin:0;color:var(--rose);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase}.steps{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.steps li{display:flex;gap:12px;align-items:flex-start;background:color-mix(in srgb,var(--roseBg) 40%,var(--card));border-radius:14px;padding:14px 16px}.steps span{flex:none;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-weight:700}.steps b{display:block;margin-bottom:2px}.steps p{margin:0;font-size:14px;color:var(--mute)}.lvh{margin:0 0 4px;scroll-margin-top:80px}.lvsub{margin:0 0 16px}@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:10px}}</style>
+<style>.out{margin:4px 0 14px;color:var(--mute)}.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.pc{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;padding:12px}.pc .shot img{width:100%;aspect-ratio:4/3;object-fit:cover}.pc .pn{font-size:13px;font-weight:600;color:var(--rose);margin-top:6px}.pc b{font-size:18px}.pc p{margin:0;font-size:15px}.pc .go{margin-top:auto;padding-top:6px;color:var(--rose);font-weight:600;font-size:14px}@media(max-width:760px){.path{grid-template-columns:minmax(0,1fr)}.pc{display:grid;grid-template-columns:110px minmax(0,1fr);column-gap:12px}.pc .shot{grid-row:span 4}.pc .pn{margin-top:0}}.ex{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}.ex span{font-size:14px;color:var(--mute);margin-right:2px}.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px;color:var(--ink);text-decoration:none}.chip:hover{border-color:var(--rose);color:var(--rose)}.ask{margin:14px 0 0;font-size:14px;color:var(--mute)}.ask a{color:var(--rose);font-weight:600}@media(max-width:560px){.ex span{width:100%}}.jn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 6px}.jn b{display:block;color:var(--rose);margin-bottom:4px}.jn p{margin:0}.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.go a{display:inline-block;padding:7px 14px;border:1px solid var(--rose);border-radius:999px;color:var(--rose);font-size:14px;font-weight:600;text-decoration:none;background:var(--card)}.go a:hover{background:var(--rose);color:#fff}.deal{background:color-mix(in srgb,var(--roseBg) 45%,var(--card));border-radius:12px;padding:10px 14px;margin:14px 0}@media(max-width:760px){.jn{grid-template-columns:minmax(0,1fr);gap:12px}}.lv .card.sel{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose)}.lv .card .t1,.lv .card.sel .t0{display:none}.lv .card.sel .t1{display:inline}.lv .card.sel .btn{background:var(--rose);border-color:var(--rose);color:#fff}.hero{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px);margin-bottom:36px}.hero h1{margin:4px 0 12px}.hero .lead{margin:0}.eb{margin:0;color:var(--rose);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase}.steps{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.steps li{display:flex;gap:12px;align-items:flex-start;background:color-mix(in srgb,var(--roseBg) 40%,var(--card));border-radius:14px;padding:14px 16px}.steps span{flex:none;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-weight:700}.steps b{display:block;margin-bottom:2px}.steps p{margin:0;font-size:14px;color:var(--mute)}.lvh{margin:0 0 4px;scroll-margin-top:80px}.lvsub{margin:0 0 16px}@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:10px}}</style>
 </Base>
 <script>
   const cfg = (window as any).__MSC__;

@@ -2,30 +2,38 @@
 import Base from '../layouts/Base.astro';
 import { PRODUCTS, fromPrice } from '../data/products';
 import { vnd } from '../data/site';
-const sets = ['little-feelings', 'little-voice'].map((s) => PRODUCTS.find((p) => p.slug === s)!);
+// Mỗi nhánh luyện tập là một dòng ở đây. Thêm nhánh mới: thêm một dòng.
+const branches = [
+  { name: 'Truyện cảm xúc', line: 'Mẹ đọc truyện, con gọi tên cảm xúc của mình.', slug: 'little-feelings' },
+  { name: 'Truyện bài hát', line: 'Mẹ con vừa đọc vừa hát những bài quen thuộc.', slug: 'little-voice' },
+  { name: 'Worksheet tô màu', line: 'Vừa tô màu vừa nói tiếng Anh với con.', slug: 'worksheet-84-trang' },
+].map((b) => ({ ...b, p: PRODUCTS.find((x) => x.slug === b.slug)! }));
 ---
-<Base title="Mẹ luyện tập" description="Truyện tiếng Anh có IPA cho phần mẹ đọc: Little Feelings (10 truyện cảm xúc) và Little Voice (10 bài hát quen thuộc).">
+<Base title="Mẹ luyện tập" description="Truyện cảm xúc, truyện bài hát và worksheet tô màu, phần mẹ đọc đều có IPA. Mẹ luyện phát âm ngay khi chơi cùng con.">
 <section class="band"><div class="wrap">
   <h1>Mẹ luyện tập</h1>
-  <p class="lead">Mỗi tối đọc một truyện hoặc hát một bài cùng con. Phần mẹ đọc đều có sẵn IPA.</p>
+  <p class="lead">Mẹ luyện phát âm ngay khi đọc, hát, tô màu cùng con. Phần mẹ đọc đều có sẵn IPA.</p>
   <div class="sets">
-    {sets.map((p) => (
+    {branches.map(({ name, line, p }) => (
       <a class="card set" href={`/goc-hoc/${p.slug}`}>
         <span class="shot"><img src={p.images![0]} alt={p.title} width="720" height="540" loading="eager" /></span>
+        <span class="tag s">{name}</span>
         <h2>{p.title}</h2>
-        <p>{p.short}</p>
-        <p class="meta">{p.facts?.age} · Từ <b>{vnd(fromPrice(p)!)}</b></p>
+        <p>{line}</p>
+        <p class="meta">{p.facts?.age} · {p.versions ? 'Từ ' : ''}<b>{vnd(fromPrice(p)!)}</b></p>
         <span class="btn p">Xem chi tiết</span>
       </a>
     ))}
   </div>
 </div></section>
 <style>
-  .sets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+  .sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
   .set{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}
-  .set h2{font-size:24px;margin:10px 0 0}.set p{margin:0}
+  .set .tag{align-self:flex-start;margin-top:10px}
+  .set h2{font-size:22px;margin:0}.set p{margin:0}
   .set .meta{color:var(--mute);font-size:14px}.set .meta b{color:var(--rose)}
-  .set .btn{align-self:flex-start;margin-top:8px}
-  @media(max-width:760px){.sets{grid-template-columns:minmax(0,1fr)}}
+  .set .btn{align-self:flex-start;margin-top:auto}
+  .set .shot img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  @media(max-width:900px){.sets{grid-template-columns:minmax(0,1fr)}}
 </style>
 </Base>
