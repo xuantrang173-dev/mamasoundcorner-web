@@ -36,8 +36,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Mama P
           <a class="btn p" href={messenger(`Chào Mama, Mama Picks ${c.title} đã bán rồi. Khi có set tương tự Mama báo mình nhé.`)}>Nhắn Mama báo khi có set tương tự</a>
         )}
       </div>
-    </div>
-  </div>
 
   <div class="bk-body">
     {c.why && <section class="sec open-sec"><h2>Vì sao Mama xếp set này</h2><p>{c.why}</p></section>}
@@ -71,6 +69,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Mama P
       <ul>{c.activities.map((x) => <li>{x}</li>)}</ul>
     </details>}
   </div>
+    </div>
+  </div>
 </div></section>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </Base>
@@ -79,7 +79,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Mama P
   .buy{margin-top:16px}
   .stock{font-weight:600;color:var(--rose)}
   .stock.off{color:var(--mute)}
-  .bk-body{max-width:1040px;margin-top:36px}
+  .bk-body{margin-top:32px}
   .sec{border-top:1px solid var(--line);padding:6px 0}
   .sec h2{font-size:22px;margin:14px 0}
   .sec summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
