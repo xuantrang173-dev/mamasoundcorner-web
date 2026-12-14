@@ -42,8 +42,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
           <a class="btn p" href={messenger(`Chào Mama, mình muốn giữ cuốn ${b.title} (${b.sku}) khi có lại.`)}>Nhắn Mama giữ sách khi có lại</a>
         </>)}
       </div>
-    </div>
-  </div>
 
   <div class="bk-body">
     {(b.about || b.aboutText) && <section class="sec open-sec">
@@ -71,6 +69,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
     </details>
     <p class="mute" style="margin-top:24px">Mã sách: {b.sku}</p>
   </div>
+    </div>
+  </div>
 </div></section>
 <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </Base>
@@ -80,7 +80,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
   .stock{font-weight:600;color:var(--rose)}
   .stock.off{color:var(--mute)}
   .incombo{background:#f3e2b5;border-radius:10px;padding:10px 14px}
-  .bk-body{max-width:760px;margin-top:36px}
+  .bk-body{margin-top:32px}
   .sec{border-top:1px solid var(--line);padding:6px 0}
   .sec h2{font-size:22px;margin:14px 0}
   .sec summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
