@@ -13,7 +13,7 @@ const items = PRODUCTS.filter((p) => p !== combo);
   <p class="lead">Học liệu nào cũng có IPA rõ ràng cho phần mẹ đọc, hướng dẫn mẹ làm gì cùng con, và ghi rõ trình độ phù hợp.</p>
   {combo && combo.price && combo.oldPrice && (
     <div class="offer" id="offer" data-end={SITE.comboDeadline}>
-      <button type="button" class="offer-img" data-open-offer aria-label="Xem nội dung ưu đãi">{combo.images!.slice(0, 4).map((src) => <img src={src} alt="" loading="eager" />)}</button>
+      <button type="button" class="offer-img" data-open-offer aria-label="Xem nội dung ưu đãi"><img src={combo.images![0]} alt={`Ảnh bìa ${combo.title}`} width="1200" height="900" loading="eager" /></button>
       <div class="offer-body">
         <span class="offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span>
         <h2><button type="button" class="offer-t" data-open-offer>{combo.title}</button></h2>
@@ -70,8 +70,8 @@ const items = PRODUCTS.filter((p) => p !== combo);
 </Base>
 <style>
   .offer{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:center;margin:8px 0 36px;padding:20px;border-radius:20px;background:linear-gradient(135deg,#f6e3e2,#f3e7d6);border:1px solid color-mix(in srgb,var(--rose) 35%,var(--line))}
-  .offer-img{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .offer-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#fff}
+  .offer-img{display:block}
+  .offer-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
   .offer h2{margin:6px 0 6px}
   .offer p{margin:0 0 10px}
   .offer-tag{display:inline-block;background:var(--rose);color:#fff;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
