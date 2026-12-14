@@ -37,7 +37,7 @@ const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.ti
     const c = getCart();
     list.replaceChildren();
     if (!c.length) {
-      list.innerHTML = '<div class="card"><p style="margin-top:0">Giỏ hàng đang trống.</p><div class="row"><a class="btn p" href="/library">Vào Mama\'s Library</a><a class="btn" href="/goc-hoc">Xem Góc học của mẹ</a></div></div>';
+      list.innerHTML = '<div class="card"><p style="margin-top:0">Giỏ hàng đang trống.</p><div class="row"><a class="btn p" href="/library">Vào Kho sách cho con</a><a class="btn" href="/goc-hoc">Xem học liệu cho mẹ</a></div></div>';
       foot.hidden = true; return;
     }
     for (const x of c) {

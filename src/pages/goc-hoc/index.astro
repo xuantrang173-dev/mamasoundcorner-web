@@ -7,17 +7,17 @@ import { SITE, vnd } from '../../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
 const items = PRODUCTS.filter((p) => p !== combo);
 ---
-<Base title="Góc học của mẹ" description="Học liệu tiếng Anh cho mẹ: lộ trình phát âm IPA 30 ngày, truyện Little Feelings, Little Voice, worksheet tô màu. Có quà và ebook miễn phí.">
+<Base title="Học liệu cho mẹ" description="Học liệu tiếng Anh cho mẹ: lộ trình phát âm IPA 30 ngày, truyện Little Feelings, Little Voice, worksheet tô màu. Có quà và ebook miễn phí.">
 <section class="band"><div class="wrap">
-  <h1>Góc học của mẹ</h1>
-  <p class="lead">Học liệu nào cũng có IPA rõ ràng cho phần mẹ đọc, hướng dẫn mẹ làm gì cùng con, và ghi rõ trình độ phù hợp.</p>
+  <h1>Học liệu cho mẹ</h1>
+  <p class="lead">Khóa học phát âm và tài liệu thực hành của Mama. Phần mẹ đọc đều có IPA. Muốn thử trước? <a href="/mien-phi">Xem tài liệu miễn phí</a>.</p>
   {combo && combo.price && combo.oldPrice && (
     <div class="offer" id="offer" data-end={SITE.comboDeadline}>
       <button type="button" class="offer-img" data-open-offer aria-label="Xem nội dung ưu đãi"><img src={combo.images![0]} alt={`Ảnh bìa ${combo.title}`} width="1200" height="900" loading="eager" /></button>
       <div class="offer-body">
         <span class="offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span>
         <h2><button type="button" class="offer-t" data-open-offer>{combo.title}</button></h2>
-        <p>Tất cả học liệu trong Góc học của mẹ gộp chung một gói, giá ưu đãi đến hết 31/12. Mẹ có đủ mọi thứ để học phát âm và dùng cùng con mỗi ngày.</p>
+        <p>Khóa học phát âm và toàn bộ tài liệu thực hành gộp chung một gói, giá ưu đãi đến hết 31/12. Mẹ có đủ mọi thứ để học phát âm và dùng cùng con mỗi ngày.</p>
         <p class="offer-price"><b>{vnd(combo.price)}</b> <s>{vnd(combo.oldPrice)}</s> <span>tiết kiệm {vnd(combo.oldPrice - combo.price)}</span></p>
         <div class="cd" aria-live="off"><span class="cd-l">Kết thúc sau</span>
           <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
@@ -35,11 +35,6 @@ const items = PRODUCTS.filter((p) => p !== combo);
       <div class="op-buy"><p><b>{vnd(combo.price)}</b><s>{vnd(combo.oldPrice)}</s></p><AddToCart k={combo.slug} t={combo.title} sub="Học liệu" p={combo.price} col={combo.color} /></div>
     </dialog>
   )}
-  <h2 style="margin-top:8px">Miễn phí, dùng ngay</h2>
-  <div class="grid" style="margin-bottom:40px">
-    {FREE.map((f) => <div class="card"><span class="tag s">Miễn phí</span><h3 style="margin-top:8px">{f.title}</h3><p>{f.short}</p><a class="btn p" href={`/${f.slug}`}>{f.cta}</a></div>)}
-    {SITE.sentenceApp && <div class="card"><span class="tag s">Miễn phí</span><h3 style="margin-top:8px">Web app luyện mẫu câu</h3><p>Mẹ luyện nói những câu dùng hằng ngày với con: nghe mẫu, đọc theo, ôn mỗi ngày trên điện thoại.</p><a class="btn p" href={SITE.sentenceApp} target="_blank" rel="noopener">Dùng miễn phí ↗</a></div>}
-  </div>
   <h2>Học liệu trọn bộ</h2>
   <div class="grid">
     {items.map((p) => (

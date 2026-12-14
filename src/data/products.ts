@@ -3,7 +3,7 @@ export type Product = {
   slug: string; title: string; short: string; level: string; fit: string;
   inside: string[]; steps: string[]; price?: number; oldPrice?: number; versions?: Version[]; unit?: string; images?: string[]; covers?: { src: string; t: string }[]; video?: { id: string; title: string }; sample?: { title: string; pages: number; dir: string }; color: string;
   sentences: [string, string, string][]; sentencesTitle?: string;
-  /** 4 thông tin hiện ngay trên thẻ ở Góc học (cùng tên sản phẩm là 5). */
+  /** 4 thông tin hiện ngay trên thẻ học liệu (cùng tên sản phẩm là 5). */
   facts?: { who: string; age: string; result: string; format: string };
 };
 
@@ -48,7 +48,7 @@ export const PRODUCTS: Product[] = [
     steps: ['In 1 trang, mẹ con cùng ngồi tô.', 'Mẹ đọc từ khóa có IPA và chỉ vào hình.', 'Dùng câu trong Mama guideline, tick câu mẹ đã nói được.', 'Khen con: "Good job, baby!"'],
     color: '#6f9a55',
     sentences: [['What is this, sweetie?', '/wɒt ɪz ðɪs, ˈswiː.ti/', 'Đây là gì con nhỉ?'], ['Color the dog brown!', '/ˈkʌl.ər ðə dɒɡ braʊn/', 'Tô con chó màu nâu đi!'], ['Can you say woof woof?', '/kæn juː seɪ wʊf wʊf/', 'Con nói gâu gâu được không?']] },
-  { slug: 'combo-dong-hanh-thang-12', facts: { who: 'Mẹ level 1, chưa biết IPA', age: 'Bé 1–6 tuổi', result: 'Mẹ học phát âm, có sẵn truyện và worksheet dùng cùng con', format: 'PDF trọn bộ + lộ trình 30 ngày' }, images: ['/img/sp/combo-cover.webp', '/img/sp/lv-twinkle-1.webp', '/img/sp/lf-benny-1.webp', '/img/sp/ws-1.webp', '/img/sp/dt-1.webp'], title: 'Trọn bộ học liệu cho mẹ', short: 'Tất cả học liệu trong Góc học của mẹ trong một gói. Ưu đãi đến hết 31/12.', level: 'Level 1',
+  { slug: 'combo-dong-hanh-thang-12', facts: { who: 'Mẹ level 1, chưa biết IPA', age: 'Bé 1–6 tuổi', result: 'Mẹ học phát âm, có sẵn truyện và worksheet dùng cùng con', format: 'PDF trọn bộ + lộ trình 30 ngày' }, images: ['/img/sp/combo-cover.webp', '/img/sp/lv-twinkle-1.webp', '/img/sp/lf-benny-1.webp', '/img/sp/ws-1.webp', '/img/sp/dt-1.webp'], title: 'Trọn bộ học liệu cho mẹ', short: 'Tất cả học liệu trong Khóa học phát âm và tài liệu thực hành trong một gói. Ưu đãi đến hết 31/12.', level: 'Level 1',
     fit: 'Mẹ muốn vừa học phát âm vừa có sẵn truyện và worksheet để dùng cùng con.',
     inside: ['Khóa học phát âm 30 ngày', '10 cuốn Little Feelings', '10 cuốn Little Voice', 'Worksheet 84 trang', 'Ebook hướng dẫn phát âm'],
     steps: ['Mẹ học phát âm mỗi ngày theo lộ trình.', 'Tối đọc 1 cuốn truyện hoặc hát 1 bài cùng con.', 'Cuối tuần tô 1 trang worksheet.'], price: 325000, oldPrice: 640000, color: '#8a5a3c',
@@ -76,13 +76,13 @@ export const LEVELS = [
     learn: 'Mẹ không cần học lại IPA từ đầu. Mẹ ôn lại những âm hay nhầm và luyện nói các mẫu câu dùng hằng ngày với con.',
     practice: "Mẹ đọc cho con những cuốn có sẵn IPA phần mẹ đọc: bộ truyện Little Feelings, Little Voice và sách trong Mama's Library kèm từ khóa có IPA. Mỗi lần đọc cùng con là một lần mẹ luyện phát âm.",
     result: 'Mẹ đọc trôi chảy, không còn ngập ngừng trước từ mới, tự tin đọc sách ngoại văn cùng con mà không cần nhờ phiên âm, và chủ động nói tiếng Anh với con trong sinh hoạt hằng ngày.',
-    go: { learn: [['Xem Góc học của mẹ', '/goc-hoc']], practice: [['Little Feelings', '/goc-hoc/little-feelings'], ['Little Voice', '/goc-hoc/little-voice'], ["Mama's Library", '/library']] },
+    go: { learn: [['Khóa học phát âm', '/goc-hoc/lo-trinh-phat-am-30-ngay']], practice: [['Little Feelings', '/goc-hoc/little-feelings'], ['Little Voice', '/goc-hoc/little-voice'], ["Mama's Library", '/library']] },
     products: ['little-feelings', 'little-voice'], library: true, },
   { n: 3, title: 'Mẹ có thể sử dụng tiếng Anh tự tin nhưng chưa biết cách đồng hành', desc: 'Mẹ đọc tốt, nhưng chưa biết đọc cùng con thế nào để con thích và tiến bộ.',
     guide: "Mẹ chọn sách ngoại văn trong Mama's Library theo tuổi và trình độ của con, hoặc nhờ Mama chọn giúp. Cuốn nào cũng có sẵn hướng dẫn: cách đọc theo tuổi, câu hỏi mẹ hỏi con, phần con đọc mẹ chỉnh.",
     learn: 'Mẹ học cách đọc cùng con: chọn sách đúng trình độ, đặt câu hỏi gợi mở, để con đọc và mẹ lắng nghe, chỉnh nhẹ nhàng.',
-    practice: "Mỗi cuốn trong Mama's Library có sẵn hướng dẫn: cách đọc theo tuổi, câu hỏi mẹ hỏi con và hoạt động sau khi đọc. Mẹ chỉ cần làm theo, mỗi tuần thêm vài cuốn mới. Khi con còn nhỏ, mẹ có thêm truyện Little Feelings, bài hát Little Voice và worksheet tô màu ở Góc học của mẹ.",
+    practice: "Mỗi cuốn trong Mama's Library có sẵn hướng dẫn: cách đọc theo tuổi, câu hỏi mẹ hỏi con và hoạt động sau khi đọc. Mẹ chỉ cần làm theo, mỗi tuần thêm vài cuốn mới. Khi con còn nhỏ, mẹ có thêm truyện Little Feelings, bài hát Little Voice và worksheet tô màu ở Tài liệu thực hành.",
     result: 'Con thích giờ đọc sách, hiểu và kể lại được câu chuyện, vốn tiếng Anh của con tăng dần theo từng cuốn.',
-    go: { learn: [['Chọn sách theo trình độ của con', '/library/chon-sach-theo-level']], practice: [["Mama's Library", '/library'], ['Nhờ Mama chọn sách', '/library?pick=1'], ['Góc học của mẹ', '/goc-hoc']] },
+    go: { learn: [['Chọn sách theo trình độ của con', '/library/chon-sach-theo-level']], practice: [["Mama's Library", '/library'], ['Nhờ Mama chọn sách', '/library?pick=1'], ['Tài liệu thực hành', '/luyen-tap']] },
     products: [], library: true, },
 ];

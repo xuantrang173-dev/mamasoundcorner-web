@@ -13,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
 ---
 <Base title={p.title} description={`${p.short} ${p.fit}`}>
 <section class="band"><div class="wrap">
-  <div class="crumb"><a href="/goc-hoc">← Góc học của mẹ</a><a class="pickbtn" href="/library?pick=1">Nhờ Mama chọn sách</a></div>
+  <div class="crumb">{['little-feelings', 'little-voice', 'worksheet-84-trang'].includes(p.slug) ? <a href="/luyen-tap">← Tài liệu thực hành</a> : <a href="/goc-hoc">← Học liệu cho mẹ</a>}</div>
   <div class="detail">
     <div>
       {p.images?.length ? (<>
