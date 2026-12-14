@@ -1,9 +1,11 @@
 ---
+import dearMama from '../data/dear-mama.json';
 import Base from '../layouts/Base.astro';
 import BookShelf from '../components/BookShelf.astro';
 import { LEVELS, PRODUCTS } from '../data/products';
 import { messenger, vnd } from '../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12')!;
+const dm = (dearMama as { title: string; outro?: string; lines: { en: string }[] }[])[0];
 const faq = [
   ['Mẹ phát âm chưa chuẩn có nên đọc sách tiếng Anh cho con không?', 'Có. Điều con cần nhất là có mẹ ngồi cạnh. Mỗi học liệu và mỗi cuốn sách của Mama đều có IPA cho phần mẹ đọc, nên mẹ vừa đọc cho con vừa chỉnh dần phát âm của mình.'],
   ['Mẹ chưa biết bắt đầu từ đâu?', 'Mẹ ghé trang Bắt đầu, chọn trình độ tiếng Anh của mình, Mama sẽ gợi ý học liệu và sách phù hợp.'],
@@ -55,9 +57,9 @@ const faq = [
   </div>
   <div class="card">
     <p class="small mute" style="margin:0">Dear Mama hôm nay</p>
-    <p style="font-family:Lora,serif;font-size:21px;margin:6px 0">You do not have to be perfect to begin reading with your child.</p>
-    <p style="margin:0 0 12px">Mẹ không cần hoàn hảo mới bắt đầu đọc sách cùng con.</p>
-    <a class="btn" href="/dear-mama">Đọc cùng Mama</a>
+    <p style="font-family:Lora,serif;font-size:21px;margin:6px 0">{dm.outro ?? dm.lines[0]?.en}</p>
+    <p style="margin:0 0 12px">{dm.title}</p>
+    <a class="btn" href="/dear-mama#hom-nay">Đọc cùng Mama</a>
   </div>
 </div></section>
 
