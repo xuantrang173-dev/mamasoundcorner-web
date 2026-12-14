@@ -9,9 +9,9 @@ const branches = [
   { name: 'Worksheet tô màu', line: 'Vừa tô màu vừa nói tiếng Anh với con.', slug: 'worksheet-84-trang' },
 ].map((b) => ({ ...b, p: PRODUCTS.find((x) => x.slug === b.slug)! }));
 ---
-<Base title="Mẹ luyện tập" description="Truyện cảm xúc, truyện bài hát và worksheet tô màu, phần mẹ đọc đều có IPA. Mẹ luyện phát âm ngay khi chơi cùng con.">
+<Base title="Tài liệu thực hành" description="Truyện cảm xúc, truyện bài hát và worksheet tô màu, phần mẹ đọc đều có IPA. Mẹ luyện phát âm ngay khi chơi cùng con.">
 <section class="band"><div class="wrap">
-  <h1>Mẹ luyện tập</h1>
+  <h1>Tài liệu thực hành</h1>
   <p class="lead">Mẹ luyện phát âm ngay khi đọc, hát, tô màu cùng con. Phần mẹ đọc đều có sẵn IPA.</p>
   <div class="sets">
     {branches.map(({ name, line, p }) => (

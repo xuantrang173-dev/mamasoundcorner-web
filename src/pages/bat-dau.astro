@@ -4,15 +4,15 @@ import { LEVELS, PRODUCTS } from '../data/products';
 import { vnd } from '../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
 const MENU: Record<string, { h: string; img: string; cta: string }> = {
-  'Mẹ học': { h: '/goc-hoc/lo-trinh-phat-am-30-ngay', img: '/img/sp/dt-1.webp', cta: 'Khóa tự học 30 ngày' },
-  'Mẹ luyện tập': { h: '/luyen-tap', img: '/img/sp/lf-set.webp', cta: 'Truyện và worksheet có IPA' },
+  'Khóa học phát âm': { h: '/goc-hoc/lo-trinh-phat-am-30-ngay', img: '/img/sp/dt-1.webp', cta: 'Khóa tự học 30 ngày' },
+  'Tài liệu thực hành': { h: '/luyen-tap', img: '/img/sp/lf-set.webp', cta: 'Truyện và worksheet có IPA' },
   'Kho sách cho con': { h: '/library', img: '/img/bia/lf-benny-the-little-bunny-loves-mama.webp', cta: "Mama's Library" },
-  'Mẹ nói': { h: '/dear-mama', img: '/img/bia/lv-twinkle-twinkle-little-star.webp', cta: 'Dear Mama' },
+  'Lời nhắn cho mẹ': { h: '/dear-mama', img: '/img/bia/lv-twinkle-twinkle-little-star.webp', cta: 'Dear Mama' },
 };
 const paths: Record<number, [string, string][]> = {
-  1: [['Mẹ học', 'Học đọc phiên âm và phát âm đúng 44 âm, mỗi ngày một bài ngắn.'], ['Mẹ luyện tập', 'Âm nào học xong, dùng ngay khi đọc truyện, hát, tô màu cùng con.'], ['Mẹ nói', 'Mỗi ngày nghe và nói theo một lời nhắn ngắn.']],
-  2: [['Mẹ luyện tập', 'Đọc truyện, hát cùng con để ôn những âm hay nhầm.'], ['Kho sách cho con', 'Đọc sách ngoại văn cùng con, có từ khóa IPA khi cần.'], ['Mẹ nói', 'Mỗi ngày nói theo một lời nhắn để quen miệng.']],
-  3: [['Kho sách cho con', 'Chọn sách theo tuổi con, làm theo hướng dẫn đọc và câu hỏi gợi mở.'], ['Mẹ luyện tập', 'Con còn nhỏ thì đọc truyện, hát, tô màu cùng con.'], ['Mẹ nói', 'Mỗi ngày một lời nhắn cho hành trình làm mẹ.']],
+  1: [['Khóa học phát âm', 'Học đọc phiên âm và phát âm đúng 44 âm, mỗi ngày một bài ngắn.'], ['Tài liệu thực hành', 'Âm nào học xong, dùng ngay khi đọc truyện, hát, tô màu cùng con.'], ['Lời nhắn cho mẹ', 'Mỗi ngày nghe và nói theo một lời nhắn ngắn.']],
+  2: [['Tài liệu thực hành', 'Đọc truyện, hát cùng con để ôn những âm hay nhầm.'], ['Kho sách cho con', 'Đọc sách ngoại văn cùng con, có từ khóa IPA khi cần.'], ['Lời nhắn cho mẹ', 'Mỗi ngày nói theo một lời nhắn để quen miệng.']],
+  3: [['Kho sách cho con', 'Chọn sách theo tuổi con, làm theo hướng dẫn đọc và câu hỏi gợi mở.'], ['Tài liệu thực hành', 'Con còn nhỏ thì đọc truyện, hát, tô màu cùng con.'], ['Lời nhắn cho mẹ', 'Mỗi ngày một lời nhắn cho hành trình làm mẹ.']],
 };
 ---
 <Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
