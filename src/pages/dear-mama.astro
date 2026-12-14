@@ -9,9 +9,10 @@ const id = (e: Ep) => `${e.date}-${e.slug}`;
 const thumb = (e: Ep) => e.poster ?? (e.youtube ? `https://i.ytimg.com/vi/${e.youtube}/hqdefault.jpg` : '');
 const PAGE = 8;
 ---
-<Base title="Dear Mama" description="Dear Mama là chuyên mục để mẹ luyện phát âm tiếng Anh mỗi ngày qua một lời nhắn ngắn, kèm phiên âm IPA và bản dịch, đồng thời nhận những thông điệp nhẹ nhàng cho hành trình làm mẹ.">
+<Base title="Lời nhắn cho mẹ" description="Dear Mama là chuyên mục để mẹ luyện phát âm tiếng Anh mỗi ngày qua một lời nhắn ngắn, kèm phiên âm IPA và bản dịch, đồng thời nhận những thông điệp nhẹ nhàng cho hành trình làm mẹ.">
 <section class="band hero dm-hero"><div class="wrap">
-  <h1>Dear Mama</h1>
+  <span class="tag s">Dear Mama</span>
+  <h1 style="margin-top:10px">Lời nhắn cho mẹ</h1>
   <p class="lead">Mỗi ngày một lời nhắn ngắn để mẹ luyện phát âm tiếng Anh và tiếp thêm sức cho hành trình làm mẹ.</p>
 </div></section>
 

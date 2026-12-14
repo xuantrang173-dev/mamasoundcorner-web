@@ -4,7 +4,7 @@ import { vnd } from '../data/site';
 const { combo } = Astro.props;
 const pr = (slug: string) => { const p = PRODUCTS.find((x) => x.slug === slug); return p ? fromPrice(p) : null; };
 const comboParts: [string, string, number | null][] = [
-  ['Lộ trình tự học phát âm 30 ngày', '44 âm IPA chuẩn Mỹ, video khẩu hình, Daily Tracker 30 ngày', pr('lo-trinh-phat-am-30-ngay')],
+  ['Khóa học phát âm 30 ngày', '44 âm IPA chuẩn Mỹ, video khẩu hình, Daily Tracker 30 ngày', pr('lo-trinh-phat-am-30-ngay')],
   ['10 cuốn Little Feelings', 'Truyện cảm xúc cho bé, phần mẹ đọc có IPA', pr('little-feelings')],
   ['10 cuốn Little Voice', 'Minh họa 10 bài hát tiếng Anh quen thuộc, có IPA', pr('little-voice')],
   ['Worksheet tô màu 84 trang', 'Kèm Mama guideline: câu mẹ nói với con khi tô', pr('worksheet-84-trang')],

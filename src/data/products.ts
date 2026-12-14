@@ -11,7 +11,7 @@ export type Product = {
 export const fromPrice = (p: Product) => p.versions?.length ? Math.min(...p.versions.map((v) => v.price)) : p.price;
 
 export const PRODUCTS: Product[] = [
-  { slug: 'lo-trinh-phat-am-30-ngay', facts: { who: 'Mẹ level 1, chưa biết IPA', age: 'Mẹ học trước, dùng cho con mọi tuổi', result: 'Đọc đúng 44 âm IPA chuẩn Mỹ, tự đọc được phiên âm', format: 'PDF + Daily Tracker; bản nâng cao có 44 video' }, video: { id: '8-M2r_l5JN8', title: 'Video mẫu trong bản Daily Tracker nâng cao (350k)' }, images: ['/img/sp/dt-1.webp', '/img/sp/dt-2.webp', '/img/sp/eb-1.webp', '/img/sp/eb-3.webp'], title: 'Lộ trình tự học phát âm 30 ngày', short: 'Daily Tracker 30 ngày, 400 câu mẹ dùng với bé, ebook 44 âm IPA chuẩn Mỹ. Bản nâng cao có 44 video và hỗ trợ qua Zalo.', level: 'Level 1',
+  { slug: 'lo-trinh-phat-am-30-ngay', facts: { who: 'Mẹ level 1, chưa biết IPA', age: 'Mẹ học trước, dùng cho con mọi tuổi', result: 'Đọc đúng 44 âm IPA chuẩn Mỹ, tự đọc được phiên âm', format: 'PDF + Daily Tracker; bản nâng cao có 44 video' }, video: { id: '8-M2r_l5JN8', title: 'Video mẫu trong bản Daily Tracker nâng cao (350k)' }, images: ['/img/sp/dt-1.webp', '/img/sp/dt-2.webp', '/img/sp/eb-1.webp', '/img/sp/eb-3.webp'], title: 'Khóa học phát âm 30 ngày', short: 'Daily Tracker 30 ngày, 400 câu mẹ dùng với bé, ebook 44 âm IPA chuẩn Mỹ. Bản nâng cao có 44 video và hỗ trợ qua Zalo.', level: 'Level 1',
     fit: 'Mẹ chưa biết IPA, muốn học phát âm đúng từ gốc nhưng sợ học rồi bỏ giữa chừng. Lộ trình chia nhỏ từng ngày, mỗi ngày làm một chút rồi tick lại.',
     inside: ['Daily Tracker 30 ngày Chinh phục phát âm tiếng Anh', 'Ebook Hướng dẫn phát âm tiếng Anh chuẩn Mỹ theo IPA: 44 âm, cụm phụ âm, quy luật trong câu, bài tập', '400 câu tiếng Anh thông dụng mẹ dùng với bé', '44 video hướng dẫn khẩu hình (bản nâng cao)', 'Tuần 1: 20 nguyên âm theo khẩu hình. Tuần 2: nguyên âm có R giọng Mỹ. Tuần 3: phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/. Tuần 4: cụm phụ âm, nối âm, rút gọn, nhấn nhá. Ngày 29–30: tổng kết 44 âm'],
     versions: [
@@ -50,7 +50,7 @@ export const PRODUCTS: Product[] = [
     sentences: [['What is this, sweetie?', '/wɒt ɪz ðɪs, ˈswiː.ti/', 'Đây là gì con nhỉ?'], ['Color the dog brown!', '/ˈkʌl.ər ðə dɒɡ braʊn/', 'Tô con chó màu nâu đi!'], ['Can you say woof woof?', '/kæn juː seɪ wʊf wʊf/', 'Con nói gâu gâu được không?']] },
   { slug: 'combo-dong-hanh-thang-12', facts: { who: 'Mẹ level 1, chưa biết IPA', age: 'Bé 1–6 tuổi', result: 'Mẹ học phát âm, có sẵn truyện và worksheet dùng cùng con', format: 'PDF trọn bộ + lộ trình 30 ngày' }, images: ['/img/sp/combo-cover.webp', '/img/sp/lv-twinkle-1.webp', '/img/sp/lf-benny-1.webp', '/img/sp/ws-1.webp', '/img/sp/dt-1.webp'], title: 'Trọn bộ học liệu cho mẹ', short: 'Tất cả học liệu trong Góc học của mẹ trong một gói. Ưu đãi đến hết 31/12.', level: 'Level 1',
     fit: 'Mẹ muốn vừa học phát âm vừa có sẵn truyện và worksheet để dùng cùng con.',
-    inside: ['Lộ trình tự học phát âm 30 ngày', '10 cuốn Little Feelings', '10 cuốn Little Voice', 'Worksheet 84 trang', 'Ebook hướng dẫn phát âm'],
+    inside: ['Khóa học phát âm 30 ngày', '10 cuốn Little Feelings', '10 cuốn Little Voice', 'Worksheet 84 trang', 'Ebook hướng dẫn phát âm'],
     steps: ['Mẹ học phát âm mỗi ngày theo lộ trình.', 'Tối đọc 1 cuốn truyện hoặc hát 1 bài cùng con.', 'Cuối tuần tô 1 trang worksheet.'], price: 325000, oldPrice: 640000, color: '#8a5a3c',
     sentences: [['How do you feel?', '/haʊ duː juː fiːl/', 'Con thấy thế nào?']] },
 ];

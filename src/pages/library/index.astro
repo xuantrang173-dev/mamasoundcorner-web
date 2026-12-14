@@ -19,10 +19,10 @@ const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).m
   tp: b.topics.map(fold), tpd: b.topics.map((t) => t.toLowerCase()),
 }));
 ---
-<Base title="Mama's Library" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
+<Base title="Kho sách cho con" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
 <section class="band hero"><div class="wrap">
-  <span class="tag s">Sách ngoại văn cũ tuyển chọn</span>
-  <h1 style="margin-top:10px">Mama's Library</h1>
+  <span class="tag s">Mama's Library · sách ngoại văn tuyển chọn</span>
+  <h1 style="margin-top:10px">Kho sách cho con</h1>
   <p class="lead">Mỗi cuốn ở đây đều do Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Mẹ có thể tự tìm sách ở bên dưới, hoặc cho Mama biết tuổi và sở thích của con để Mama chọn giúp.</p>
   <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ Mama chọn sách</button></div>
   <p class="mute small" style="margin:14px 0 0">Sách mới lên kệ vào 20h tối thứ 6 hằng tuần.</p>
