@@ -30,10 +30,10 @@ export const DAYS: Day[] = [
     story: { page: '/img/doc-thu/benny/03.webp', lines: [['Benny gives Mama a big hug.', 'ˈbeni ɡɪvz ˈmɑːmə ə bɪɡ hʌɡ'], ['Benny makes a little heart card.', 'ˈbeni meɪks ə ˈlɪtəl hɑːrt kɑːrd'], ['Benny feels warm and happy.', 'ˈbeni fiːlz wɔːrm ənd ˈhæpi']] },
   },
   {
-    n: 2, title: 'Âm không có trong tiếng Việt', mouth: ['Môi kéo ngang', '/e/ miệng mở vừa', '/æ/ mở rộng, hàm hạ thấp'],
+    n: 2, title: 'Môi kéo ngang, miệng mở', mouth: ['Môi kéo ngang', '/e/ miệng mở vừa', '/æ/ mở rộng, hàm hạ thấp'],
     sounds: [
       { ipa: '/e/', yt: 'p77_fu46o70', how: 'Miệng mở vừa phải, môi kéo ngang. Lưỡi ở vị trí giữa. Âm ngắn, gần "ê" tiếng Việt.', ex: 'bed, red, get, ten /ten/, head /hed/' },
-      { ipa: '/æ/', yt: 'm8ZDuleV0cQ', how: 'Miệng mở rộng, hàm dưới hạ thấp, môi kéo ngang. Âm này không có trong tiếng Việt: giống "e" nhưng mở miệng to hơn.', ex: 'cat, hat, apple, black /blæk/, family /ˈfæməli/' },
+      { ipa: '/æ/', yt: 'm8ZDuleV0cQ', how: 'Miệng mở rộng, hàm dưới hạ thấp, môi kéo ngang. Giống "e" nhưng mở miệng to hơn.', ex: 'cat, hat, apple, black /blæk/, family /ˈfæməli/' },
     ],
     words: [['get', 'ɡet'], ['thank', 'θæŋk'], ['tell', 'tel'], ['help', 'help'], ['can', 'kæn'], ['seven', 'ˈsevən'], ['best', 'best'], ['have', 'hæv'], ['never', 'ˈnevər'], ['yes', 'jes'], ['happy', 'ˈhæpi'], ['red', 'red'], ['when', 'wen'], ['bag', 'bæɡ'], ['fresh', 'freʃ'], ['ready', 'ˈredi'], ['family', 'ˈfæməli'], ['bad', 'bæd'], ['breakfast', 'ˈbrekfəst'], ['apple', 'ˈæpəl'], ['stand', 'stænd'], ['next', 'nekst'], ['sandwich', 'ˈsænwɪtʃ'], ['sad', 'sæd'], ['then', 'ðen'], ['back', 'bæk'], ['plan', 'plæn'], ['bed', 'bed'], ['hand', 'hænd'], ['black', 'blæk']],
     twisters: ['Fat cats and black bats dance on the red mat.', "Ben's black cat sat next to ten red pens.", 'Seven happy rabbits ran past many red fences.'],
