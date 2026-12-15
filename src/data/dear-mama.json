@@ -1,5 +1,95 @@
 [
  {
+  "date": "2026-12-15",
+  "slug": "nhung-cau-hoi-dau-doi",
+  "title": "Những câu hỏi đầu đời",
+  "outro": "Very first questions.",
+  "lines": [
+   {
+    "en": "Today is Tuesday, December 15th,",
+    "ipa": "/təˈdeɪ ɪz ˈtuzdi dɪˈsɛmbɚ ˈfɪfˌtinθ/",
+    "vi": "Hôm nay là thứ Ba, ngày 15 tháng 12,"
+   },
+   {
+    "en": "and this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "và lời nhắn này dành cho mẹ,"
+   },
+   {
+    "en": "the one who has answered \"why\"",
+    "ipa": "/ðə wʌn hu hæz ˈænsɚd waɪ/",
+    "vi": "người đã trả lời câu \"tại sao\""
+   },
+   {
+    "en": "a hundred times today.",
+    "ipa": "/ə ˈhʌndrəd taɪmz təˈdeɪ/",
+    "vi": "cả trăm lần hôm nay."
+   },
+   {
+    "en": "Why is the sky blue?",
+    "ipa": "/waɪ ɪz ðə skaɪ blu/",
+    "vi": "Tại sao bầu trời màu xanh?"
+   },
+   {
+    "en": "Why do fish sleep with their eyes open?",
+    "ipa": "/waɪ du fɪʃ slip wɪð ðɛr aɪz ˈoʊpən/",
+    "vi": "Tại sao cá ngủ mà vẫn mở mắt?"
+   },
+   {
+    "en": "Why can't I have ice cream for breakfast?",
+    "ipa": "/waɪ kænt aɪ hæv aɪs krim fɚ ˈbrɛkfəst/",
+    "vi": "Tại sao con không được ăn kem vào bữa sáng?"
+   },
+   {
+    "en": "I know it's a lot.",
+    "ipa": "/aɪ noʊ ɪts ə lɑt/",
+    "vi": "Mình biết là nhiều lắm."
+   },
+   {
+    "en": "But listen closely.",
+    "ipa": "/bʌt ˈlɪsən ˈkloʊsli/",
+    "vi": "Nhưng mẹ hãy lắng nghe nhé."
+   },
+   {
+    "en": "Every \"why\" is a little door",
+    "ipa": "/ˈɛvɚi waɪ ɪz ə ˈlɪtəl dɔr/",
+    "vi": "Mỗi câu \"tại sao\" là một cánh cửa nhỏ"
+   },
+   {
+    "en": "your child is opening, with you beside them.",
+    "ipa": "/jʊr tʃaɪld ɪz ˈoʊpənɪŋ wɪð ju bɪˈsaɪd ðəm/",
+    "vi": "con đang mở ra, với mẹ ở bên cạnh."
+   },
+   {
+    "en": "They are not asking Google.",
+    "ipa": "/ðeɪ ɑr nɑt ˈæskɪŋ ˈɡuɡəl/",
+    "vi": "Con không hỏi Google."
+   },
+   {
+    "en": "They are asking you,",
+    "ipa": "/ðeɪ ɑr ˈæskɪŋ ju/",
+    "vi": "Con đang hỏi mẹ,"
+   },
+   {
+    "en": "because to them, you are the one",
+    "ipa": "/bɪˈkɔz tə ðəm ju ɑr ðə wʌn/",
+    "vi": "vì với con, mẹ là người"
+   },
+   {
+    "en": "who knows the world.",
+    "ipa": "/hu noʊz ðə wɝld/",
+    "vi": "hiểu cả thế giới."
+   },
+   {
+    "en": "What an honor that is.",
+    "ipa": "/wʌt ən ˈɑnɚ ðæt ɪz/",
+    "vi": "Thật là một vinh dự."
+   }
+  ],
+  "youtube": "RawvsF4FfoU",
+  "sample": "KVm09Vo0Y5w"
+ },
+ {
   "date": "2026-12-14",
   "slug": "me-duoc-phep-nghi-ngoi",
   "title": "Mẹ được phép nghỉ ngơi",
