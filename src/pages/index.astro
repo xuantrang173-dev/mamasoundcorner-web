@@ -2,15 +2,12 @@
 import Base from '../layouts/Base.astro';
 import BookShelf from '../components/BookShelf.astro';
 import { PRODUCTS } from '../data/products';
-import { listedBooks } from '../data/books';
 import { messenger, vnd } from '../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12')!;
-const books = await listedBooks();
-const bookImg = books.find((b) => b.images?.length)?.images[0] ?? '/img/bia/lv-twinkle-twinkle-little-star.webp';
-const journey: [string, string, string, string, string, string][] = [
-  ['1', 'Khóa học phát âm', 'Tự học phát âm 44 âm IPA trong 30 ngày, mỗi ngày một bài ngắn.', '/img/sp/dt-1.webp', '/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa tự học'],
-  ['2', 'Tài liệu thực hành', 'Truyện cảm xúc, truyện bài hát và worksheet tô màu, phần mẹ đọc có sẵn IPA.', '/img/sp/lf-set.webp', '/luyen-tap', 'Xem 3 bộ luyện tập'],
-  ['3', 'Kho sách cho con', 'Sách ngoại văn chọn theo tuổi con, kèm từ khóa IPA và cách đọc.', bookImg, '/library', "Mama's Library"],
+const journey: [string, string, string, string, string, string, string][] = [
+  ['1', 'Khóa học phát âm', 'Cho mẹ', 'Tự học phát âm 44 âm IPA trong 30 ngày, mỗi ngày một bài ngắn.', '/img/home/khoa-hoc.webp', '/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa tự học'],
+  ['2', 'Tài liệu thực hành', 'Mẹ và con', 'Truyện cảm xúc, truyện bài hát và worksheet tô màu, phần mẹ đọc có sẵn IPA.', '/img/home/tai-lieu.webp', '/luyen-tap', 'Xem 3 bộ luyện tập'],
+  ['3', 'Kho sách cho con', 'Cho con', 'Sách ngoại văn chọn theo tuổi con, kèm từ khóa IPA và cách đọc.', '/img/home/kho-sach.webp', '/library', "Mama's Library"],
 ];
 const faq = [
   ['Mẹ phát âm chưa chuẩn có nên đọc sách tiếng Anh cho con không?', 'Có. Điều con cần nhất là có mẹ ngồi cạnh. Mỗi học liệu và mỗi cuốn sách của Mama đều có IPA cho phần mẹ đọc, nên mẹ vừa đọc cho con vừa chỉnh dần phát âm của mình.'],
@@ -36,12 +33,12 @@ const faq = [
 
 <section class="band"><div class="wrap">
   <h2>Hành trình của mẹ</h2>
-  <p class="lead" style="margin-top:0">Ba bước nhỏ, mẹ bắt đầu ở bước nào cũng được. Muốn thử trước? <a href="/mien-phi">Xem tài liệu miễn phí</a>.</p>
+  <p class="lead jl">Góc này Mama làm riêng cho mẹ. Ở đây có đủ <b>3 thứ</b> để mẹ ngồi cạnh con mỗi ngày: một khóa học để mẹ tự tin phát âm, tài liệu để hai mẹ con cùng đọc cùng hát, và kho sách hay Mama đã chọn sẵn theo tuổi con.</p>
+  <p class="jl2">Mẹ bắt đầu từ đâu cũng được. Muốn thử trước? <a href="/mien-phi">Xem tài liệu miễn phí</a>.</p>
   <div class="jr">
-    {journey.map(([n, t, d, img, h, cta], i) => (
-      <a class:list={['card', 'jc', i === 0 && 'big']} href={h}>
-        <span class="shot"><img src={img} alt="" loading={i < 2 ? 'eager' : 'lazy'} width="720" height="540" /></span>
-        <span class="jn">{n}</span>
+    {journey.map(([n, t, who, d, img, h, cta], i) => (
+      <a class:list={['card', 'jc', `j${n}`, i === 0 && 'big']} href={h}>
+        <span class="shot"><img src={img} alt="" loading={i < 2 ? 'eager' : 'lazy'} width="960" height="720" /><span class="jn">{n}</span><span class="jw">{who}</span></span>
         <h3>{t}</h3><p>{d}</p><span class="go">{cta} →</span>
       </a>
     ))}
@@ -79,10 +76,14 @@ const faq = [
   .jr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:18px}
   .jc{grid-column:span 2;position:relative;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;padding:14px;transition:transform .2s,box-shadow .2s}
   .jc:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(58,36,48,.1)}
-  .jc .shot{aspect-ratio:4/3;margin-bottom:8px}.jc .shot img{width:100%;height:100%;object-fit:cover}
-  .jn{position:absolute;top:22px;left:22px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;font-weight:700}
+  .jl{max-width:860px;margin:0 0 4px}.jl b{color:var(--rose)}
+  .jl2{margin:0;color:var(--mute)}
+  .jc{--k:var(--rose)}.j1{--k:#7d63a8}.j2{--k:#c0705a}.j3{--k:#5f8a68}
+  .jc .shot{aspect-ratio:4/3;margin-bottom:8px;border-radius:10px;overflow:hidden;position:relative}.jc .shot img{width:100%;height:100%;object-fit:cover}
+  .jn{position:absolute;top:10px;left:10px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--k);color:#fff;font-weight:700}
+  .jw{position:absolute;top:13px;left:48px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--k);font-size:13px;font-weight:700}
   .jc h3{margin:0}.jc p{margin:0}
-  .jc .go{margin-top:auto;padding-top:6px;color:var(--rose);font-weight:600;font-size:14px}
+  .jc .go{margin-top:auto;padding-top:6px;color:var(--k);font-weight:600;font-size:14px}
   .deal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:18px 22px;border-radius:18px;text-decoration:none;color:inherit;background:linear-gradient(120deg,var(--roseBg),#f6eadf);border:1px solid color-mix(in srgb,var(--rose) 30%,transparent)}
   .deal .tag{background:var(--rose);color:#fff;font-weight:600}
   .deal b{font-family:Lora,serif;font-size:22px}
@@ -92,7 +93,7 @@ const faq = [
   .daily .dl-t{background:var(--roseBg);color:var(--rose);font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
   .daily .go{margin-left:auto;color:var(--rose);font-weight:600;font-size:14px}
   .faq .more>summary{color:var(--rose)}
-  @media(max-width:760px){.jr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.jc{grid-column:span 1;padding:10px}.jc.big{grid-column:span 2;padding:10px}.jc p{font-size:14px}.jc h3{font-size:17px}.jn{top:16px;left:16px;width:28px;height:28px}.deal .btn{margin-left:0}}
+  @media(max-width:760px){.jr{grid-template-columns:1fr;gap:10px}.jc,.jc.big{grid-column:auto;display:grid;grid-template-columns:42% 1fr;grid-template-rows:auto auto 1fr;column-gap:12px;padding:10px}.jc .shot{grid-row:1/4;margin:0;align-self:start}.jc p{font-size:14px;line-height:1.5}.jc h3{font-size:17px;margin-top:2px}.jc .go{padding-top:4px}.jn{top:6px;left:6px;width:24px;height:24px;font-size:13px}.jw{top:auto;bottom:6px;left:6px;font-size:11px;padding:1px 7px}.jl{font-size:16px}.deal .btn{margin-left:0}}
 </style>
 <script>
   const fbs = document.getElementById('fbs')!;
