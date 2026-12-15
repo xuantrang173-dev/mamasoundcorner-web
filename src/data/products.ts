@@ -66,6 +66,25 @@ export const PRODUCTS: Product[] = [
 ];
 
 // Mã giỏ hàng của các bản học liệu đã nằm trong Trọn bộ Mẹ đồng hành (bản in sẵn không thuộc trọn bộ).
+// Loại sản phẩm hiện trong giỏ hàng
+export const KIND: Record<string, string> = {
+  'lo-trinh-phat-am-30-ngay': 'Khóa học phát âm',
+  'little-feelings': 'Sách truyện cảm xúc',
+  'little-voice': 'Sách truyện bài hát',
+  'worksheet-84-trang': 'Worksheet tô màu',
+  'combo-dong-hanh-thang-12': 'Trọn bộ ưu đãi',
+};
+export const kindOf = (slug: string) => KIND[slug] ?? 'Tài liệu cho mẹ';
+// Tên và loại mới nhất cho từng món trong giỏ, để giỏ cũ lưu trong máy mẹ cũng hiện đúng
+export const cartCatalog = () => {
+  const m: Record<string, { t: string; sub: string }> = {};
+  for (const p of PRODUCTS) {
+    if (p.versions) p.versions.forEach((v, i) => (m[`${p.slug}-${i}`] = { t: `${p.title} · ${v.name}`, sub: kindOf(p.slug) }));
+    else m[p.slug] = { t: p.title, sub: kindOf(p.slug) };
+  }
+  return m;
+};
+
 export const BUNDLE = { k: 'combo-dong-hanh-thang-12', items: ['lo-trinh-phat-am-30-ngay-0', 'lo-trinh-phat-am-30-ngay-1', 'little-feelings-0', 'little-voice-0', 'worksheet-84-trang'] };
 
 export const FREE = [

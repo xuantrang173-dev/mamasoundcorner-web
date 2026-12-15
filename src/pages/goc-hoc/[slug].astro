@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Cover from '../../components/Cover.astro';
 import OfferDetails from '../../components/OfferDetails.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { PRODUCTS, fromPrice } from '../../data/products';
+import { kindOf, PRODUCTS, fromPrice } from '../../data/products';
 import { messenger, vnd, SITE } from '../../data/site';
 export const getStaticPaths = () => PRODUCTS.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 const { p } = Astro.props;
@@ -35,7 +35,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
               <b>{v.name}</b>
               <p class="price" style="font-size:22px;color:var(--rose);margin:4px 0">{vnd(v.price)}</p>
               <ul>{v.note.map((x) => <li>{x}</li>)}</ul>
-              <div class="row" style="gap:8px"><AddToCart k={`${p.slug}-${i}`} t={`${p.title} · ${v.name}`} sub="Học liệu" p={v.price} col={p.color} primary={i === 0} />
+              <div class="row" style="gap:8px"><AddToCart k={`${p.slug}-${i}`} t={`${p.title} · ${v.name}`} sub={kindOf(p.slug)} p={v.price} col={p.color} primary={i === 0} />
               {i === 0 && p.sample && <a class="btn" href={`/doc-thu/${p.slug}`}>Đọc thử 1 cuốn</a>}</div>
             </div>
           ))}
@@ -49,11 +49,11 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
           <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
         </div>
       </>}
-      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}{(p.slug === 'lo-trinh-phat-am-30-ngay' || isOffer) && <a class="btn try" href="/qua"><span>Học thử <span class="lx">3 ngày </span>miễn phí</span></a>}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}><span>Nhắn Mama<span class="lx"> hỏi thêm</span></span></a></div>
+      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub={kindOf(p.slug)} p={p.price ?? 0} col={p.color} />}{(p.slug === 'lo-trinh-phat-am-30-ngay' || isOffer) && <a class="btn try" href="/qua"><span>Học thử <span class="lx">3 ngày </span>miễn phí</span></a>}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}><span>Nhắn Mama<span class="lx"> hỏi thêm</span></span></a></div>
       {isOffer && <>
         <OfferDetails combo={p} />
         <p class="mute" style="margin-top:16px;font-size:14px">Ưu đãi kết thúc 23:59 ngày 31/12/2026. Mẹ nhận file qua Messenger sau khi xác nhận đơn.</p>
-        <div class="row"><AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} /></div>
+        <div class="row"><AddToCart k={p.slug} t={p.title} sub={kindOf(p.slug)} p={p.price ?? 0} col={p.color} /></div>
       </>}
       {p.video && <>
         <h3 style="margin-top:26px">{p.video.title}</h3>
