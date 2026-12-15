@@ -92,14 +92,9 @@
       "vi": "mặt trăng"
     },
     {
-      "word": "coat",
-      "ipa": "/koʊt/",
-      "vi": "áo khoác"
-    },
-    {
-      "word": "ears",
-      "ipa": "/ɪrz/",
-      "vi": "đôi tai"
+      "word": "ghost story",
+      "ipa": "/ɡoʊst ˈstɔːr.i/",
+      "vi": "chuyện ma"
     },
     {
       "word": "shoes",
@@ -112,32 +107,37 @@
       "vi": "sợ hãi"
     },
     {
+      "word": "aunt",
+      "ipa": "/ænt/",
+      "vi": "cô, dì"
+    },
+    {
       "word": "thankful",
       "ipa": "/ˈθæŋk.fəl/",
       "vi": "biết ơn"
     }
   ],
-  "sound": "\"Fall\" giọng Mỹ đọc /fɑːl/, miệng mở rộng như \"pha-l\", không tròn môi như giọng Anh. Người Mỹ gọi mùa thu là \"fall\" vì đây là mùa lá rơi.",
+  "sound": "\"Thankful\" bắt đầu bằng âm /θ/: đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi ra, không đọc thành \"t\" hay \"th\" kiểu tiếng Việt. \"Fall\" giọng Mỹ đọc /fɑːl/, miệng mở rộng, nhớ đọc rõ âm /l/ cuối.",
   "questions": [
     {
-      "en": "What color are Henry's ears?",
-      "ipa": "/wʌt ˈkʌl.ɚ ɑːr ˈhen.riz ɪrz/",
-      "vi": "Tai Henry màu gì?"
+      "en": "What do Henry and Mudge like in the fall?",
+      "ipa": "/wʌt duː ˈhen.ri ænd mʌdʒ laɪk ɪn ðə fɑːl/",
+      "vi": "Henry và Mudge thích gì vào mùa thu?"
     },
     {
-      "en": "Do you like jumping in leaves?",
-      "ipa": "/duː juː laɪk ˈdʒʌm.pɪŋ ɪn liːvz/",
-      "vi": "Con có thích nhảy vào đống lá không?"
+      "en": "What were the shoes looking for?",
+      "ipa": "/wʌt wɝː ðə ʃuːz ˈlʊk.ɪŋ fɔːr/",
+      "vi": "Đôi giày đi tìm cái gì?"
     },
     {
-      "en": "Where did the shoes go at night?",
-      "ipa": "/wer dɪd ðə ʃuːz ɡoʊ æt naɪt/",
-      "vi": "Đôi giày đi đâu vào ban đêm?"
+      "en": "Who was more scared, Henry or Mudge?",
+      "ipa": "/huː wʌz mɔːr skerd ˈhen.ri ɔːr mʌdʒ/",
+      "vi": "Ai sợ hơn, Henry hay Mudge?"
     },
     {
-      "en": "What makes you scared?",
-      "ipa": "/wʌt meɪks juː skerd/",
-      "vi": "Điều gì làm con sợ?"
+      "en": "Did Aunt Sally like Mudge?",
+      "ipa": "/dɪd ænt ˈsæl.i laɪk mʌdʒ/",
+      "vi": "Dì Sally có quý Mudge không?"
     },
     {
       "en": "What are you thankful for?",
@@ -148,16 +148,16 @@
   "byAge": [
     {
       "age": "3–5 tuổi",
-      "how": "Mẹ đọc từng chương ngắn trước giờ ngủ, cho con chỉ vào tranh: tai đỏ, lá vàng, mặt trăng, đôi giày."
+      "how": "Mẹ đọc mỗi tối một chương, cho con chỉ tranh: lá vàng, đôi giày đỏ, mặt trăng. Đến đoạn răng Mudge va lách cách, mẹ gõ nhẹ răng cho con đoán tiếng gì."
     },
     {
       "age": "6–8 tuổi",
-      "how": "Con tự đọc mỗi ngày một chương, mẹ hỏi lại vài câu bằng tiếng Anh. Đọc xong có thể tìm các cuốn khác cùng bộ Henry and Mudge."
+      "how": "Con tự đọc từng chương, mẹ hỏi lại bằng tiếng Anh. Đọc xong hỏi con: Henry đoán sai điều gì về dì Sally?"
     }
   ],
   "activities": [
-    "Đi nhặt lá rụng, xếp thành hình con chó Mudge và viết chữ \"fall\" bên cạnh.",
-    "Kể một câu chuyện ma vui (không đáng sợ) bằng tiếng Anh với một đồ vật trong nhà, như đôi dép của bố.",
-    "Chơi trò \"talking and talking\": ai nói một câu tiếng Anh dài nhất mà không vấp sẽ thắng."
+    "Nhặt lá rụng, cùng con đếm và gọi màu bằng tiếng Anh: red, yellow, orange, brown.",
+    "Mẹ con thay nhau kể một chuyện ma vui (không đáng sợ) về một đồ vật trong nhà, như đôi dép của bố đi tìm chân.",
+    "Làm cây biết ơn: mỗi chiếc lá giấy con viết hoặc vẽ một điều con biết ơn, kèm câu \"I am thankful for...\"."
   ]
 }
