@@ -6,9 +6,9 @@ import { PRODUCTS } from '../data/products';
 import { messenger, vnd, SITE } from '../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12')!;
 const journey: [string, string, string, string, string, string, string][] = [
-  ['1', 'Khóa học phát âm', 'Cho mẹ', 'Tự học phát âm 44 âm IPA trong 30 ngày, mỗi ngày một bài ngắn.', '/img/home/khoa-hoc.webp', '/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa tự học'],
-  ['2', 'Tài liệu thực hành', 'Mẹ và con', 'Truyện cảm xúc, truyện bài hát và worksheet tô màu, phần mẹ đọc có sẵn IPA.', '/img/home/tai-lieu.webp', '/luyen-tap', 'Xem 3 bộ luyện tập'],
-  ['3', 'Kho sách cho con', 'Cho con', 'Sách ngoại văn chọn theo tuổi con, kèm từ khóa IPA và cách đọc.', '/img/home/kho-sach.webp', '/library', "Mama's Library"],
+  ['1', 'Khóa học phát âm', 'Cho mẹ', 'Giúp mẹ phát âm chuẩn, tự tin hơn với 44 âm IPA trong 30 ngày, mỗi ngày một bài ngắn.', '/img/home/khoa-hoc.webp', '/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa tự học'],
+  ['2', 'Tài liệu thực hành', 'Mẹ và con', 'Thực hành ngay với con qua truyện, bài hát và worksheet có phiên âm IPA và hướng dẫn cụ thể.', '/img/home/tai-lieu.webp', '/luyen-tap', 'Xem 3 bộ luyện tập'],
+  ['3', 'Kho sách cho con', 'Cho con', 'Kho sách ngoại văn đa dạng, hợp từng lứa tuổi và nhu cầu của mẹ và con, được Mama Sound Corner tuyển chọn.', '/img/home/kho-sach.webp', '/library', "Mama's Library"],
 ];
 const faq = [
   ['Mẹ phát âm chưa chuẩn có nên đọc sách tiếng Anh cho con không?', 'Có. Điều con cần nhất là có mẹ ngồi cạnh. Mỗi học liệu và mỗi cuốn sách của Mama đều có IPA cho phần mẹ đọc, nên mẹ vừa đọc cho con vừa chỉnh dần phát âm của mình.'],
@@ -32,7 +32,7 @@ const faq = [
 
 <section class="band"><div class="wrap">
   <h2>Hành trình của mẹ</h2>
-  <p class="lead jl">Các giải pháp cho mẹ trong hành trình đồng hành cùng con: giúp mẹ <b class="k1">phát âm chuẩn, tự tin hơn (1)</b>, <b class="k2">thực hành ngay với con (2)</b> qua các học liệu có phiên âm và hướng dẫn cụ thể, và <b class="k3">kho sách ngoại văn đa dạng (3)</b> phù hợp với từng lứa tuổi và nhu cầu của mẹ và con, được Mama Sound Corner tuyển chọn.</p>
+  <p class="lead jl">Mama hướng dẫn mẹ từng bước trong hành trình đồng hành cùng con.</p>
   <div class="jr">
     {journey.map(([n, t, who, d, img, h, cta], i) => (
       <a class:list={['card', 'jc', `j${n}`, i === 0 && 'big']} href={h}>
@@ -85,7 +85,7 @@ const faq = [
   .jr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:18px}
   .jc{grid-column:span 2;position:relative;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;padding:14px;transition:transform .2s,box-shadow .2s}
   .jc:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(58,36,48,.1)}
-  .jl{max-width:980px;margin:0}.jl b{font-weight:600}.k1{color:#7d63a8}.k2{color:#c0705a}.k3{color:#5f8a68}
+  .jl{margin:0}
   .try{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-top:16px;padding:14px 14px 14px 22px;border-radius:16px;background:var(--roseBg);text-decoration:none;color:inherit;font-size:17px}
   .try b{color:var(--rose)}
   .try:hover .btn{filter:brightness(.95)}
