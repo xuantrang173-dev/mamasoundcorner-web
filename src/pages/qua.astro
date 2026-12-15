@@ -8,9 +8,10 @@ const days = [
   { n: 3, ipa: '/uː/ /ʊ/ /ɔː/', h: 'Gửi Trang check', d: 'Ghi âm 7 âm vừa học, nhận nhận xét riêng của Trang.', img: '/img/sp/eb-1.webp', yt: '' },
 ];
 const intro = [
-  ['/img/sp/hoc-thu-video.webp', 'Học phát âm qua video'],
-  ['/img/sp/hoc-thu-day1.webp', 'Luyện bài Day 1'],
-  ['/img/sp/hoc-thu-mau-cau.webp', 'Luyện mẫu câu với con'],
+  ['/img/sp/hoc-thu-bia.webp', 'Bìa Tracker'],
+  ['/img/sp/hoc-thu-day1.webp', 'Day 1'],
+  ['/img/sp/hoc-thu-day2.webp', 'Day 2'],
+  ['/img/sp/hoc-thu-day3.webp', 'Day 3'],
 ];
 const steps = [
   ['▶', 'Nghe video, đọc Ebook', 'Hướng dẫn âm của ngày'],
@@ -43,7 +44,7 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
     <span class="tag s">Miễn phí</span><span class="tag">3 ngày</span><span class="tag">30 phút/ngày</span>
     <h1 style="margin-top:10px">3 ngày, mẹ đọc đúng 7 âm đầu tiên</h1>
     <p class="lead">Học thử 3 ngày đầu của khóa 30 ngày chinh phục phát âm. Ngày 3, Trang nghe ghi âm và nhận xét riêng cho mẹ.</p>
-    <div class="pages">{intro.map(([src, t], i) => <figure class="pg"><div class="shot"><img src={src} alt={t} width="510" height="720" /></div><figcaption><b>{i + 1}</b> {t}</figcaption></figure>)}</div>
+    <div class="pages p4">{intro.map(([src, t], i) => <figure class="pg"><div class="shot"><img src={src} alt={t} width="510" height="720" /></div><figcaption>{t}</figcaption></figure>)}</div>
   </div>
   <LeadForm src="qua" title="Nhận bài Ngày 1" cta="Bắt đầu Ngày 1 tối nay" msg={msg} />
 </div></section>
@@ -120,6 +121,7 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
   .si{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card);border-radius:14px;padding:16px 8px}
   .sic{font-size:28px;line-height:1.2;color:var(--rose)}
   .vph{display:grid;place-items:center;text-align:center;background:var(--roseBg);color:var(--mute);cursor:default}
+  .p4{grid-template-columns:repeat(4,minmax(0,1fr))}
   .pg{margin:0}.pg figcaption{font-size:14px;margin-top:6px;line-height:1.35}.pg figcaption b{color:var(--rose)}
   .vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
   .vs p{margin:6px 0 0}
