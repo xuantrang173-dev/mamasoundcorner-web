@@ -13,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
 ---
 <Base title={p.title} description={`${p.short} ${p.fit}`}>
 <section class="band"><div class="wrap">
-  <div class="crumb">{['little-feelings', 'little-voice', 'worksheet-84-trang'].includes(p.slug) ? <a href="/luyen-tap">← Tài liệu thực hành</a> : <a href="/goc-hoc">← Học liệu cho mẹ</a>}</div>
+  <div class="crumb">{['little-feelings', 'little-voice', 'worksheet-84-trang'].includes(p.slug) ? <a href="/luyen-tap">← Tài liệu thực hành</a> : <a href="/">← Trang chủ</a>}</div>
   <div class="detail">
     <div>
       {p.images?.length ? (<>
@@ -27,7 +27,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
     <div>
       {isOffer ? <span class="tag offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span> : <span class="tag s">{p.level}</span>}
       <h1 style="margin-top:10px">{p.title}</h1>
-      <p class="lead">{isOffer ? 'Trọn bộ học liệu của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.' : p.short}</p>
+      <p class="lead">{isOffer ? 'Khóa học phát âm và tài liệu thực hành của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.' : p.short}</p>
       {p.versions ? (
         <div id="phien-ban" class="vers">
           {p.versions.map((v, i) => (
@@ -49,7 +49,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
           <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
         </div>
       </>}
-      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}{p.slug === 'lo-trinh-phat-am-30-ngay' && <a class="btn try" href="/qua">Học thử 3 ngày miễn phí</a>}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}>Nhắn Mama hỏi thêm</a></div>
+      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}{(p.slug === 'lo-trinh-phat-am-30-ngay' || isOffer) && <a class="btn try" href="/qua"><span>Học thử <span class="lx">3 ngày </span>miễn phí</span></a>}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}><span>Nhắn Mama<span class="lx"> hỏi thêm</span></span></a></div>
       {isOffer && <>
         <OfferDetails combo={p} />
         <p class="mute" style="margin-top:16px;font-size:14px">Ưu đãi kết thúc 23:59 ngày 31/12/2026. Mẹ nhận file qua Messenger sau khi xác nhận đơn.</p>
@@ -64,7 +64,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       <h3>Bên trong có gì</h3><ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
       <h3>Mẹ sẽ làm gì với con</h3><ol>{p.steps.map((x) => <li>{x}</li>)}</ol>
       <h3>{p.sentencesTitle ?? 'Câu mẫu mẹ dùng'}</h3>
-      <div class="scroll"><table><thead><tr><th>Tiếng Anh</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>
+      <div class="scroll"><table><thead><tr><th>Tiếng Anh</th><th>IPA</th><th>{p.sentencesTitle ? "Cách đọc" : "Nghĩa"}</th></tr></thead><tbody>
         {p.sentences.map(([en, ipa, vi]) => <tr><td>{en}</td><td class="ipa">{ipa}</td><td>{vi}</td></tr>)}
       </tbody></table></div>
       </>}
@@ -113,6 +113,12 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
   .cd-u{display:flex;flex-direction:column;align-items:center;min-width:52px;padding:6px 4px;background:#fff;border:1px solid var(--line);border-radius:10px}
   .cd-u b{font-size:20px;line-height:1.1}.cd-u i{font-style:normal;font-size:11px;color:var(--mute)}
   .acts .try{border-color:var(--rose);color:var(--rose)}
-  @media(max-width:600px){.acts{flex-direction:column;align-items:stretch}.acts>*,.ver :global(.btn){width:100%}}
+  @media(max-width:600px){
+    .ver :global(.btn){width:100%}
+    .acts{display:flex;flex-wrap:wrap;gap:10px}
+    .acts :global(.cart-btn){flex:1 1 100%;justify-content:center;font-size:18px;padding:14px 20px}
+    .acts>a.btn{flex:1 1 0;min-width:0;text-align:center;justify-content:center;padding-left:10px;padding-right:10px;font-size:16px}
+    .acts .lx{display:none}
+  }
 </style>
 </Base>
