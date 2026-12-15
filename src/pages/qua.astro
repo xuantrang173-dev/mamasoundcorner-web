@@ -1,10 +1,145 @@
 ---
-import GiftLanding from '../components/GiftLanding.astro';
+import Base from '../layouts/Base.astro';
+import LeadForm from '../components/LeadForm.astro';
+
+const days = [
+  { n: 1, ipa: '/iː/ /ɪ/', h: 'Sheep hay ship?', d: 'Mẹ phân biệt i dài, i ngắn.', img: '/img/sp/dt-1.webp', yt: '' },
+  { n: 2, ipa: '/e/ /æ/', h: 'Âm không có trong tiếng Việt', d: 'Mẹ nói "apple" đúng lần đầu.', img: '/img/sp/dt-2.webp', yt: '' },
+  { n: 3, ipa: '/uː/ /ʊ/ /ɔː/', h: 'Gửi Trang check', d: 'Ghi âm 7 âm vừa học, nhận nhận xét riêng của Trang.', img: '/img/sp/eb-1.webp', yt: '' },
+];
+const intro = [
+  ['/img/sp/hoc-thu-bia.webp', 'Bìa Tracker'],
+  ['/img/sp/hoc-thu-day1.webp', 'Day 1'],
+  ['/img/sp/hoc-thu-day2.webp', 'Day 2'],
+  ['/img/sp/hoc-thu-day3.webp', 'Day 3'],
+];
+const steps = [
+  ['▶', 'Nghe video, đọc Ebook', 'Hướng dẫn âm của ngày'],
+  ['👄', 'Luyện theo Tracker', 'Khẩu hình, từ, câu với con'],
+  ['📖', 'Đọc truyện', 'Tìm câu có âm, nghe mẫu, đọc lại'],
+  ['✓', 'Tick vào Tracker', 'Xong một ngày'],
+];
+// Thay bằng mã video YouTube không công khai của từng ngày khi có
+
+const weeks: [string, string, string?][] = [
+  ['Ngày 1–3', '7 nguyên âm đầu: /iː/ /ɪ/ /e/ /æ/ /uː/ /ʊ/ /ɔː/', 'Học thử miễn phí'],
+  ['Ngày 4–7', 'Các nguyên âm còn lại theo khẩu hình'],
+  ['Tuần 2', 'Nguyên âm có R, giọng Mỹ'],
+  ['Tuần 3', 'Phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/'],
+  ['Tuần 4', 'Cụm phụ âm, nối âm, rút gọn, nhấn nhá'],
+  ['Ngày 29–30', 'Ôn lại toàn bộ 44 âm'],
+];
+const ipa44: [string, string[]][] = [
+  ['Nguyên âm ngắn', ['ɪ', 'e', 'æ', 'ʌ', 'ʊ', 'ɑː', 'ə']],
+  ['Nguyên âm dài', ['iː', 'ɜːr', 'ɔː', 'uː', 'ɑːr']],
+  ['Nguyên âm đôi', ['eɪ', 'aɪ', 'ɔɪ', 'aʊ', 'oʊ', 'ɪr', 'er', 'ʊr']],
+  ['Phụ âm', ['p', 'b', 't', 'd', 'k', 'g', 'f', 'v', 'θ', 'ð', 's', 'z', 'ʃ', 'ʒ', 'tʃ', 'dʒ', 'h', 'm', 'n', 'ŋ', 'l', 'r', 'w', 'j']],
+];
+const trial = ['iː', 'ɪ', 'e', 'æ', 'uː', 'ʊ', 'ɔː'];
+const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
 ---
-<GiftLanding src="qua" pages={["/img/sp/dt-1.webp", "/img/sp/ws-3.webp", "/img/sp/lf-benny-1.webp"]} title="Quà dùng thử" description="Nhận miễn phí 3 ngày đầu lộ trình phát âm IPA, 1 trang worksheet tô màu và 1 cuốn Little Feelings mẫu để đọc cùng con."
-  h1="Quà dùng thử: 3 ngày đầu cùng Mama"
-  lead="Bắt đầu nhẹ nhàng với 3 ngày đầu của lộ trình phát âm, một trang tô màu và một cuốn truyện mẫu để mẹ đọc cùng con ngay tối nay."
-  inside={['Ngày 1–3 của lộ trình phát âm 30 ngày: video âm IPA, khẩu hình, Daily Tracker', '1 trang worksheet tô màu kèm Mama guideline', '1 cuốn Little Feelings mẫu, có IPA phần mẹ đọc']}
-  fit="Mẹ chưa biết bắt đầu từ đâu và muốn thử trước khi chọn học liệu. Hợp nhất khi con dưới 6 tuổi và mẹ là người đọc chính."
-  formTitle="Nhận quà dùng thử" cta="Nhận quà ngay"
-  next={{ h: 'Thích 3 ngày đầu? Đi tiếp cả hành trình', d: 'Trọn bộ học liệu cho mẹ gồm khóa học phát âm và toàn bộ tài liệu thực hành, giá ưu đãi đến hết 31/12.', href: '/goc-hoc/combo-dong-hanh-thang-12', btn: 'Xem trọn bộ học liệu' }} />
+<Base title="Học thử 3 ngày phát âm cùng Mama" description="Miễn phí 3 ngày đầu của khóa 30 ngày chinh phục phát âm tiếng Anh. Mỗi ngày khoảng 30 phút. Ngày 3, Trang nghe ghi âm và nhận xét riêng cho mẹ.">
+<section class="band hero"><div class="wrap lp">
+  <div>
+    <span class="tag s">Miễn phí</span><span class="tag">3 ngày</span><span class="tag">30 phút/ngày</span>
+    <h1 style="margin-top:10px">3 ngày, mẹ đọc đúng 7 âm đầu tiên</h1>
+    <p class="lead">Học thử 3 ngày đầu của khóa 30 ngày chinh phục phát âm. Ngày 3, Trang nghe ghi âm và nhận xét riêng cho mẹ.</p>
+    <div class="pages p4">{intro.map(([src, t], i) => <figure class="pg"><div class="shot"><img src={src} alt={t} width="510" height="720" /></div><figcaption>{t}</figcaption></figure>)}</div>
+  </div>
+  <LeadForm src="qua" title="Nhận bài Ngày 1" cta="Bắt đầu Ngày 1 tối nay" msg={msg} />
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Bảng IPA: 44 âm của tiếng Anh</h2>
+  <p class="lead">IPA là bảng ký hiệu phiên âm quốc tế. Tiếng Anh chỉ có 44 âm: 20 nguyên âm và 24 phụ âm. Mọi từ trong từ điển đều ghép từ 44 âm này.</p>
+  <div class="ipa44">{ipa44.map(([g, list]) => <div class="ig">
+    <b>{g}</b>
+    <div class="ic">{list.map((x) => <span class:list={['ix', { on: trial.includes(x) }]}>{x}</span>)}</div>
+  </div>)}</div>
+  <p class="mute" style="margin-top:10px"><span class="ix on" style="font-size:13px">tô màu</span> 7 âm mẹ học trong 3 ngày học thử.</p>
+</div></section>
+
+<section class="band hero"><div class="wrap">
+  <h2>Vì sao mẹ nên học lại phiên âm?</h2>
+  <p class="lead">Lỗi phổ biến nhất khiến các mẹ mất tự tin là đọc tiếng Anh như tiếng Việt, nhìn chữ nào đọc chữ đó. Nhưng tiếng Anh viết một đằng, đọc một nẻo: cùng chữ "a" mà "cat" <span class="ipa">/kæt/</span>, "car" <span class="ipa">/kɑːr/</span>, "cake" <span class="ipa">/keɪk/</span> lại đọc khác nhau. Mẹ không kém đâu, chỉ là chưa ai chỉ cho mẹ cách đọc đúng từ gốc.</p>
+  <p class="lead">Phiên âm IPA chính là cách đọc đúng đó. Mỗi ký hiệu chỉ có một cách đọc, nên khi nắm chắc 44 âm, mẹ nhìn phiên âm là tự đọc đúng mọi từ, không cần đoán.</p>
+  <p class="lead" style="margin-bottom:0">Có nền tảng này rồi, mẹ học từ, học câu nhanh hơn, đọc truyện cho con tự tin hơn, và con nghe được cách phát âm chuẩn ngay từ đầu.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Khóa 30 ngày học gì?</h2>
+  <div class="wk">{weeks.map(([w, t, x]) => <div class:list={[{ on: x }]}><b>{w}</b><span>{t}</span>{x && <span class="tag s">{x}</span>}</div>)}</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>3 ngày của mẹ</h2>
+  <div class="dz">{days.map((d) => <div class="card dc">
+    <span class="dn">Ngày {d.n}</span>
+    <span class="ipa">{d.ipa}</span>
+    <h3>{d.h}</h3>
+    <p>{d.d}</p>
+  </div>)}</div>
+  <p class="mute" style="margin-top:14px">Tặng kèm: truyện <i>Benny the Little Bunny Loves Mama</i> và 1 trang tô màu để mẹ dùng cùng con buổi tối.</p>
+</div></section>
+
+<section class="band hero"><div class="wrap">
+  <h2>Mỗi ngày mẹ làm 4 việc</h2>
+  <p class="mute" style="margin:0">Khoảng 30 phút, bận thì làm ngắn hơn cũng được.</p>
+  <div class="st">{steps.map(([i, t, m]) => <div class="si"><span class="sic">{i}</span><b>{t}</b><span class="mute">{m}</span></div>)}</div>
+</div></section>
+
+<section class="band"><div class="wrap lp" style="align-items:center">
+  <div>
+    <h2>Xem thử một video hướng dẫn</h2>
+    <p>Mỗi âm có video Trang hướng dẫn khẩu hình. Video của 3 ngày học thử nằm trong bài học mẹ nhận sau khi đăng ký.</p>
+    <a class="btn p go-form" href="#z-qua">Học thử ngay</a>
+  </div>
+  <button type="button" class="yt" data-yt="8-M2r_l5JN8" aria-label="Phát video mẫu hướng dẫn phát âm" style="background-image:url(https://i.ytimg.com/vi/8-M2r_l5JN8/hqdefault.jpg)"><span class="yt-play">▶</span></button>
+</div></section>
+
+</Base>
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('.go-form').forEach((a) => a.addEventListener('click', (e) => {
+    const f = document.querySelector<HTMLElement>('.lpf'); const z = document.getElementById('z-qua');
+    if (!f) return; e.preventDefault();
+    f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => z?.focus({ preventScroll: true }), 500);
+  }));
+  document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+    f.className = 'yt'; b.replaceWith(f);
+  }));
+</script>
+<style>
+  .dz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+  .dc{display:flex;flex-direction:column;gap:4px}
+  .dc h3{margin:6px 0 0}.dc p{margin:0}
+  .dn{font-family:Lora,serif;font-size:28px;color:var(--rose);line-height:1.1}
+  .dc .ipa{font-size:20px}
+  .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+  .si{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card);border-radius:14px;padding:16px 8px}
+  .sic{font-size:28px;line-height:1.2;color:var(--rose)}
+  .vph{display:grid;place-items:center;text-align:center;background:var(--roseBg);color:var(--mute);cursor:default}
+  .p4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .pg{margin:0}.pg figcaption{font-size:14px;margin-top:6px;line-height:1.35}.pg figcaption b{color:var(--rose)}
+  .say{font-family:Lora,serif;font-size:22px;line-height:1.5;border-left:3px solid var(--rose);padding-left:14px}
+  .say .ipa,.say .mute{font-family:"Be Vietnam Pro",sans-serif;font-size:16px}
+  .wk{display:grid;gap:8px;margin:14px 0}
+  .wk div{display:grid;grid-template-columns:110px 1fr auto;align-items:center;gap:10px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .wk b{color:var(--rose)}
+  .wk .on{border:2px solid var(--rose)}
+  .ipa44{display:grid;gap:14px;margin-top:16px}
+  .ig{display:grid;grid-template-columns:140px 1fr;gap:12px;align-items:start}
+  .ic{display:flex;flex-wrap:wrap;gap:8px}
+  .ix{display:inline-grid;place-items:center;min-width:52px;height:44px;padding:0 8px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:20px;color:var(--ink)}
+  .ix.on{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:600}
+  @media(max-width:760px){
+    .dz{grid-template-columns:minmax(0,1fr)}
+    .ig{grid-template-columns:minmax(0,1fr);gap:6px}
+    .ix{min-width:44px;height:40px;font-size:18px}
+    .wk div{grid-template-columns:90px 1fr}.wk .tag{grid-column:1/-1;justify-self:start}
+    .st{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+</style>
