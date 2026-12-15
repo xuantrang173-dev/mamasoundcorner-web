@@ -1,0 +1,68 @@
+---
+// Ô "Lời nhắn hôm nay": lấy tập mới nhất của Dear Mama, hiện câu nhắn tiếng Anh, nghĩa tiếng Việt
+// và ảnh video, để mẹ thấy ngay hôm nay Mama nhắn gì và muốn bấm vào nghe.
+import data from '../data/dear-mama.json';
+type Ep = { date: string; slug: string; title: string; outro?: string; youtube?: string; poster?: string; lines: { en: string; vi: string }[] };
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+const e = (data as Ep[])[0];
+const days = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+const dow = days[new Date(`${e.date}T00:00:00Z`).getUTCDay()];
+const dm = `${+e.date.slice(8, 10)}/${+e.date.slice(5, 7)}`;
+const quote = e.outro ?? e.lines.at(-1)?.en ?? '';
+const img = e.poster ?? (e.youtube ? `https://i.ytimg.com/vi/${e.youtube}/hqdefault.jpg` : '');
+---
+<a class:list={['dn', compact && 'dn-c']} href="/dear-mama#hom-nay" aria-label={`Nghe lời nhắn hôm nay: ${e.title}`}>
+  <span class="dn-q" aria-hidden="true">“</span>
+  {img && <span class="dn-ph" aria-hidden="true"><img src={img} alt="" loading="lazy" width="480" height="360" /><span class="dn-pl"></span></span>}
+  <span class="dn-tx">
+    <span class="dn-eb"><span class="dn-dot"></span><span>Lời nhắn hôm nay · <span class="dn-dw">{dow}, </span>{dm}</span></span>
+    <span class="dn-en" lang="en">{quote}</span>
+    <span class="dn-vi">{e.title}</span>
+    <span class="dn-ft">
+      <span class="dn-go"><span class="dn-pi" aria-hidden="true"></span>Nghe Mama nhắn mẹ</span>
+      <span class="dn-sub">1 phút nghe và nói theo, có IPA từng câu</span>
+    </span>
+  </span>
+</a>
+<style>
+  .dn{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,36px);margin-top:20px;padding:clamp(18px,3vw,30px) clamp(18px,4vw,44px);border-radius:24px;text-decoration:none;color:inherit;overflow:hidden;isolation:isolate;
+    background:radial-gradient(120% 140% at 100% 0%,#f8e4dc 0%,transparent 55%),radial-gradient(90% 120% at 0% 100%,color-mix(in srgb,var(--sage) 18%,transparent) 0%,transparent 60%),linear-gradient(135deg,#fffaf6,#fbefe9);
+    border:1px solid color-mix(in srgb,var(--rose) 22%,transparent);box-shadow:0 10px 30px -18px rgba(120,60,70,.35);transition:box-shadow .25s,transform .25s}
+  .dn:hover{transform:translateY(-2px);box-shadow:0 18px 40px -18px rgba(120,60,70,.45)}
+  .dn-q{position:absolute;right:clamp(12px,3vw,40px);top:-.18em;z-index:-1;font:600 clamp(150px,18vw,240px)/1 Lora,Georgia,serif;color:var(--rose);opacity:.1;pointer-events:none}
+  .dn-ph{position:relative;display:block;width:clamp(96px,11vw,132px);aspect-ratio:9/16;padding:6px 6px 18px;background:#fff;border-radius:6px;box-shadow:0 10px 22px -8px rgba(58,36,48,.35);transform:rotate(-4deg);transition:transform .3s}
+  .dn:hover .dn-ph{transform:rotate(-1deg) scale(1.03)}
+  .dn-ph img{width:100%;height:100%;object-fit:cover;border-radius:3px;background:var(--roseBg)}
+  .dn-pl{position:absolute;left:50%;top:calc(50% - 6px);width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:rgba(181,100,109,.92);box-shadow:0 0 0 0 rgba(181,100,109,.5);animation:dnPulse 2.4s ease-out infinite}
+  .dn-pl::after,.dn-pi::after{content:"";position:absolute;border-style:solid;border-color:transparent transparent transparent #fff}
+  .dn-pl::after{left:16px;top:12px;border-width:8px 0 8px 13px}
+  .dn-tx{display:flex;flex-direction:column;gap:6px}
+  .dn-eb{display:inline-flex;align-items:center;gap:8px;color:var(--rose);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  .dn-dot{width:8px;height:8px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 4px color-mix(in srgb,var(--rose) 18%,transparent)}
+  .dn-en{font:italic 500 clamp(26px,3.6vw,42px)/1.15 Lora,Georgia,serif;color:var(--ink);letter-spacing:-.01em;text-wrap:balance;margin-top:2px}
+  .dn-vi{font-size:clamp(16px,1.6vw,18px);color:var(--mute)}
+  .dn-ft{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:10px}
+  .dn-go{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px 0 8px;border-radius:999px;background:var(--rose);color:#fff;font-weight:600;font-size:15px;transition:background .2s}
+  .dn:hover .dn-go{background:#a5545e}
+  .dn-pi{position:relative;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.22)}
+  .dn-pi::after{left:12px;top:9px;border-width:7px 0 7px 11px}
+  .dn-sub{font-size:14px;color:var(--mute)}
+  .dn-c{margin-top:14px;padding:16px 18px;gap:16px}
+  .dn-c .dn-ph{width:84px}
+  .dn-c .dn-en{font-size:clamp(22px,2.6vw,28px)}
+  .dn-c .dn-q{font-size:150px}
+  @keyframes dnPulse{0%{box-shadow:0 0 0 0 rgba(181,100,109,.5)}70%,100%{box-shadow:0 0 0 14px rgba(181,100,109,0)}}
+  @media (prefers-reduced-motion:reduce){.dn,.dn-ph{transition:none}.dn-pl{animation:none}}
+  @media (max-width:560px){
+    .dn{gap:14px;padding:18px 16px;border-radius:20px}
+    .dn-ph,.dn-c .dn-ph{width:78px;padding:4px 4px 12px;align-self:start;margin-top:6px}
+    .dn-eb{font-size:12px;letter-spacing:.04em}
+    .dn-dw{display:none}
+    .dn-en{font-size:24px}
+    .dn-ft{margin-top:6px}
+    .dn-go{min-height:42px;font-size:14px;padding-right:16px}
+    .dn-pi{width:28px;height:28px}.dn-pi::after{left:10px;top:8px;border-width:6px 0 6px 10px}
+    .dn-sub{font-size:13px}
+  }
+</style>
