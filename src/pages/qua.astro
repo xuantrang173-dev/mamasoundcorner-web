@@ -92,12 +92,19 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
   <div>
     <h2>Xem thử một video hướng dẫn</h2>
     <p>Mỗi âm có video Trang hướng dẫn khẩu hình. Video của 3 ngày học thử nằm trong bài học mẹ nhận sau khi đăng ký.</p>
+    <a class="btn p go-form" href="#z-qua">Học thử ngay</a>
   </div>
   <button type="button" class="yt" data-yt="8-M2r_l5JN8" aria-label="Phát video mẫu hướng dẫn phát âm" style="background-image:url(https://i.ytimg.com/vi/8-M2r_l5JN8/hqdefault.jpg)"><span class="yt-play">▶</span></button>
 </div></section>
 
 </Base>
 <script>
+  document.querySelectorAll<HTMLAnchorElement>('.go-form').forEach((a) => a.addEventListener('click', (e) => {
+    const f = document.querySelector<HTMLElement>('.lpf'); const z = document.getElementById('z-qua');
+    if (!f) return; e.preventDefault();
+    f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => z?.focus({ preventScroll: true }), 500);
+  }));
   document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
     const f = document.createElement('iframe');
     f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
