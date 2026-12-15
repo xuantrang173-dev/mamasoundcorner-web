@@ -113,9 +113,12 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
   .cd-u{display:flex;flex-direction:column;align-items:center;min-width:52px;padding:6px 4px;background:#fff;border:1px solid var(--line);border-radius:10px}
   .cd-u b{font-size:20px;line-height:1.1}.cd-u i{font-style:normal;font-size:11px;color:var(--mute)}
   .acts .try{border-color:var(--rose);color:var(--rose)}
-  .acts{display:flex;flex-wrap:wrap;gap:10px}
-  .acts :global(.cart-btn){flex:1 1 100%;justify-content:center;font-size:18px;padding:14px 20px}
-  .acts>a.btn{flex:1 1 0;min-width:0;text-align:center;justify-content:center;padding-left:10px;padding-right:10px}
-  @media(max-width:600px){.ver :global(.btn){width:100%}.acts>a.btn{font-size:16px}.acts .lx{display:none}}
+  @media(max-width:600px){
+    .ver :global(.btn){width:100%}
+    .acts{display:flex;flex-wrap:wrap;gap:10px}
+    .acts :global(.cart-btn){flex:1 1 100%;justify-content:center;font-size:18px;padding:14px 20px}
+    .acts>a.btn{flex:1 1 0;min-width:0;text-align:center;justify-content:center;padding-left:10px;padding-right:10px;font-size:16px}
+    .acts .lx{display:none}
+  }
 </style>
 </Base>
