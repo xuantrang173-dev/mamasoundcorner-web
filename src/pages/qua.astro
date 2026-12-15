@@ -20,15 +20,24 @@ const steps = [
 ];
 // Thay bằng mã video YouTube không công khai của từng ngày khi có
 
-const weeks = [
-  ['Tuần 1', '20 nguyên âm theo khẩu hình'],
+const weeks: [string, string, string?][] = [
+  ['Ngày 1–3', '7 nguyên âm đầu: /iː/ /ɪ/ /e/ /æ/ /uː/ /ʊ/ /ɔː/', 'Học thử miễn phí'],
+  ['Ngày 4–7', 'Các nguyên âm còn lại theo khẩu hình'],
   ['Tuần 2', 'Nguyên âm có R, giọng Mỹ'],
   ['Tuần 3', 'Phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/'],
-  ['Tuần 4', 'Cụm phụ âm, nối âm, nhấn nhá'],
+  ['Tuần 4', 'Cụm phụ âm, nối âm, rút gọn, nhấn nhá'],
+  ['Ngày 29–30', 'Ôn lại toàn bộ 44 âm'],
 ];
+const ipa44: [string, string[]][] = [
+  ['Nguyên âm ngắn', ['ɪ', 'e', 'æ', 'ʌ', 'ʊ', 'ɑː', 'ə']],
+  ['Nguyên âm dài', ['iː', 'ɜːr', 'ɔː', 'uː', 'ɑːr']],
+  ['Nguyên âm đôi', ['eɪ', 'aɪ', 'ɔɪ', 'aʊ', 'oʊ', 'ɪr', 'er', 'ʊr']],
+  ['Phụ âm', ['p', 'b', 't', 'd', 'k', 'g', 'f', 'v', 'θ', 'ð', 's', 'z', 'ʃ', 'ʒ', 'tʃ', 'dʒ', 'h', 'm', 'n', 'ŋ', 'l', 'r', 'w', 'j']],
+];
+const trial = ['iː', 'ɪ', 'e', 'æ', 'uː', 'ʊ', 'ɔː'];
 const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
 ---
-<Base title="Học thử 3 ngày phát âm cùng Mama" description="Miễn phí 3 ngày đầu của khóa 30 ngày chinh phục phát âm tiếng Anh. Mỗi ngày 15 phút. Ngày 3, Trang nghe ghi âm và nhận xét riêng cho mẹ.">
+<Base title="Học thử 3 ngày phát âm cùng Mama" description="Miễn phí 3 ngày đầu của khóa 30 ngày chinh phục phát âm tiếng Anh. Mỗi ngày khoảng 30 phút. Ngày 3, Trang nghe ghi âm và nhận xét riêng cho mẹ.">
 <section class="band hero"><div class="wrap lp">
   <div>
     <span class="tag s">Miễn phí</span><span class="tag">3 ngày</span><span class="tag">30 phút/ngày</span>
@@ -40,13 +49,26 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2>Vì sao mẹ học bảng IPA 44 âm trước?</h2>
-  <p class="lead" style="max-width:720px">IPA là bảng ký hiệu phiên âm. Tiếng Anh chỉ có 44 âm: 20 nguyên âm và 24 phụ âm. Mọi từ trong từ điển đều ghép từ 44 âm này.</p>
+  <h2>Bảng IPA: 44 âm của tiếng Anh</h2>
+  <p class="lead">IPA là bảng ký hiệu phiên âm quốc tế. Tiếng Anh chỉ có 44 âm: 20 nguyên âm và 24 phụ âm. Mọi từ trong từ điển đều ghép từ 44 âm này.</p>
+  <div class="ipa44">{ipa44.map(([g, list]) => <div class="ig">
+    <b>{g}</b>
+    <div class="ic">{list.map((x) => <span class:list={['ix', { on: trial.includes(x) }]}>{x}</span>)}</div>
+  </div>)}</div>
+  <p class="mute" style="margin-top:10px"><span class="ix on" style="font-size:13px">tô màu</span> 7 âm mẹ học trong 3 ngày học thử.</p>
+</div></section>
+
+<section class="band hero"><div class="wrap">
+  <h2>Vì sao mẹ nên học IPA trước?</h2>
   <div class="vs">
     <div class="card"><p style="margin-top:0"><b>Học mẫu câu, từ vựng trước</b><br>Nhớ cách đọc từng từ. Gặp từ mới lại phải hỏi, phải nghe lại. Mất nhiều thời gian.</p></div>
     <div class="card on"><p style="margin-top:0"><b>Nắm chắc 44 âm trước</b><br>Nhìn phiên âm là tự đọc đúng mọi từ. Có nền tảng rồi, học từ, học câu nhanh hơn.</p></div>
   </div>
-  <p class="mute" style="margin-top:12px">3 ngày học thử là 7 âm đầu tiên trong 44 âm.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Khóa 30 ngày học gì?</h2>
+  <div class="wk">{weeks.map(([w, t, x]) => <div class:list={[{ on: x }]}><b>{w}</b><span>{t}</span>{x && <span class="tag s">{x}</span>}</div>)}</div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -66,23 +88,17 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
   <div class="st">{steps.map(([i, t, m]) => <div class="si"><span class="sic">{i}</span><b>{t}</b><span class="mute">{m}</span></div>)}</div>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <h2>Video hướng dẫn 7 âm</h2>
-  <p class="mute">Mỗi ngày mẹ xem video trước khi vào bài.</p>
-  <div class="dz">{days.map((d) => <div>
-    {d.yt ? <button type="button" class="yt" data-yt={d.yt} aria-label={`Phát video Ngày ${d.n}`} style={`background-image:url(https://i.ytimg.com/vi/${d.yt}/hqdefault.jpg)`}><span class="yt-play">▶</span></button>
-      : <div class="yt vph"><span>Video Ngày {d.n}<br><span class="ipa">{d.ipa}</span></span></div>}
-    <p style="margin:8px 0 0"><b>Ngày {d.n}</b> · <span class="ipa">{d.ipa}</span></p>
-  </div>)}</div>
+<section class="band"><div class="wrap lp" style="align-items:center">
+  <div>
+    <h2>Xem thử một video hướng dẫn</h2>
+    <p>Mỗi âm có video Trang hướng dẫn khẩu hình. Video của 3 ngày học thử nằm trong bài học mẹ nhận sau khi đăng ký.</p>
+  </div>
+  <button type="button" class="yt" data-yt="8-M2r_l5JN8" aria-label="Phát video mẫu hướng dẫn phát âm" style="background-image:url(https://i.ytimg.com/vi/8-M2r_l5JN8/hqdefault.jpg)"><span class="yt-play">▶</span></button>
 </div></section>
 
 <section class="band hero"><div class="wrap">
-  <div style="max-width:640px">
-    <h2>Sau 3 ngày, 27 ngày còn lại đang chờ mẹ</h2>
-    <div class="wk">{weeks.map(([w, t]) => <div><b>{w}</b><span>{t}</span></div>)}</div>
-    <p class="mute">Ngày 29–30: ôn lại toàn bộ 44 âm.</p>
-    <div class="row" style="gap:10px"><a class="btn p" href="#z-qua">Học thử miễn phí</a><a class="btn" href="/goc-hoc/lo-trinh-phat-am-30-ngay">Xem khóa 30 ngày</a></div>
-  </div>
+  <h2>Sau 3 ngày, 27 ngày còn lại đang chờ mẹ</h2>
+  <div class="row" style="gap:10px"><a class="btn p" href="#z-qua">Học thử miễn phí</a><a class="btn" href="/goc-hoc/lo-trinh-phat-am-30-ngay">Xem khóa 30 ngày</a></div>
 </div></section>
 
 </Base>
@@ -111,10 +127,19 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
   .say{font-family:Lora,serif;font-size:22px;line-height:1.5;border-left:3px solid var(--rose);padding-left:14px}
   .say .ipa,.say .mute{font-family:"Be Vietnam Pro",sans-serif;font-size:16px}
   .wk{display:grid;gap:8px;margin:14px 0}
-  .wk div{display:grid;grid-template-columns:72px 1fr;gap:10px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .wk div{display:grid;grid-template-columns:110px 1fr auto;align-items:center;gap:10px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
   .wk b{color:var(--rose)}
+  .wk .on{border:2px solid var(--rose)}
+  .ipa44{display:grid;gap:14px;margin-top:16px}
+  .ig{display:grid;grid-template-columns:140px 1fr;gap:12px;align-items:start}
+  .ic{display:flex;flex-wrap:wrap;gap:8px}
+  .ix{display:inline-grid;place-items:center;min-width:52px;height:44px;padding:0 8px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:20px;color:var(--ink)}
+  .ix.on{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:600}
   @media(max-width:760px){
     .dz,.vs{grid-template-columns:minmax(0,1fr)}
+    .ig{grid-template-columns:minmax(0,1fr);gap:6px}
+    .ix{min-width:44px;height:40px;font-size:18px}
+    .wk div{grid-template-columns:90px 1fr}.wk .tag{grid-column:1/-1;justify-self:start}
     .st{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
 </style>
