@@ -38,7 +38,7 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Puffin Easy-to-Read, Level 3 (6–9 tuổi, Reading Alone)"
+      "value": "Puffin Easy-to-Read, Level 3 (Reading Alone, cho bé tự đọc)"
     },
     {
       "label": "Tác giả",
@@ -49,30 +49,29 @@
       "value": "Thor Wickstrom"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Puffin Books (Penguin, Mỹ); bản đầu của Dial Books"
+      "label": "Nhà xuất bản",
+      "value": "Dial Books for Young Readers (Mỹ), 1997; bản bìa mềm của Puffin Books"
     },
     {
-      "label": "Năm",
-      "value": "1997"
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
+    },
+    {
+      "label": "Số trang",
+      "value": "48 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm, 48 trang, mỗi trang một câu đố kèm tranh màu"
-    },
-    {
-      "label": "ISBN",
-      "value": "0-14-130430-8"
+      "value": "Sách bìa mềm, mỗi trang một câu đố kèm tranh màu nước"
     }
   ],
-  "aboutText": "Katy Hall và Lisa Eisenberg là cặp tác giả viết rất nhiều sách câu đố cho trẻ mới tự đọc, như Buggy Riddles, Snakey Riddles, Kitty Riddles. Chickie Riddles gom những câu đố chơi chữ về gà: hỏi một câu, trả lời bằng một cách chơi chữ tiếng Anh. Level 3 của Puffin dành cho bé đã tự đọc được, câu ngắn nhưng từ vựng phong phú.",
-  "hook": "Một cuốn sách câu đố chơi chữ về gà, mỗi trang là một câu hỏi và một câu trả lời khiến cả nhà bật cười, rất hợp để con tập hiểu cái hay của tiếng Anh.",
-  "story": "Không có cốt truyện, mỗi trang là một câu đố. Vì sao con gà băng qua đường? Vì sao con gà chỉ đi nửa đường? Gà thích thời tiết nào nhất? Gà trống thích ngày lễ nào? Câu trả lời luôn là một cách chơi chữ: fowl và foul, Feather's Day và Father's Day, lay it on the line. Tranh màu nước vui nhộn giúp con đoán ý trước khi đọc đáp án.",
+  "aboutText": "Katy Hall và Lisa Eisenberg là cặp tác giả quen thuộc của dòng sách câu đố cho bé mới tự đọc ở Mỹ, với hàng loạt cuốn như Buggy Riddles, Snakey Riddles, Kitty Riddles. Cuốn này gom các câu đố chơi chữ về gà. Level 3 của Puffin Easy-to-Read dành cho bé đã tự đọc được, câu ngắn nhưng vốn từ phong phú.",
+  "hook": "Vì sao con gà băng qua đường? Gà thích thời tiết nào nhất? Gà trống mừng ngày lễ gì? Mỗi trang là một câu đố về gà với lời giải chơi chữ khiến cả nhà bật cười.",
+  "story": "Sách không có cốt truyện, mỗi trang là một câu đố về gà kèm tranh minh họa. Câu hỏi quen thuộc như vì sao con gà băng qua đường, vì sao gà chỉ đi nửa đường, gà trống thích ngày lễ nào. Lời giải luôn là một cách chơi chữ tiếng Anh, như fowl và foul, Feather's Day và Father's Day. Tranh vui nhộn giúp con đoán ý trước khi đọc đáp án.",
   "gives": [
-    "Hiểu chơi chữ trong tiếng Anh: từ đồng âm, từ gần âm, một từ hai nghĩa.",
-    "Tập đọc câu hỏi Why, What, How và đoán đáp án.",
-    "Thêm vốn từ về gà và nông trại: hen, rooster, chick, feather, egg.",
-    "Có sẵn câu đố để con đố lại ba mẹ, bạn bè, tạo niềm vui với tiếng Anh."
+    "Sách cho bé đã tự đọc: câu hỏi ngắn, đáp án ngắn, đọc từng trang một.",
+    "Từ vựng về gà và nông trại: chicken, hen, rooster, feather, egg.",
+    "Hiểu chơi chữ tiếng Anh: từ đồng âm, một từ hai nghĩa, và có sẵn câu đố để đố lại cả nhà."
   ],
   "keywords": [
     {

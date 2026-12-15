@@ -38,33 +38,40 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Usborne Young Puzzle Adventures (cùng bộ: Chocolate Island, Lucy and the Sea Monster, Molly's Magic Carpet, Spooks' Surprise, Wendy the Witch)"
+      "value": "Usborne Young Puzzle Adventures (cùng bộ: Chocolate Island, Lucy and the Sea Monster, Molly's Magic Carpet, Wendy the Witch...)"
     },
     {
-      "label": "Tác giả và minh họa",
+      "label": "Tác giả",
       "value": "Karen Dolby"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Usborne (Anh); bản phát hành ở Mỹ qua EDC Publishing"
+      "label": "Minh họa",
+      "value": "Caroline Church"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Usborne (Anh), 1995; bản Mỹ của EDC Publishing"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
+    },
+    {
+      "label": "Số trang",
+      "value": "32 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm, 32 trang, mỗi trang đôi một câu đố tranh, có đáp án cuối sách"
-    },
-    {
-      "label": "ISBN",
-      "value": "0-7945-0232-6"
+      "value": "Sách bìa mềm, mỗi trang đôi một câu đố tranh, đáp án cuối sách"
     }
   ],
-  "aboutText": "Usborne là nhà xuất bản sách thiếu nhi nổi tiếng của Anh. Dòng Young Puzzle Adventures kết hợp truyện phiêu lưu với câu đố tranh: muốn đi tiếp, con phải giải câu đố ở mỗi trang, như tìm đường, tìm đồ vật, giải mê cung. Bé nhỏ đọc cùng ba mẹ, bé lớn tự đọc và tự giải. Đáp án nằm ở trang 31 và 32.",
-  "hook": "Một cuốn sách vừa là truyện vừa là trò chơi: George và Lottie phát hiện chú rồng con đói meo trong tủ bếp, và con phải giải câu đố ở từng trang để giúp rồng tìm đường về nhà.",
-  "story": "\"Crunch... Crackle... Munch... Slurp...\" Tiếng động phát ra từ chiếc tủ to ở góc bếp. George và Lottie mở cửa ra và thấy một chú rồng nhỏ, thân thiện và rất đói. Chú bị lạc và cần giúp đỡ để về Dragonland. Cùng bà phù thủy Granny Wendy, hai bạn lật sách bản đồ cổ, tìm lọ thuốc mỡ bị mất, đi qua hang mê cung, cưỡi kỳ lân bay... nhưng có lúc đến nhầm nước!",
+  "aboutText": "Usborne là nhà xuất bản sách thiếu nhi nổi tiếng của Anh. Dòng Young Puzzle Adventures kết hợp truyện phiêu lưu với câu đố tranh: muốn đi tiếp, con phải giải câu đố ở mỗi trang như tìm đường, tìm đồ, đi mê cung. Scholastic Anh xếp cuốn này cho bé 5–7 tuổi và giới thiệu là sách rất hợp với bé còn ngại đọc.",
+  "hook": "George và Lottie về nhà thì thấy một chú rồng con bị lạc đang ăn sạch bánh quy trong tủ bếp. Hai bạn phải giải câu đố ở từng trang để đưa rồng về xứ Dragonland.",
+  "story": "\"Crunch... Crackle... Munch... Slurp...\" Tiếng động phát ra từ chiếc tủ to trong bếp, và George với Lottie tìm thấy một chú rồng nhỏ thân thiện, bị lạc và rất đói. Cùng bà phù thủy Granny Wendy, hai bạn lật sách bản đồ cổ, tìm lọ thuốc bị mất, đi qua hang mê cung và cưỡi kỳ lân bay. Có lúc cả nhóm đến nhầm nơi, nhưng nhờ giải đúng từng câu đố, cuối cùng chú rồng cũng về được Dragonland.",
   "gives": [
-    "Rèn quan sát và tư duy: tìm đồ, tìm đường, đọc bản đồ, đi mê cung.",
-    "Đọc hiểu có mục đích: phải hiểu chữ mới giải được câu đố.",
-    "Từ vựng phong phú về phép thuật và phiêu lưu: dragon, spell, map, cave, unicorn.",
-    "Có mục lục và đáp án, con tự kiểm tra được kết quả."
+    "Đọc hiểu có mục đích: phải đọc kỹ chữ mới giải được câu đố.",
+    "Từ vựng phiêu lưu và phép thuật: dragon, map, spell, cave, maze, unicorn.",
+    "Rèn quan sát và tư duy: tìm đồ, tìm đường, đọc bản đồ, có đáp án để tự kiểm tra."
   ],
   "keywords": [
     {

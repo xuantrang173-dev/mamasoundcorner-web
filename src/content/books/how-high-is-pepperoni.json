@@ -50,30 +50,25 @@
       "value": "Jack Keely"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Scholastic (ấn bản dành cho trường học, Mỹ)"
+      "label": "Nhà xuất bản",
+      "value": "Scholastic (ấn bản dành cho trường học, Mỹ), giữa thập niên 1990"
     },
     {
-      "label": "Năm",
-      "value": "Giữa thập niên 1990"
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa mềm khổ ngang, có ô để con tự điền số đo"
-    },
-    {
-      "label": "ISBN",
-      "value": "0-590-11526-X"
     }
   ],
-  "aboutText": "Planet Dexter là thương hiệu sách hoạt động cho trẻ ra đời ở Mỹ giữa thập niên 1990, chuyên biến toán và khoa học thành trò chơi. Cuốn này dạy con đo chiều dài và chiều cao bằng thước dây, đơn vị inch. Mặt sau sách viết cho ba mẹ: đây không phải sách giáo khoa, chỉ cần một người lớn chịu chơi cùng con vài phút là đủ. Bản Mama có là ấn bản Scholastic, vốn chỉ phát hành qua kênh trường học.",
-  "hook": "Một cuốn sách để con cầm thước dây đi đo mọi thứ: tên mình dài bao nhiêu, cây bút chì, con sâu, quả dưa chuột, cái giường, cả cái bánh mì kẹp.",
-  "story": "Sách không kể chuyện mà rủ con chơi. Mỗi trang là một câu hỏi \"How long...?\" hoặc \"How high...?\" kèm một ô tròn để con ghi số đo. Con viết tên rồi đo xem tên mình dài mấy inch, đo cây bút chì, con sâu, quả dưa chuột nằm và dưa chuột đứng, đo từ sàn lên giường, lên đầu gối mình và đầu gối ba mẹ. Xen giữa là những câu đùa kiểu \"Ăn bốn cái hot dog thì con ăn bao nhiêu inch hot dog? BURP!\".",
+  "aboutText": "Planet Dexter là thương hiệu sách hoạt động ra đời ở Mỹ giữa thập niên 1990, chuyên biến toán và khoa học thành trò chơi cho trẻ. Cuốn này dạy con đo chiều dài và chiều cao bằng thước dây, đơn vị inch. Mặt sau sách nhắn ba mẹ: đây không phải sách giáo khoa, chỉ cần một người lớn chịu chơi cùng con vài phút là đủ.",
+  "hook": "Tên con dài mấy inch? Cái giường cao bao nhiêu? Ăn bốn cái hot dog thì con ăn bao nhiêu inch hot dog? Cuốn sách rủ con cầm thước dây đi đo mọi thứ quanh nhà.",
+  "story": "Sách không kể chuyện mà rủ con chơi đo đạc. Mỗi trang là một câu hỏi \"How long...?\" hoặc \"How high...?\" kèm một ô tròn để con ghi số đo. Con viết tên rồi đo xem tên mình dài mấy inch, đo cây bút chì, con sâu, quả dưa chuột nằm và dưa chuột đứng, đo từ sàn lên giường, lên đầu gối mình và đầu gối ba mẹ. Xen giữa là những câu đùa như \"Ăn bốn cái hot dog thì con ăn bao nhiêu inch hot dog? BURP!\"",
   "gives": [
-    "Hiểu sự khác nhau giữa long (dài, đo ngang) và high (cao, đo từ dưới lên).",
-    "Tập đặt thước đúng cách: bắt đầu từ số 0, kéo thẳng, không xoắn.",
-    "Đọc số và so sánh lớn nhỏ một cách tự nhiên qua đồ vật quanh nhà.",
-    "Học mẫu câu hỏi How long is...? và How high is...? để dùng hằng ngày."
+    "Sách hoạt động: con vừa đọc câu hỏi ngắn vừa tự đo và điền số.",
+    "Mẫu câu và từ vựng đo lường: How long...?, How high...?, inch, measure.",
+    "Hiểu khác nhau giữa long và high, đặt thước đúng cách và so sánh lớn nhỏ."
   ],
   "keywords": [
     {

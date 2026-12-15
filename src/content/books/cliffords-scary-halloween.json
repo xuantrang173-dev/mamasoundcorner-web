@@ -41,33 +41,28 @@
     },
     {
       "label": "Dựa theo",
-      "value": "Phim hoạt hình Clifford The Big Red Dog trên kênh PBS Kids"
+      "value": "Phim hoạt hình Clifford The Big Red Dog trên kênh PBS Kids (2000–2003)"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Scholastic (Mỹ)"
+      "label": "Nhà xuất bản",
+      "value": "Scholastic (Mỹ), đầu thập niên 2000"
     },
     {
-      "label": "Năm",
-      "value": "Đầu thập niên 2000"
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa mềm khổ lớn đóng ghim, tranh in hiệu ứng 3-D (bản gốc kèm kính 3-D)"
-    },
-    {
-      "label": "ISBN",
-      "value": "0-439-39453-8"
     }
   ],
-  "aboutText": "Clifford là chú chó đỏ to như ngôi nhà của cô bé Emily Elizabeth, một trong những nhân vật sách thiếu nhi được yêu thích nhất nước Mỹ suốt hơn 60 năm. Cuốn này dựa trên phim hoạt hình PBS Kids, tranh được in theo kiểu 3-D: đeo kính đỏ xanh thì hình nổi lên khỏi trang, không đeo vẫn đọc bình thường.",
-  "hook": "Đêm Halloween, Clifford hóa trang thành sư tử và cùng các bạn đi xin kẹo. Ai cũng hồi hộp vì mọi thứ trông thật đáng sợ, kể cả mặt trăng!",
-  "story": "Đêm Halloween, Emily Elizabeth cùng các bạn hóa trang đi xin kẹo từng nhà, Clifford đội bờm sư tử đi theo. Nhưng nhà nào cũng có trò hù dọa: cửa vừa mở là hai \"ma cà rồng\" Victor và Pedro nhảy ra. Cả nhóm vừa sợ vừa mong đến nhà bác sĩ Dihn, nơi luôn có kẹo ngon. Liệu nhà đó có đáng sợ không?",
+  "aboutText": "Clifford là chú chó đỏ to như ngôi nhà của cô bé Emily Elizabeth, một trong những nhân vật sách thiếu nhi được yêu thích nhất nước Mỹ hơn 60 năm qua, với hàng trăm triệu bản sách đã in. Cuốn này dựa trên phim hoạt hình của PBS Kids, tranh in kiểu 3-D: đeo kính đỏ xanh thì hình nổi lên khỏi trang, không đeo vẫn đọc bình thường.",
+  "hook": "Đêm Halloween, Emily Elizabeth và các bạn hóa trang đi xin kẹo, còn Clifford đội bờm sư tử đi theo. Nhưng nhà nào cũng có trò hù dọa, và cả nhóm chỉ mong tới nhà bác sĩ Dihn, nơi chắc chắn không đáng sợ.",
+  "story": "Đêm Halloween, Emily Elizabeth cùng các bạn hóa trang đi xin kẹo từng nhà, Clifford đội bờm sư tử đi theo. Nhà nào cũng có trò hù: cửa vừa mở là hai \"ma cà rồng\" Victor và Pedro nhảy ra hô \"Trick!\" khiến cả nhóm hét lên bỏ chạy. Đến cả mặt trăng trông cũng đáng sợ, nên mọi người chỉ mong tới nhà bác sĩ Dihn, nơi luôn có kẹo ngon. Liệu nhà bác sĩ Dihn có thật sự không đáng sợ? Trang cuối sẽ trả lời.",
   "gives": [
-    "Làm quen từ vựng Halloween: costume, treat, trick, vampire, pumpkin.",
-    "Gọi tên cảm xúc scared và excited, nói về nỗi sợ một cách vui vẻ.",
-    "Tranh chi tiết, nhiều bóng thoại ngắn, hợp để con tự đọc từng câu.",
-    "Gặp lại Clifford quen thuộc nếu con đã xem phim."
+    "Tranh nhiều bóng thoại ngắn, hợp để con tự đọc từng câu.",
+    "Từ vựng Halloween: costume, trick, treat, vampire, scary, moon.",
+    "Gọi tên cảm xúc scared và excited, nói về nỗi sợ một cách vui vẻ."
   ],
   "keywords": [
     {

@@ -46,29 +46,32 @@
     },
     {
       "label": "Minh họa",
-      "value": "Stephen Cartwright, họa sĩ của cuốn First Thousand Words nổi tiếng"
+      "value": "Stephen Cartwright, họa sĩ của cuốn First Thousand Words và bộ Farmyard Tales nổi tiếng"
     },
     {
       "label": "Cố vấn",
-      "value": "Betty Root, Trung tâm Thông tin Đọc và Ngôn ngữ, Đại học Reading (Anh)"
+      "value": "Betty Root, Trung tâm Đọc và Ngôn ngữ, Đại học Reading (Anh)"
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Usborne Publishing, London (1987); bản Mỹ do EDC Publishing phát hành"
+      "value": "Usborne Publishing, London, 1987; bản Mỹ của EDC Publishing"
     },
     {
-      "label": "ISBN",
-      "value": "0-7460-0184-3"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters)"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách tranh khổ nhỏ, tranh màu toàn bộ, mỗi trang một câu"
     }
   ],
-  "aboutText": "Look and Talk là dòng sách Usborne thiết kế cho bé đang tập nói: mỗi trang một câu ngắn, tranh lớn đầy chi tiết để ba mẹ hỏi đáp, gọi tên đồ vật, màu sắc và đếm số. Chú vịt vàng nổi tiếng của Stephen Cartwright là nhân vật xuất hiện trong hơn 20 cuốn sách Usborne.",
-  "hook": "Chú vịt vàng đội mũ trắng cài hoa đi tìm các bạn: mèo, ếch, heo con, khỉ và cún. Cả nhóm cùng ăn tối, cùng chơi trốn tìm. Con có tìm được hết các bạn không?",
-  "story": "Vịt đi chơi và gặp lần lượt từng người bạn. \"Duck, Cat and Frog find Piglet.\" Cả nhóm cùng chia nhau bữa tối của Heo con: \"They all share Piglet's dinner.\" Đến trang cuối, Vịt chơi trốn tìm với các bạn: một bạn nấp sau khúc gỗ, một bạn chui dưới tấm chăn, một bạn trốn sau bụi cây. \"Can you find them all?\"",
+  "aboutText": "Look and Talk là dòng sách Usborne làm để ba mẹ và bé đang tập nói cùng xem, cùng trò chuyện: mỗi trang một câu ngắn, tranh lớn nhiều chi tiết để hỏi đáp, gọi tên, đếm số. Họa sĩ Stephen Cartwright là người vẽ chú vịt vàng nhỏ quen thuộc mà trẻ em Anh hay đi tìm trong các cuốn sách Usborne.",
+  "hook": "Chú Vịt vàng đi tìm các bạn: mèo, ếch, heo con, khỉ và cún. Cả nhóm cùng ăn bữa tối của Heo con rồi chơi trốn tìm, và con phải tìm xem các bạn nấp ở đâu.",
+  "story": "Vịt đi chơi và lần lượt gặp từng người bạn: \"Duck, Cat and Frog find Piglet.\" Cả nhóm cùng chia nhau bữa tối của Heo con: \"They all share Piglet's dinner.\" Ăn xong, Vịt chơi trốn tìm với các bạn: một bạn nấp sau khúc gỗ, một bạn chui dưới tấm chăn, một bạn trốn sau bụi cây. Trang cuối hỏi con: \"Can you find them all?\"",
   "gives": [
     "Sách tập nói cho bé nhỏ: mỗi trang một câu, tranh to, rõ ràng.",
-    "Học tên các con vật và mẫu câu ngắn, đơn giản.",
-    "Trang trốn tìm cuối sách rèn mắt quan sát.",
-    "Bé làm quen với trình tự câu chuyện khi lật trang lần lượt."
+    "Tên các con vật và mẫu câu ngắn: duck, cat, frog, piglet, find, share.",
+    "Rèn mắt quan sát qua trang trốn tìm, và biết chia sẻ với bạn."
   ],
   "keywords": [
     {

@@ -39,37 +39,32 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Little Critter của Mercer Mayer"
+      "value": "Little Critter của Mercer Mayer, dòng \"A Nose Tickler\" (sách cào ngửi mùi)"
     },
     {
       "label": "Tác giả và minh họa",
       "value": "Mercer Mayer"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Inchworm Press, GT Publishing (New York, Mỹ)"
+      "label": "Nhà xuất bản",
+      "value": "Inchworm Press, GT Publishing (New York, Mỹ), 1997"
     },
     {
-      "label": "Năm",
-      "value": "1997"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa cứng khổ ngang, có 8 miếng cào ra mùi Giáng sinh"
-    },
-    {
-      "label": "ISBN",
-      "value": "1-57719-221-4"
     }
   ],
-  "aboutText": "Little Critter là nhân vật nhỏ lông xù của tác giả Mercer Mayer, xuất hiện từ năm 1975 trong hơn 200 cuốn sách kể chuyện đời thường của một bạn nhỏ: đi học, đi ngủ, giúp ba mẹ, làm anh lớn. I Smell Christmas là ấn bản đặc biệt năm 1997 thuộc dòng \"A Nose Tickler\", mỗi trang có một miếng cào ra mùi: cây thông, eggnog quế, kẹo bạc hà, bánh táo... Sách đã gần 30 năm nên mùi ở các miếng cào có thể đã nhạt, nhưng tranh và chữ vẫn nguyên vẹn.",
-  "hook": "Một mùa Giáng sinh ấm áp cùng gia đình Little Critter, kể bằng những câu tiếng Anh ngắn và gần gũi, với 8 miếng cào cho bé ngửi thử mùi Giáng sinh.",
-  "story": "Little Critter cùng cả nhà chuẩn bị đón Giáng sinh. Bạn giúp ba dựng cây thông, nhưng cây bị nghiêng, bạn đẩy nhẹ một cái và... Uh-oh! Mẹ pha sô-cô-la nóng, em gái uống cốc nhỏ còn Little Critter uống cốc to vì \"I am big\". Sáng hôm sau, dưới gốc cây đầy quà, và Little Critter nhận được đúng chiếc găng bóng chày mình mong và cây kẹo mút to nhất thế giới.",
+  "aboutText": "Little Critter là nhân vật nhỏ lông xù của Mercer Mayer, xuất hiện từ năm 1975 trong hơn 200 cuốn sách kể chuyện đời thường của một bạn nhỏ: đi học, đi ngủ, giúp ba mẹ, làm anh lớn. I Smell Christmas là sách cào ngửi mùi: mỗi trang có một miếng cào ra mùi cây thông, sô-cô-la, kẹo bạc hà, bánh táo. Sách in năm 1997 nên mùi có thể đã nhạt, nhưng tranh và chữ vẫn nguyên vẹn.",
+  "hook": "Little Critter cùng cả nhà chuẩn bị đón Giáng sinh: dựng cây thông bị nghiêng, uống sô-cô-la nóng bằng cốc to vì \"I am big\", và sáng hôm sau mở quà dưới gốc cây.",
+  "story": "Little Critter cùng cả nhà chuẩn bị đón Giáng sinh. Bạn giúp ba dựng cây thông, nhưng cây bị nghiêng, bạn đẩy nhẹ một cái và... Uh-oh! Mẹ pha sô-cô-la nóng, em gái uống cốc nhỏ còn Little Critter uống cốc to vì \"I am big\". Sáng Giáng sinh, dưới gốc cây đầy quà, và Little Critter nhận được đúng chiếc găng bóng chày mình mong cùng cây kẹo mút to nhất thế giới.",
   "gives": [
-    "Biết những việc cả nhà làm khi đón Giáng sinh: dựng cây thông, làm bánh, uống sô-cô-la nóng, mở quà.",
-    "Làm quen với cặp từ trái nghĩa big và little qua câu chuyện cốc to cốc nhỏ.",
-    "Học nói \"Thank you\" và \"Merry Christmas\" trong ngữ cảnh thật.",
-    "Câu văn ngắn, lặp cấu trúc \"I help...\", \"I get...\", hợp để bé tập đọc theo mẹ."
+    "Câu ngắn, lặp cấu trúc \"I help...\", \"I get...\", hợp để bé đọc theo mẹ.",
+    "Từ vựng Giáng sinh và cặp trái nghĩa big, little.",
+    "Biết những việc cả nhà cùng làm khi đón Giáng sinh, và vui khi được giúp ba mẹ."
   ],
   "keywords": [
     {

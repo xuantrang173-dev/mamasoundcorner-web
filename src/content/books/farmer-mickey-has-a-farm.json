@@ -44,21 +44,24 @@
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Phoenix International Publications (pi kids), 2014"
+      "value": "Phoenix International Publications (pi kids), dòng My First Music Fun, 2014"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa cứng, cuối sách có bài hát kèm khuông nhạc tô màu để đánh trên bàn phím My First Music Fun (không kèm theo)"
+      "value": "Sách bìa cứng, cuối sách có bài hát với khuông nhạc tô màu để đánh trên bàn phím đồ chơi (không kèm theo)"
     }
   ],
-  "aboutText": "Mickey Mouse Clubhouse là phim hoạt hình dành cho bé mẫu giáo của Disney Junior. Cuốn sách này thuộc dòng My First Music Fun: đọc truyện xong, bé có thể hát bài \"Sing! Sing! The Gang's All Here!\" theo khuông nhạc có nốt màu. Không có bàn phím, ba mẹ vẫn hát cùng con được.",
-  "hook": "Hôm nay Mickey và các bạn ra giúp nông trại Clubhouse Farm. Bao nhiêu việc phải làm, lại còn có chuyện bất ngờ xảy ra! Farmer Mickey phải nhanh chân lên thôi!",
-  "story": "Mickey và các bạn đến giúp nông trại. Mỗi người một việc: Minnie hái táo, Goofy lái máy kéo, Pluto chạy theo đàn gà. Đang làm thì bỗng có chuyện: bò Clarabelle bị kẹt trên cao! Nhờ chiếc khinh khí cầu Blimpy Blazer, cô được đưa xuống đất an toàn. Đàn gà của Clarabelle chui ra từ bãi cỏ cao và kêu cục ta cục tác. \"What a farm-tastic day!\" Cả nhóm cùng hát mừng.",
+  "aboutText": "Mickey Mouse Clubhouse là phim hoạt hình cho bé mẫu giáo của Disney Junior, phát từ 2006 đến 2016. Cuốn này thuộc dòng sách nhạc My First Music Fun của pi kids: đọc truyện xong, bé có thể đánh bài hát theo các nốt có màu trên bàn phím đồ chơi. Không có bàn phím, ba mẹ vẫn hát cùng con được.",
+  "hook": "Mickey và các bạn ra giúp nông trại: Minnie hái táo, Goofy lái máy kéo, Pluto đuổi theo đàn gà. Đang làm thì bò Clarabelle bị kẹt trên cao!",
+  "story": "Mickey và các bạn đến giúp nông trại, mỗi người một việc: Minnie hái táo, Goofy lái máy kéo, Pluto chạy theo đàn gà. Đang làm thì có chuyện: bò Clarabelle bị kẹt trên cao. Nhờ chiếc khinh khí cầu Blimpy Blazer, Clarabelle được đưa xuống đất an toàn, và đàn gà của cô cũng chui ra từ bãi cỏ cao. \"What a farm-tastic day!\" Cả nhóm cùng hát mừng.",
   "gives": [
-    "Từ vựng về nông trại: farm, tractor, chickens, cow, apples.",
-    "Bé làm quen âm nhạc với bài hát cuối sách và khuông nhạc có màu.",
-    "Câu chuyện vui về làm việc nhóm và giúp đỡ bạn bè.",
-    "Nhân vật Disney quen thuộc, tranh to, màu sáng, hợp với bé nhỏ."
+    "Câu ngắn, tranh to, nhân vật Disney quen thuộc, hợp với bé nhỏ.",
+    "Từ vựng nông trại: farm, tractor, chicken, cow, apple.",
+    "Làm việc nhóm, giúp bạn khi gặp khó, và làm quen âm nhạc với bài hát cuối sách."
   ],
   "keywords": [
     {
