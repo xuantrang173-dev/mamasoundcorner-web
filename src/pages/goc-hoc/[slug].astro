@@ -27,7 +27,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
     <div>
       {isOffer ? <span class="tag offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span> : <span class="tag s">{p.level}</span>}
       <h1 style="margin-top:10px">{p.title}</h1>
-      <p class="lead">{isOffer ? 'Trọn bộ học liệu của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.' : p.short}</p>
+      <p class="lead">{isOffer ? 'Khóa học phát âm và tài liệu thực hành của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.' : p.short}</p>
       {p.versions ? (
         <div id="phien-ban" class="vers">
           {p.versions.map((v, i) => (
@@ -49,7 +49,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
           <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
         </div>
       </>}
-      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}{p.slug === 'lo-trinh-phat-am-30-ngay' && <a class="btn try" href="/qua">Học thử 3 ngày miễn phí</a>}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}>Nhắn Mama hỏi thêm</a></div>
+      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}{(p.slug === 'lo-trinh-phat-am-30-ngay' || isOffer) && <a class="btn try" href="/qua">Học thử 3 ngày miễn phí</a>}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}>Nhắn Mama hỏi thêm</a></div>
       {isOffer && <>
         <OfferDetails combo={p} />
         <p class="mute" style="margin-top:16px;font-size:14px">Ưu đãi kết thúc 23:59 ngày 31/12/2026. Mẹ nhận file qua Messenger sau khi xác nhận đơn.</p>

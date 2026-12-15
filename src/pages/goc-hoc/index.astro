@@ -29,7 +29,7 @@ const items = PRODUCTS.filter((p) => p !== combo);
       <button type="button" class="op-x" data-close-offer aria-label="Đóng">×</button>
       <span class="offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span>
       <h2 id="op-t">{combo.title}</h2>
-      <p class="op-lead">Trọn bộ học liệu của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.</p>
+      <p class="op-lead">Khóa học phát âm và tài liệu thực hành của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.</p>
       <OfferDetails combo={combo} />
       <p class="op-end">Ưu đãi kết thúc 23:59 ngày 31/12/2026. <a href={`/goc-hoc/${combo.slug}`}>Xem trang chi tiết combo</a></p>
       <div class="op-buy"><p><b>{vnd(combo.price)}</b><s>{vnd(combo.oldPrice)}</s></p><AddToCart k={combo.slug} t={combo.title} sub="Học liệu" p={combo.price} col={combo.color} /></div>
