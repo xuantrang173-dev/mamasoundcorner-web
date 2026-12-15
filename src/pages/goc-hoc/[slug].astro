@@ -13,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
 ---
 <Base title={p.title} description={`${p.short} ${p.fit}`}>
 <section class="band"><div class="wrap">
-  <div class="crumb">{['little-feelings', 'little-voice', 'worksheet-84-trang'].includes(p.slug) ? <a href="/luyen-tap">← Tài liệu thực hành</a> : <a href="/goc-hoc">← Học liệu cho mẹ</a>}</div>
+  <div class="crumb">{['little-feelings', 'little-voice', 'worksheet-84-trang'].includes(p.slug) ? <a href="/luyen-tap">← Tài liệu thực hành</a> : <a href="/">← Trang chủ</a>}</div>
   <div class="detail">
     <div>
       {p.images?.length ? (<>
@@ -64,7 +64,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       <h3>Bên trong có gì</h3><ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
       <h3>Mẹ sẽ làm gì với con</h3><ol>{p.steps.map((x) => <li>{x}</li>)}</ol>
       <h3>{p.sentencesTitle ?? 'Câu mẫu mẹ dùng'}</h3>
-      <div class="scroll"><table><thead><tr><th>Tiếng Anh</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>
+      <div class="scroll"><table><thead><tr><th>Tiếng Anh</th><th>IPA</th><th>{p.sentencesTitle ? "Cách đọc" : "Nghĩa"}</th></tr></thead><tbody>
         {p.sentences.map(([en, ipa, vi]) => <tr><td>{en}</td><td class="ipa">{ipa}</td><td>{vi}</td></tr>)}
       </tbody></table></div>
       </>}
