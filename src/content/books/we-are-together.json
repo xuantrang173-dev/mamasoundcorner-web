@@ -40,26 +40,25 @@
       "value": "Britta Teckentrup"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "tiger tales (Mỹ); bản gốc của Little Tiger (Anh)"
+      "label": "Nhà xuất bản",
+      "value": "Little Tiger (Anh), 2019; bản Mỹ của tiger tales, 2020"
     },
     {
-      "label": "Năm",
-      "value": "Xuất bản lần đầu 2019 ở Anh, 2020 ở Mỹ"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm khổ nhỏ, chữ vần ngắn trên tranh tràn trang"
+      "value": "Sách bìa mềm khổ nhỏ, có lỗ khoét trên trang để nhìn xuyên sang trang sau"
     }
   ],
-  "aboutText": "Britta Teckentrup là họa sĩ người Đức sống ở Berlin, đã làm hơn 100 cuốn tranh cho trẻ em, nổi tiếng với lối tranh cắt dán nhiều lớp màu và những cuốn sách nhẹ nhàng về cảm xúc như The Memory Tree, Bee, Tree. We Are Together là một bài thơ vần ngắn về sức mạnh của việc ở bên nhau. Bản Mama có là ấn bản bìa mềm khổ nhỏ của tiger tales, gọn tay cho bé tự cầm.",
-  "hook": "Một bài thơ tranh ngắn và ấm về việc ở bên nhau: một mình mình đã đặc biệt, nhưng nắm tay nhau thì thành một đội.",
-  "story": "Hai bạn nhỏ cùng nhau đi qua từng trang: thả diều trên đồi xanh, nhìn đàn chim bay thành bầy, lội qua cơn mưa lá thu, leo núi cùng bạn bè. Mỗi cảnh là vài câu thơ vần nói cùng một ý: \"On our own, we're special... but together, we're a team.\" Cuối sách, cả nhóm bạn tụ lại dưới một tán cây lớn.",
+  "aboutText": "Britta Teckentrup là họa sĩ người Đức sống ở Berlin, đã làm hơn 100 cuốn sách tranh, nổi tiếng với lối tranh cắt dán nhiều lớp màu và những cuốn sách nhẹ nhàng về cảm xúc như The Memory Tree. Tạp chí Kirkus Reviews khen We Are Together có cách trình bày \"khéo léo\": những lỗ khoét hình chiếc chìa khóa dần hé lộ một nhóm bạn mỗi lúc một đông.",
+  "hook": "Một bài thơ tranh ngắn về việc ở bên nhau: thả diều trên đồi, nhìn đàn chim bay, lội mưa lá thu, leo núi cùng bạn bè. \"On our own, we're special... but together, we're a team.\"",
+  "story": "Đây là một bài thơ vần, không có cốt truyện. Qua từng trang, các bạn nhỏ thả diều trên đồi xanh, nhìn đàn chim bay thành bầy, lội qua cơn mưa lá thu, leo núi cùng nhau, còn gấu Bắc cực và chim cánh cụt chung nhau một tảng băng. Những lỗ khoét trên trang dần hé lộ thêm nhiều bạn mới. Trang cuối, cả một đám đông trẻ em với đủ màu da, trong đó có những bạn khuyết tật, tụ lại bên nhau.",
   "gives": [
-    "Hiểu rằng mỗi người đều đặc biệt, và làm cùng nhau thì đi được xa hơn.",
-    "Nghe tiếng Anh có vần và nhịp, dễ thuộc, dễ đọc theo.",
-    "Làm quen từ vựng thiên nhiên qua tranh: kite, bird, rain, mountain, sun.",
-    "Mở đầu cho những cuộc trò chuyện về bạn bè, giúp đỡ nhau và không bỏ cuộc."
+    "Thơ có vần và nhịp, câu ngắn, dễ thuộc và dễ đọc theo.",
+    "Từ vựng thiên nhiên và tình bạn: together, team, kite, bird, rain, mountain.",
+    "Mỗi người đều đặc biệt, và khi ở bên nhau thì mạnh hơn."
   ],
   "keywords": [
     {

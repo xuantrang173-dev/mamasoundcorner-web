@@ -50,26 +50,25 @@
       "value": "Sue DiCicco"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Dalmatian Press, Franklin, Tennessee (2011)"
+      "label": "Nhà xuất bản",
+      "value": "Dalmatian Press, Franklin, Tennessee, 2011"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách tranh bìa cứng khổ vuông, độ tuổi in trên sách: từ 3 tuổi"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-1-4530-5073-6"
+      "value": "Sách tranh bìa cứng khổ vuông, chủ đề an toàn phòng cháy (Fire Safety); độ tuổi in trên sách: từ 3 tuổi"
     }
   ],
-  "aboutText": "Truyện tranh Disney do Dalmatian Press phát hành ở Mỹ, kể về ngày hội Town Day của thị trấn nơi Mickey và các bạn sống. Truyện dài hơn sách tập đọc, có nhiều hội thoại, rất hợp để ba mẹ đọc to cho bé nghe hoặc để bé lớn tự đọc.",
-  "hook": "Cả thị trấn chuẩn bị cho lễ diễu hành Town Day. Goofy được giao lái chiếc xe cứu hỏa cổ, và chính Goofy lại trở thành niềm tự hào của cả buổi diễu hành!",
-  "story": "Mickey, Goofy và ba cháu của Donald sơn sửa chiếc xe cứu hỏa cổ để mang ra diễu hành. Trong lúc làm, Goofy kể chuyện ngày xưa đội cứu hỏa đã dập tắt đám cháy rừng. Ngày Town Day, cả thị trấn đổ ra đường, các bạn nhỏ được ngồi phía sau xe. Và khi có chuyện bất ngờ xảy ra, Goofy đã trở thành người hùng. Ông thị trưởng trao cho Goofy dải ruy băng xanh vì lòng dũng cảm: \"You were the pride of the parade!\"",
+  "aboutText": "Dalmatian Press là nhà xuất bản Mỹ chuyên sách tranh giá rẻ có bản quyền nhân vật Disney, bán rộng rãi ở siêu thị. Cuốn này lồng chủ đề an toàn phòng cháy vào một ngày hội của Mickey và các bạn, truyện dài hơn sách tập đọc, nhiều hội thoại, hợp để mẹ đọc to.",
+  "hook": "Mickey và ba cháu của Donald sơn sửa chiếc xe cứu hỏa cổ để mang ra diễu hành ngày Town Day, còn Goofy, tình nguyện viên cứu hỏa nhỏ tuổi, kể chuyện ngày xưa đã dập đám cháy rừng.",
+  "story": "Mickey cùng Huey, Dewey và Louie trang trí chiếc xe cứu hỏa cổ cho lễ diễu hành Town Day, trong khi chú Donald bí mật làm xe hoa riêng. Goofy, tình nguyện viên ở trạm cứu hỏa, kể chuyện ngày xưa đội cứu hỏa dập tắt đám cháy rừng ở công viên. Ngày Town Day, cả thị trấn đổ ra đường, các cháu được ngồi phía sau xe cùng Goofy. Khi có sự cố bất ngờ trong buổi diễu hành, Goofy nhanh tay xử lý, và cuối ngày ông thị trưởng trao cho Goofy dải ruy băng xanh vì lòng dũng cảm: \"You were the pride of the parade!\"",
   "gives": [
-    "Câu chuyện về lòng dũng cảm và tinh thần giúp đỡ cộng đồng.",
-    "Từ vựng về lính cứu hỏa và lễ hội: fire engine, parade, mayor, ribbon.",
-    "Nhiều hội thoại giữa các nhân vật Disney quen thuộc.",
-    "Tranh lớn, nhiều chi tiết để ba mẹ hỏi đáp cùng con."
+    "Truyện nhiều hội thoại giữa các nhân vật Disney quen thuộc.",
+    "Từ vựng về cứu hỏa và lễ hội: fire engine, firefighter, parade, mayor, ribbon.",
+    "Lòng dũng cảm, tinh thần giúp đỡ cộng đồng và ý thức an toàn phòng cháy."
   ],
   "keywords": [
     {

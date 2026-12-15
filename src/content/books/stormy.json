@@ -51,25 +51,28 @@
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Scholastic, nhánh sách thiếu nhi Cartwheel Books"
+      "value": "Scholastic, nhánh Cartwheel Books, 2010"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
+    },
+    {
+      "label": "Số trang",
+      "value": "40 trang, 4 chương ngắn, khoảng 1.500 từ"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa cứng khổ nhỏ, chia 4 chương ngắn, có trang giới thiệu về ngựa Breyer ở cuối sách"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-0-545-12097-5"
+      "value": "Sách bìa cứng khổ nhỏ, tranh màu mọi trang, cuối sách giới thiệu về ngựa mô hình Breyer"
     }
   ],
-  "aboutText": "Breyer là thương hiệu ngựa mô hình nổi tiếng của Mỹ, và bộ Stablemates là những truyện chương ngắn \"easy-to-read\" do Scholastic xuất bản, mỗi cuốn kể về một chú ngựa. Chữ to, câu ngắn, tranh màu nước ở mọi trang, rất hợp cho bé đang chuyển từ sách tranh sang sách chương. Bé mê ngựa sẽ muốn đọc hết cả bộ.",
-  "hook": "Becky và Hannah là hai cô bé cưỡi ngựa giỏi nhất chuồng ngựa, và cũng là đối thủ không đội trời chung. Liệu chú ngựa Stormy có giúp hai bạn trở thành bạn thân?",
-  "story": "Hannah có nhiều ruy băng giải thưởng và luôn nói mình là người cưỡi ngựa giỏi nhất. Becky có Stormy, một cô ngựa Appaloosa màu hạt dẻ nhảy giỏi nhưng lại sợ vài loại hàng rào. Rồi Hannah bị bó bột chân, phải chống nạng bốn tuần và lỡ cuộc thi. Becky bỏ qua giận hờn, nhờ Hannah dạy mình. Hai bạn cùng luyện tập, Becky và Stormy tiến bộ dần, còn hai cô bé thì trở thành bạn tốt.",
+  "aboutText": "Breyer là thương hiệu ngựa mô hình nổi tiếng của Mỹ, và bộ Stablemates là những truyện chương ngắn Scholastic in cho bé mới tự đọc, mỗi cuốn kể về một chú ngựa ở trại ngựa Shady Glen. Chữ to, câu ngắn, tranh màu ở mọi trang, rất hợp cho bé đang chuyển từ sách tranh sang sách chương.",
+  "hook": "Becky có cô ngựa Appaloosa tên Stormy nhảy rất giỏi nhưng cứ khựng lại trước những hàng rào có hộp hoa. Khi đối thủ Hannah bị thương phải nghỉ, Becky phải chọn: tự xoay xở hay nhờ Hannah giúp.",
+  "story": "Becky và cô ngựa Appaloosa Stormy tập luyện ở trại ngựa Shady Glen, nhưng chưa bao giờ giành ruy băng xanh vì Stormy sợ những hàng rào có hộp hoa. Hannah, cô bạn có nhiều giải thưởng và hay ra vẻ biết tuốt, bị bó bột chân và phải nghỉ cưỡi ngựa. Becky bỏ qua giận hờn, thừa nhận Hannah có lý và nhờ bạn chỉ cách giúp Stormy. Hai bạn cùng luyện tập, Stormy dần hết sợ hàng rào hoa, còn Becky và Hannah trở thành bạn tốt.",
   "gives": [
-    "Bước đệm từ sách tranh sang sách chương: 4 chương ngắn, chữ to, tranh mọi trang.",
-    "Bài học về tình bạn, biết khen người khác và nhờ giúp đỡ thay vì ganh đua.",
-    "Từ vựng về ngựa và cưỡi ngựa: stable, stall, ribbon, jump, rider.",
-    "Nhiều hội thoại ngắn, rất tốt để con tập đọc diễn cảm."
+    "Bước đệm sang sách chương: 4 chương ngắn, chữ to, nhiều hội thoại.",
+    "Từ vựng về ngựa: horse, rider, stable, fence, ribbon, jump, practice.",
+    "Biết lắng nghe lời khuyên, nhờ giúp đỡ thay vì ganh đua, và kết bạn với đối thủ."
   ],
   "keywords": [
     {

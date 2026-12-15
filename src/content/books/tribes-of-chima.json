@@ -44,30 +44,29 @@
       "value": "Ruth Amos"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "DK (Dorling Kindersley), New York, Mỹ, theo bản quyền của LEGO Group"
+      "label": "Nhà xuất bản",
+      "value": "DK (Dorling Kindersley), New York, 2013, theo bản quyền LEGO Group"
     },
     {
-      "label": "Năm",
-      "value": "2013"
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
+    },
+    {
+      "label": "Số trang",
+      "value": "32 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm, 32 trang, ảnh chụp mô hình LEGO thật, có câu đố và chỉ mục cuối sách"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-1-4654-0863-1"
+      "value": "Sách bìa mềm, ảnh chụp mô hình LEGO thật, có câu đố và chỉ mục cuối sách"
     }
   ],
-  "aboutText": "DK Readers là dòng sách tập đọc nổi tiếng của nhà xuất bản DK, chia 5 cấp từ mới làm quen đến đọc thành thạo, được thiết kế cùng chuyên gia giáo dục Mỹ. Cấp 2 dành cho bé bắt đầu tự đọc: câu dài hơn, vốn từ rộng hơn, có hộp thông tin và chỉ mục. Cuốn này lấy chủ đề LEGO Legends of Chima, dòng đồ chơi và phim hoạt hình về các bộ tộc động vật tranh giành nguồn năng lượng CHI.",
-  "hook": "Bé mê LEGO sẽ mê cuốn này: gặp các bộ tộc Sư tử, Đại bàng, Cá sấu, Quạ, Sói của vùng đất Chima qua ảnh chụp mô hình LEGO thật, và tập tự đọc tiếng Anh.",
-  "story": "Chima là vùng đất của các bộ tộc động vật, cùng chia nhau nguồn năng lượng quý gọi là CHI. Bộ tộc Sư tử công bằng, giữ gìn CHI và chia cho mọi loài mỗi tháng. Bộ tộc Quạ ranh mãnh, thích ăn trộm đồ, sống trong những tổ rối như mê cung. Còn có Đại bàng, Cá sấu, Sói... ai là bạn, ai là thù? Cuối sách có câu đố 5 câu để con kiểm tra mình nhớ được gì.",
+  "aboutText": "DK Readers là dòng sách tập đọc nổi tiếng của nhà xuất bản DK, chia nhiều cấp, được thiết kế cùng chuyên gia giáo dục. Cấp 2 dành cho bé bắt đầu tự đọc: câu dài hơn, vốn từ rộng hơn, có hộp thông tin và chỉ mục. LEGO Legends of Chima (2013–2015) là dòng đồ chơi và phim hoạt hình về các bộ tộc động vật tranh giành nguồn năng lượng CHI.",
+  "hook": "Vùng đất Chima có các bộ tộc Sư tử, Đại bàng, Cá sấu, Quạ, Sói cùng chia nhau nguồn năng lượng CHI. Bộ tộc nào công bằng, bộ tộc nào ranh mãnh, ai là bạn, ai là thù?",
+  "story": "Đây là sách thông tin, giới thiệu vùng đất Chima nơi các bộ tộc động vật cùng chia nhau nguồn năng lượng quý gọi là CHI. Bộ tộc Sư tử công bằng, giữ gìn CHI và chia cho mọi loài. Bộ tộc Quạ ranh mãnh, thích trộm đồ, sống trong những tổ rối như mê cung. Sách lần lượt giới thiệu thêm Đại bàng, Cá sấu, Sói và mối quan hệ bạn thù giữa các bộ tộc, cuối sách có câu đố 5 câu để con kiểm tra mình nhớ được gì.",
   "gives": [
-    "Con tự đọc được những đoạn văn dài hơn, có câu ghép, đúng trình độ bé bắt đầu đọc độc lập.",
-    "Từ vựng mô tả tính cách: fair, noble, sly, deceitful, brave.",
-    "Ảnh LEGO thật hấp dẫn bé trai và bé mê xếp hình, dễ khơi hứng thú đọc.",
-    "Làm quen cách đọc sách thông tin: tiêu đề, chú thích ảnh, câu đố, chỉ mục."
+    "Sách tập đọc cấp 2: đoạn văn dài hơn, có hộp thông tin, câu đố và chỉ mục.",
+    "Từ vựng tính cách và con vật: fair, noble, sly, brave, lion, eagle, raven.",
+    "Ảnh LEGO thật khơi hứng thú đọc cho bé mê xếp hình, và bàn về công bằng, chia sẻ."
   ],
   "keywords": [
     {

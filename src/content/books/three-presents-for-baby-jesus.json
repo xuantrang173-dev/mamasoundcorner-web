@@ -38,7 +38,7 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Bible Rhyme Story Time (dòng Arch Books)"
+      "value": "Bible Rhyme Story Time, dòng Arch Books"
     },
     {
       "label": "Tác giả",
@@ -49,34 +49,29 @@
       "value": "Corbin Hillam"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Concordia Publishing House (St. Louis, Mỹ)"
-    },
-    {
-      "label": "Năm",
-      "value": "Bản quyền 1996, ấn bản này in năm 2009"
+      "label": "Nhà xuất bản",
+      "value": "Concordia Publishing House (St. Louis, Mỹ), bản quyền 1996, ấn bản này in năm 2009"
     },
     {
       "label": "Dựa theo",
       "value": "Phúc Âm Matthew 2:1–12, chuyện ba nhà thông thái đến thăm Chúa Hài Đồng"
     },
     {
-      "label": "Định dạng",
-      "value": "Sách bìa mềm mỏng đóng ghim, tranh màu, toàn bộ viết bằng thơ vần"
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
-      "label": "ISBN",
-      "value": "978-0-7586-2512-0"
+      "label": "Định dạng",
+      "value": "Sách bìa mềm khổ nhỏ, thơ vần, tranh màu"
     }
   ],
-  "aboutText": "Arch Books là dòng sách nhỏ kể chuyện Kinh Thánh bằng thơ vần của nhà xuất bản Concordia, phát hành từ năm 1964 và rất quen thuộc với các gia đình Mỹ. Bìa sau ghi trình độ đọc lớp 3, độ tuổi phù hợp 5–9. Thơ có vần đều, đọc to nghe như hát, hợp đọc cùng con trong mùa Giáng sinh.",
-  "hook": "Câu chuyện ba nhà thông thái theo ngôi sao đi tìm Chúa Hài Đồng, kể bằng thơ vần tiếng Anh nhẹ nhàng, rất hợp đọc cùng con mùa Giáng sinh.",
-  "story": "Ba nhà thông thái ở phương Đông đọc sách về một ngôi sao đặc biệt, ngôi sao sẽ dẫn đường đến vị Vua mới sinh. \"Let's pack our gifts and go right now,\" một người nói, và cả ba đồng ý. Họ cưỡi lạc đà vượt đường xa, mang theo ba món quà. Gặp vua Herod, họ được dặn quay lại báo tin, nhưng trong giấc mơ Chúa dặn họ đi đường khác về nhà. Gương mặt ai cũng rạng rỡ niềm vui.",
+  "aboutText": "Arch Books là dòng sách nhỏ kể chuyện Kinh Thánh bằng thơ vần của nhà xuất bản Concordia, phát hành từ năm 1964 và rất quen thuộc với các gia đình Mỹ. Bộ Bible Rhyme Story Time dành cho bé nhỏ hơn, câu ngắn, thơ có vần đều, đọc to nghe như hát, hợp đọc cùng con trong mùa Giáng sinh.",
+  "hook": "Ba nhà thông thái phương Đông thấy một ngôi sao lạ, liền gói quà và cưỡi lạc đà theo ngôi sao đi tìm vị Vua mới sinh, kể bằng thơ vần tiếng Anh nhẹ nhàng.",
+  "story": "Ba nhà thông thái ở phương Đông đọc sách về một ngôi sao đặc biệt sẽ dẫn đường đến vị Vua mới sinh. \"Let's pack our gifts and go right now,\" một người nói, và cả ba cưỡi lạc đà vượt đường xa, mang theo ba món quà. Gặp vua Herod, họ được dặn tìm thấy em bé thì quay lại báo tin. Ngôi sao dẫn họ đến nơi Chúa Hài Đồng ở, họ quỳ xuống dâng vàng, nhũ hương và mộc dược. Trong giấc mơ, Chúa dặn họ đi đường khác về nhà, và ai cũng rạng rỡ niềm vui.",
   "gives": [
-    "Hiểu một câu chuyện gắn với Giáng sinh, dịp con thấy khắp nơi vào tháng 12.",
-    "Nghe thơ vần tiếng Anh nhịp nhàng: star / are, now / agreed, way / know.",
-    "Từ vựng về hành trình và quà tặng: star, gift, camel, king, journey.",
-    "Tranh màu vui, nhân vật biểu cảm, con dễ theo dõi câu chuyện."
+    "Thơ vần nhịp nhàng, câu ngắn, đọc to nghe như hát.",
+    "Từ vựng về hành trình và quà tặng: star, gift, camel, king, follow, dream.",
+    "Hiểu một câu chuyện gắn với Giáng sinh và niềm vui khi tặng quà."
   ],
   "keywords": [
     {
