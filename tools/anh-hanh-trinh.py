@@ -77,12 +77,21 @@ def save(base, name):
     print('->', OUT / name)
 
 
-# 1. Khóa học phát âm: sổ tracker 30 ngày + sách hướng dẫn + trang bài âm IPA
-b = bg((236, 228, 244), (222, 211, 236), [(120, 110, 150, (255, 255, 255, 90)), (860, 620, 190, (255, 255, 255, 70))]).convert('RGBA')
-place(b, card(cutout(IMG / 'sp/eb-3.webp'), 300, border=0), 250, 400, 9)
-place(b, card(cutout(IMG / 'sp/eb-1.webp'), 310), 710, 400, -8)
-place(b, card(cutout(IMG / 'sp/dt-1.webp'), 340), 480, 390, 0)
-save(b, 'khoa-hoc.webp')
+# 1. Khóa học phát âm: sổ tracker 30 ngày + sách hướng dẫn + trang bài âm IPA.
+# Bản 4:3 cho thẻ, bản vuông làm ảnh đầu trong trang sản phẩm.
+def khoa_hoc(name, h):
+    global H
+    H, dy = h, (h - 720) // 2
+    b = bg((236, 228, 244), (222, 211, 236), [(120, 110 + dy, 150, (255, 255, 255, 90)), (860, 620 + dy, 190, (255, 255, 255, 70))]).convert('RGBA')
+    place(b, card(cutout(IMG / 'sp/eb-3.webp'), 300), 250, 400 + dy, 9)
+    place(b, card(cutout(IMG / 'sp/eb-1.webp'), 310), 710, 400 + dy, -8)
+    place(b, card(cutout(IMG / 'sp/dt-1.webp'), 340), 480, 390 + dy, 0)
+    save(b, name)
+    H = 720
+
+
+khoa_hoc('khoa-hoc.webp', 720)
+khoa_hoc('khoa-hoc-vuong.webp', 960)
 
 # 2. Tài liệu thực hành: truyện cảm xúc + truyện bài hát + worksheet
 b = bg((253, 236, 224), (248, 222, 208), [(840, 120, 170, (255, 255, 255, 90)), (110, 640, 160, (255, 255, 255, 70))]).convert('RGBA')
