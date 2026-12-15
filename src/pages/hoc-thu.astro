@@ -1,0 +1,158 @@
+---
+import Base from '../layouts/Base.astro';
+import { DAYS } from '../data/hoc-thu';
+import { messenger } from '../data/site';
+const pdf = '/files/hoc-thu-tracker-ngay-1-3.pdf';
+---
+<Base title="Học thử 3 ngày" description="Bài học thử 3 ngày đầu của khóa 30 ngày chinh phục phát âm tiếng Anh." noindex>
+<section class="band hero"><div class="wrap">
+  <span class="tag s">Học thử 3 ngày</span>
+  <h1 style="margin-top:10px">Chào mẹ, mình bắt đầu nhé!</h1>
+  <p class="lead">Mỗi ngày khoảng 30 phút, bận thì làm ngắn hơn cũng được. Mẹ đi lần lượt 3 bước, xong thì tick vào Tracker. Ngày 3, mẹ ghi âm gửi Trang check.</p>
+  <div class="row" style="gap:10px"><a class="btn" href={pdf} download>Tải Tracker Ngày 1–3 (PDF) để in</a></div>
+  <div class="tabs" role="tablist">{DAYS.map((d) => <a role="tab" class="tab" href={`#ngay-${d.n}`} data-tab={d.n}><span>Ngày {d.n} <i class="st"></i></span><small>{d.sounds.map((s) => s.ipa).join(' ')}</small></a>)}</div>
+</div></section>
+
+{DAYS.map((d) => <section class="day" id={`ngay-${d.n}`} data-day={d.n}>
+  <div class="band"><div class="wrap">
+    <p class="mute" style="margin:0">Ngày {d.n} · {d.title}</p>
+    <h2 style="margin-top:4px">Âm {d.sounds.map((s) => s.ipa).join(' ')}</h2>
+
+    <h3 class="sh"><span>1</span> Nghe video, đọc hướng dẫn</h3>
+    <div class="snd">{d.sounds.map((s) => <div class="card">
+      <button type="button" class="yt" data-yt={s.yt} aria-label={`Phát video âm ${s.ipa}`} style={`background-image:url(https://i.ytimg.com/vi/${s.yt}/hqdefault.jpg)`}><span class="yt-play">▶</span></button>
+      <p class="big ipa">{s.ipa}</p>
+      <p style="margin:0">{s.how}</p>
+      <p class="mute" style="margin:6px 0 0">Ví dụ: {s.ex}</p>
+    </div>)}</div>
+    <label class="tick"><input type="checkbox" data-step={`${d.n}-1`}> Xong bước 1</label>
+  </div></div>
+
+  <div class="band hero"><div class="wrap">
+    <h3 class="sh"><span>2</span> Luyện theo bài Day {d.n}</h3>
+    <p><b>Khẩu hình:</b> {d.mouth.join(' · ')}</p>
+    <h4>30 từ: bấm 🔊 nghe mẫu, đọc to, ghi âm, nghe lại</h4>
+    <div class="words">{d.words.map(([w, i]) => <div class="sp"><button type="button" class="spk" data-say={w} aria-label={`Nghe đọc mẫu: ${w}`}>🔊</button><b>{w}</b><span class="ipa">/{i}/</span></div>)}</div>
+    <h4>Tongue twister: cho cơ miệng quen</h4>
+    <div class="sents">{d.twisters.map((t) => <div class="sp"><button type="button" class="spk" data-say={t} aria-label={`Nghe đọc mẫu: ${t}`}>🔊</button><b>{t}</b></div>)}</div>
+    <h4>10 câu mẹ nói với con</h4>
+    <div class="sents">{d.sentences.map(([e, i, v]) => <div class="sp"><button type="button" class="spk" data-say={e} aria-label={`Nghe đọc mẫu: ${e}`}>🔊</button><b>{e}</b><span class="ipa">/{i}/</span><span class="mute">{v}</span></div>)}</div>
+    <label class="tick"><input type="checkbox" data-step={`${d.n}-2`}> Xong bước 2</label>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h3 class="sh"><span>3</span> Đọc truyện cùng con</h3>
+    <p>Mở truyện <i>Benny the Little Bunny Loves Mama</i>, tìm các câu có âm vừa học, đọc chậm theo phiên âm rồi đọc lại cho con nghe.</p>
+    <div class="lp" style="align-items:start">
+      <div class="sents">{d.story.lines.map(([e, i]) => <div class="sp"><button type="button" class="spk" data-say={e} aria-label={`Nghe đọc mẫu: ${e}`}>🔊</button><b>{e}</b><span class="ipa">/{i}/</span></div>)}</div>
+      <a class="shot" href="/doc-thu/little-feelings" style="aspect-ratio:1000/705"><img src={d.story.page} alt="Trang truyện Benny" loading="lazy" width="1000" height="705" /></a>
+    </div>
+    <p><a class="btn" href="/doc-thu/little-feelings">Mở cả cuốn truyện</a></p>
+    <label class="tick"><input type="checkbox" data-step={`${d.n}-3`}> Xong bước 3</label>
+
+    <div class="card done">
+      {d.n === 3 && <>
+        <h3 style="margin:0">Ngày cuối: ghi âm gửi Trang check</h3>
+        <p style="margin:6px 0 12px">Mẹ mở lại 7 video, đọc theo từng âm <span class="ipa">/iː/ /ɪ/ /e/ /æ/ /uː/ /ʊ/ /ɔː/</span> và vài từ ví dụ, ghi âm bằng điện thoại rồi gửi vào tin nhắn Zalo với Mama. Trang sẽ nghe và nhận xét riêng cho mẹ.</p>
+      </>}
+      <p class="mute need" style="margin:0 0 10px">Mẹ tick đủ 3 bước ở trên rồi bấm nút này nhé.</p>
+      <button type="button" class="btn p fin" data-fin={d.n} disabled>✓ Đã xong Ngày {d.n}{d.n < 3 ? `, mở khóa Ngày ${d.n + 1}` : ''}</button>
+      <div class="ok" hidden>
+        <h3 style="margin:0">Mẹ đã xong Ngày {d.n}! 🎉</h3>
+        <p style="margin:6px 0 12px">Nhớ tick vào Tracker nhé. Một dấu tick nhỏ thôi cũng đã là thành công rồi.</p>
+        {d.n < 3 ? <a class="btn p" href={`#ngay-${d.n + 1}`} data-tab={d.n + 1}>Sang Ngày {d.n + 1} →</a>
+          : <a class="btn p" href={messenger('Chào Mama, mình học xong 3 ngày học thử rồi, mình gửi ghi âm nhờ Trang check ạ.')}>Gửi ghi âm qua Messenger</a>}
+      </div>
+    </div>
+  </div></div>
+</section>)}
+</Base>
+
+<script>
+  const days = [...document.querySelectorAll<HTMLElement>('.day')];
+  const tabs = [...document.querySelectorAll<HTMLAnchorElement>('.tab')];
+  // Tiến độ lưu trên máy của mẹ: bước đã tick và ngày đã xong
+  const K = 'msc-hoc-thu';
+  const st: { steps: string[]; done: number[] } = (() => { try { return { steps: [], done: [], ...JSON.parse(localStorage.getItem(K) || '{}') }; } catch { return { steps: [], done: [] }; } })();
+  const save = () => { try { localStorage.setItem(K, JSON.stringify(st)); } catch {} };
+  const open = (n: number) => n === 1 || st.done.includes(n - 1);
+  const paint = () => {
+    tabs.forEach((t) => { const n = +t.dataset.tab!; t.classList.toggle('lock', !open(n)); t.querySelector('.st')!.textContent = st.done.includes(n) ? '✓' : open(n) ? '' : '🔒'; });
+    document.querySelectorAll<HTMLInputElement>('[data-step]').forEach((c) => (c.checked = st.steps.includes(c.dataset.step!)));
+    document.querySelectorAll<HTMLButtonElement>('[data-fin]').forEach((b) => {
+      const n = +b.dataset.fin!, all = [1, 2, 3].every((k) => st.steps.includes(`${n}-${k}`)), fin = st.done.includes(n);
+      b.disabled = !all; b.hidden = fin; b.previousElementSibling instanceof HTMLElement && b.previousElementSibling.classList.contains('need') && (b.previousElementSibling.hidden = all || fin);
+      (b.nextElementSibling as HTMLElement).hidden = !fin;
+    });
+  };
+  const toastMsg = (t: string) => { const e = document.getElementById('toast'); if (!e) return; e.textContent = t; e.classList.add('on'); setTimeout(() => e.classList.remove('on'), 3000); };
+  const show = (n: string) => {
+    if (!open(+n)) { toastMsg(`Mẹ học xong Ngày ${+n - 1} rồi bấm "Đã xong" để mở khóa Ngày ${n} nhé.`); n = String([3, 2, 1].find(open)); }
+    days.forEach((d) => (d.hidden = d.dataset.day !== n));
+    tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === n)));
+    history.replaceState(null, '', `#ngay-${n}`);
+  };
+  const fromHash = () => show(/^#ngay-[123]$/.test(location.hash) ? location.hash.slice(6) : String([3, 2, 1].find(open)));
+  document.addEventListener('change', (e) => {
+    const c = e.target as HTMLInputElement; if (!c.dataset.step) return;
+    st.steps = st.steps.filter((x) => x !== c.dataset.step); if (c.checked) st.steps.push(c.dataset.step); save(); paint();
+  });
+  document.addEventListener('click', (e) => {
+    const f = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-fin]');
+    if (f) { const n = +f.dataset.fin!; if (!st.done.includes(n)) st.done.push(n); save(); paint(); return; }
+    const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('[data-tab]'); if (!a) return;
+    e.preventDefault(); show(a.dataset.tab!);
+    document.querySelector('.tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  paint();
+  window.addEventListener('hashchange', fromHash); fromHash();
+  // Đọc mẫu bằng giọng tiếng Anh Mỹ có sẵn trên máy của mẹ
+  const tts = 'speechSynthesis' in window;
+  let voice: SpeechSynthesisVoice | undefined;
+  const pick = () => { const v = speechSynthesis.getVoices().filter((x) => x.lang.replace('_', '-').startsWith('en-US'));
+    voice = v.find((x) => /Samantha|Google US English|Aria|Jenny|Ava|Allison/i.test(x.name)) || v.find((x) => x.localService) || v[0]; };
+  if (tts) { pick(); speechSynthesis.onvoiceschanged = pick; } else document.querySelectorAll('.spk').forEach((b) => b.remove());
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.spk'); if (!b || !tts) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(b.dataset.say!.replace(/["“”]/g, ''));
+    u.lang = 'en-US'; u.rate = b.closest('.words') ? 0.75 : 0.85; if (voice) u.voice = voice;
+    document.querySelectorAll('.spk.on').forEach((x) => x.classList.remove('on')); b.classList.add('on');
+    u.onend = u.onerror = () => b.classList.remove('on');
+    speechSynthesis.speak(u);
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+    f.className = 'yt'; b.replaceWith(f);
+  }));
+</script>
+<style>
+  .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px;scroll-margin-top:70px}
+  .tab{display:flex;flex-direction:column;align-items:center;padding:10px 6px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600}
+  .tab small{font-weight:400;color:var(--rose);font-style:italic}
+  .tab[aria-selected=true]{background:var(--rose);border-color:var(--rose);color:#fff}
+  .tab[aria-selected=true] small{color:#fff}
+  .sh{display:flex;align-items:center;gap:10px;margin-top:8px}
+  .sh span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;font-size:16px;flex:none}
+  .snd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+  .snd .card{display:flex;flex-direction:column;gap:6px}
+  .big{font-size:26px;margin:6px 0 0}
+  h4{margin:22px 0 10px}
+  .words{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+  .words div,.sents div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;flex-direction:column}
+  .words .ipa,.sents .ipa{white-space:normal}
+  .sp{position:relative;padding-right:50px!important}
+  .spk{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:16px;line-height:1;padding:0}
+  .spk:hover,.spk.on{background:var(--roseBg);border-color:var(--rose)}
+  .sents{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+  .lp .sents{grid-template-columns:minmax(0,1fr)}
+  .tab.lock{opacity:.55}
+  .st{font-style:normal}
+  .tick{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:10px 16px;border-radius:999px;background:var(--card);border:1.5px solid var(--rose);font-weight:600;cursor:pointer}
+  .tick input{width:22px;height:22px;accent-color:var(--rose)}
+  .fin:disabled{opacity:.45;cursor:not-allowed}
+  .done{margin-top:24px;border:2px solid var(--rose)}
+  @media(max-width:760px){.lp{grid-template-columns:minmax(0,1fr)}}
+</style>
