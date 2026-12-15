@@ -38,26 +38,29 @@
   ],
   "about": [
     {
-      "label": "Nhân vật",
-      "value": "Blaze and the Monster Machines, chú xe tải quái vật Blaze và cậu bé AJ của kênh Nickelodeon"
+      "label": "Dựa theo",
+      "value": "Phim hoạt hình Blaze and the Monster Machines (Nickelodeon, 2014)"
     },
     {
       "label": "Nhà xuất bản",
       "value": "Phoenix International Publications (pi kids), dòng Me Reader"
     },
     {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
       "label": "Định dạng",
       "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
     }
   ],
-  "aboutText": "Blaze and the Monster Machines là phim hoạt hình của Nickelodeon dạy trẻ về khoa học, công nghệ, kỹ thuật và toán (STEM) qua những cuộc đua xe tải quái vật. Mỗi cuốn đều lồng một khái niệm khoa học; cuốn này giới thiệu từ \"trajectory\" (quỹ đạo). Bé mê xe sẽ rất thích.",
-  "hook": "Blaze và AJ đưa con đi một vòng thành phố Axle City: ghé tiệm sửa xe của Gabby, chào bạn bè, rồi lao vào cuộc đua lớn. Muốn thắng, Blaze phải chọn đúng quỹ đạo!",
-  "story": "Blaze và người bạn lái xe AJ giới thiệu thành phố Axle City. Ở tiệm Axle City Garage and Truck Wash, hai bạn ghé chào Gabby, cô thợ máy sửa được mọi thứ. Rồi cả thành phố kéo nhau đến đường đua: \"On your mark, get set, GO!\" Để vượt qua cú nhảy dốc, Blaze cần đi đúng trajectory, tức là đường bay của chiếc xe, để lao thẳng về vạch đích.",
+  "aboutText": "Me Reader là bộ 8 cuốn sách bìa cứng của nhà xuất bản pi kids (Phoenix International, Mỹ) đi kèm một máy đọc điện tử: bé bấm nút có biểu tượng giống biểu tượng trên trang để nghe đọc to đúng trang đó. Sách vẫn đọc bình thường khi không có máy, câu ngắn, chữ rõ, tranh vẽ theo phim. Blaze and the Monster Machines là phim hoạt hình dạy trẻ khoa học, công nghệ, kỹ thuật và toán (STEM) qua những cuộc đua xe tải quái vật, mỗi tập lồng một khái niệm khoa học.",
+  "hook": "Blaze và AJ dẫn con đi một vòng Axle City: ghé tiệm sửa xe của cô thợ máy Gabby, chào bạn bè, rồi lao vào cuộc đua lớn, nơi Blaze phải chọn đúng đường bay để vượt dốc nhảy.",
+  "story": "Chú xe tải quái vật Blaze và cậu bạn lái xe AJ giới thiệu thành phố Axle City. Hai bạn ghé tiệm Axle City Garage and Truck Wash chào Gabby, cô thợ máy sửa được mọi thứ. Rồi cả thành phố kéo nhau đến đường đua: \"On your mark, get set, GO!\" Để vượt cú nhảy dốc, Blaze tính đúng trajectory, tức là đường bay của chiếc xe, và lao thẳng về vạch đích.",
   "gives": [
-    "Làm quen khái niệm khoa học đơn giản (trajectory, quỹ đạo) qua câu chuyện đua xe.",
-    "Từ vựng về xe cộ và thành phố: garage, mechanic, race, finish line.",
-    "Câu ngắn, chữ rõ, hợp cho bé tập đọc.",
-    "Nhân vật được nhiều bé trai yêu thích, dễ tạo hứng thú đọc sách."
+    "Câu ngắn, chữ rõ, hợp cho bé đang tập đọc.",
+    "Từ vựng về xe và thành phố: truck, garage, mechanic, ramp, finish line.",
+    "Làm quen khái niệm khoa học đầu tiên: trajectory, đường bay của vật khi được phóng đi."
   ],
   "keywords": [
     {

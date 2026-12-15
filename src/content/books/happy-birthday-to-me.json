@@ -39,7 +39,7 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Disney Playtime Friends (20 cuốn)"
+      "value": "Disney Playtime Friends (20 cuốn, nhân vật Disney Babies)"
     },
     {
       "label": "Tác giả",
@@ -50,26 +50,25 @@
       "value": "Alvin S. White Studio"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Disney Books by Mail (Mỹ)"
+      "label": "Nhà xuất bản",
+      "value": "Disney Books by Mail (Mỹ), đầu thập niên 1990"
     },
     {
-      "label": "Năm",
-      "value": "Đầu thập niên 1990"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa cứng, có quai xách, khổ nhỏ vừa tay bé"
+      "value": "Sách bìa cứng khổ nhỏ có quai xách như chiếc túi, cuối sách có trang Parenting Matters cho ba mẹ"
     }
   ],
-  "aboutText": "Playtime Friends là bộ 20 cuốn Disney phát hành qua đường thư cho các gia đình Mỹ đầu thập niên 1990, với các nhân vật Disney Babies: Mickey, Minnie, Donald, Daisy thời còn bé. Mỗi cuốn kể một tình huống quen thuộc của trẻ nhỏ như đi khám răng, có em bé, đi học, và cuối sách luôn có trang Parenting Matters viết riêng cho ba mẹ. Bộ sách không còn phát hành mới, nay chủ yếu tìm được ở dạng sách cũ.",
-  "hook": "Một cuốn sách bé tự xách đi như chiếc túi nhỏ, kể chuyện bữa tiệc sinh nhật và bài học đầu tiên về chia sẻ.",
-  "story": "Hôm nay là sinh nhật Baby Daisy. Bạn bè đến chơi, có bánh, có bóng bay, có quà. Nhưng Daisy mải làm nhân vật chính đến mức quên mất các bạn. Khi các bạn không muốn chơi nữa, Daisy hiểu ra điều gì đó, và bữa tiệc rẽ sang một hướng ấm áp hơn.",
+  "aboutText": "Playtime Friends là bộ 20 cuốn Disney gửi qua đường bưu điện cho các gia đình Mỹ đầu thập niên 1990, với Mickey, Minnie, Donald, Daisy thời còn bé. Mỗi cuốn kể một tình huống quen thuộc của trẻ nhỏ như đi khám răng, có em bé, đi học. Cuối sách luôn có trang Parenting Matters gợi ý ba mẹ cách trò chuyện với con về bài học trong truyện.",
+  "hook": "Hôm nay là sinh nhật bé Daisy. Bạn bè đến chơi, có bánh, có bóng bay, có quà, nhưng Daisy giành hết mũ, giành lượt chơi, giành cả giải thưởng, đến mức các bạn muốn về nhà.",
+  "story": "Hôm nay là sinh nhật bé Daisy, và Donald, Minnie, Clarabelle đến dự tiệc: \"Ooo, balloons! Ooo, cake! Ooo, hats!\" Nhưng Daisy giành chiếc mũ khỏi tay Minnie, giành lượt chơi gắn đuôi lừa của Donald, rồi reo \"My prize, my prize!\" khiến Clarabelle suýt khóc. Các bạn buồn và chỉ muốn đi về. Daisy hiểu ra, cô bé chia bóng bay cho các bạn và cảm ơn mọi người, và bữa tiệc trở nên vui hơn bao giờ hết vì có bạn bè ở bên.",
   "gives": [
-    "Biết một bữa tiệc sinh nhật có gì: bánh, nến, quà, bóng bay, lời chúc.",
-    "Học nói \"Thank you\" khi nhận quà.",
-    "Hiểu rằng niềm vui to hơn khi mình chia sẻ với bạn.",
-    "Cuối sách có trang Parenting Matters gợi ý cho ba mẹ cách nói chuyện với con về tiệc sinh nhật."
+    "Câu ngắn, nhiều lời thoại, hợp để mẹ đọc diễn cảm cho bé nhỏ.",
+    "Từ vựng về tiệc sinh nhật: birthday, cake, balloon, hat, present, game.",
+    "Biết chia sẻ, chờ lượt và nói \"Thank you\" khi nhận quà."
   ],
   "keywords": [
     {

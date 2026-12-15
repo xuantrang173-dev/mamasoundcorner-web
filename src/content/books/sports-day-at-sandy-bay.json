@@ -49,30 +49,29 @@
       "value": "Chris Masters"
     },
     {
-      "label": "Nhà phát hành",
+      "label": "Nhà xuất bản",
       "value": "Nelson Thornes (Anh)"
     },
     {
-      "label": "Âm trọng tâm",
-      "value": "Nguyên âm ngắn trong từ ba chữ cái CVC: hot, sun, run, sit, mat, dad"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
+    },
+    {
+      "label": "Số trang",
+      "value": "16 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm mỏng đóng ghim, 16 trang, tranh màu"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-0-7487-3931-8"
+      "value": "Sách bìa mềm mỏng đóng ghim, tranh màu"
     }
   ],
-  "aboutText": "Sound Start là chương trình tập đọc theo phonics dùng trong trường tiểu học ở Anh. Cấp Yellow luyện nguyên âm ngắn trong các từ ba chữ cái (cat, sun, hot) và mở rộng vài từ nhìn thuộc lòng như the, like, help. Các cuốn cùng cấp gồm Gran and the big red crab, Rob wins the cup!, Gran's hat, Little Jack, The fox and the hens, Am I fat?",
-  "hook": "Một cuốn tập đọc phonics cho bé mới đánh vần: ngày hội thể thao ở trường Sandy Bay, các bạn chạy đua, và chú chó Spot giành chiến thắng!",
-  "story": "Hôm nay là ngày hội thể thao ở Sandy Bay. Kim và Tim giúp cô Miss Sim mang ghế, bóng bay ra sân. Trời nắng nóng, ba mẹ và bà ngồi xem. Đến lượt chạy đua, Rob xin cô: \"Miss Sim, can Spot run?\". Cô bảo không, nhưng chú chó Spot vẫn lao vào đường chạy, và... Spot wins!",
+  "aboutText": "Sound Start là chương trình tập đọc theo phonics dùng trong trường tiểu học ở Anh, do John Jackman, tác giả nhiều giáo trình tiếng Anh tiểu học, biên soạn. Cấp Yellow luyện nguyên âm ngắn trong các từ ba chữ cái (cat, sun, hot) và vài từ thông dụng như the, like, help. Cùng cấp có Gran and the big red crab, Rob wins the cup!, The fox and the hens.",
+  "hook": "Hôm nay là ngày hội thể thao ở Sandy Bay. Kim và Tim giúp cô Miss Sim chuẩn bị sân, cả nhà ngồi xem, và đến lượt chạy đua thì chú chó Spot lao vào đường chạy.",
+  "story": "Hôm nay là ngày hội thể thao ở Sandy Bay. Kim và Tim giúp cô Miss Sim mang ghế và bóng bay ra sân. Trời nắng nóng, ba mẹ và bà ngồi xem. Đến lượt chạy đua, Rob xin cô: \"Miss Sim, can Spot run?\" Cô bảo không, nhưng chú chó Spot vẫn lao vào đường chạy và về nhất: \"Spot wins!\"",
   "gives": [
-    "Luyện đánh vần các từ ba chữ cái có nguyên âm ngắn: hot, sun, run, sit, dad, mat.",
-    "Câu cực ngắn, lặp lại, con tự đọc được cả cuốn và thấy mình giỏi.",
-    "Làm quen từ vựng thể thao, trường học: run, win, help, sports day.",
-    "Bóng thoại ngắn giúp con tập đọc có ngữ điệu: \"Can we help?\", \"No Rob, no!\"."
+    "Câu cực ngắn, lặp lại, con tự đánh vần và đọc được cả cuốn.",
+    "Luyện nguyên âm ngắn qua từ ba chữ cái: hot, sun, run, sit, dad, mat.",
+    "Từ vựng về thể thao và trường học: run, win, help, sports day."
   ],
   "keywords": [
     {

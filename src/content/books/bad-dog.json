@@ -39,7 +39,7 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Ruth Miskin's Superphonics Storybooks, cấp Blue (dễ nhất trong 4 cấp)"
+      "value": "Ruth Miskin's Superphonics Storybooks, cấp Blue (cấp dễ nhất trong 4 cấp màu)"
     },
     {
       "label": "Tác giả",
@@ -50,34 +50,25 @@
       "value": "Steve Cox"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Hodder Children's Books (Anh)"
+      "label": "Nhà xuất bản",
+      "value": "Hodder Children's Books (Anh), 2002"
     },
     {
-      "label": "Năm",
-      "value": "2002"
-    },
-    {
-      "label": "Âm trọng tâm",
-      "value": "5 nguyên âm ngắn: a (cat), e (wet), i (bin), o (fox), u (bug)"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa mềm, gồm nhiều truyện ngắn và bài vần, tranh màu"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-0-340-77350-5"
     }
   ],
-  "aboutText": "Ruth Miskin là chuyên gia dạy đọc người Anh, người sáng lập phương pháp phonics được rất nhiều trường tiểu học ở Anh dùng (sau này là Read Write Inc.). Bộ Superphonics Storybooks chia 4 cấp màu từ dễ đến khó; cấp Blue luyện 5 nguyên âm ngắn trong các từ đơn giản như cat, wet, bin, fox, bug. Cuốn này gồm nhiều truyện và bài vần ngắn, câu nào cũng đánh vần được.",
-  "hook": "Một tập truyện phonics nhỏ vui nhộn: chú chó đốm nghịch ngợm, chuột đội mũ trên xe buýt, mèo Tom và chiếc hộp thiếc. Con tập đánh vần 5 nguyên âm ngắn qua từng câu chuyện.",
-  "story": "Cuốn sách gồm nhiều truyện ngắn và bài vần. Có chú chó đốm Bad Dog ngậm dép chạy khắp nhà. Có chuyến xe buýt chở \"a rat in a hat and a big fat cat\", mười anh gầy, một con cáo và một con gà mái. Có mèo Tom với chiếc hộp thiếc đựng đủ thứ: cây bút, kẹo cao su, xe buýt, chuối, bánh và hộp đỏ nhỏ. Và có chú chuột Nat leo rèm làm Tom phải dậy giữa đêm.",
+  "aboutText": "Ruth Miskin là cựu hiệu trưởng tiểu học người Anh, người sáng tạo chương trình dạy đọc theo phonics Read Write Inc., hiện được rất nhiều trường tiểu học ở Anh sử dụng. Bộ Superphonics Storybooks là tiền thân của chương trình này, chia 4 cấp màu từ dễ đến khó. Cấp Blue luyện 5 nguyên âm ngắn a, e, i, o, u trong các từ ba chữ cái, nên câu nào con cũng tự đánh vần được.",
+  "hook": "Một tập truyện vần nhỏ vui nhộn: chú chó đốm nghịch ngợm ngậm dép chạy khắp nhà, chuyến xe buýt chở chuột đội mũ và mèo béo, mèo Tom với chiếc hộp thiếc đựng đủ thứ, và chú chuột Nat leo rèm giữa đêm.",
+  "story": "Sách gồm nhiều truyện và bài vần ngắn, mỗi truyện chỉ vài trang. Chú chó đốm Bad Dog ngậm dép chạy khắp nhà. Chuyến xe buýt chở \"a rat in a hat and a big fat cat\", mười anh gầy, một con cáo và một con gà mái. Mèo Tom có chiếc hộp thiếc đựng bút, kẹo cao su, chuối và bánh, còn chú chuột Nat leo rèm làm Tom phải dậy giữa đêm.",
   "gives": [
-    "Luyện 5 nguyên âm ngắn qua các từ ba chữ cái: cat, hat, hen, pin, fox, bus.",
-    "Câu ngắn, có vần, lặp lại nên con dễ tự đọc và dễ thuộc.",
-    "Nhiều truyện nhỏ trong một cuốn, mỗi tối đọc một truyện là vừa.",
-    "Tranh hài hước, nhiều chi tiết để mẹ hỏi con gọi tên đồ vật."
+    "Sách phonics cấp đầu: câu nào cũng đánh vần được, có vần, lặp lại.",
+    "Luyện 5 nguyên âm ngắn qua các từ ba chữ cái: cat, hen, tin, fox, bus.",
+    "Nhiều truyện nhỏ trong một cuốn, mỗi tối đọc một truyện là vừa."
   ],
   "keywords": [
     {
@@ -116,13 +107,18 @@
       "vi": "hộp thiếc"
     },
     {
-      "word": "box",
-      "ipa": "/bɑːks/",
-      "vi": "cái hộp"
+      "word": "fox",
+      "ipa": "/fɑːks/",
+      "vi": "con cáo"
     }
   ],
-  "sound": "Năm nguyên âm ngắn là trọng tâm: /æ/ trong cat mở miệng bẹt như \"e\" rộng; /e/ trong hen như \"e\"; /ɪ/ trong tin là \"i\" ngắn; /ɑː/ trong fox (giọng Mỹ) như \"a\" mở; /ʌ/ trong bus như \"ă\". Phụ âm cuối t, n, s đọc rõ, không nuốt.",
+  "sound": "Năm nguyên âm ngắn là trọng tâm: /æ/ trong cat mở miệng rộng như \"e\" bẹt; /e/ trong hen như \"e\"; /ɪ/ trong tin là \"i\" ngắn; /ɑː/ trong fox (giọng Mỹ) như \"a\" mở; /ʌ/ trong bus như \"ă\". Phụ âm cuối t, n, s, x đọc rõ, không nuốt.",
   "questions": [
+    {
+      "en": "What does the bad dog take?",
+      "ipa": "/wʌt dʌz ðə bæd dɑːɡ teɪk/",
+      "vi": "Chú chó hư lấy gì?"
+    },
     {
       "en": "What is on the bus?",
       "ipa": "/wʌt ɪz ɑːn ðə bʌs/",
@@ -139,9 +135,9 @@
       "vi": "Trong hộp của Tom có gì?"
     },
     {
-      "en": "Why is the dog bad?",
-      "ipa": "/waɪ ɪz ðə dɑːɡ bæd/",
-      "vi": "Vì sao chú chó hư?"
+      "en": "Can you find a word that rhymes with cat?",
+      "ipa": "/kæn juː faɪnd ə wɝːd ðæt raɪmz wɪð kæt/",
+      "vi": "Con tìm được từ nào cùng vần với cat không?"
     }
   ],
   "byAge": [
@@ -151,7 +147,7 @@
     },
     {
       "age": "6–8 tuổi",
-      "how": "Để con tự đọc từng truyện. Sau đó mẹ viết các từ cat, hen, tin, fox, bus cho con đọc lại và tìm từ cùng vần."
+      "how": "Con tự đọc từng truyện. Sau đó mẹ viết các từ cat, hen, tin, fox, bus để con đọc lại và tìm từ cùng vần."
     }
   ],
   "activities": [

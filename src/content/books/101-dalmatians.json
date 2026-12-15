@@ -39,25 +39,32 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Disney's Wonderful World of Reading, phát hành qua chương trình Early Moments (Sharing the gift of reading)"
+      "value": "Disney's Wonderful World of Reading"
     },
     {
-      "label": "Phim gốc",
-      "value": "101 Dalmatians (101 chú chó đốm) của Disney"
+      "label": "Dựa theo",
+      "value": "Phim hoạt hình One Hundred and One Dalmatians (101 chú chó đốm) của Disney, 1961, chuyển thể từ tiểu thuyết của Dodie Smith (1956)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic Library Publishing (Mỹ), 1995; bản này phát hành lại qua chương trình Early Moments"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách tranh bìa cứng, cuối sách có trò chơi tìm điểm khác nhau \"Seeing Spots\" kèm đáp án"
+      "value": "Sách tranh bìa cứng, tranh theo phim, cuối sách có trò chơi tìm điểm khác nhau \"Seeing Spots\" kèm đáp án"
     }
   ],
-  "aboutText": "Wonderful World of Reading là dòng sách bìa cứng kể lại các phim Disney kinh điển, do Early Moments phát hành cho các gia đình ở Mỹ. Câu văn đầy đủ, giàu từ vựng hơn sách tập đọc, rất hợp để ba mẹ đọc to. Cuối sách có trang trò chơi tìm điểm khác nhau.",
-  "hook": "Pongo và Perdita có 15 chú chó con đáng yêu. Nhưng mụ Cruella De Vil độc ác lại bắt cóc các chú! Liệu hai bố mẹ chó đốm có kịp cứu đàn con, và còn cứu thêm thật nhiều bạn nữa?",
-  "story": "Vào một ngày xuân đẹp trời, chú chó đốm Pongo nhìn thấy cô nàng Perdita xinh đẹp dạo bước trong công viên. Hai bạn về chung một nhà và sinh được 15 chú cún con. Mụ Cruella De Vil muốn có bộ lông đốm nên đã cho người bắt cóc lũ cún. Pongo và Perdita lên đường giải cứu, nhờ các loài vật khắp vùng giúp sức, và cuối cùng đưa về nhà không chỉ 15 mà tới 99 chú cún!",
+  "aboutText": "Wonderful World of Reading là dòng sách bìa cứng kể lại các phim Disney kinh điển bằng câu văn đầy đủ, giàu từ vựng hơn sách tập đọc, rất hợp để ba mẹ đọc to. Câu chuyện gốc là tiểu thuyết The Hundred and One Dalmatians của nhà văn Anh Dodie Smith, được Disney dựng thành phim năm 1961 và trở thành một trong những phim hoạt hình được yêu thích nhất mọi thời đại.",
+  "hook": "Pongo và Perdita có 15 chú cún đốm, nhưng mụ Cruella De Vil cho người bắt cóc cả đàn để lấy bộ lông. Hai bố mẹ chó đốm vượt tuyết đi giải cứu con, nhờ các loài vật khắp vùng giúp sức.",
+  "story": "Chú chó đốm Pongo gặp cô nàng Perdita trong công viên, hai chủ của chúng là Roger và Anita cũng nên duyên, rồi Perdita sinh 15 chú cún. Mụ Cruella De Vil muốn may áo lông đốm nên cho hai tên tay sai bắt cóc lũ cún. Pongo và Perdita truyền tin qua tiếng sủa khắp vùng, và chú mèo Tibbs cùng ngài Đại tá chó tìm ra lũ cún bị nhốt ở dinh thự cũ của Cruella, cùng 84 chú cún đốm khác. Cả đàn lăn vào bồ hóng cho đen thui để trốn lên xe tải về London. Roger và Anita nhận nuôi tất cả, và cả nhà có đúng 101 chú chó đốm.",
   "gives": [
-    "Câu chuyện kinh điển về tình yêu gia đình và lòng dũng cảm.",
-    "Câu văn giàu từ vựng, hợp để ba mẹ đọc to cho bé nghe.",
-    "Ôn số đếm qua đàn cún đông đúc: 15, 99, 101.",
-    "Trò chơi tìm điểm khác nhau cuối sách rèn khả năng quan sát."
+    "Câu văn đầy đủ, giàu từ vựng, hợp để mẹ đọc to rồi con tập đọc lại.",
+    "Ôn số đếm và từ vựng về chó: puppy, spots, bark, 15, 99, 101.",
+    "Tình yêu gia đình, lòng dũng cảm và sức mạnh khi mọi người cùng giúp nhau."
   ],
   "keywords": [
     {
@@ -71,14 +78,19 @@
       "vi": "đốm"
     },
     {
-      "word": "park",
-      "ipa": "/pɑːrk/",
-      "vi": "công viên"
+      "word": "bark",
+      "ipa": "/bɑːrk/",
+      "vi": "sủa"
     },
     {
-      "word": "beautiful",
-      "ipa": "/ˈbjuː.t̬ə.fəl/",
-      "vi": "xinh đẹp"
+      "word": "coat",
+      "ipa": "/koʊt/",
+      "vi": "áo khoác (lông)"
+    },
+    {
+      "word": "steal",
+      "ipa": "/stiːl/",
+      "vi": "bắt trộm"
     },
     {
       "word": "rescue",
@@ -86,14 +98,9 @@
       "vi": "giải cứu"
     },
     {
-      "word": "parents",
-      "ipa": "/ˈper.ənts/",
-      "vi": "bố mẹ"
-    },
-    {
-      "word": "steal",
-      "ipa": "/stiːl/",
-      "vi": "đánh cắp"
+      "word": "snow",
+      "ipa": "/snoʊ/",
+      "vi": "tuyết"
     },
     {
       "word": "home",
@@ -101,42 +108,47 @@
       "vi": "nhà"
     }
   ],
-  "sound": "\"Dalmatian\" đọc /dælˈmeɪ.ʃən/ (\"đeo-MÂY-shần\"), nhấn âm thứ hai; chữ \"tian\" đọc là /ʃən/ như trong \"station\".",
+  "sound": "\"Dalmatian\" đọc /dælˈmeɪ.ʃən/, nhấn âm thứ hai \"MÂY\"; đuôi \"tian\" đọc /ʃən/ như trong \"station\". \"Spots\" kết thúc bằng cụm /ts/, mẹ nhớ bật rõ cả hai âm.",
   "questions": [
     {
       "en": "How many puppies do Pongo and Perdita have?",
       "ipa": "/haʊ ˈmen.i ˈpʌp.iz duː ˈpɑːŋ.ɡoʊ ænd pɚˈdiː.t̬ə hæv/",
-      "vi": "Pongo và Perdita có bao nhiêu chú cún con?"
+      "vi": "Pongo và Perdita có bao nhiêu cún con?"
     },
     {
-      "en": "Who takes the puppies?",
-      "ipa": "/huː teɪks ðə ˈpʌp.iz/",
-      "vi": "Ai bắt các chú cún đi?"
+      "en": "Why does Cruella want the puppies?",
+      "ipa": "/waɪ dʌz kruˈel.ə wɑːnt ðə ˈpʌp.iz/",
+      "vi": "Vì sao Cruella muốn lũ cún?"
     },
     {
-      "en": "Can you count the spots?",
-      "ipa": "/kæn juː kaʊnt ðə spɑːts/",
-      "vi": "Con đếm được bao nhiêu đốm?"
+      "en": "How do the puppies hide?",
+      "ipa": "/haʊ duː ðə ˈpʌp.iz haɪd/",
+      "vi": "Lũ cún trốn bằng cách nào?"
     },
     {
-      "en": "How do you take care of a pet?",
-      "ipa": "/haʊ duː juː teɪk ker əv ə pet/",
-      "vi": "Con chăm sóc thú cưng thế nào?"
+      "en": "How many dogs are there at the end?",
+      "ipa": "/haʊ ˈmen.i dɑːɡz ɑːr ðer æt ði end/",
+      "vi": "Cuối truyện có bao nhiêu chú chó?"
+    },
+    {
+      "en": "Who helps you when you need help?",
+      "ipa": "/huː helps juː wen juː niːd help/",
+      "vi": "Ai giúp con khi con cần?"
     }
   ],
   "byAge": [
     {
       "age": "3–5 tuổi",
-      "how": "Mẹ đọc rút gọn, con đếm cún và đếm đốm trên mỗi chú. Chơi trò tìm điểm khác nhau ở cuối sách."
+      "how": "Mẹ đọc rút gọn, con đếm cún và đếm đốm trên từng chú. Chơi trò tìm điểm khác nhau \"Seeing Spots\" ở cuối sách."
     },
     {
       "age": "6–8 tuổi",
-      "how": "Con tự đọc từng trang, rồi kể lại cuộc giải cứu bằng tiếng Anh theo thứ tự: first, then, finally."
+      "how": "Con tự đọc từng trang rồi kể lại cuộc giải cứu bằng tiếng Anh theo thứ tự first, then, finally."
     }
   ],
   "activities": [
-    "Vẽ chú chó đốm và chấm thật nhiều đốm bằng đầu ngón tay, vừa chấm vừa đếm bằng tiếng Anh.",
-    "Chơi \"Find the puppy\": giấu thú bông chó khắp nhà, con đi tìm và đếm.",
-    "Xem lại phim hoạt hình 101 Dalmatians bản tiếng Anh sau khi đọc xong sách."
+    "Vẽ chú chó đốm rồi chấm đốm bằng đầu ngón tay, vừa chấm vừa đếm bằng tiếng Anh.",
+    "Chơi \"Twilight Bark\": mẹ sủa một tiếng ở phòng này, con chuyền tin bằng tiếng Anh sang phòng khác.",
+    "Rắc bột lên giấy rồi để thú bông chó \"lăn bồ hóng\" trốn Cruella, con kể lại cảnh đó bằng tiếng Anh."
   ]
 }

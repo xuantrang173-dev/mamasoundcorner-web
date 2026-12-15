@@ -45,26 +45,29 @@
       "value": "Catherine Saunders"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "DK (Dorling Kindersley), London, Anh, theo bản quyền Lucasfilm / Disney"
+      "label": "Nhà xuất bản",
+      "value": "DK (Dorling Kindersley), London, 2011, theo bản quyền Lucasfilm"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
+    },
+    {
+      "label": "Số trang",
+      "value": "32 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm, 32 trang, ảnh thật từ phim, có Glossary và Index cuối sách"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-1-4093-7481-7"
+      "value": "Sách bìa mềm, ảnh thật từ phim, có bảng giải nghĩa (Glossary) và chỉ mục (Index)"
     }
   ],
-  "aboutText": "DK Readers là dòng sách tập đọc của nhà xuất bản DK, chia 5 cấp từ mới làm quen đến đọc thành thạo. Cấp 1 dùng câu đơn giản, có bảng giải nghĩa và chỉ mục. Cuốn này dùng ảnh thật trong các phim Star Wars để giới thiệu những người hùng đã bảo vệ dải ngân hà: Yoda, Obi-Wan Kenobi, Luke Skywalker, Công chúa Leia, Han Solo, R2-D2, C-3PO.",
-  "hook": "Ai đã cứu cả dải ngân hà? Cùng con gặp những người hùng Star Wars qua ảnh thật trong phim, câu ngắn rõ ràng để bé tập tự đọc.",
-  "story": "Dải ngân hà đã trải qua nhiều thời kỳ nguy hiểm. Hầu hết mọi người muốn hòa bình, nhưng có kẻ muốn gây chiến. Ai có thể giữ cho dải ngân hà an toàn? Từng trang giới thiệu một người hùng: các hiệp sĩ Jedi như Yoda và Obi-Wan, Luke Skywalker bắn phát súng phá hủy Death Star và đứng lên chống lại Darth Vader, Công chúa Leia dũng cảm, và cả hai chú robot R2-D2, C-3PO. Cuối sách con tự trả lời: ai thật sự đã cứu dải ngân hà?",
+  "aboutText": "DK Readers là dòng sách tập đọc của nhà xuất bản DK, chia nhiều cấp từ mới làm quen đến đọc thành thạo, được dùng rộng rãi trong trường học ở Anh và Mỹ. Cấp 1 dùng câu đơn giản, ảnh lớn, có bảng giải nghĩa. Catherine Saunders viết nhiều cuốn DK Readers về Star Wars, dùng ảnh thật trong phim để giới thiệu nhân vật.",
+  "hook": "Dải ngân hà gặp nguy, ai sẽ bảo vệ nó? Cuốn sách giới thiệu từng người hùng Star Wars bằng ảnh thật trong phim: Yoda, Obi-Wan, Luke Skywalker, Công chúa Leia và hai chú robot R2-D2, C-3PO.",
+  "story": "Dải ngân hà đã trải qua nhiều thời kỳ nguy hiểm: hầu hết mọi người muốn hòa bình, nhưng có kẻ muốn gây chiến. Từng trang giới thiệu một người hùng: các hiệp sĩ Jedi như Yoda và Obi-Wan, Luke Skywalker bắn phát súng phá hủy Death Star và đứng lên chống lại Darth Vader, Công chúa Leia dũng cảm, và cả R2-D2, C-3PO. Cuối sách, con tự trả lời câu hỏi ai đã thật sự cứu dải ngân hà: mỗi người hùng đều góp một phần.",
   "gives": [
-    "Bé mê Star Wars sẽ hào hứng tự đọc tiếng Anh về nhân vật mình thích.",
-    "Từ vựng về lòng dũng cảm và phẩm chất: brave, courage, strength, peace.",
-    "Làm quen sách thông tin: tiêu đề, bảng giải nghĩa (Glossary), chỉ mục (Index).",
-    "Mở cuộc trò chuyện: người hùng là ai, và con có thể dũng cảm thế nào."
+    "Sách tập đọc cấp 1: câu đơn giản, ảnh thật từ phim, có Glossary và Index.",
+    "Từ vựng về người hùng: hero, brave, courage, peace, galaxy, save.",
+    "Hiểu rằng mỗi người dũng cảm theo một cách, và người hùng cần cả đồng đội."
   ],
   "keywords": [
     {

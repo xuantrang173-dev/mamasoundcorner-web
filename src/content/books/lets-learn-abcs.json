@@ -41,26 +41,25 @@
       "value": "Rebecca Strong"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Bendon (Ashland, Ohio, Mỹ)"
+      "label": "Nhà xuất bản",
+      "value": "Bendon (Ashland, Ohio, Mỹ), 2022"
     },
     {
-      "label": "Năm",
-      "value": "2022"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa cứng khổ vuông, ruột giấy dày, mỗi chữ cái một tranh và một từ"
     }
   ],
-  "aboutText": "Bendon là nhà xuất bản Mỹ chuyên sách hoạt động và sách học sớm cho bé, bán rộng rãi ở các siêu thị và hiệu sách gia đình. Cuốn Let's Learn... ABCs đi qua 26 chữ cái, mỗi chữ in hoa và in thường cạnh một con vật hoặc đồ vật gần gũi, tranh phẳng màu tươi, rõ nét, rất hợp cho bé mới làm quen tiếng Anh.",
-  "hook": "Cuốn bảng chữ cái đầu tiên cho bé: 26 chữ cái in to, mỗi chữ một con vật dễ thương như cá sấu, chó đốm, cú mèo, chim cánh cụt, ngựa vằn.",
-  "story": "Từ A đến Z, mỗi trang là một chữ cái in hoa và in thường thật to, kèm một hình minh họa và một từ tiếng Anh: Dd là Dog, Ee là Elephant, Ff là Fish, Oo là Owl, Pp là Penguin, Yy là Yarn, Zz là Zebra. Không có cốt truyện, chỉ có chữ, tranh và từ, để mẹ và bé cùng chỉ, cùng gọi tên.",
+  "aboutText": "Bendon là nhà xuất bản Mỹ chuyên sách hoạt động và sách học sớm cho bé, bán rộng rãi ở siêu thị và hiệu sách gia đình. Let's Learn là dòng sách nhận biết đầu đời của Bendon với các cuốn về chữ cái, số đếm, màu sắc, hình khối. Tranh phẳng màu tươi, nét đơn giản, hợp với mắt bé nhỏ.",
+  "hook": "26 chữ cái in thật to, cả in hoa lẫn in thường, mỗi chữ đi kèm một con vật hay đồ vật dễ thương: chó cho D, voi cho E, cú cho O, chim cánh cụt cho P, ngựa vằn cho Z.",
+  "story": "Đây là sách bảng chữ cái, không có cốt truyện. Từ A đến Z, mỗi trang là một chữ cái in hoa và in thường thật to, kèm một hình minh họa và một từ tiếng Anh: Dd là Dog, Ee là Elephant, Ff là Fish, Oo là Owl, Pp là Penguin, Yy là Yarn, Zz là Zebra. Trang cuối là chữ Z với chú ngựa vằn, để mẹ và bé ôn lại cả bảng chữ cái từ đầu.",
   "gives": [
-    "Nhận mặt 26 chữ cái, cả in hoa và in thường.",
-    "Học một từ tiếng Anh đầu tiên cho mỗi chữ cái.",
-    "Bìa cứng chắc chắn, bé tự cầm và lật được.",
-    "Tranh màu tươi, nét đơn giản, phù hợp mắt bé nhỏ."
+    "Sách bìa cứng chắc chắn, bé tự cầm và lật được.",
+    "Nhận mặt 26 chữ cái in hoa và in thường.",
+    "Một từ tiếng Anh đầu tiên cho mỗi chữ cái, phần lớn là tên con vật."
   ],
   "keywords": [
     {

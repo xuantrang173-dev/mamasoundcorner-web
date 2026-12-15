@@ -44,33 +44,32 @@
     },
     {
       "label": "Dựa theo",
-      "value": "Phim hoạt hình The Fox and the Hound (Disney, 1981)"
+      "value": "Phim hoạt hình The Fox and the Hound (Disney, 1981), chuyển thể từ tiểu thuyết của Daniel P. Mannix (1967)"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Walt Disney Records; bản in tại Canada"
+      "label": "Nhà xuất bản",
+      "value": "Walt Disney Records, 1990; bản in tại Canada"
     },
     {
-      "label": "Năm",
-      "value": "1990"
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
+      "label": "Số trang",
+      "value": "24 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm, 24 trang, tranh lấy từ phim"
-    },
-    {
-      "label": "ISBN",
-      "value": "1-55723-019-6"
+      "value": "Sách bìa mềm, tranh lấy từ phim"
     }
   ],
-  "aboutText": "Disney Read-Along là dòng sách nhỏ Disney phát hành từ những năm 1970 đến 1990, vốn đi kèm băng cassette hoặc đĩa để bé vừa nghe vừa lật trang khi nghe tiếng chuông. Cuốn này kể lại phim The Fox and the Hound năm 1981 với tranh lấy thẳng từ phim. Bản Mama có là cuốn sách in năm 1990, không kèm băng, mẹ đọc cho con nghe là đủ.",
-  "hook": "Câu chuyện Disney kinh điển về một chú cáo và một chú chó săn làm bạn thân từ bé, rồi lớn lên vẫn giữ lời \"friends forever\".",
-  "story": "Bà Widow Tweed nhặt được một chú cáo con mồ côi và đặt tên là Tod. Ở nhà bên, ông thợ săn Amos có chú chó săn con Copper. Hai bạn nhỏ gặp nhau trong rừng và chơi thân suốt mùa hè. Rồi mùa đông đến, Copper được dạy đi săn, và khi trở về, cả hai phải trả lời một câu hỏi khó: cáo và chó săn có còn làm bạn được không?",
+  "aboutText": "Disney Read-Along là dòng sách nhỏ Disney phát hành từ thập niên 1970 đến 1990, vốn đi kèm băng cassette để bé vừa nghe vừa lật trang khi nghe tiếng chuông. Phim The Fox and the Hound năm 1981 là một trong những phim Disney cảm động nhất về tình bạn. Bản này không kèm băng, mẹ đọc cho con nghe là đủ.",
+  "hook": "Chú cáo con mồ côi Tod và chú chó săn con Copper chơi thân suốt mùa hè. Nhưng Copper được nuôi để đi săn cáo, và khi lớn lên, hai bạn phải trả lời câu hỏi: cáo và chó săn có còn làm bạn được không?",
+  "story": "Bà Widow Tweed nhặt được chú cáo con mồ côi và đặt tên là Tod, còn nhà bên, ông thợ săn Amos có chú chó săn con Copper. Hai bạn nhỏ gặp nhau trong rừng, chơi thân suốt mùa hè và hứa làm bạn mãi mãi. Mùa đông, Copper theo chủ đi học săn, và khi trở về, Copper phải đuổi theo Tod. Đến khi một con gấu lớn tấn công Copper và ông Amos, chính Tod lao vào cứu, và Copper đứng chắn cho Tod khỏi họng súng. Hai bạn sống ở hai nơi khác nhau, nhưng vẫn nhớ mãi tình bạn ngày bé.",
   "gives": [
-    "Một câu chuyện cảm động về tình bạn vượt qua khác biệt.",
-    "Gọi tên các con vật quen thuộc: fox, dog, cow, chicken.",
-    "Làm quen tiếng Anh hội thoại tự nhiên qua lời thoại nhân vật.",
-    "Mở đầu cho câu chuyện với con về bạn bè và lòng chung thủy."
+    "Câu văn đầy đủ, lời thoại tự nhiên, hợp để mẹ đọc to.",
+    "Từ vựng về con vật và mùa: fox, hound, farm, forest, winter, spring.",
+    "Tình bạn vượt qua khác biệt và lòng chung thủy với bạn."
   ],
   "keywords": [
     {

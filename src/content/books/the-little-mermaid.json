@@ -42,29 +42,32 @@
     },
     {
       "label": "Dựa theo",
-      "value": "Phim hoạt hình The Little Mermaid (Walt Disney Pictures, 1989)"
+      "value": "Phim hoạt hình The Little Mermaid (Walt Disney Pictures, 1989), từ truyện cổ của Hans Christian Andersen"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Disneyland/Vista Records and Tapes (Burbank, California, Mỹ)"
+      "label": "Nhà xuất bản",
+      "value": "Disneyland/Vista Records and Tapes (Burbank, California, Mỹ), 1990"
     },
     {
-      "label": "Năm",
-      "value": "1990"
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
+    },
+    {
+      "label": "Số trang",
+      "value": "24 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm khổ vuông, 24 trang, tranh màu lấy từ phim, in tại Mỹ"
+      "value": "Sách bìa mềm khổ vuông, tranh màu lấy từ phim"
     }
   ],
-  "aboutText": "Disney Storyteller là dòng sách kèm băng đọc của Disney cuối thập niên 1980, đầu 1990: băng có người kể chuyện, giọng nhân vật gốc trong phim và tiếng chuông báo lật trang. Cuốn The Little Mermaid này in năm 1990, ngay sau khi phim ra rạp. Câu văn dài và giàu từ vựng hơn sách tranh thường, hợp cho con đã đọc khá.",
-  "hook": "Câu chuyện nàng tiên cá Ariel kể lại đầy đủ theo phim Disney năm 1989, bản sách in năm 1990 với tranh màu đẹp lấy từ phim.",
-  "story": "Ariel là nàng tiên cá thích khám phá những con tàu đắm và sưu tầm đồ vật của loài người, dù vua cha cấm tiếp xúc với con người. Một đêm có pháo hoa trên biển, Ariel bơi lên và nhìn thấy hoàng tử Eric. Để được lên bờ, Ariel đổi giọng hát của mình lấy đôi chân. Nhưng khi gặp lại Eric, cô không nói được lời nào...",
+  "aboutText": "Disney Storyteller là dòng sách kèm băng đọc của Disney cuối thập niên 1980, đầu 1990, băng có người kể chuyện, giọng nhân vật gốc trong phim và tiếng chuông báo lật trang. Phim The Little Mermaid năm 1989 đoạt 2 giải Oscar về âm nhạc và mở ra thời kỳ phục hưng của phim hoạt hình Disney. Câu văn dài và giàu từ vựng hơn sách tranh thường, hợp cho con đã đọc khá.",
+  "hook": "Nàng tiên cá Ariel mê đồ vật của loài người và đem lòng thương hoàng tử Eric. Để được lên bờ, Ariel đổi giọng hát lấy đôi chân với mụ phù thủy biển Ursula.",
+  "story": "Ariel là nàng tiên cá thích khám phá tàu đắm và sưu tầm đồ vật của loài người, dù vua cha Triton cấm. Một đêm có bão, Ariel cứu hoàng tử Eric khỏi chìm tàu và đem lòng thương chàng. Ariel đổi giọng hát lấy đôi chân với mụ phù thủy Ursula, với điều kiện phải được Eric hôn trước khi mặt trời lặn ngày thứ ba. Ursula dùng giọng hát của Ariel để lừa Eric, nhưng Eric đã nhận ra và đánh bại mụ. Vua Triton hiểu tình cảm của con gái, ban cho Ariel đôi chân, và Ariel cưới hoàng tử Eric.",
   "gives": [
-    "Một câu chuyện kinh điển, con dễ hào hứng vì đã biết nhân vật qua phim.",
-    "Vốn từ phong phú về biển: ocean, ship, surface, grotto, seagull.",
-    "Nhiều lời thoại tự nhiên giữa các nhân vật, tập đọc diễn cảm.",
-    "Mở ra câu chuyện về ước mơ, sự vâng lời và cái giá của lựa chọn."
+    "Câu văn dài, giàu từ vựng, nhiều lời thoại để tập đọc diễn cảm.",
+    "Từ vựng về biển: ocean, ship, mermaid, treasure, voice, legs.",
+    "Ước mơ, sự dũng cảm, và hiểu rằng mỗi lựa chọn đều có cái giá của nó."
   ],
   "keywords": [
     {

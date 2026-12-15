@@ -46,30 +46,25 @@
       "value": "Cristina Ong"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Scholastic (Mỹ), ấn bản chỉ phát hành qua kênh trường học"
+      "label": "Nhà xuất bản",
+      "value": "Scholastic (Mỹ), ấn bản phát hành qua kênh trường học; từng in với tên The Little Engine That Could Let's Sing ABC"
     },
     {
-      "label": "Tên cũ",
-      "value": "Từng in với tên The Little Engine That Could Let's Sing ABC"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa mềm khổ vuông, tranh màu tràn trang đôi"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-0-439-31408-4"
     }
   ],
-  "aboutText": "The Little Engine That Could là câu chuyện cô tàu xanh nhỏ \"I think I can, I think I can\" mà trẻ em Mỹ nhiều thế hệ đều biết. Cuốn ABC Time mượn nhân vật đó để dạy bảng chữ cái: cô tàu chở đồ chơi đi qua rạp xiếc, sở thú, cửa hàng đồ chơi, và ở mỗi trang đôi con tìm đồ vật bắt đầu bằng chữ cái đang học.",
-  "hook": "Lên tàu cùng cô tàu xanh nhỏ đi qua 26 chữ cái: mỗi trang đôi là một cảnh đầy màu sắc để con đi tìm đồ vật bắt đầu bằng A, B, C...",
-  "story": "Cô tàu xanh nhỏ \"chug-chug\" chở chú hề, gấu bông và búp bê đi khắp vùng quê. Ở rạp xiếc, con tìm chú hề cho chữ C và chú chó cho chữ D. Ở sở thú, có sư tử cho L và chú khỉ đu cây cho M. Cuối hành trình là cửa hàng đồ chơi với đàn xylophone, yo-yo và chú ngựa vằn cho X, Y, Z. Mỗi trang có một câu thơ ngắn gợi ý đồ cần tìm.",
+  "aboutText": "The Little Engine That Could là câu chuyện cô tàu xanh nhỏ cố gắng kéo đoàn tàu đồ chơi qua núi với câu \"I think I can, I think I can\", được trẻ em Mỹ yêu thích gần 100 năm. Cuốn ABC Time mượn nhân vật đó để dạy bảng chữ cái: cô tàu đi qua rạp xiếc, sở thú, cửa hàng đồ chơi, và ở mỗi trang đôi con tìm đồ vật bắt đầu bằng chữ cái đang học.",
+  "hook": "Cô tàu xanh nhỏ \"chug-chug\" chở chú hề, gấu bông và búp bê đi qua rạp xiếc, sở thú và cửa hàng đồ chơi. Ở mỗi trang, con đi tìm đồ vật cho từng chữ cái từ A đến Z.",
+  "story": "Cô tàu xanh nhỏ \"chug-chug\" chở chú hề, gấu bông và búp bê đi khắp vùng quê. Ở rạp xiếc, con tìm chú hề cho chữ C và chú chó cho chữ D. Ở sở thú có sư tử cho chữ L và chú khỉ đu cây cho chữ M. Cuối hành trình là cửa hàng đồ chơi với đàn xylophone, yo-yo và chú ngựa vằn cho X, Y, Z, và cô tàu đã đi trọn bảng chữ cái.",
   "gives": [
-    "Học 26 chữ cái kèm một từ tiếng Anh cho mỗi chữ.",
-    "Trò chơi tìm đồ trong tranh giúp con quan sát và tập trung.",
     "Thơ có vần ngắn, mẹ đọc nghe vui tai, con dễ thuộc.",
-    "Từ vựng đa dạng: circus, clown, dog, lion, monkey, xylophone, yo-yo, zebra."
+    "26 chữ cái, mỗi chữ một từ: clown, dog, lion, monkey, xylophone, zebra.",
+    "Trò tìm đồ trong tranh rèn quan sát và tập trung."
   ],
   "keywords": [
     {

@@ -40,7 +40,7 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Dora the Explorer (Nick Jr.)"
+      "value": "Dora the Explorer (Nick Jr.), cuốn số 4 trong bộ truyện tranh Dora"
     },
     {
       "label": "Tác giả",
@@ -52,21 +52,28 @@
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Simon Spotlight/Nick Jr., Simon & Schuster, New York (2003)"
+      "value": "Simon Spotlight/Nick Jr., Simon & Schuster, New York, 2003"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
+    },
+    {
+      "label": "Số trang",
+      "value": "24 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách tranh bìa mềm khổ vuông, 24 trang, bản thuộc bộ sách đóng gói"
+      "value": "Sách tranh bìa mềm khổ vuông, bản thuộc bộ sách đóng gói"
     }
   ],
-  "aboutText": "Dora the Explorer là bộ phim hoạt hình nổi tiếng của kênh Nick Jr., nơi cô bé Dora rủ các bạn nhỏ cùng tham gia hành trình bằng những câu hỏi tương tác. Cuốn này giới thiệu Diego, anh họ của Dora, người nói chuyện được với động vật và chuyên đi cứu thú gặp nạn. Truyện xen lẫn vài từ tiếng Tây Ban Nha như ¡Hola!, ¡Vámonos!, rất vui tai.",
-  "hook": "Dora gặp anh họ Diego, cậu bé nói chuyện được với động vật. Baby Jaguar đang gặp nguy ở thác nước, và con được mời cùng đi giải cứu!",
-  "story": "Dora và khỉ Boots đến Trung tâm Cứu hộ Động vật của Diego. Bỗng có tiếng kêu cứu: Baby Jaguar sắp rơi xuống thác nước! Bản đồ Map chỉ đường: phải đi qua rừng mưa, qua hang động rồi mới tới thác. Cả nhóm đi dây trượt trên ngọn cây, tìm sáu bậc thang bị mất, rồi cưỡi chim kền kền bay tới thác. Cuối cùng Baby Jaguar được cứu và cả gia đình báo đốm lại đoàn tụ.",
+  "aboutText": "Dora the Explorer là phim hoạt hình nổi tiếng của kênh Nick Jr., nơi cô bé Dora rủ các bạn nhỏ cùng tham gia hành trình bằng những câu hỏi tương tác. Meet Diego! kể lại tập phim năm 2003 lần đầu giới thiệu Diego, anh họ của Dora, cậu bé nói chuyện được với động vật. Diego được yêu thích đến mức có hẳn phim riêng Go, Diego, Go! từ năm 2005.",
+  "hook": "Dora và Boots đến Trung tâm Cứu hộ Động vật làm quen anh họ Diego, cậu bé nói chuyện được với động vật. Vừa tới nơi thì có tiếng kêu cứu: Baby Jaguar sắp rơi xuống thác nước!",
+  "story": "Dora và khỉ Boots đến Trung tâm Cứu hộ Động vật của Diego. Bỗng có tiếng kêu cứu: Baby Jaguar sắp rơi xuống thác nước. Bản đồ Map chỉ đường: phải đi qua rừng mưa, qua hang động rồi mới tới thác. Cả nhóm đi dây trượt trên ngọn cây, tìm sáu bậc thang bị mất, rồi cưỡi chim kền kền bay tới thác. Baby Jaguar được cứu kịp lúc và cả gia đình báo đốm lại đoàn tụ.",
   "gives": [
-    "Câu chuyện tương tác: nhân vật hỏi, con trả lời, giúp con chủ động nói tiếng Anh.",
-    "Học tên các con vật và cảnh rừng nhiệt đới.",
-    "Rèn kỹ năng đếm, tìm đồ vật và đọc bản đồ đơn giản.",
-    "Bài học về lòng tốt và giúp đỡ động vật."
+    "Truyện tương tác: nhân vật hỏi, con trả lời, giúp con chủ động nói tiếng Anh.",
+    "Từ vựng rừng nhiệt đới và cứu hộ: rescue, jaguar, waterfall, rain forest, cave.",
+    "Biết yêu thương và giúp đỡ động vật, cùng rèn đếm số và đọc bản đồ đơn giản."
   ],
   "keywords": [
     {

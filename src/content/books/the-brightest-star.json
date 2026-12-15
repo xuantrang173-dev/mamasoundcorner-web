@@ -44,21 +44,24 @@
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Scholastic Inc., bản phát hành qua câu lạc bộ sách của Scholastic"
+      "value": "Scholastic Inc., phát hành qua câu lạc bộ sách của Scholastic"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa cứng khổ vuông, đầu sách có trang \"A Note to Parents\" gợi ý kỹ năng giải quyết vấn đề"
     }
   ],
-  "aboutText": "Dora the Explorer Book Club là bộ sách bìa cứng Scholastic làm riêng cho câu lạc bộ đọc sách ở Mỹ. Mỗi cuốn tập trung vào một kỹ năng học tập; cuốn này là problem solving (giải quyết vấn đề). Truyện dài hơn sách tranh thường, nhiều hội thoại, xen vài từ tiếng Tây Ban Nha.",
-  "hook": "Bố mẹ Dora đang chuẩn bị một bữa tiệc lớn. Dora muốn có một món quà bất ngờ: bắt ngôi sao sáng nhất trên núi Star Mountain! Cùng Dora và Boots leo đồi, vượt sông và tìm ngôi sao Luz.",
-  "story": "Một buổi chiều nắng đẹp, bố mẹ Dora chuẩn bị cho bữa tiệc lớn. Dora và Boots cũng có kế hoạch riêng: lên Star Mountain bắt Luz, ngôi sao sáng nhất và là bạn thân của Dora, làm quà bất ngờ cho tối nay. Hai bạn vượt qua ba ngọn đồi, nhờ đàn rái cá giúp qua sông, rồi tìm được Luz. Tối đó ở nhà Dora, khi bữa tiệc bắt đầu, Luz tỏa sáng rực rỡ làm cả nhà bất ngờ.",
+  "aboutText": "Dora the Explorer là phim hoạt hình của kênh Nick Jr. (2000–2019), nơi cô bé Dora rủ các bạn nhỏ cùng tham gia hành trình bằng những câu hỏi tương tác. Bộ Book Club là sách bìa cứng Scholastic làm riêng cho câu lạc bộ đọc sách ở Mỹ, mỗi cuốn gắn với một kỹ năng học tập, cuốn này là giải quyết vấn đề (problem solving).",
+  "hook": "Bố mẹ Dora chuẩn bị bữa tiệc lớn, còn Dora và Boots muốn có một món quà bất ngờ: lên núi Star Mountain tìm Luz, ngôi sao sáng nhất và là bạn thân của Dora.",
+  "story": "Một buổi chiều nắng đẹp, bố mẹ Dora chuẩn bị cho bữa tiệc lớn. Dora và Boots cũng có kế hoạch riêng: lên Star Mountain tìm Luz, ngôi sao sáng nhất, để làm quà bất ngờ cho tối nay. Hai bạn vượt qua ba ngọn đồi, nhờ đàn rái cá giúp qua sông, rồi tìm được Luz. Tối đó, khi bữa tiệc bắt đầu, Luz tỏa sáng rực rỡ trên bầu trời làm cả nhà bất ngờ.",
   "gives": [
-    "Rèn kỹ năng giải quyết vấn đề: lên kế hoạch, vượt từng chặng đường.",
-    "Từ so sánh hơn nhất rất tự nhiên: high, higher, the highest; bright, the brightest.",
-    "Truyện dài vừa phải, nhiều hội thoại, hợp để đọc to.",
-    "Bài học về tình bạn và niềm vui tặng quà cho gia đình."
+    "Truyện nhiều hội thoại và câu hỏi tương tác, hợp để mẹ đọc to.",
+    "So sánh hơn nhất rất tự nhiên: high, higher, the highest; the brightest star.",
+    "Rèn kỹ năng giải quyết vấn đề: lên kế hoạch và vượt từng chặng."
   ],
   "keywords": [
     {

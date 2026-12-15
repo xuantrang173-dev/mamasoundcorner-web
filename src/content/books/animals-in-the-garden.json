@@ -38,45 +38,40 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Pebble Books, bộ Gardens (4 cuốn)"
+      "value": "Pebble Books, bộ Gardens gồm 4 cuốn (All Kinds of Gardens, Animals in the Garden, Growing a Garden, Tools for the Garden)"
     },
     {
       "label": "Tác giả",
-      "value": "Mari Schuh"
+      "value": "Mari Schuh, tác giả nhiều sách khoa học cho trẻ mới tập đọc"
     },
     {
       "label": "Cố vấn nội dung",
-      "value": "Gail Saunders-Smith, PhD"
+      "value": "Gail Saunders-Smith, PhD, chuyên gia đọc viết"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Capstone Press (Mỹ)"
-    },
-    {
-      "label": "Năm",
-      "value": "2010"
-    },
-    {
-      "label": "Định dạng",
-      "value": "Sách bìa mềm, 24 trang, ảnh chụp thật, có mục lục, bảng từ và chỉ mục"
+      "label": "Nhà xuất bản",
+      "value": "Capstone Press (Mỹ), 2010"
     },
     {
       "label": "Trình độ đọc",
-      "value": "Mẫu giáo đến lớp 1 (RL K-1)"
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
-      "label": "ISBN",
-      "value": "978-1-4296-6306-9"
+      "label": "Số trang",
+      "value": "24 trang"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách bìa mềm, ảnh chụp thật, có mục lục, bảng từ (Glossary) và chỉ mục (Index)"
     }
   ],
-  "aboutText": "Pebble là dòng sách khoa học cho trẻ mới tập đọc của Capstone, nhà xuất bản sách giáo dục lớn ở Mỹ, thường gặp trong thư viện trường tiểu học. Mỗi trang một ảnh chụp thật bên trái, vài câu ngắn bên phải, lặp lại từ khóa để con dễ đọc. Cuốn này nằm trong bộ Gardens, cùng All Kinds of Gardens, Growing a Garden và Tools for the Garden.",
-  "hook": "Một cuốn sách khoa học đầu đời bằng ảnh thật: thỏ, bọ rùa, ong và những con vật sống trong khu vườn, mỗi trang chỉ vài câu ngắn để con tự đọc.",
-  "story": "Khu vườn đầy sự sống. Có những con vật ăn mất cây trồng, như thỏ đi tìm rau diếp và cà rốt để gặm. Có những con vật giúp vườn lớn lên: bọ rùa ăn rệp hại cây, ong mang phấn hoa từ bông này sang bông khác để hoa kết hạt. Cuối sách là những con vật coi khu vườn là nhà, kèm bảng từ giải nghĩa cho con.",
+  "aboutText": "Pebble là dòng sách khoa học cho trẻ mới tập đọc của Capstone, nhà xuất bản sách giáo dục lớn ở Mỹ, rất hay gặp trong thư viện trường tiểu học. Mỗi trang đôi gồm một ảnh chụp thật và vài câu ngắn có từ lặp lại. Bộ Gardens được Quỹ Nông nghiệp Mỹ (American Farm Bureau Foundation for Agriculture) giới thiệu cho học sinh từ mầm non đến lớp 3.",
+  "hook": "Khu vườn đầy những con vật nhỏ: thỏ lén gặm cà rốt, bọ rùa ăn sâu rệp, ong chở phấn hoa, và bao bạn nhỏ khác coi khu vườn là nhà. Ảnh chụp thật, mỗi trang vài câu ngắn.",
+  "story": "Đây là sách khoa học, không có cốt truyện. Sách mở đầu bằng ý khu vườn đầy sự sống, rồi chia các con vật thành ba nhóm. Nhóm thứ nhất ăn mất cây trồng, như thỏ đi tìm rau diếp và cà rốt. Nhóm thứ hai giúp vườn lớn lên: bọ rùa ăn rệp hại cây, ong mang phấn hoa từ bông này sang bông khác để hoa kết hạt. Nhóm cuối là những con vật sống ngay trong vườn, và sách khép lại bằng bảng từ, chỉ mục cho con tra cứu.",
   "gives": [
-    "Gọi tên các con vật trong vườn bằng tiếng Anh qua ảnh chụp thật.",
-    "Hiểu ý khoa học đơn giản: con nào hại cây, con nào giúp cây.",
-    "Tập đọc câu ngắn có từ lặp lại, hợp với bé mới bắt đầu tự đọc.",
-    "Làm quen cách đọc sách thông tin: mục lục, bảng từ (Glossary), chỉ mục (Index)."
+    "Sách tập đọc khoa học: câu ngắn, từ lặp lại, ảnh thật dễ hiểu.",
+    "Từ vựng về khu vườn và con vật nhỏ: garden, rabbit, ladybug, bee, seed.",
+    "Hiểu ý khoa học đơn giản: con nào hại cây, con nào giúp cây, và cách đọc một cuốn sách thông tin."
   ],
   "keywords": [
     {
@@ -100,9 +95,9 @@
       "vi": "con ong"
     },
     {
-      "word": "flower",
-      "ipa": "/ˈflaʊ.ɚ/",
-      "vi": "bông hoa"
+      "word": "pollen",
+      "ipa": "/ˈpɑː.lən/",
+      "vi": "phấn hoa"
     },
     {
       "word": "carrot",
@@ -120,17 +115,17 @@
       "vi": "lớn lên, mọc"
     }
   ],
-  "sound": "\"Garden\" theo giọng Mỹ có âm /r/ cuộn nhẹ sau \"a\": GAR-dən, âm cuối nhẹ gần như \"đn\", không đọc rõ thành \"ga-đen\".",
+  "sound": "\"Garden\" giọng Mỹ có âm /r/ cong lưỡi sau \"a\": GAR-dn, âm cuối nhẹ, không đọc thành \"ga-đen\". \"Bee\" là /iː/ dài, kéo hơi lâu hơn \"i\" tiếng Việt.",
   "questions": [
     {
       "en": "What animal is this?",
-      "ipa": "/wʌt ˈæn.ɪ.məl ɪz ðɪs/",
+      "ipa": "/wʌt ˈæn.ə.məl ɪz ðɪs/",
       "vi": "Đây là con gì?"
     },
     {
-      "en": "What do rabbits like to eat?",
-      "ipa": "/wʌt duː ˈræb.ɪts laɪk tə iːt/",
-      "vi": "Thỏ thích ăn gì?"
+      "en": "What do rabbits eat in the garden?",
+      "ipa": "/wʌt duː ˈræb.ɪts iːt ɪn ðə ˈɡɑːr.dən/",
+      "vi": "Thỏ ăn gì trong vườn?"
     },
     {
       "en": "How do bees help flowers?",
@@ -138,24 +133,29 @@
       "vi": "Ong giúp hoa thế nào?"
     },
     {
-      "en": "How many spots does the ladybug have?",
-      "ipa": "/haʊ ˈmen.i spɑːts dʌz ðə ˈleɪ.di.bʌɡ hæv/",
-      "vi": "Bọ rùa có mấy chấm?"
+      "en": "Is a ladybug a helper or a pest?",
+      "ipa": "/ɪz ə ˈleɪ.di.bʌɡ ə ˈhel.pɚ ɔːr ə pest/",
+      "vi": "Bọ rùa giúp vườn hay hại vườn?"
+    },
+    {
+      "en": "What animals live near your home?",
+      "ipa": "/wʌt ˈæn.ə.məlz lɪv nɪr jʊr hoʊm/",
+      "vi": "Gần nhà mình có những con vật nào?"
     }
   ],
   "byAge": [
     {
       "age": "3–5 tuổi",
-      "how": "Mẹ chỉ ảnh, gọi tên rabbit, ladybug, bee, flower. Đọc một câu ngắn mỗi trang và hỏi \"What animal is this?\"."
+      "how": "Mẹ chỉ ảnh, gọi tên rabbit, ladybug, bee, flower, đọc một câu ngắn mỗi trang và hỏi \"What animal is this?\"."
     },
     {
       "age": "6–8 tuổi",
-      "how": "Cho con tự đọc từng trang, mẹ giúp các từ khó như creatures, aphids, pollen. Cuối sách cùng con tra bảng Glossary."
+      "how": "Con tự đọc từng trang, mẹ giúp các từ khó như aphids, pollen. Đọc xong cùng con tra bảng Glossary và Index cuối sách."
     }
   ],
   "activities": [
     "Đi dạo công viên hoặc ban công, tìm và gọi tên con vật nhỏ: ant, bee, butterfly, ladybug.",
     "Gieo vài hạt đậu vào cốc đất, mỗi ngày cùng con nói \"It's growing!\".",
-    "Chơi chia nhóm: mẹ nói tên con vật, con trả lời \"helper\" (giúp vườn) hay \"pest\" (hại vườn)."
+    "Chơi chia nhóm: mẹ nói tên con vật, con trả lời \"helper\" hay \"pest\"."
   ]
 }

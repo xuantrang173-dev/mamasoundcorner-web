@@ -45,30 +45,25 @@
       "value": "Sanja Rešček"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Little Simon, Simon & Schuster (New York, Mỹ)"
+      "label": "Nhà xuất bản",
+      "value": "Little Simon, Simon & Schuster (New York, Mỹ), 2016; bản này in tháng 10/2019"
     },
     {
-      "label": "Năm",
-      "value": "Xuất bản lần đầu 2016; bản này in tháng 10/2019"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa cứng khổ vuông nhỏ, ấn bản đặc biệt in cho chương trình Kohl's Cares"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-1-5344-8495-7"
     }
   ],
-  "aboutText": "Jeffrey Burton và họa sĩ Sanja Rešček có cả một loạt sách nhỏ viết lại lời bài hát thiếu nhi quen thuộc theo từng dịp lễ, như The Itsy Bitsy Pumpkin, The Itsy Bitsy Snowman. Cuốn này hát theo giai điệu Itsy Bitsy Spider nhưng nhân vật là chú thỏ con chuẩn bị Lễ Phục Sinh. Bản Mama có là ấn bản bìa cứng in riêng cho chương trình từ thiện Kohl's Cares ở Mỹ.",
-  "hook": "Một cuốn sách để hát chứ không chỉ để đọc: lời mới theo giai điệu Itsy Bitsy Spider, kể chuyện chú thỏ con đi chuẩn bị giỏ trứng Phục Sinh cho bạn bè.",
-  "story": "Chú thỏ con xách giỏ nhảy lên con đường mòn trên đồi. Chú cùng cáo, chim, nhím trải tấm bản đồ ra, đánh dấu từng chỗ vì chú đang lên kế hoạch cho ngày Lễ Phục Sinh. Cả cuốn sách giữ nhịp bài hát quen thuộc, nên mẹ có thể vừa lật trang vừa hát cho con nghe.",
+  "aboutText": "Jeffrey Burton và họa sĩ Sanja Rešček có cả một loạt sách nhỏ viết lời mới cho bài hát thiếu nhi quen thuộc theo từng dịp lễ, như The Itsy Bitsy Pumpkin, The Itsy Bitsy Snowman. Cuốn này hát theo giai điệu Itsy Bitsy Spider, kể về chú thỏ con đi phát kẹo Phục Sinh. Bản Trang có là ấn bản in riêng cho chương trình từ thiện Kohl's Cares ở Mỹ.",
+  "hook": "Chú thỏ trắng nhỏ nhảy khắp làng đi phát kẹo Phục Sinh thì làm đổ cả giỏ. Nhím, cáo, chuột và đàn chim xúm lại giúp, và cả cuốn sách hát được theo giai điệu Itsy Bitsy Spider.",
+  "story": "Chú thỏ trắng nhỏ xách giỏ nhảy khắp ngôi làng màu phấn để phát kẹo và quà Phục Sinh, nhưng làm đổ cả giỏ. Các bạn nhím, cáo, chuột và đàn chim xúm lại nhặt kẹo giúp, cùng trải bản đồ ra chia nhau giấu trứng ở từng chỗ. Xong việc, cả nhóm bay đi trên khinh khí cầu, còn các con vật trong làng ùa ra đi tìm quà. Cả cuốn sách giữ nhịp bài hát quen thuộc, mẹ có thể vừa lật trang vừa hát cho con nghe.",
   "gives": [
-    "Học tiếng Anh qua giai điệu con có thể đã biết, nhớ nhanh hơn đọc thường.",
-    "Làm quen từ vựng mùa xuân và Lễ Phục Sinh: bunny, basket, egg, candy.",
-    "Nghe và lặp lại cụm từ nhịp nhàng \"itsy bitsy\", tập phát âm vui vẻ.",
-    "Tranh màu tươi sáng, nhân vật dễ thương, hợp đọc trước giờ ngủ."
+    "Lời hát theo giai điệu Itsy Bitsy Spider, con nhớ từ nhanh hơn đọc thường.",
+    "Từ vựng mùa xuân và Lễ Phục Sinh: bunny, basket, egg, candy, hop.",
+    "Bạn bè giúp nhau khi gặp sự cố, và niềm vui khi cùng chuẩn bị quà."
   ],
   "keywords": [
     {

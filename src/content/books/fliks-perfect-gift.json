@@ -43,26 +43,29 @@
       "value": "Disney's First Readers, Level 2 (bản Book Club Edition của Grolier)"
     },
     {
-      "label": "Phim gốc",
-      "value": "A Bug's Life (Thung lũng kiến) của Disney Pixar"
-    },
-    {
-      "label": "Định dạng",
-      "value": "Sách tập đọc bìa cứng, đầu sách có \"A Note to Parents\", cuối sách có trang câu hỏi \"After-Reading Fun\""
+      "label": "Dựa theo",
+      "value": "Phim A Bug's Life (Thung lũng kiến) của Disney Pixar, 1998"
     },
     {
       "label": "Biên soạn",
       "value": "Có lời khuyên của Patricia Koppman, cựu Chủ tịch Hiệp hội Đọc Quốc tế (International Reading Association)"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách tập đọc bìa cứng, đầu sách có \"A Note to Parents\", cuối sách có trang câu hỏi \"After-Reading Fun\""
     }
   ],
-  "aboutText": "Disney's First Readers là bộ sách tập đọc chia 3 cấp độ, kể chuyện bằng nhân vật Disney quen thuộc. Level 2 có câu dài hơn một chút và nhiều từ mới hơn, dành cho bé đã đọc được câu đơn giản. Cuối sách có câu hỏi đọc hiểu để ba mẹ trò chuyện cùng con.",
-  "hook": "Hôm nay là sinh nhật công chúa Atta. Chú kiến Flik muốn tìm một món quà thật hoàn hảo, nhưng tìm mãi chẳng thấy gì vừa ý. Món quà nào mới là quà hoàn hảo nhất?",
-  "story": "Flik muốn tặng Atta một món quà sinh nhật thật đặc biệt. Flik tìm trên cao, tìm dưới thấp, nhưng tìm quà hoàn hảo thật khó! Flik còn bị một chú châu chấu khổng lồ dọa và bị gió cuốn bay \"WHOOSH!\". Cuối cùng Flik mang về một bông hoa cúc nhỏ. \"Is it for me?\" Atta hỏi. Atta nhìn bông hoa rồi mỉm cười: món quà giản dị làm bằng tấm lòng mới là quà hoàn hảo nhất.",
+  "aboutText": "Disney's First Readers là bộ sách tập đọc cuối thập niên 1990, chia 3 cấp độ và kể chuyện bằng nhân vật Disney quen thuộc. Level 2 có câu dài hơn và nhiều từ mới hơn, dành cho bé đã đọc được câu đơn giản. Đầu sách có lời khuyên cho ba mẹ, cuối sách có câu hỏi đọc hiểu.",
+  "hook": "Sắp đến sinh nhật công chúa Atta, chú kiến Flik muốn tặng một món quà thật hoàn hảo. Flik tìm trên cao, tìm dưới thấp, gặp cả châu chấu khổng lồ và bị gió cuốn bay.",
+  "story": "Flik muốn tặng công chúa Atta một món quà sinh nhật thật đặc biệt. Flik tìm trên cao, tìm dưới thấp, nhưng tìm quà hoàn hảo thật khó. Trên đường đi, Flik còn bị một chú châu chấu khổng lồ dọa và bị gió cuốn bay \"WHOOSH!\". Cuối cùng Flik mang về một bông hoa cúc nhỏ, Atta mỉm cười, vì món quà giản dị làm bằng tấm lòng mới là quà hoàn hảo nhất.",
   "gives": [
-    "Sách tập đọc có cấp độ rõ ràng, hợp cho bé đang tự đọc.",
-    "Bài học: món quà quý nhất là món quà làm bằng tấm lòng.",
-    "Câu hỏi đọc hiểu cuối sách giúp ba mẹ kiểm tra con hiểu bài.",
-    "Từ đối nghĩa dễ nhớ: high, low; big, small."
+    "Sách tập đọc có cấp độ, có câu hỏi đọc hiểu cuối sách.",
+    "Từ vựng và từ trái nghĩa dễ nhớ: gift, birthday, high và low, big và small.",
+    "Món quà quý nhất là món quà làm bằng tấm lòng."
   ],
   "keywords": [
     {

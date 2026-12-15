@@ -40,33 +40,40 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Henry and Mudge, cuốn thứ tư (The Fourth Book of Their Adventures)"
+      "value": "Henry and Mudge, cuốn thứ 4 trong 28 cuốn (1987–2007)"
     },
     {
       "label": "Tác giả",
-      "value": "Cynthia Rylant"
+      "value": "Cynthia Rylant, huy chương Newbery 1993 với Missing May"
     },
     {
       "label": "Minh họa",
-      "value": "Suçie Stevenson"
+      "value": "Suçie Stevenson (vẽ cả bộ Henry and Mudge)"
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Bradbury Press, New York (1987)"
+      "value": "Bradbury Press, New York, 1987; nay in lại trong dòng Ready-to-Read Level 2 của Simon & Schuster"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
+      "label": "Số trang",
+      "value": "48 trang, 3 chương, khoảng 940 từ (đọc to chừng 8 phút)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa cứng, chia 3 chương ngắn, chữ to, câu ngắn cho bé mới tự đọc"
+      "value": "Sách bìa cứng, tranh màu nước, chữ to"
     }
   ],
-  "aboutText": "Henry and Mudge là bộ sách tập đọc kinh điển của Mỹ, kể về cậu bé Henry và chú chó Mudge to đùng nặng 82 ký. Cynthia Rylant là tác giả từng đoạt huy chương Newbery, viết câu rất ngắn mà ấm áp, rất hợp cho bé bắt đầu tự đọc. Mỗi cuốn chia thành vài chương nhỏ, đọc xong một chương con đã thấy mình đọc được \"sách chương\" như anh chị.",
-  "hook": "Mùa thu đến, tai Henry đỏ ửng vì gió lạnh còn tai Mudge thì lật ngược ra ngoài. Hai bạn cùng nhau đón Halloween, nghe chuyện ma đôi giày đi tìm chân, và trốn bà dì Sally nói nhiều nhất thế giới.",
-  "story": "Henry mặc áo khoác, còn Mudge thì mọc thêm lông. Hai bạn thích nhất là được ở bên nhau, nhảy vào đống lá vàng. Đêm Halloween, mẹ Henry kể chuyện về một đôi giày đỏ chỉ ra đường vào ban đêm để đi tìm chân của mình, khiến Mudge sợ run. Rồi đến Lễ Tạ ơn, dì Sally tới chơi và nói, nói, nói mãi không ngừng. Henry và Mudge phải trốn ra sân sau, chờ dì nói xong mới dám vào nhà.",
+  "aboutText": "Henry and Mudge là bộ sách tập đọc kinh điển của Mỹ về cậu bé Henry và chú chó ngao Anh Mudge nặng hơn 80 ký. Bộ sách nằm trong danh sách ALA Notable Children's Books, và một cuốn trong bộ từng đoạt giải Geisel 2006, giải lớn nhất của Mỹ cho sách tập đọc. Under the Yellow Moon là cuốn về mùa thu, thường được giáo viên Mỹ đọc cùng lớp 1 vào dịp Halloween và Lễ Tạ ơn.",
+  "hook": "Mùa thu của Henry và chú chó khổng lồ Mudge: hai bạn nhảy vào đống lá vàng, run rẩy nghe mẹ kể chuyện ma đôi giày đi tìm chân đêm Halloween, rồi đón Lễ Tạ ơn cùng dì Sally, người Henry sợ sẽ ghét Mudge.",
+  "story": "Mùa thu, Henry và chú chó Mudge thích nhất là được ở bên nhau. Đêm Halloween, mẹ kể chuyện ma về đôi giày đỏ đi tìm chân. Henry vốn sợ nhưng giả vờ thích, rồi hóa ra Mudge còn sợ hơn, răng va lách cách, khiến Henry phải ôm dỗ bạn. Lễ Tạ ơn, dì Sally nói nhiều đến chơi. Henry sợ dì ghét Mudge, nhưng dì lại quý Mudge ngay, và Henry thấy mình có thêm một điều để biết ơn.",
   "gives": [
-    "Sách chương đầu tiên cho bé mới tự đọc: câu ngắn, từ lặp lại, chữ to.",
-    "Từ vựng về mùa thu và các ngày lễ: fall, leaves, Halloween, Thanksgiving.",
-    "Tình bạn ấm áp giữa con và thú cưng, dạy con nói ra nỗi sợ và an ủi bạn.",
-    "Chất lượng văn chương cao: tác giả từng đoạt huy chương Newbery."
+    "Sách tập đọc 3 chương ngắn, câu ngắn, từ lặp lại.",
+    "Từ vựng mùa thu và ngày lễ: fall, leaves, Halloween, Thanksgiving.",
+    "Ai cũng có lúc sợ, và đừng vội đánh giá người khác qua ấn tượng đầu."
   ],
   "keywords": [
     {
@@ -85,14 +92,9 @@
       "vi": "mặt trăng"
     },
     {
-      "word": "coat",
-      "ipa": "/koʊt/",
-      "vi": "áo khoác"
-    },
-    {
-      "word": "ears",
-      "ipa": "/ɪrz/",
-      "vi": "đôi tai"
+      "word": "ghost story",
+      "ipa": "/ɡoʊst ˈstɔːr.i/",
+      "vi": "chuyện ma"
     },
     {
       "word": "shoes",
@@ -105,47 +107,57 @@
       "vi": "sợ hãi"
     },
     {
-      "word": "kitchen",
-      "ipa": "/ˈkɪtʃ.ən/",
-      "vi": "nhà bếp"
+      "word": "aunt",
+      "ipa": "/ænt/",
+      "vi": "cô, dì"
+    },
+    {
+      "word": "thankful",
+      "ipa": "/ˈθæŋk.fəl/",
+      "vi": "biết ơn"
     }
   ],
-  "sound": "\"Fall\" giọng Mỹ đọc /fɑːl/, miệng mở rộng như \"pha-l\", không tròn môi như giọng Anh. Người Mỹ gọi mùa thu là \"fall\" vì đây là mùa lá rơi.",
+  "sound": "\"Thankful\" bắt đầu bằng âm /θ/: đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi ra, không đọc thành \"t\" hay \"th\" kiểu tiếng Việt. \"Fall\" giọng Mỹ đọc /fɑːl/, miệng mở rộng, nhớ đọc rõ âm /l/ cuối.",
   "questions": [
     {
-      "en": "What color are Henry's ears?",
-      "ipa": "/wʌt ˈkʌl.ɚ ɑːr ˈhen.riz ɪrz/",
-      "vi": "Tai Henry màu gì?"
+      "en": "What do Henry and Mudge like in the fall?",
+      "ipa": "/wʌt duː ˈhen.ri ænd mʌdʒ laɪk ɪn ðə fɑːl/",
+      "vi": "Henry và Mudge thích gì vào mùa thu?"
     },
     {
-      "en": "Do you like jumping in leaves?",
-      "ipa": "/duː juː laɪk ˈdʒʌm.pɪŋ ɪn liːvz/",
-      "vi": "Con có thích nhảy vào đống lá không?"
+      "en": "What were the shoes looking for?",
+      "ipa": "/wʌt wɝː ðə ʃuːz ˈlʊk.ɪŋ fɔːr/",
+      "vi": "Đôi giày đi tìm cái gì?"
     },
     {
-      "en": "Where did the shoes go at night?",
-      "ipa": "/wer dɪd ðə ʃuːz ɡoʊ æt naɪt/",
-      "vi": "Đôi giày đi đâu vào ban đêm?"
+      "en": "Who was more scared, Henry or Mudge?",
+      "ipa": "/huː wʌz mɔːr skerd ˈhen.ri ɔːr mʌdʒ/",
+      "vi": "Ai sợ hơn, Henry hay Mudge?"
     },
     {
-      "en": "What makes you scared?",
-      "ipa": "/wʌt meɪks juː skerd/",
-      "vi": "Điều gì làm con sợ?"
+      "en": "Did Aunt Sally like Mudge?",
+      "ipa": "/dɪd ænt ˈsæl.i laɪk mʌdʒ/",
+      "vi": "Dì Sally có quý Mudge không?"
+    },
+    {
+      "en": "What are you thankful for?",
+      "ipa": "/wʌt ɑːr juː ˈθæŋk.fəl fɔːr/",
+      "vi": "Con biết ơn điều gì?"
     }
   ],
   "byAge": [
     {
       "age": "3–5 tuổi",
-      "how": "Mẹ đọc từng chương ngắn trước giờ ngủ, cho con chỉ vào tranh: tai đỏ, lá vàng, mặt trăng, đôi giày."
+      "how": "Mẹ đọc mỗi tối một chương, cho con chỉ tranh: lá vàng, đôi giày đỏ, mặt trăng. Đến đoạn răng Mudge va lách cách, mẹ gõ nhẹ răng cho con đoán tiếng gì."
     },
     {
       "age": "6–8 tuổi",
-      "how": "Con tự đọc mỗi ngày một chương, mẹ hỏi lại vài câu bằng tiếng Anh. Đọc xong có thể tìm các cuốn khác cùng bộ Henry and Mudge."
+      "how": "Con tự đọc từng chương, mẹ hỏi lại bằng tiếng Anh. Đọc xong hỏi con: Henry đoán sai điều gì về dì Sally?"
     }
   ],
   "activities": [
-    "Đi nhặt lá rụng, xếp thành hình con chó Mudge và viết chữ \"fall\" bên cạnh.",
-    "Kể một câu chuyện ma vui (không đáng sợ) bằng tiếng Anh với một đồ vật trong nhà, như đôi dép của bố.",
-    "Chơi trò \"talking and talking\": ai nói một câu tiếng Anh dài nhất mà không vấp sẽ thắng."
+    "Nhặt lá rụng, cùng con đếm và gọi màu bằng tiếng Anh: red, yellow, orange, brown.",
+    "Mẹ con thay nhau kể một chuyện ma vui (không đáng sợ) về một đồ vật trong nhà, như đôi dép của bố đi tìm chân.",
+    "Làm cây biết ơn: mỗi chiếc lá giấy con viết hoặc vẽ một điều con biết ơn, kèm câu \"I am thankful for...\"."
   ]
 }

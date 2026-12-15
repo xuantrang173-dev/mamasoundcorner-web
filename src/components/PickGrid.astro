@@ -194,7 +194,10 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
     qIn.addEventListener('input', () => apply());
     // Mỗi lần chỉ mở một nhóm lọc; bấm ra ngoài thì đóng
     const dds = [...root.querySelectorAll<HTMLDetailsElement>('.dd')];
-    dds.forEach((d) => d.addEventListener('toggle', () => { if (d.open) dds.forEach((o) => o !== d && (o.open = false)); }));
+    // Bảng lọc mở ngay dưới nút vừa bấm (không rơi xuống dưới dòng Sắp xếp khi thanh lọc xuống nhiều dòng)
+    const place = (d: HTMLDetailsElement) => { const s = d.querySelector('summary')!, p = d.querySelector<HTMLElement>('.pop')!; p.style.top = `${s.offsetTop + s.offsetHeight + 6}px`; };
+    dds.forEach((d) => d.addEventListener('toggle', () => { if (d.open) { place(d); dds.forEach((o) => o !== d && (o.open = false)); } }));
+    addEventListener('resize', () => dds.forEach((d) => d.open && place(d)));
     document.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('.dd')) dds.forEach((d) => (d.open = false)); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') dds.forEach((d) => (d.open = false)); });
     // Hướng dẫn trình độ: mở bảng giải thích, bấm "Chọn trình độ này" là lọc luôn

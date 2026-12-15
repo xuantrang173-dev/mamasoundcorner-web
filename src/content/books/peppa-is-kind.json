@@ -38,33 +38,28 @@
   "about": [
     {
       "label": "Dựa theo",
-      "value": "Phim hoạt hình Peppa Pig của Neville Astley và Mark Baker (Anh)"
+      "value": "Phim hoạt hình Peppa Pig của Neville Astley và Mark Baker (Anh, 2004)"
     },
     {
-      "label": "Nhà phát hành",
+      "label": "Nhà xuất bản",
       "value": "Scholastic (Mỹ), bản quyền Entertainment One / Hasbro"
     },
     {
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
+    },
+    {
       "label": "Định dạng",
-      "value": "Sách bìa mềm khổ vuông, đóng ghim, tranh màu theo phim, bản gốc kèm một tờ poster"
-    },
-    {
-      "label": "Độ tuổi nhà xuất bản ghi",
-      "value": "3+"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-1-338-58468-4"
+      "value": "Sách bìa mềm khổ vuông đóng ghim, tranh theo phim, bản gốc kèm một tờ poster"
     }
   ],
-  "aboutText": "Peppa Pig là bộ phim hoạt hình Anh rất quen với trẻ nhỏ Việt Nam, và sách Peppa của Scholastic dùng chính tranh trong phim nên con nhận ra nhân vật ngay. Cuốn này thuộc nhóm sách nói về đức tính: mỗi trang là một cách Peppa tử tế với mọi người, câu ngắn và rõ, hợp để bắt đầu đọc tiếng Anh cùng con.",
-  "hook": "Peppa chỉ cho con thấy tử tế là gì qua những việc rất nhỏ: rót nước mời hàng xóm, cho vịt ăn, đi thăm bạn ốm, xem TV cùng em George.",
-  "story": "\"Kindness means you are nice to others.\" Từ câu mở đầu đó, Peppa đi qua từng trang với một cách tử tế khác nhau: cùng Zoe mời hàng xóm nước trái cây ngày hè, cùng George cho đàn vịt ăn, cả lớp vào bệnh viện thăm Pedro, tổ chức tiệc trà với Suzy Sheep. Sách khép lại bằng lời nhắc con cũng có thể tử tế mỗi ngày.",
+  "aboutText": "Peppa Pig là phim hoạt hình Anh phát từ năm 2004, nay chiếu ở hơn 180 quốc gia và rất quen với trẻ nhỏ Việt Nam. Sách Peppa của Scholastic dùng chính tranh trong phim nên con nhận ra nhân vật ngay. Cuốn này thuộc nhóm sách về đức tính: mỗi trang là một cách Peppa tử tế với mọi người, câu ngắn và rõ.",
+  "hook": "Peppa chỉ cho con thấy tử tế là gì qua những việc rất nhỏ: cùng Zoe mời hàng xóm nước trái cây, cùng George cho vịt ăn, cả lớp vào bệnh viện thăm Pedro, tổ chức tiệc trà với Suzy Sheep.",
+  "story": "\"Kindness means you are nice to others.\" Từ câu mở đầu đó, Peppa đi qua từng trang với một cách tử tế khác nhau. Peppa cùng Zoe mời hàng xóm nước trái cây ngày hè, cùng George cho đàn vịt ăn, cả lớp vào bệnh viện thăm Pedro, rồi tổ chức tiệc trà với Suzy Sheep. Sách khép lại bằng lời nhắc con cũng có thể tử tế mỗi ngày.",
   "gives": [
-    "Hiểu từ kind và kindness qua những ví dụ cụ thể, gần gũi.",
-    "Gặp lại các nhân vật quen trong phim, con hào hứng đọc tiếng Anh hơn.",
-    "Mẫu câu đơn giản lặp lại: \"Peppa is kind to...\", dễ bắt chước.",
-    "Mở đầu cho thói quen nói về việc tốt con đã làm trong ngày."
+    "Câu ngắn, mẫu câu lặp lại, nhân vật quen trong phim nên con hào hứng đọc.",
+    "Từ vựng: kind, friend, neighbor, juice, hospital, visit.",
+    "Hiểu kind và kindness qua những việc nhỏ hằng ngày con làm được."
   ],
   "keywords": [
     {

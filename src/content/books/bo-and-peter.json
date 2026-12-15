@@ -39,11 +39,11 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Scholastic Beginning Literacy, Stage A (sách tập đọc cấp độ đầu tiên)"
+      "value": "Scholastic Beginning Literacy, Stage A (cấp độ đầu tiên của bộ sách tập đọc)"
     },
     {
       "label": "Tác giả",
-      "value": "Betsy Franco"
+      "value": "Betsy Franco, nhà thơ và tác giả hơn 80 cuốn sách thiếu nhi ở Mỹ"
     },
     {
       "label": "Minh họa",
@@ -51,52 +51,39 @@
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Scholastic Inc., New York"
+      "value": "Scholastic Inc., New York, 1994"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
+    },
+    {
+      "label": "Số trang",
+      "value": "16 trang"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm khổ ngang, 16 trang, mỗi trang một câu ngắn"
+      "value": "Sách bìa mềm khổ ngang, mỗi trang một câu ngắn"
     }
   ],
-  "aboutText": "Beginning Literacy là bộ sách tập đọc Scholastic làm riêng cho lớp học ở Mỹ. Stage A là cấp đầu tiên: mỗi trang chỉ một câu ngắn, lặp lại cấu trúc, tranh lớn giúp bé đoán nghĩa. Bé vừa học chữ cái xong là có thể tự đọc trọn cuốn.",
-  "hook": "Bo và Peter là đôi bạn thân. Peter ngồi xe lăn, nhưng hai bạn vẫn cùng huýt sáo, ném bóng rổ, đổi thẻ bóng chày... và luôn là bạn thân nhất.",
-  "story": "\"Bo and Peter are best friends.\" Hai bạn cùng đi học, cùng huýt sáo, cùng ném bóng vào rổ, cùng đổi thẻ bóng chày trong lớp. Peter ngồi xe lăn, nhưng điều đó không làm tình bạn khác đi chút nào. Đến trang cuối, trời chiều tím hồng: \"They are always best friends.\"",
+  "aboutText": "Scholastic Beginning Literacy là bộ sách tập đọc mỏng Scholastic làm cho lớp mẫu giáo và lớp 1 ở Mỹ, chia nhiều cấp, Stage A là cấp dễ nhất với một câu ngắn mỗi trang. Bo and Peter thường có mặt trong các danh sách sách về hòa nhập cho trẻ nhỏ, vì kể về tình bạn giữa một cậu bé gốc Mỹ Latin và một cậu bạn ngồi xe lăn mà không cần giảng giải.",
+  "hook": "Bo và Peter là đôi bạn thân: cùng đi học, cùng huýt sáo, cùng ném bóng rổ và đổi thẻ bóng chày. Peter ngồi xe lăn, nhưng hai bạn vẫn làm mọi thứ cùng nhau.",
+  "story": "\"Bo and Peter are best friends.\" Mỗi trang là một việc hai bạn làm cùng nhau: cùng đi đến trường, cùng huýt sáo, cùng ném bóng vào rổ, cùng đổi thẻ bóng chày trong lớp. Peter ngồi xe lăn, nhưng sách không dừng lại ở điều đó: hai bạn vẫn chơi cùng những trò như bao bạn nhỏ khác. Trang cuối, dưới bầu trời chiều tím hồng, sách khép lại: \"They are always best friends.\"",
   "gives": [
-    "Sách tập đọc đầu tiên: mỗi trang một câu, con tự đọc được ngay.",
-    "Mẫu câu \"They like to...\" lặp lại, giúp con nhớ cấu trúc và tự đặt câu mới.",
-    "Câu chuyện nhẹ nhàng về tình bạn và sự hòa nhập với bạn khuyết tật.",
-    "Tranh vẽ chân thực, nhiều chi tiết sinh hoạt ở trường học Mỹ."
+    "Sách tập đọc cấp đầu tiên: mỗi trang một câu ngắn, mẫu câu lặp lại.",
+    "Từ vựng về hoạt động hằng ngày: walk, whistle, play, trade, friends.",
+    "Tình bạn và sự hòa nhập: bạn ngồi xe lăn vẫn là bạn thân, cùng chơi, cùng học."
   ],
   "keywords": [
     {
-      "word": "best friends",
-      "ipa": "/best frendz/",
-      "vi": "bạn thân nhất"
+      "word": "friends",
+      "ipa": "/frendz/",
+      "vi": "bạn bè"
     },
     {
-      "word": "whistle",
-      "ipa": "/ˈwɪs.əl/",
-      "vi": "huýt sáo"
-    },
-    {
-      "word": "shoot baskets",
-      "ipa": "/ʃuːt ˈbæs.kɪts/",
-      "vi": "ném bóng rổ"
-    },
-    {
-      "word": "trade",
-      "ipa": "/treɪd/",
-      "vi": "trao đổi"
-    },
-    {
-      "word": "cards",
-      "ipa": "/kɑːrdz/",
-      "vi": "thẻ, tấm thiệp"
-    },
-    {
-      "word": "wheelchair",
-      "ipa": "/ˈwiːl.tʃer/",
-      "vi": "xe lăn"
+      "word": "best",
+      "ipa": "/best/",
+      "vi": "nhất, thân nhất"
     },
     {
       "word": "school",
@@ -104,22 +91,42 @@
       "vi": "trường học"
     },
     {
+      "word": "whistle",
+      "ipa": "/ˈwɪs.əl/",
+      "vi": "huýt sáo"
+    },
+    {
+      "word": "ball",
+      "ipa": "/bɑːl/",
+      "vi": "quả bóng"
+    },
+    {
+      "word": "cards",
+      "ipa": "/kɑːrdz/",
+      "vi": "thẻ, bài"
+    },
+    {
+      "word": "wheelchair",
+      "ipa": "/ˈwiːl.tʃer/",
+      "vi": "xe lăn"
+    },
+    {
       "word": "always",
       "ipa": "/ˈɑːl.weɪz/",
       "vi": "luôn luôn"
     }
   ],
-  "sound": "\"Whistle\" đọc /ˈwɪs.əl/ (\"uýt-sồ\"), chữ \"t\" câm, không đọc \"uýt-tồ\". Giống như \"castle\" /ˈkæs.əl/.",
+  "sound": "\"Friends\" kết thúc bằng cụm /ndz/: mẹ đọc đủ /n/, /d/ rồi /z/ rung nhẹ, không cắt thành \"phren\". \"Whistle\" có chữ \"t\" câm: đọc /ˈwɪs.əl/.",
   "questions": [
     {
-      "en": "Who is your best friend?",
-      "ipa": "/huː ɪz jʊr best frend/",
-      "vi": "Bạn thân nhất của con là ai?"
+      "en": "Who are best friends?",
+      "ipa": "/huː ɑːr best frendz/",
+      "vi": "Ai là bạn thân?"
     },
     {
-      "en": "What do Bo and Peter like to do?",
-      "ipa": "/wʌt duː boʊ ænd ˈpiː.t̬ɚ laɪk tə duː/",
-      "vi": "Bo và Peter thích làm gì?"
+      "en": "What do Bo and Peter do together?",
+      "ipa": "/wʌt duː boʊ ænd ˈpiː.t̬ɚ duː təˈɡeð.ɚ/",
+      "vi": "Bo và Peter làm gì cùng nhau?"
     },
     {
       "en": "Can you whistle?",
@@ -127,24 +134,24 @@
       "vi": "Con huýt sáo được không?"
     },
     {
-      "en": "What do you like to do with friends?",
-      "ipa": "/wʌt duː juː laɪk tə duː wɪð frendz/",
-      "vi": "Con thích chơi gì với bạn?"
+      "en": "Who is your best friend?",
+      "ipa": "/huː ɪz jʊr best frend/",
+      "vi": "Bạn thân của con là ai?"
     }
   ],
   "byAge": [
     {
       "age": "3–5 tuổi",
-      "how": "Mẹ đọc từng câu, con chỉ tranh và làm động tác theo: huýt sáo, ném bóng, đưa thẻ."
+      "how": "Mẹ đọc từng câu, con chỉ vào Bo và Peter trong tranh. Lặp lại câu \"Bo and Peter...\" để con nói theo."
     },
     {
       "age": "6–8 tuổi",
-      "how": "Con tự đọc cả cuốn, rồi viết thêm một trang mới theo mẫu \"They like to...\" về con và bạn thân."
+      "how": "Con tự đọc cả cuốn. Sau đó con nói một câu mới theo mẫu: \"My friend and I ... together.\""
     }
   ],
   "activities": [
-    "Làm cuốn sách nhỏ \"Me and my best friend\", mỗi trang vẽ một việc hai bạn thích làm cùng nhau.",
-    "Chơi ném bóng giấy vào thùng, vừa ném vừa đếm \"one basket, two baskets...\".",
-    "Tự làm vài tấm thẻ hình con vật để \"trade\" với ba mẹ, nói \"Can I trade with you?\"."
+    "Làm sách \"Me and my best friend\": con vẽ mình và bạn đang chơi, mẹ giúp viết câu ngắn.",
+    "Thi huýt sáo hoặc ném bóng vào rổ giấy, mỗi lần ném con đếm bằng tiếng Anh.",
+    "Nói chuyện với con về những bạn khác mình, ví dụ bạn đeo kính, ngồi xe lăn, và cách chơi cùng nhau."
   ]
 }

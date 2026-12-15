@@ -43,7 +43,7 @@
     },
     {
       "label": "Nhân vật",
-      "value": "Thomas & Friends, dựa trên The Railway Series của Reverend W. Awdry"
+      "value": "Thomas & Friends, dựa trên bộ The Railway Series của Mục sư W. Awdry (Anh, 1945)"
     },
     {
       "label": "Minh họa",
@@ -54,22 +54,21 @@
       "value": "Phoenix International Publications (pi kids), 2015"
     },
     {
-      "label": "Định dạng",
-      "value": "Sách bìa cứng khổ nhỏ, 8 cảnh tìm hình trên đảo Sodor, cuối sách có thêm các thử thách tìm và đếm"
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
     },
     {
-      "label": "ISBN",
-      "value": "978-1-4508-9753-2"
+      "label": "Định dạng",
+      "value": "Sách bìa cứng khổ nhỏ, 8 cảnh tìm hình trên đảo Sodor"
     }
   ],
-  "aboutText": "Look and Find của pi kids là dòng sách tìm hình rất được các bé Mỹ yêu thích: mỗi trang đôi là một cảnh đông vui, kèm khung nhỏ liệt kê đồ vật cần tìm có tranh và chữ. Bản \"Little\" khổ nhỏ, bìa cứng, vừa tay bé, mang theo đi chơi rất tiện. Bé mê tàu hỏa sẽ gặp Thomas, Salty, Harvey, Cranky và cả đảo Sodor.",
-  "hook": "Cùng Thomas và các bạn tàu đi một vòng đảo Sodor: ga Knapford đông nghịt, cảng Brendam, nông trại, hội chợ, bãi biển... Con tìm được bao nhiêu món đồ giấu trong 8 cảnh?",
-  "story": "Thomas, Annie và Clarabel vừa đến ga Knapford để đón khách. Con giúp tìm vé tàu, bốt điện thoại, đồng hồ, bác khuân vác... Rồi cả đoàn đi qua cảng Brendam, mỏ đá đầy chuối của bọn Troublesome Trucks, nông trại của bác McColl, sân bay, hội chợ và bãi biển. Cuối sách còn nhiều thử thách khác: đếm 25 quả chuối, tìm số trong văn phòng ngài Topham Hatt và tìm chú cún con trốn trong mọi cảnh.",
+  "aboutText": "Look and Find của pi kids là dòng sách tìm hình rất được trẻ em Mỹ yêu thích: mỗi trang đôi là một cảnh đông vui, kèm khung nhỏ liệt kê đồ vật cần tìm có tranh và chữ. Bản Little khổ nhỏ, bìa cứng, vừa tay bé. Thomas là chú tàu hỏa nhỏ màu xanh ra đời từ bộ truyện của Mục sư W. Awdry năm 1945, nay đã thành phim hoạt hình nổi tiếng khắp thế giới.",
+  "hook": "Thomas, Annie và Clarabel đón khách ở ga Knapford rồi chạy một vòng đảo Sodor: cảng Brendam, mỏ đá, nông trại, sân bay, hội chợ, bãi biển. Ở mỗi cảnh, con đi tìm những món đồ được giấu.",
+  "story": "Thomas cùng hai toa Annie và Clarabel vừa đến ga Knapford để đón khách, và con giúp tìm vé tàu, bốt điện thoại, đồng hồ, bác khuân vác. Đoàn tàu đi tiếp qua cảng Brendam, mỏ đá đầy chuối của bọn Troublesome Trucks, nông trại của bác McColl, sân bay, hội chợ và bãi biển. Mỗi cảnh có một khung nhỏ ghi những món cần tìm. Cuối sách là trang thử thách thêm: đếm 25 quả chuối, tìm các con số trong văn phòng ngài Topham Hatt và tìm chú cún con trốn trong mọi cảnh.",
   "gives": [
-    "Rèn mắt quan sát, sự tập trung và kiên nhẫn.",
-    "Học từ vựng tiếng Anh qua hình: mỗi món đồ cần tìm đều có tranh minh họa kèm chữ.",
-    "Ôn đếm số, màu sắc và tên phương tiện giao thông.",
-    "Khổ nhỏ, bìa cứng, tiện mang theo khi đi xa hay ngồi chờ."
+    "Sách tìm hình khổ nhỏ, bìa cứng, mỗi món cần tìm có tranh kèm chữ.",
+    "Từ vựng về tàu hỏa và nơi chốn: train, station, ticket, clock, boat, crane.",
+    "Rèn mắt quan sát, sự tập trung, kiên nhẫn và ôn đếm số."
   ],
   "keywords": [
     {

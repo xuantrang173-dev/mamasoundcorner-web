@@ -38,26 +38,29 @@
   ],
   "about": [
     {
-      "label": "Phim gốc",
-      "value": "Cars (Vương quốc xe hơi) của Disney Pixar"
+      "label": "Dựa theo",
+      "value": "Phim Cars (Vương quốc xe hơi) của Disney Pixar, 2006"
     },
     {
       "label": "Nhà xuất bản",
       "value": "Phoenix International Publications (pi kids), dòng Me Reader, 2023"
     },
     {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
       "label": "Định dạng",
-      "value": "Sách bìa cứng, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
+      "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
     }
   ],
-  "aboutText": "Truyện kể ở thị trấn Radiator Springs với Lightning McQueen, chiếc xe đua đỏ nổi tiếng của phim Cars. Bản Me Reader của pi kids có câu ngắn, chữ rõ trong khung, tranh vẽ theo phim. Bé mê xe ô tô sẽ rất thích tự đọc.",
-  "hook": "Lightning McQueen có một ý tưởng lớn: xây đường đua ngay tại thị trấn Radiator Springs! Cả thị trấn cùng chung tay, và một cuộc đua thật sôi động đang chờ đợi.",
-  "story": "Lightning McQueen muốn giúp thị trấn Radiator Springs đông vui hơn nữa. \"Let's build a racetrack right here!\" Lightning nói với Doc, và Doc gật đầu: \"That's not a bad idea, kid!\" Một tay đua từ Đức tên Otto ghé thăm, được Lightning dẫn đi tham quan khắp thị trấn. Rồi ngày đua đến, đám đông reo hò, các xe lao vào vòng cuối cùng. Lightning về đích đầu tiên!",
+  "aboutText": "Me Reader là bộ 8 cuốn sách bìa cứng của nhà xuất bản pi kids (Phoenix International, Mỹ) đi kèm một máy đọc điện tử: bé bấm nút có biểu tượng giống biểu tượng trên trang để nghe đọc to đúng trang đó. Sách vẫn đọc bình thường khi không có máy, câu ngắn, chữ rõ, tranh vẽ theo phim. Cuốn này đưa con trở lại thị trấn Radiator Springs với chiếc xe đua đỏ Lightning McQueen và ông Doc Hudson.",
+  "hook": "Lightning McQueen muốn thị trấn Radiator Springs đông vui hơn nên rủ ông Doc xây một đường đua ngay giữa thị trấn. Có cả tay đua Otto từ Đức ghé chơi, và ngày đua lớn đã tới!",
+  "story": "Lightning McQueen muốn giúp Radiator Springs đông khách hơn và rủ ông Doc: \"Let's build a racetrack right here!\" Doc gật đầu: \"That's not a bad idea, kid!\", và cả thị trấn cùng xây đường đua. Tay đua Otto từ Đức ghé thăm, được Lightning dẫn đi tham quan khắp nơi. Ngày đua đến, đám đông reo hò, các xe lao vào vòng cuối, và Lightning về đích đầu tiên.",
   "gives": [
-    "Từ vựng về xe cộ và cuộc đua: race, racetrack, lap, finish line.",
-    "Câu chuyện về làm việc chung và giúp đỡ cộng đồng.",
-    "Câu ngắn trong khung, chữ to, hợp cho bé tập đọc.",
-    "Nhân vật Lightning McQueen quen thuộc giúp bé hào hứng đọc sách."
+    "Câu ngắn trong khung, chữ to, hợp cho bé đang tập đọc.",
+    "Từ vựng về xe và cuộc đua: race, racetrack, lap, crowd, win.",
+    "Cùng nhau xây dựng thị trấn, chào đón bạn mới đến chơi."
   ],
   "keywords": [
     {
