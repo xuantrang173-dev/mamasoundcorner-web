@@ -45,29 +45,28 @@
     },
     {
       "label": "Tác giả và minh họa",
-      "value": "Marcus Pfister, tác giả của The Rainbow Fish (Cá Cầu Vồng)"
+      "value": "Marcus Pfister, tác giả The Rainbow Fish (Cá Cầu Vồng)"
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Scholastic, bản phát hành qua trường học; bản gốc của North-South Books"
+      "value": "North-South Books, 1988; bản này của Scholastic, phát hành qua trường học"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa mềm khổ vuông, tranh màu nước"
-    },
-    {
-      "label": "ISBN",
-      "value": "0-439-26123-6"
     }
   ],
-  "aboutText": "Marcus Pfister là họa sĩ người Thụy Sĩ, nổi tiếng khắp thế giới với The Rainbow Fish. Bộ Penguin Pete kể về chú chim cánh cụt nhỏ tròn xoe, tranh màu nước dịu nhẹ, câu chuyện ngắn và ấm áp. Bản này của Scholastic phát hành riêng cho trường học ở Mỹ.",
-  "hook": "Chú chim cánh cụt Pete muốn chứng tỏ mình đã lớn, một mình bơi đi câu cá thật xa. Pete không câu được con cá nào, nhưng lại có thêm những người bạn mới.",
-  "story": "\"Tớ sẽ cho các bạn thấy tớ đã lớn rồi!\" Pete nói rồi lộn một vòng nhảy xuống biển. Bơi mãi mệt quá, Pete trèo lên một hòn đảo nhỏ để nghỉ... nhưng hòn đảo bỗng phun nước lên trời! Hóa ra đó là lưng của cá voi Walter. Hai bạn làm quen, rồi Pete gặp thêm một cậu bé vùng băng giá và được đi xe trượt tuyết do đàn chó kéo. Tối đến, Pete ngồi trên lưng Walter về nhà. Không câu được con cá nào, nhưng đó vẫn là một chuyến đi tuyệt vời.",
+  "aboutText": "Marcus Pfister là họa sĩ người Thụy Sĩ, nổi tiếng khắp thế giới với The Rainbow Fish, cuốn sách tranh đã bán hàng chục triệu bản và được dịch ra hơn 50 thứ tiếng. Trước Cá Cầu Vồng, ông đã vẽ bộ Penguin Pete về chú chim cánh cụt nhỏ tròn xoe, tranh màu nước dịu nhẹ, câu chuyện ngắn và ấm áp.",
+  "hook": "Chú chim cánh cụt Pete muốn chứng tỏ mình đã lớn, một mình bơi ra biển câu cá. Pete trèo lên một hòn đảo nhỏ để nghỉ, ai ngờ hòn đảo bỗng phun nước lên trời!",
+  "story": "\"Tớ sẽ cho các bạn thấy tớ đã lớn rồi!\" Pete nói rồi lộn một vòng nhảy xuống biển. Bơi mãi mệt quá, Pete trèo lên một hòn đảo nhỏ để nghỉ, nhưng hòn đảo bỗng phun nước lên trời: đó là lưng của cá voi Walter. Hai bạn làm quen, rồi Pete gặp thêm một cậu bé vùng băng giá và được đi xe trượt tuyết do đàn chó kéo. Tối đến, Pete ngồi trên lưng Walter về nhà, không câu được con cá nào nhưng có thêm những người bạn mới.",
   "gives": [
-    "Câu chuyện nhẹ nhàng về sự tự lập và kết bạn mới.",
-    "Tranh màu nước của tác giả Cá Cầu Vồng, rất đẹp để ngắm cùng con.",
-    "Câu văn ngắn, nhiều hội thoại, hợp để mẹ đọc to.",
-    "Từ vựng về biển và vùng băng giá: whale, island, sleigh, fishing."
+    "Câu văn ngắn, nhiều hội thoại, tranh màu nước rất đẹp để ngắm cùng con.",
+    "Từ vựng về biển và vùng băng: penguin, whale, island, sleigh, fishing.",
+    "Sự tự lập và niềm vui khi kết bạn mới."
   ],
   "keywords": [
     {

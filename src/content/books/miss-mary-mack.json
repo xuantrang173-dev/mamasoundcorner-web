@@ -54,18 +54,25 @@
       "value": "Scholastic Inc., New York"
     },
     {
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
+    },
+    {
+      "label": "Số trang",
+      "value": "16 trang"
+    },
+    {
       "label": "Định dạng",
-      "value": "Sách bìa mềm khổ ngang, 16 trang"
+      "value": "Sách bìa mềm khổ ngang"
     }
   ],
-  "aboutText": "Miss Mary Mack là bài vè vỗ tay (hand-clapping chant) mà trẻ em Mỹ thuộc lòng từ hơn trăm năm nay. Mỗi câu kết thúc bằng một từ lặp ba lần như \"Mack, Mack, Mack\" hay \"black, black, black\", nên bé nghe vài lần là đọc theo được. Bộ Beginning Literacy Stage A là sách tập đọc cấp đầu tiên của Scholastic dành cho lớp học.",
-  "hook": "\"Miss Mary Mack, Mack, Mack, all dressed in black, black, black...\" Bài vè vỗ tay nổi tiếng nhất nước Mỹ, nay thành cuốn sách tranh vui nhộn có chú voi nhảy qua hàng rào!",
-  "story": "Cô bé Mary Mack mặc váy đen có hàng cúc bạc dọc lưng. Cô xin mẹ 50 xu để đi xem voi nhảy qua hàng rào. Chú voi nhảy cao, cao mãi tới tận bầu trời... và không quay về cho đến ngày Quốc khánh 4 tháng 7, giữa pháo hoa rực rỡ!",
+  "aboutText": "Miss Mary Mack là bài vè vỗ tay (hand-clapping chant) mà trẻ em Mỹ hát từ hơn một thế kỷ nay. Mỗi câu kết thúc bằng một từ lặp ba lần như \"Mack, Mack, Mack\" hay \"black, black, black\", nên bé nghe vài lần là đọc theo được. Beginning Literacy Stage A là cấp dễ nhất trong bộ sách tập đọc Scholastic làm cho lớp học.",
+  "hook": "\"Miss Mary Mack, Mack, Mack, all dressed in black, black, black...\" Cô bé Mary Mack xin mẹ 50 xu đi xem chú voi nhảy qua hàng rào, và chú voi nhảy cao mãi tới tận bầu trời.",
+  "story": "Cô bé Mary Mack mặc váy đen có hàng cúc bạc dọc lưng. Cô xin mẹ 50 xu để đi xem voi nhảy qua hàng rào. Chú voi nhảy cao, cao mãi tới tận bầu trời, và không quay về cho đến ngày Quốc khánh Mỹ 4 tháng 7. Trang cuối, chú voi trở về giữa pháo hoa rực rỡ.",
   "gives": [
-    "Vần điệu và từ lặp lại giúp con nhớ từ vựng thật nhanh.",
-    "Kết hợp vỗ tay theo nhịp, rèn cảm giác nhịp điệu tiếng Anh.",
-    "Bé tự \"đọc\" được ngay từ lần thứ hai nhờ cấu trúc lặp.",
-    "Làm quen văn hóa trẻ em Mỹ qua bài vè truyền thống."
+    "Bài vè có vần, mỗi câu lặp từ ba lần, bé đọc theo được ngay lần thứ hai.",
+    "Từ vựng: black, silver, buttons, mother, cents, elephant, fence, sky.",
+    "Cảm nhận nhịp điệu tiếng Anh qua trò vỗ tay của trẻ em Mỹ."
   ],
   "keywords": [
     {

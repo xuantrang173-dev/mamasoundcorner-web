@@ -38,7 +38,7 @@
   "about": [
     {
       "label": "Bộ sách",
-      "value": "Lewis the Duck (Homewood Suites by Hilton)"
+      "value": "Lewis the Duck (cùng bộ: Lewis the Duck Goes to Mexico, Lends a Helping Wing, Saves the Day...)"
     },
     {
       "label": "Tác giả",
@@ -53,18 +53,25 @@
       "value": "HWS Publishing, © 2017 Hilton Hotels"
     },
     {
-      "label": "ISBN",
-      "value": "978-0-9815285-5-7"
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
+      "label": "Số trang",
+      "value": "40 trang"
+    },
+    {
+      "label": "Định dạng",
+      "value": "Sách tranh bìa cứng, cuối sách có bài hát rửa tay và giới thiệu tổ chức Clean the World"
     }
   ],
-  "aboutText": "Lewis là chú vịt linh vật của chuỗi khách sạn Homewood Suites by Hilton. Cuốn này viết cùng tổ chức Clean the World, nơi thu gom xà phòng đã dùng ở khách sạn, tái chế rồi gửi tặng những nơi thiếu điều kiện vệ sinh trên khắp thế giới. Cùng bộ còn có Lewis the Duck Goes to Mexico, Lends a Helping Wing, Flies Around the World và Saves the Day.",
-  "hook": "Chú vịt Lewis đi xa nhà và nghỉ ở khách sạn. Ở đó cậu khám phá ra những bánh xà phòng nhỏ có thể đi một hành trình thật dài để giúp các bạn nhỏ khắp thế giới được rửa tay sạch sẽ.",
-  "story": "Lewis nhận phòng ở Homewood Suites và được cô lễ tân Jenn chào đón: \"Welcome, Mr. Duck! Enjoy your stay.\" Từ đó cậu theo chân những bánh xà phòng khách sạn được thu gom, làm sạch và đóng thùng gửi đi xa. Câu chuyện nhẹ nhàng dạy bé vì sao rửa tay quan trọng và một món đồ nhỏ cũng có thể giúp được nhiều người.",
+  "aboutText": "Lewis là chú vịt linh vật của chuỗi khách sạn Homewood Suites by Hilton. Cuốn này viết cùng Clean the World, tổ chức thu gom xà phòng đã dùng ở khách sạn, làm sạch, nấu thành bánh mới rồi gửi tặng những nơi thiếu điều kiện vệ sinh. Sách được tổ chức Reading Is Fundamental (Mỹ) giới thiệu cho lớp mầm non, kèm tài liệu hướng dẫn đọc.",
+  "hook": "Chú vịt Lewis nghỉ ở khách sạn và tò mò về tấm áp phích trong thang máy. Cậu theo chân những bánh xà phòng nhỏ khách đã dùng, từ phòng khách sạn đến nhà máy tái chế rồi tới tận các làng xa ở Guatemala.",
+  "story": "Lewis nhận phòng ở Homewood Suites để đi dự hội nghị, và cô lễ tân Jenn chào đón cậu. Sáng hôm sau, Lewis thấy áp phích về Clean the World và được cô quản lý Amy kể: nhân viên dọn phòng gom cả những mẩu xà phòng nhỏ vào thùng để gửi đi tái chế. Ở nhà máy Clean the World, Lewis xem tình nguyện viên làm sạch xà phòng, cắt nhỏ rồi nấu thành bánh mới. Cậu theo chuyến xe chở xà phòng tới những ngôi làng xa ở Guatemala để phát cho trẻ em, và nhận ra một bánh xà phòng cũ cũng có thể thay đổi cuộc sống. Sách khép lại bằng bài hát rửa tay để con hát hai lần mỗi khi rửa.",
   "gives": [
-    "Dạy bé thói quen rửa tay bằng xà phòng qua một câu chuyện vui.",
-    "Giới thiệu ý tưởng tái chế và sẻ chia với người khác.",
-    "Từ vựng về khách sạn, du lịch và vệ sinh cá nhân.",
-    "Tranh màu sinh động, nhân vật chú vịt dễ thương."
+    "Truyện tranh nhiều chữ, mẹ đọc to, cuối sách có bài hát rửa tay.",
+    "Từ vựng về vệ sinh và tái chế: soap, wash, germs, clean, recycle.",
+    "Thói quen rửa tay, ý thức tái chế và biết sẻ chia với những bạn nhỏ thiếu thốn."
   ],
   "keywords": [
     {

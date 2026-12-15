@@ -49,26 +49,25 @@
       "value": "Lisa Galvan, cùng hai họa sĩ phụ Hannah Klingbile và Madison Babula"
     },
     {
-      "label": "Nhà phát hành",
+      "label": "Nhà xuất bản",
       "value": "Greater Essex County District School Board (Ontario, Canada)"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa mềm đóng ghim, tranh màu nước, có trang gợi ý cho ba mẹ"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-0-9810440-8-8"
     }
   ],
-  "aboutText": "Đây là bộ sách do một sở giáo dục công lập ở Ontario, Canada làm riêng cho học sinh tiểu học, nhằm dạy kỹ năng đọc hiểu \"making connections\": liên hệ điều đang đọc với cuộc sống của mình và với những cuốn sách đã đọc. Mỗi cuốn còn nhấn vào hai đức tính; cuốn này là Self-Discipline (tự giác) và Diligence (chăm chỉ). Sách in số lượng nhỏ cho trường học, ít gặp ngoài Canada.",
-  "hook": "Một cuốn sách nhỏ dạy con cách đọc sâu hơn: nhìn tranh, nhớ lại chuyện của chính mình, rồi trả lời \"Rocky đang nghĩ gì?\", \"Ruby thấy thế nào?\".",
-  "story": "Hai anh em tóc đỏ Rocky và Ruby rủ con xem từng bức tranh: Ruby xách xô ra biển, Rocky rửa bát, hai anh em ôm bỏng ngô xem TV, Ruby nhận cúp. Sách hỏi con: con có từng như vậy không? Từ đó giới thiệu hai cách liên hệ khi đọc: text-to-self (sách làm con nhớ đến chuyện của mình) và text-to-text (sách làm con nhớ đến một cuốn sách khác).",
+  "aboutText": "Đây là bộ sách do một sở giáo dục công lập ở Ontario, Canada làm cho học sinh tiểu học, dạy kỹ năng đọc hiểu \"making connections\": liên hệ điều đang đọc với cuộc sống của mình và với những cuốn sách đã đọc. Mỗi cuốn còn gắn với hai đức tính, cuốn này là tự giác (Self-Discipline) và chăm chỉ (Diligence). Sách in số lượng nhỏ cho trường học, rất ít gặp ngoài Canada.",
+  "hook": "Hai anh em tóc đỏ Rocky và Ruby rủ con xem từng bức tranh: Ruby xách xô ra biển, Rocky rửa bát, hai anh em ôm bỏng ngô xem TV, rồi hỏi con: con đã bao giờ như vậy chưa?",
+  "story": "Hai anh em Rocky và Ruby giới thiệu với con từng bức tranh: Ruby xách xô ra biển, Rocky rửa bát, hai anh em ôm bỏng ngô xem TV, Ruby nhận cúp. Sau mỗi tranh, sách hỏi con có từng như vậy không. Từ đó sách giới thiệu hai cách liên hệ khi đọc: text-to-self, khi sách làm con nhớ đến chuyện của mình, và text-to-text, khi sách làm con nhớ đến một cuốn sách khác. Trang cuối có gợi ý câu hỏi để ba mẹ dùng với mọi cuốn sách.",
   "gives": [
-    "Học kỹ năng đọc hiểu mà trường tiểu học ở Mỹ và Canada đang dạy: making connections.",
-    "Tập nói về cảm xúc và suy nghĩ của nhân vật bằng câu hỏi What, How.",
-    "Nối chuyện trong sách với đời sống của mình, nhớ lâu hơn và hiểu sâu hơn.",
-    "Trang cuối có gợi ý câu hỏi cho ba mẹ dùng được với mọi cuốn sách khác."
+    "Sách ngắn, câu hỏi đơn giản, hợp để mẹ con vừa đọc vừa trò chuyện.",
+    "Từ vựng về suy nghĩ và cảm xúc: think, feel, remind, connection.",
+    "Kỹ năng đọc hiểu trường tiểu học Bắc Mỹ đang dạy: nối chuyện trong sách với đời sống của mình."
   ],
   "keywords": [
     {

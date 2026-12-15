@@ -48,26 +48,25 @@
       "value": "Lisa Galvan, họa sĩ phụ Madison Babula"
     },
     {
-      "label": "Nhà phát hành",
+      "label": "Nhà xuất bản",
       "value": "Greater Essex County District School Board (Ontario, Canada)"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
     },
     {
       "label": "Định dạng",
       "value": "Sách bìa mềm đóng ghim, tranh màu nước, có trang gợi ý cho ba mẹ"
-    },
-    {
-      "label": "ISBN",
-      "value": "978-0-9810440-7-1"
     }
   ],
-  "aboutText": "Cùng bộ với Making Connections with Rocky and Ruby, đây là bộ sách do một sở giáo dục công lập ở Ontario, Canada làm cho học sinh tiểu học, dạy kỹ năng đọc hiểu \"making connections\" và các đức tính tốt. Sách in số lượng nhỏ cho trường học, ít gặp ngoài Canada. Mua kèm cuốn Rocky and Ruby thì con có trọn phần giới thiệu kỹ năng và một câu chuyện để luyện.",
-  "hook": "Một câu chuyện sinh nhật đặc biệt: cậu bé Jack chọn xin bạn bè mang đồ hộp tặng người khó khăn thay cho quà, và đó là sinh nhật tuyệt nhất của cậu.",
-  "story": "Sắp đến sinh nhật, Jack mong được tặng thêm mô hình nhân vật siêu anh hùng. Nhưng một hôm đi chợ cùng mẹ, Jack thấy một người đàn ông không có đủ thức ăn. Jack hỏi mẹ: thay vì quà, các bạn mang đồ hộp đến để tặng người cần được không? Mẹ đồng ý, và rủ cả nhóm bạn tổ chức tiệc ở sân trượt băng, ai cũng khoác áo choàng như siêu anh hùng.",
+  "aboutText": "Cùng bộ với Making Connections with Rocky and Ruby, bộ sách do một sở giáo dục công lập ở Ontario, Canada làm cho học sinh tiểu học, dạy kỹ năng đọc hiểu \"making connections\" và các đức tính tốt. Sách in số lượng nhỏ cho trường học, rất ít gặp ngoài Canada.",
+  "hook": "Sắp đến sinh nhật, Jack mong được thêm mô hình siêu anh hùng. Nhưng một lần đi chợ cùng mẹ, Jack gặp một người không có đủ thức ăn, và cậu nghĩ ra một kiểu sinh nhật khác hẳn.",
+  "story": "Sắp đến sinh nhật, Jack mong được tặng thêm mô hình nhân vật siêu anh hùng. Một hôm đi chợ cùng mẹ, Jack thấy một người đàn ông không có đủ thức ăn. Jack hỏi mẹ: thay vì mang quà, các bạn có thể mang đồ hộp đến để tặng người cần không? Mẹ đồng ý, và bữa tiệc ở sân trượt băng, ai cũng khoác áo choàng như siêu anh hùng, trở thành sinh nhật tuyệt nhất của Jack.",
   "gives": [
-    "Một bài học nhẹ nhàng về lòng tốt và sẻ chia với người khó khăn.",
     "Tiếng Anh hội thoại tự nhiên giữa mẹ và con, nhiều câu hỏi Can we...?",
-    "Ôn kỹ năng đọc hiểu: liên hệ câu chuyện với sinh nhật của chính con.",
-    "Mở ra cuộc trò chuyện về việc con có thể giúp ai, bằng cách nào."
+    "Từ vựng về sinh nhật và sẻ chia: birthday, present, food, donate, kind.",
+    "Lòng tốt: làm siêu anh hùng là giúp đỡ người đang khó khăn."
   ],
   "keywords": [
     {
