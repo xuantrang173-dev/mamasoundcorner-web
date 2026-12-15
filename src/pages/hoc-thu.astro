@@ -30,19 +30,19 @@ const pdf = '/files/hoc-thu-tracker-ngay-1-3.pdf';
   <div class="band hero"><div class="wrap">
     <h3 class="sh"><span>2</span> Luyện theo bài Day {d.n}</h3>
     <p><b>Khẩu hình:</b> {d.mouth.join(' · ')}</p>
-    <h4>30 từ: đọc to, ghi âm, nghe lại</h4>
-    <div class="words">{d.words.map(([w, i]) => <div><b>{w}</b><span class="ipa">/{i}/</span></div>)}</div>
+    <h4>30 từ: bấm 🔊 nghe mẫu, đọc to, ghi âm, nghe lại</h4>
+    <div class="words">{d.words.map(([w, i]) => <div class="sp"><button type="button" class="spk" data-say={w} aria-label={`Nghe đọc mẫu: ${w}`}>🔊</button><b>{w}</b><span class="ipa">/{i}/</span></div>)}</div>
     <h4>Tongue twister: cho cơ miệng quen</h4>
-    <ul class="tw">{d.twisters.map((t) => <li>{t}</li>)}</ul>
+    <div class="sents">{d.twisters.map((t) => <div class="sp"><button type="button" class="spk" data-say={t} aria-label={`Nghe đọc mẫu: ${t}`}>🔊</button><b>{t}</b></div>)}</div>
     <h4>10 câu mẹ nói với con</h4>
-    <div class="sents">{d.sentences.map(([e, i, v]) => <div><b>{e}</b><span class="ipa">/{i}/</span><span class="mute">{v}</span></div>)}</div>
+    <div class="sents">{d.sentences.map(([e, i, v]) => <div class="sp"><button type="button" class="spk" data-say={e} aria-label={`Nghe đọc mẫu: ${e}`}>🔊</button><b>{e}</b><span class="ipa">/{i}/</span><span class="mute">{v}</span></div>)}</div>
   </div></div>
 
   <div class="band"><div class="wrap">
     <h3 class="sh"><span>3</span> Đọc truyện cùng con</h3>
     <p>Mở truyện <i>Benny the Little Bunny Loves Mama</i>, tìm các câu có âm vừa học, đọc chậm theo phiên âm rồi đọc lại cho con nghe.</p>
     <div class="lp" style="align-items:start">
-      <div class="sents">{d.story.lines.map(([e, i]) => <div><b>{e}</b><span class="ipa">/{i}/</span></div>)}</div>
+      <div class="sents">{d.story.lines.map(([e, i]) => <div class="sp"><button type="button" class="spk" data-say={e} aria-label={`Nghe đọc mẫu: ${e}`}>🔊</button><b>{e}</b><span class="ipa">/{i}/</span></div>)}</div>
       <a class="shot" href="/doc-thu/little-feelings" style="aspect-ratio:1000/705"><img src={d.story.page} alt="Trang truyện Benny" loading="lazy" width="1000" height="705" /></a>
     </div>
     <p><a class="btn" href="/doc-thu/little-feelings">Mở cả cuốn truyện</a></p>
@@ -76,6 +76,21 @@ const pdf = '/files/hoc-thu-tracker-ngay-1-3.pdf';
     document.querySelector('.tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   window.addEventListener('hashchange', fromHash); fromHash();
+  // Đọc mẫu bằng giọng tiếng Anh Mỹ có sẵn trên máy của mẹ
+  const tts = 'speechSynthesis' in window;
+  let voice: SpeechSynthesisVoice | undefined;
+  const pick = () => { const v = speechSynthesis.getVoices().filter((x) => x.lang.replace('_', '-').startsWith('en-US'));
+    voice = v.find((x) => /Samantha|Google US English|Aria|Jenny|Ava|Allison/i.test(x.name)) || v.find((x) => x.localService) || v[0]; };
+  if (tts) { pick(); speechSynthesis.onvoiceschanged = pick; } else document.querySelectorAll('.spk').forEach((b) => b.remove());
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.spk'); if (!b || !tts) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(b.dataset.say!.replace(/["“”]/g, ''));
+    u.lang = 'en-US'; u.rate = b.closest('.words') ? 0.75 : 0.85; if (voice) u.voice = voice;
+    document.querySelectorAll('.spk.on').forEach((x) => x.classList.remove('on')); b.classList.add('on');
+    u.onend = u.onerror = () => b.classList.remove('on');
+    speechSynthesis.speak(u);
+  });
   document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) => b.addEventListener('click', () => {
     const f = document.createElement('iframe');
     f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
@@ -98,9 +113,11 @@ const pdf = '/files/hoc-thu-tracker-ngay-1-3.pdf';
   .words{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
   .words div,.sents div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;flex-direction:column}
   .words .ipa,.sents .ipa{white-space:normal}
+  .sp{position:relative;padding-right:50px!important}
+  .spk{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:16px;line-height:1;padding:0}
+  .spk:hover,.spk.on{background:var(--roseBg);border-color:var(--rose)}
   .sents{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
   .lp .sents{grid-template-columns:minmax(0,1fr)}
-  .tw{margin:0;padding-left:20px}.tw li{margin:4px 0;font-family:Lora,serif;font-size:18px}
   .done{margin-top:24px;border:2px solid var(--rose)}
   @media(max-width:760px){.lp{grid-template-columns:minmax(0,1fr)}}
 </style>
