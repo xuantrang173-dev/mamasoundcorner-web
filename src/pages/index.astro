@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import BookShelf from '../components/BookShelf.astro';
 import { PRODUCTS } from '../data/products';
 import { listedBooks } from '../data/books';
-import { messenger, vnd } from '../data/site';
+import { messenger, vnd, SITE } from '../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12')!;
 const books = await listedBooks();
 const bookImg = books.find((b) => b.images?.length)?.images[0] ?? '/img/bia/lv-twinkle-twinkle-little-star.webp';
@@ -48,11 +48,21 @@ const faq = [
 </div></section>
 
 <section class="band"><div class="wrap">
-  <a class="deal" href={`/goc-hoc/${combo.slug}`}>
-    <span class="tag">Ưu đãi tháng 12 · mẹ level 1</span>
-    <b>{combo.title}</b>
-    <span>Trọn bộ học liệu <s>{vnd(combo.oldPrice!)}</s> <strong>{vnd(combo.price!)}</strong> đến hết 31/12</span>
-    <span class="btn p">Xem chi tiết</span>
+  <a class="deal" id="deal" href={`/goc-hoc/${combo.slug}`} data-end={SITE.comboDeadline}>
+    <span class="dl-img"><img src={combo.images![0]} alt={`Ảnh bìa ${combo.title}`} width="1200" height="900" loading="lazy" /><span class="dl-off">-{Math.round((1 - combo.price! / combo.oldPrice!) * 100)}%</span></span>
+    <span class="dl-body">
+      <span class="tag">Ưu đãi tháng 12 · mẹ level 1</span>
+      <b class="dl-t">{combo.title}</b>
+      <span class="dl-sub">Khóa học phát âm và toàn bộ tài liệu thực hành trong một gói.</span>
+      <span class="dl-price"><strong>{vnd(combo.price!)}</strong> <s>{vnd(combo.oldPrice!)}</s> <em>tiết kiệm {vnd(combo.oldPrice! - combo.price!)}</em></span>
+    </span>
+    <span class="dl-side">
+      <span class="dl-l">Ưu đãi kết thúc sau</span>
+      <span class="dl-cd" aria-label="Ưu đãi kết thúc 23:59 ngày 31/12">
+        <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
+      </span>
+      <span class="btn dl-btn">Xem ưu đãi →</span>
+    </span>
   </a>
 </div></section>
 
@@ -81,20 +91,61 @@ const faq = [
   .jn{position:absolute;top:22px;left:22px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;font-weight:700}
   .jc h3{margin:0}.jc p{margin:0}
   .jc .go{margin-top:auto;padding-top:6px;color:var(--rose);font-weight:600;font-size:14px}
-  .deal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:18px 22px;border-radius:18px;text-decoration:none;color:inherit;background:linear-gradient(120deg,var(--roseBg),#f6eadf);border:1px solid color-mix(in srgb,var(--rose) 30%,transparent)}
-  .deal .tag{background:var(--rose);color:#fff;font-weight:600}
-  .deal b{font-family:Lora,serif;font-size:22px}
-  .deal strong{color:var(--rose);font-size:20px}
-  .deal .btn{margin-left:auto}
+  .deal{position:relative;display:grid;grid-template-columns:200px minmax(0,1fr) auto;align-items:center;gap:22px 28px;padding:22px 26px;border-radius:22px;text-decoration:none;color:#fff;overflow:hidden;background:radial-gradient(circle at 92% 0%,rgba(255,255,255,.18),transparent 45%),linear-gradient(120deg,#c27079,var(--rose) 45%,#8f4a57);box-shadow:0 16px 34px rgba(143,74,87,.28);transition:transform .2s,box-shadow .2s}
+  .deal:hover{transform:translateY(-3px);box-shadow:0 22px 40px rgba(143,74,87,.34)}
+  .deal::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.16) 50%,transparent 60%);transform:translateX(-100%);animation:dl-shine 5s ease-in-out 1.5s infinite;pointer-events:none}
+  @keyframes dl-shine{0%,70%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+  .dl-img{position:relative;display:block;transform:rotate(-3deg)}
+  .dl-img img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+  .dl-off{position:absolute;top:-12px;right:-12px;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#f6d77a;color:#5a3a12;font-weight:800;font-size:17px;transform:rotate(10deg);box-shadow:0 6px 14px rgba(0,0,0,.2);animation:dl-pop 2.4s ease-in-out infinite}
+  @keyframes dl-pop{0%,100%{transform:rotate(10deg) scale(1)}50%{transform:rotate(10deg) scale(1.08)}}
+  .dl-body{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+  .deal .tag{background:rgba(255,255,255,.2);color:#fff;font-weight:600;border:1px solid rgba(255,255,255,.35)}
+  .dl-t{font-family:Lora,serif;font-size:28px;line-height:1.2}
+  .dl-sub{font-size:15px;opacity:.9}
+  .dl-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:2px}
+  .dl-price strong{font-size:30px;font-weight:800;color:#fff}
+  .dl-price s{font-size:16px;opacity:.75}
+  .dl-price em{font-style:normal;font-size:13px;font-weight:700;background:#fff;color:var(--rose);padding:3px 10px;border-radius:999px}
+  .dl-side{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .dl-l{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.92}
+  .dl-cd{display:flex;gap:8px}
+  .deal .cd-u{display:flex;flex-direction:column;align-items:center;min-width:58px;padding:8px 4px 6px;border-radius:12px;background:#fff;color:var(--ink);box-shadow:0 4px 10px rgba(0,0,0,.12)}
+  .deal .cd-u b{font-size:26px;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--rose)}
+  .deal .cd-u i{font-style:normal;font-size:11px;color:var(--mute)}
+  .deal .cd-u b.tk{animation:dl-tick .35s ease-out}
+  @keyframes dl-tick{from{transform:translateY(-4px);opacity:.3}to{transform:none;opacity:1}}
+  .dl-btn{width:100%;justify-content:center;background:#fff;color:var(--rose);border-color:#fff;font-weight:700}
+  .deal:hover .dl-btn{background:#fff6f2}
+  @media(prefers-reduced-motion:reduce){.deal::after,.dl-off,.deal .cd-u b.tk{animation:none}}
+  @media(max-width:960px){.deal{grid-template-columns:150px minmax(0,1fr)}.dl-side{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:center}.dl-btn{width:auto}}
+  @media(max-width:560px){.deal{grid-template-columns:minmax(0,1fr);padding:18px 16px 16px;gap:16px}.dl-img{width:min(240px,80%);margin:8px auto 0}.dl-body{align-items:center;text-align:center}.dl-price{justify-content:center}.dl-t{font-size:24px}.dl-side{flex-direction:column}.dl-cd{width:100%}.deal .cd-u{flex:1;min-width:0}.dl-btn{width:100%}}
   .daily{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:16px;padding:14px 18px;border:1px dashed color-mix(in srgb,var(--rose) 45%,transparent);border-radius:14px;text-decoration:none;color:inherit;background:var(--card)}
   .daily .dl-t{background:var(--roseBg);color:var(--rose);font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
   .daily .go{margin-left:auto;color:var(--rose);font-weight:600;font-size:14px}
   .faq .more>summary{color:var(--rose)}
-  @media(max-width:760px){.jr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.jc{grid-column:span 1;padding:10px}.jc.big{grid-column:span 2;padding:10px}.jc p{font-size:14px}.jc h3{font-size:17px}.jn{top:16px;left:16px;width:28px;height:28px}.deal .btn{margin-left:0}}
+  @media(max-width:760px){.jr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.jc{grid-column:span 1;padding:10px}.jc.big{grid-column:span 2;padding:10px}.jc p{font-size:14px}.jc h3{font-size:17px}.jn{top:16px;left:16px;width:28px;height:28px}}
 </style>
 <script>
   const fbs = document.getElementById('fbs')!;
   const mv = (d: number) => fbs.scrollBy({ left: d * ((fbs.firstElementChild as HTMLElement).offsetWidth + 16), behavior: 'smooth' });
   document.getElementById('fbPrev')!.addEventListener('click', () => mv(-1));
   document.getElementById('fbNext')!.addEventListener('click', () => mv(1));
+  const deal = document.getElementById('deal');
+  if (deal) {
+    const end = Date.parse(deal.dataset.end!);
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const units = deal.querySelectorAll<HTMLElement>('[data-u]');
+    const tick = () => {
+      const t = end - Date.now();
+      if (t <= 0) { deal.closest('section')!.hidden = true; return false; }
+      const v = { d: Math.floor(t / 864e5), h: Math.floor(t / 36e5) % 24, m: Math.floor(t / 6e4) % 60, s: Math.floor(t / 1e3) % 60 };
+      units.forEach((el) => {
+        const n = pad(v[el.dataset.u as keyof typeof v]);
+        if (el.textContent !== n) { el.textContent = n; el.classList.remove('tk'); void el.offsetWidth; el.classList.add('tk'); }
+      });
+      return true;
+    };
+    if (tick()) setInterval(tick, 1000);
+  }
 </script>
