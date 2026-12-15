@@ -38,40 +38,43 @@
   ],
   "about": [
     {
+      "label": "Bộ sách",
+      "value": "Bad Boys, cuốn đầu tiên trong bộ 3 cuốn (cùng bộ: Bad Boys Get Cookie!, Bad Boys Get Henpecked!)"
+    },
+    {
       "label": "Tác giả",
-      "value": "Margie Palatini"
+      "value": "Margie Palatini, tác giả sách tranh hài hước nổi tiếng của Mỹ"
     },
     {
       "label": "Minh họa",
       "value": "Henry Cole"
     },
     {
-      "label": "Nhà phát hành",
-      "value": "Bản gốc Katherine Tegen Books, HarperCollins (2003); bản này của Scholastic"
+      "label": "Nhà xuất bản",
+      "value": "Katherine Tegen Books, HarperCollins (Mỹ), 2003; bản này của Scholastic, phát hành qua kênh trường học"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đọc được truyện ngắn (Movers) đến bé có thể đọc và hiểu nội dung (Flyers trở lên)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách bìa mềm khổ lớn, ấn bản Scholastic chỉ phát hành qua kênh trường học"
-    },
-    {
-      "label": "ISBN",
-      "value": "0-439-67957-5"
+      "value": "Sách tranh bìa mềm khổ lớn, tranh màu"
     }
   ],
-  "aboutText": "Margie Palatini là tác giả sách tranh Mỹ nổi tiếng với lối viết chơi chữ dí dỏm, như Piggie Pie! và The Web Files. Bad Boys là câu chuyện biến tấu từ cổ tích sói và cừu, tranh của Henry Cole sống động, đầy chi tiết buồn cười. Sách có phần tiếp theo là Bad Boys Get Henpecked!",
-  "hook": "Hai chú sói xấu tính Willy và Wally giả làm cừu để trà trộn vào đàn, nhưng bà cừu già Betty Mutton đâu dễ bị lừa. Một cuốn sách khiến cả nhà cười vì những câu chơi chữ.",
-  "story": "Bị truy đuổi vì đã quấy rối ba chú heo và cô bé quàng khăn đỏ, hai anh sói Willy và Wally cần một chỗ trốn. Ruộng ngô cạnh đồng cừu thật hoàn hảo: vừa kín, vừa sẵn đồ ăn! Hai anh lôi túi đồ nghề ra, mặc váy hoa, đội tóc xoăn bông, chuốt mascara và biến thành hai cô cừu Willimina và Wallanda. Hai cô cừu trẻ tin ngay, nhưng bà Betty Mutton thấy có gì đó rất lạ...",
+  "aboutText": "Margie Palatini nổi tiếng với những cuốn sách tranh kể lại truyện cổ tích theo kiểu tinh nghịch, đầy chơi chữ. Tạp chí Kirkus Reviews gọi Bad Boys là cuốn sách \"hài hước\" khiến bạn đọc nhỏ mong được gặp lại cặp sói vụng về, còn Publishers Weekly khen cái kết vui vẻ của truyện. Đây là cuốn đầu tiên về hai anh sói Willy và Wally.",
+  "hook": "Hai anh sói Willy và Wally vừa bị cô bé quàng khăn đỏ và ba chú heo đuổi chạy, liền cải trang thành hai cô cừu để trốn vào đàn cừu. Ai cũng bị lừa, trừ bà cừu Betty Mutton tinh mắt.",
+  "story": "Bị cô bé quàng khăn đỏ và ba chú heo truy đuổi, hai anh sói Willy và Wally cần chỗ trốn, và đồng cừu bên cạnh vừa kín vừa sẵn đồ ăn. Hai anh mặc váy hoa, đội tóc xoăn bông, chuốt mascara và biến thành hai cô cừu Willimina và Wallanda. Hai cô cừu Trudie Ewe và Meryl Sheep tin ngay, nhưng bà Betty Mutton thấy hai \"cô\" này rất lạ. Bà khéo léo dụ hai anh xếp hàng vào ngày xén lông, và bộ lông sói bị cạo gần sạch. Cuối truyện, hai anh sói trần trụi phải vội vàng ngồi đan áo len để che thân.",
   "gives": [
-    "Cười thật to với tranh và tình huống hài, tạo hứng thú đọc tiếng Anh.",
-    "Làm quen cách chơi chữ: ewe và you, baa-aad và bad, pull the wool over their eyes.",
-    "Nối với các truyện cổ tích con đã biết: Ba chú heo con, Cô bé quàng khăn đỏ.",
-    "Bài học nhẹ nhàng: không phải ai ăn mặc giống mình cũng là bạn, hãy để ý kỹ."
+    "Truyện tranh nhiều chữ, giàu từ vựng và chơi chữ, hợp để mẹ đọc to cho con nghe.",
+    "Từ vựng về nông trại và trang phục: wolf, sheep, ewe, wool, dress, disguise.",
+    "Con học cách quan sát kỹ như bà Betty và hiểu rằng lừa người khác thì sớm muộn cũng bị lộ."
   ],
   "keywords": [
     {
       "word": "wolf",
       "ipa": "/wʊlf/",
-      "vi": "con sói"
+      "vi": "chó sói"
     },
     {
       "word": "sheep",
@@ -84,42 +87,42 @@
       "vi": "cừu cái"
     },
     {
-      "word": "flock",
-      "ipa": "/flɑːk/",
-      "vi": "đàn (cừu, chim)"
+      "word": "wool",
+      "ipa": "/wʊl/",
+      "vi": "lông cừu, len"
     },
     {
-      "word": "fence",
-      "ipa": "/fens/",
-      "vi": "hàng rào"
+      "word": "disguise",
+      "ipa": "/dɪsˈɡaɪz/",
+      "vi": "cải trang"
     },
     {
-      "word": "hide-out",
-      "ipa": "/ˈhaɪd.aʊt/",
-      "vi": "chỗ trốn"
+      "word": "hide",
+      "ipa": "/haɪd/",
+      "vi": "trốn"
     },
     {
-      "word": "bad",
-      "ipa": "/bæd/",
-      "vi": "xấu, hư"
+      "word": "shear",
+      "ipa": "/ʃɪr/",
+      "vi": "xén lông"
     },
     {
-      "word": "trick",
-      "ipa": "/trɪk/",
-      "vi": "mánh, trò lừa"
+      "word": "knit",
+      "ipa": "/nɪt/",
+      "vi": "đan len"
     }
   ],
-  "sound": "\"Ewe\" (cừu cái) đọc giống hệt \"you\" /juː/, nên \"you two ewes\" nghe như \"you two yous\", đó là chỗ buồn cười. \"Sheep\" /ʃiːp/ kéo dài âm \"i\", khác \"ship\" /ʃɪp/ (con tàu) đọc ngắn.",
+  "sound": "\"Wolf\" và \"wool\" đều có /ʊ/ ngắn, môi tròn nhẹ: /wʊlf/, /wʊl/, nhớ đọc rõ âm /l/ cuối. \"Sheep\" /ʃiːp/ và \"ship\" /ʃɪp/ khác nhau ở độ dài của âm \"i\": sheep kéo dài hơn.",
   "questions": [
     {
-      "en": "Who are Willy and Wally?",
-      "ipa": "/huː ɑːr ˈwɪl.i ænd ˈwɑː.li/",
-      "vi": "Willy và Wally là ai?"
+      "en": "Why do the wolves need to hide?",
+      "ipa": "/waɪ duː ðə wʊlvz niːd tə haɪd/",
+      "vi": "Vì sao hai chú sói cần trốn?"
     },
     {
-      "en": "Why do they dress up like sheep?",
-      "ipa": "/waɪ duː ðeɪ dres ʌp laɪk ʃiːp/",
-      "vi": "Vì sao hai chú giả làm cừu?"
+      "en": "How do Willy and Wally look like sheep?",
+      "ipa": "/haʊ duː ˈwɪl.i ænd ˈwɑː.li lʊk laɪk ʃiːp/",
+      "vi": "Willy và Wally giả làm cừu thế nào?"
     },
     {
       "en": "Who knows they are wolves?",
@@ -127,24 +130,29 @@
       "vi": "Ai biết họ là sói?"
     },
     {
-      "en": "What would you do if you were a sheep?",
-      "ipa": "/wʌt wʊd juː duː ɪf juː wɝː ə ʃiːp/",
-      "vi": "Nếu là cừu, con sẽ làm gì?"
+      "en": "What happens to their fur?",
+      "ipa": "/wʌt ˈhæp.ənz tə ðer fɝː/",
+      "vi": "Bộ lông của họ bị làm sao?"
+    },
+    {
+      "en": "Have you ever dressed up as an animal?",
+      "ipa": "/hæv juː ˈev.ɚ drest ʌp æz ən ˈæn.ə.məl/",
+      "vi": "Con đã bao giờ hóa trang thành con vật chưa?"
     }
   ],
   "byAge": [
     {
       "age": "3–5 tuổi",
-      "how": "Mẹ kể bằng lời mình theo tranh, nhấn các từ wolf, sheep, fence. Cho con chỉ ra chỗ hai chú sói lộ đuôi."
+      "how": "Mẹ đọc rút gọn, cho con tìm hai anh sói trong đàn cừu trên mỗi trang và bắt chước tiếng \"baa\" và tiếng sói tru."
     },
     {
       "age": "6–8 tuổi",
-      "how": "Đọc nguyên văn, dừng ở các câu chơi chữ để giải thích. Hỏi con vì sao bà Betty Mutton nghi ngờ."
+      "how": "Mẹ đọc to rồi để con đọc lời thoại của các nhân vật. Hỏi con những dấu hiệu nào cho thấy Willimina và Wallanda là sói."
     }
   ],
   "activities": [
-    "Chơi \"Who is the wolf?\": một người giả làm sói lẫn trong nhóm, con phải đoán ra qua một chi tiết lạ.",
-    "Kể lại Ba chú heo con bằng tiếng Anh rồi so sánh với hai chú sói trong cuốn này.",
-    "Làm mặt nạ cừu bằng đĩa giấy và bông gòn, tập kêu \"Baa!\"."
+    "Chơi hóa trang: dùng khăn, mũ, kính trong nhà để biến thành con vật khác và nói \"I am a sheep. Baa!\".",
+    "Dán bông gòn lên hình con cừu vẽ sẵn, rồi \"xén lông\" bằng cách gỡ bông ra và nói \"Shear the sheep!\".",
+    "Kể lại truyện Cô bé quàng khăn đỏ hoặc Ba chú heo con, rồi hỏi con vì sao hai anh sói bị đuổi."
   ]
 }

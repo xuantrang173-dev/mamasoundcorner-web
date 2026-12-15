@@ -38,25 +38,32 @@
   "about": [
     {
       "label": "Nhân vật",
-      "value": "Polly Pocket và bạn Shani (Mattel)"
+      "value": "Polly Pocket và bạn thân Shani, dựa theo phim hoạt hình Polly Pocket (Mattel, 2018)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Fiona Munro"
     },
     {
       "label": "Nhà xuất bản",
-      "value": "Mattel Press, 2025, bản đặc biệt cho chương trình Kohl's Cares"
+      "value": "Mattel Press, bản bìa cứng đặc biệt dịp kỷ niệm 80 năm Mattel (2025), bán kèm búp bê trong bộ Kohl's Cares"
+    },
+    {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
     },
     {
       "label": "Định dạng",
-      "value": "Sách tranh bìa cứng khổ vuông, chữ to, có số trang"
+      "value": "Sách tranh bìa cứng khổ vuông nhỏ (15 x 15 cm), 24 trang, tranh theo phim, chữ to"
     }
   ],
-  "aboutText": "Sách thuộc chương trình Kohl's Cares, nơi toàn bộ lợi nhuận được dùng để hỗ trợ các tổ chức vì gia đình và cộng đồng ở Mỹ. Truyện về cô bé Polly có mặt dây chuyền thần kỳ giúp thu nhỏ người. Bản in mới (2025), câu văn ngắn, nhiều cảm thán vui nhộn.",
-  "hook": "Polly và Shani tổ chức ngày hội nhận nuôi thú cưng ở trang trại. Polly rất thương chú lạc đà alpaca và không muốn chia tay. Nhưng rồi chú alpaca bỗng biến mất, và Polly lại bị một con rắn nuốt chửng!",
-  "story": "Shani làm một ứng dụng giúp ghép mỗi con vật với người chủ phù hợp. Ngày hội bắt đầu, một quý bà đến và muốn đưa chú llama về nhà ngay. \"Oh, no! Polly loves the llama!\" Rồi chuyện lạ xảy ra: một chú rắn nuốt chửng Polly và chú rùa! Trong bụng rắn, Polly tìm thấy chú llama bị nuốt từ trước. Cuối truyện còn có cả tàu vũ trụ đến: người ngoài hành tinh cũng cần thú cưng! MOO!",
+  "aboutText": "Polly Pocket là thương hiệu đồ chơi của Mattel từ năm 1989, nay có phim hoạt hình riêng về cô bé Polly có chiếc mặt dây chuyền giúp thu nhỏ người. Cuốn này dựa trên một tập phim về ngày hội nhận nuôi thú cưng, bản thường là sách bìa mềm 2024 kèm hình dán. Bản Trang có là bản bìa cứng in riêng cho chương trình Kohl's Cares, toàn bộ lợi nhuận dành cho các hoạt động vì trẻ em ở Mỹ.",
+  "hook": "Polly và Shani tổ chức ngày hội nhận nuôi thú cưng ở trang trại. Polly mê chú llama và không muốn ai mang bạn đi, rồi bỗng một chú rắn nuốt chửng cả Polly lẫn chú rùa!",
+  "story": "Shani khoe với cô bác sĩ thú y ứng dụng mình làm để ghép mỗi con vật với người chủ hợp nhất. Ngày hội vừa mở, một quý bà muốn đưa chú llama về ngay, mà Polly lại rất thương chú. Trong lúc Polly thu nhỏ người, một chú rắn nuốt chửng Polly và chú rùa, và trong bụng rắn Polly gặp lại chú llama cũng đã bị nuốt từ trước. Cuối truyện, một tia sáng từ tàu vũ trụ nhấc bổng chú bò lên trời: hóa ra người ngoài hành tinh cũng cần thú cưng. MOO!",
   "gives": [
-    "Câu chuyện vui về lòng yêu thương động vật và việc nhận nuôi thú cưng.",
-    "Từ vựng về các con vật ở trang trại: llama, cow, snake, turtle.",
-    "Câu ngắn, nhiều câu cảm thán, rất hợp để đọc diễn cảm.",
-    "Sách mới, bìa cứng bóng đẹp, có thể làm quà tặng."
+    "Câu ngắn, nhiều câu cảm thán, tranh to theo phim hoạt hình con quen.",
+    "Từ vựng về con vật và việc nuôi thú: adopt, vet, llama, snake, turtle, cow.",
+    "Yêu thương động vật và hiểu rằng mỗi con vật cần một người chủ phù hợp."
   ],
   "keywords": [
     {
@@ -65,9 +72,14 @@
       "vi": "nhận nuôi"
     },
     {
-      "word": "animal",
-      "ipa": "/ˈæn.ə.məl/",
-      "vi": "động vật"
+      "word": "pet",
+      "ipa": "/pet/",
+      "vi": "thú cưng"
+    },
+    {
+      "word": "vet",
+      "ipa": "/vet/",
+      "vi": "bác sĩ thú y"
     },
     {
       "word": "llama",
@@ -90,52 +102,52 @@
       "vi": "nuốt"
     },
     {
-      "word": "vet",
-      "ipa": "/vet/",
-      "vi": "bác sĩ thú y"
-    },
-    {
       "word": "spaceship",
       "ipa": "/ˈspeɪs.ʃɪp/",
       "vi": "tàu vũ trụ"
     }
   ],
-  "sound": "\"Llama\" đọc /ˈlɑː.mə/ (\"LA-mờ\"), hai chữ \"l\" chỉ đọc như một âm /l/.",
+  "sound": "\"Llama\" đọc /ˈlɑː.mə/, hai chữ \"l\" chỉ đọc một âm /l/. \"Turtle\" giọng Mỹ có âm /ɝː/ cong lưỡi và chữ \"t\" giữa đọc nhẹ gần như \"đ\": TỚ-đồl.",
   "questions": [
-    {
-      "en": "What animal does Polly love?",
-      "ipa": "/wʌt ˈæn.ə.məl dʌz ˈpɑː.li lʌv/",
-      "vi": "Polly yêu con vật nào?"
-    },
     {
       "en": "What does Shani's app do?",
       "ipa": "/wʌt dʌz ˈʃɑː.niz æp duː/",
       "vi": "Ứng dụng của Shani làm gì?"
     },
     {
-      "en": "Who swallows Polly?",
-      "ipa": "/huː ˈswɑː.loʊz ˈpɑː.li/",
-      "vi": "Ai nuốt Polly?"
+      "en": "What animal does Polly love?",
+      "ipa": "/wʌt ˈæn.ə.məl dʌz ˈpɑː.li lʌv/",
+      "vi": "Polly thương con vật nào?"
     },
     {
-      "en": "Which animal would you adopt?",
-      "ipa": "/wɪtʃ ˈæn.ə.məl wʊd juː əˈdɑːpt/",
+      "en": "Who is inside the snake?",
+      "ipa": "/huː ɪz ɪnˈsaɪd ðə sneɪk/",
+      "vi": "Ai ở trong bụng rắn?"
+    },
+    {
+      "en": "Who takes the cow?",
+      "ipa": "/huː teɪks ðə kaʊ/",
+      "vi": "Ai mang chú bò đi?"
+    },
+    {
+      "en": "Which pet would you adopt?",
+      "ipa": "/wɪtʃ pet wʊd juː əˈdɑːpt/",
       "vi": "Con muốn nhận nuôi con vật nào?"
     }
   ],
   "byAge": [
     {
       "age": "3–5 tuổi",
-      "how": "Mẹ đọc, con chỉ và gọi tên con vật trên mỗi trang, bắt chước tiếng kêu của chúng."
+      "how": "Mẹ đọc, con chỉ và gọi tên từng con vật, bắt chước tiếng kêu của chúng, nhất là tiếng MOO cuối sách."
     },
     {
       "age": "6–8 tuổi",
-      "how": "Con tự đọc, sau đó \"làm app\" bằng giấy: vẽ mỗi con vật và ghép với người nuôi phù hợp, giải thích bằng tiếng Anh."
+      "how": "Con tự đọc rồi \"làm app\" bằng giấy giống Shani: vẽ mỗi con vật, ghép với người nuôi hợp và giải thích bằng tiếng Anh."
     }
   ],
   "activities": [
-    "Tổ chức \"Adopt-a-Thon\" thú bông tại nhà: con làm thẻ tên cho từng con vật và \"giới thiệu\" bằng tiếng Anh.",
-    "Vẽ con vật con muốn nuôi và viết \"I want to adopt a...\".",
-    "Kể cho con nghe cách chăm sóc thú cưng: feed, walk, wash, love."
+    "Tổ chức \"Adopt-a-Thon\" thú bông ở nhà: con làm thẻ tên cho từng con và giới thiệu \"This is... It likes...\".",
+    "Vẽ con vật con muốn nuôi và viết câu \"I want to adopt a...\".",
+    "Cùng con kể việc chăm thú cưng bằng tiếng Anh: feed, walk, wash, play."
   ]
 }

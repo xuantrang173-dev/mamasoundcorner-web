@@ -39,26 +39,29 @@
   ],
   "about": [
     {
-      "label": "Phim gốc",
-      "value": "Monsters, Inc. (Công ty Quái vật) của Disney Pixar"
+      "label": "Dựa theo",
+      "value": "Phim Monsters, Inc. (Công ty Quái vật) của Disney Pixar, 2001"
     },
     {
       "label": "Nhà xuất bản",
       "value": "Phoenix International Publications (pi kids), dòng Me Reader, 2023"
     },
     {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
       "label": "Định dạng",
-      "value": "Sách bìa cứng, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
+      "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
     }
   ],
-  "aboutText": "Sách kể lại bộ phim hoạt hình nổi tiếng Monsters, Inc. của Pixar bằng câu văn ngắn gọn, tranh vẽ lại theo phim. Bản Me Reader của pi kids in đẹp, bìa cứng chắc, hợp cho bé đã xem phim và muốn đọc lại câu chuyện bằng tiếng Anh.",
-  "hook": "Sulley là quái vật dọa trẻ giỏi nhất công ty Monsters, Inc. Nhưng khi một cô bé tí hon lọt vào thế giới quái vật, Sulley và Mike phát hiện ra tiếng cười của trẻ con còn mạnh hơn tiếng hét!",
-  "story": "James P. Sullivan, gọi tắt là Sulley, là chuyên gia dọa trẻ số một ở Monsters, Inc. Cùng trợ lý kiêm bạn thân Mike, Sulley lẻn qua cửa tủ quần áo của trẻ em để dọa và thu tiếng hét vào bình. Một ngày, cô bé Boo theo Sulley về thế giới quái vật. Sulley học được rằng trẻ con chẳng hề độc hại. Từ đó Scare Floor trở thành Laugh Floor, nhờ cô bé hay cười khúc khích mà Sulley gọi là Boo.",
+  "aboutText": "Me Reader là bộ 8 cuốn sách bìa cứng của nhà xuất bản pi kids (Phoenix International, Mỹ) đi kèm một máy đọc điện tử: bé bấm nút có biểu tượng giống biểu tượng trên trang để nghe đọc to đúng trang đó. Sách vẫn đọc bình thường khi không có máy, câu ngắn, chữ rõ, tranh vẽ theo phim. Cuốn này kể gọn lại bộ phim Pixar về hai bạn quái vật Sulley, Mike và cô bé Boo.",
+  "hook": "Sulley là quái vật dọa trẻ giỏi nhất Monsters, Inc., cho đến ngày cô bé Boo theo Sulley lọt vào thế giới quái vật. Sulley và Mike phát hiện tiếng cười của trẻ con còn mạnh hơn tiếng hét.",
+  "story": "James P. Sullivan, gọi tắt là Sulley, là chuyên gia dọa trẻ số một ở Monsters, Inc. Cùng bạn thân Mike, Sulley đi qua cửa tủ quần áo để dọa trẻ và thu tiếng hét làm năng lượng cho thành phố quái vật. Một ngày, cô bé Boo theo Sulley về thế giới quái vật, và Sulley nhận ra trẻ con chẳng hề đáng sợ chút nào. Cuối truyện, Scare Floor biến thành Laugh Floor: quái vật đi làm trẻ con cười, vì tiếng cười còn tạo ra nhiều năng lượng hơn tiếng hét.",
   "gives": [
-    "Câu chuyện quen thuộc giúp bé dễ hiểu khi đọc bằng tiếng Anh.",
-    "Bài học về tình bạn và vượt qua nỗi sợ.",
+    "Câu chuyện từ bộ phim con quen, giúp con dễ hiểu khi đọc bằng tiếng Anh.",
     "Từ vựng về cảm xúc: scare, scream, laugh, giggle.",
-    "Tranh đẹp theo phong cách phim Pixar."
+    "Tình bạn và việc vượt qua nỗi sợ: điều mình sợ chưa chắc đã đáng sợ."
   ],
   "keywords": [
     {

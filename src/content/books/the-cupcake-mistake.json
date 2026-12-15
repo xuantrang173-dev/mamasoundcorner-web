@@ -39,26 +39,29 @@
   ],
   "about": [
     {
-      "label": "Nhân vật",
-      "value": "Shimmer and Shine, hai cô thần đèn sinh đôi của kênh Nickelodeon"
+      "label": "Dựa theo",
+      "value": "Phim hoạt hình Shimmer and Shine (Nickelodeon, 2015) về hai cô thần đèn sinh đôi"
     },
     {
       "label": "Nhà xuất bản",
       "value": "Phoenix International Publications (pi kids), dòng Me Reader"
     },
     {
+      "label": "Trình độ đọc",
+      "value": "Bé đã biết từ vựng và câu đơn giản (Starters) đến bé đọc được truyện ngắn (Movers)"
+    },
+    {
       "label": "Định dạng",
       "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
     }
   ],
-  "aboutText": "Shimmer and Shine là phim hoạt hình của Nickelodeon về cô bé Leah và hai bạn thần đèn tập sự Shimmer, Shine. Mỗi ngày Leah được ước ba điều, nhưng các thần đèn hay làm sai phép nên chuyện gì cũng rối tung. Dòng Me Reader của pi kids có câu ngắn, chữ rõ, rất hợp để bé tập đọc.",
-  "hook": "Leah muốn nướng bánh cupcake cho cả nhà, và nhờ hai thần đèn giúp. Nhưng phép thuật của Shimmer và Shine lại làm căn bếp đầy sữa, đầy trứng... Liệu ba bạn có kịp sửa sai?",
-  "story": "Leah và bạn Zac nướng chín mẻ bánh mà không mẻ nào thành công. Zac đói bụng đi về, Leah gọi hai thần đèn ra giúp. Điều ước đầu tiên làm bò và gà xuất hiện ngay trong bếp, sữa và trứng tràn khắp nơi! Sau vài lần sai phép, cả ba cùng dọn dẹp và làm lại từ đầu. \"We fixed our mistakes, and the day turned out great!\" Leah nói.",
+  "aboutText": "Me Reader là bộ 8 cuốn sách bìa cứng của nhà xuất bản pi kids (Phoenix International, Mỹ) đi kèm một máy đọc điện tử: bé bấm nút có biểu tượng giống biểu tượng trên trang để nghe đọc to đúng trang đó. Sách vẫn đọc bình thường khi không có máy, câu ngắn, chữ rõ, tranh vẽ theo phim. Trong phim Shimmer and Shine, mỗi ngày cô bé Leah được hai thần đèn tập sự cho ba điều ước, nhưng phép thuật hay bị sai nên chuyện gì cũng rối tung.",
+  "hook": "Leah và Zac nướng mãi mà mẻ bánh cupcake nào cũng hỏng, nên Leah gọi hai thần đèn Shimmer và Shine ra giúp. Điều ước đầu tiên làm bò và gà hiện ra ngay giữa bếp!",
+  "story": "Leah và bạn Zac nướng chín mẻ bánh cupcake mà không mẻ nào thành công. Zac đói bụng đi về, Leah gọi hai thần đèn Shimmer và Shine ra giúp. Điều ước đầu tiên làm bò và gà xuất hiện ngay trong bếp, sữa và trứng tràn khắp nơi, rồi thêm vài lần sai phép nữa. Cuối cùng cả ba cùng dọn dẹp, làm lại từ đầu và có mẻ bánh ngon: \"We fixed our mistakes, and the day turned out great!\"",
   "gives": [
-    "Bài học nhẹ nhàng: ai cũng mắc lỗi, quan trọng là cùng nhau sửa sai.",
-    "Từ vựng về nấu ăn và nhà bếp: bake, batch, milk, eggs, kitchen.",
     "Câu ngắn, nhiều hội thoại, hợp cho bé đang tập đọc.",
-    "Nhân vật quen thuộc giúp bé hứng thú mở sách."
+    "Từ vựng về nhà bếp và làm bánh: bake, cupcake, milk, eggs, wish.",
+    "Ai cũng có lúc mắc lỗi, quan trọng là cùng nhau sửa sai."
   ],
   "keywords": [
     {

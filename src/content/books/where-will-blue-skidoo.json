@@ -39,26 +39,29 @@
   ],
   "about": [
     {
-      "label": "Nhân vật",
-      "value": "Blue's Clues & You!, chú chó xanh Blue và anh Josh của kênh Nickelodeon"
+      "label": "Dựa theo",
+      "value": "Chương trình Blue's Clues & You! (Nickelodeon, 2019), bản mới của Blue's Clues (1996)"
     },
     {
       "label": "Nhà xuất bản",
       "value": "Phoenix International Publications (pi kids), dòng Me Reader"
     },
     {
+      "label": "Trình độ đọc",
+      "value": "Bé mới làm quen với tiếng Anh (Pre-Starters) đến bé đã biết từ vựng và câu đơn giản (Starters)"
+    },
+    {
       "label": "Định dạng",
       "value": "Sách bìa cứng khổ vuông, mỗi trang có biểu tượng màu để dùng với máy đọc Me Reader (không kèm theo)"
     }
   ],
-  "aboutText": "Blue's Clues là chương trình thiếu nhi kinh điển của Mỹ: chú chó Blue để lại dấu chân trên ba manh mối, và các bạn nhỏ cùng Josh đoán xem Blue muốn gì. Cách kể tương tác này giúp bé tập quan sát và suy luận. Bản Me Reader của pi kids câu ngắn, tranh tươi, hợp để bé tập đọc.",
-  "hook": "Blue muốn \"skidoo\" nhảy vào một bức tranh, nhưng là bức nào? Cùng Josh tìm ba dấu chân xanh, ngồi lên Thinking Chair và đoán xem Blue sẽ đi đâu!",
-  "story": "Blue để lại dấu chân trên ba manh mối. Josh ghi từng manh mối vào cuốn sổ Handy Dandy Notebook. Một chiếc mũ, một bức tranh, rồi đến chuồng trại có dấu chân của Magenta... Ngồi vào Thinking Chair, Josh và các bạn đoán ra: Blue muốn skidoo vào một nông trại! Cả nhóm cùng hát bài \"Old MacDonald\" với điệp khúc E-I-E-I-O.",
+  "aboutText": "Me Reader là bộ 8 cuốn sách bìa cứng của nhà xuất bản pi kids (Phoenix International, Mỹ) đi kèm một máy đọc điện tử: bé bấm nút có biểu tượng giống biểu tượng trên trang để nghe đọc to đúng trang đó. Sách vẫn đọc bình thường khi không có máy, câu ngắn, chữ rõ, tranh vẽ theo phim. Blue's Clues là chương trình thiếu nhi kinh điển của Mỹ: chú chó Blue để lại dấu chân trên ba manh mối, và các bạn nhỏ cùng Josh đoán xem Blue muốn gì.",
+  "hook": "Blue muốn \"skidoo\", tức là nhảy vào một bức tranh để đi chơi, nhưng là bức nào? Con cùng Josh tìm ba dấu chân xanh, ghi vào sổ và ngồi lên Thinking Chair để đoán.",
+  "story": "Blue để lại dấu chân xanh trên ba manh mối, và Josh ghi từng manh mối vào cuốn sổ Handy Dandy Notebook. Manh mối thứ nhất là một chiếc mũ, thứ hai là một bức tranh, thứ ba là chuồng trại có dấu chân của bạn Magenta. Ngồi vào Thinking Chair, Josh và các bạn đoán ra Blue muốn skidoo vào một nông trại. Cả nhóm nhảy vào tranh và cùng hát \"Old MacDonald\" với điệp khúc E-I-E-I-O.",
   "gives": [
-    "Rèn quan sát và suy luận qua trò chơi tìm ba manh mối.",
-    "Từ vựng về nông trại và đồ vật trong nhà.",
-    "Câu hỏi tương tác giúp con chủ động trả lời bằng tiếng Anh.",
-    "Kết thúc bằng bài hát quen thuộc E-I-E-I-O, cả nhà hát theo được."
+    "Câu ngắn, có câu hỏi tương tác để con trả lời bằng tiếng Anh.",
+    "Từ vựng về manh mối và nông trại: clue, paw print, hat, barn, farm.",
+    "Rèn quan sát và suy luận: gom ba manh mối để đoán ra câu trả lời."
   ],
   "keywords": [
     {
