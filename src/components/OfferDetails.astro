@@ -3,18 +3,21 @@ import { PRODUCTS, fromPrice } from '../data/products';
 import { vnd } from '../data/site';
 const { combo } = Astro.props;
 const pr = (slug: string) => { const p = PRODUCTS.find((x) => x.slug === slug); return p ? fromPrice(p) : null; };
-const comboParts: [string, string, number | null][] = [
-  ['Khóa học phát âm 30 ngày', '44 âm IPA chuẩn Mỹ, video khẩu hình, Daily Tracker 30 ngày', pr('lo-trinh-phat-am-30-ngay')],
-  ['10 cuốn Little Feelings', 'Truyện cảm xúc cho bé, phần mẹ đọc có IPA', pr('little-feelings')],
-  ['10 cuốn Little Voice', 'Minh họa 10 bài hát tiếng Anh quen thuộc, có IPA', pr('little-voice')],
-  ['Worksheet tô màu 84 trang', 'Kèm Mama guideline: câu mẹ nói với con khi tô', pr('worksheet-84-trang')],
-  ['Ebook hướng dẫn phát âm', 'Khẩu hình từng âm, nối âm, bài tập', null],
+const comboParts: [string, string, string, string, number | null][] = [
+  ['Khóa học phát âm 30 ngày', 'Mỗi ngày khoảng 30 phút với Daily Tracker: khẩu hình, từ vựng, tongue twister và câu mẫu dùng với con. Đi hết 44 âm IPA chuẩn Mỹ.', '/goc-hoc/lo-trinh-phat-am-30-ngay', '/img/sp/khoa-hoc-video.webp', pr('lo-trinh-phat-am-30-ngay')],
+  ['10 cuốn Little Feelings', '10 truyện ngắn về 10 cảm xúc của bé, nhân vật là những con vật đáng yêu. Phần mẹ đọc có IPA, quét QR nghe đọc mẫu.', '/goc-hoc/little-feelings', '/img/sp/lf-set.webp', pr('little-feelings')],
+  ['10 cuốn Little Voice', '10 cuốn minh họa 10 bài hát tiếng Anh quen thuộc. Quét QR nghe nhạc, mẹ con vừa đọc vừa hát.', '/goc-hoc/little-voice', '/img/sp/lv-set.webp', pr('little-voice')],
+  ['Worksheet tô màu 84 trang', '84 trang tô màu cho bé, kèm Mama guideline ghi sẵn câu mẹ nói với con khi tô.', '/goc-hoc/worksheet-84-trang', '/img/sp/ws-1.webp', pr('worksheet-84-trang')],
+  ['Ebook hướng dẫn phát âm', 'Khẩu hình từng âm, cụm phụ âm, nối âm và bài tập, phiên âm IPA rõ ràng.', '/ebook-phat-am', '/img/sp/eb-1.webp', null],
 ];
 ---
 <div class="od">
       <h3>Mẹ nhận được</h3>
       <ul class="op-list">
-        {comboParts.map(([t, d, v]) => <li><b>{t}</b><span>{d}</span>{!v && <em>Tặng kèm</em>}</li>)}
+        {comboParts.map(([t, d, href, img, v]) => <li><a href={href}>
+          <img src={img} alt="" width="96" height="96" loading="lazy" />
+          <div><b>{t}{!v && <em>Tặng kèm</em>}</b><span>{d}</span><i>Xem chi tiết →</i></div>
+        </a></li>)}
       </ul>
       <p class="op-sum">Tổng giá trị <s>{vnd(combo.oldPrice)}</s>, mẹ chỉ trả <b>{vnd(combo.price)}</b></p>
       <h3>Vì sao hợp với mẹ level 1</h3>
@@ -29,10 +32,18 @@ const comboParts: [string, string, number | null][] = [
 <style>
   .od h3{font-size:17px;margin:20px 0 8px}
   .op-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:#fff}
-  .op-list li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 14px;border-top:1px solid var(--line)}
+  .op-list li{border-top:1px solid var(--line)}
   .op-list li:first-child{border-top:0}
-  .op-list span{grid-column:1;font-size:14px;color:var(--mute)}
-  .op-list em{grid-column:2;grid-row:1;font-style:normal;font-weight:600;color:var(--mute);white-space:nowrap}
+  .op-list a{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;padding:12px 14px;color:inherit;text-decoration:none}
+  .op-list a:hover{background:var(--roseBg)}
+  .op-list li:first-child a{border-radius:14px 14px 0 0}.op-list li:last-child a{border-radius:0 0 14px 14px}
+  .op-list img{width:96px;height:96px;object-fit:cover;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+  .op-list div{display:flex;flex-direction:column;gap:3px;min-width:0}
+  .op-list b{font-size:16px}
+  .op-list span{font-size:14px;color:var(--mute);line-height:1.45}
+  .op-list i{font-style:normal;font-size:14px;font-weight:600;color:var(--rose)}
+  .op-list em{font-style:normal;font-size:12px;font-weight:600;color:#fff;background:var(--sage,#8a9a7b);border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:2px}
+  @media(max-width:600px){.op-list a{grid-template-columns:72px 1fr;gap:12px}.op-list img{width:72px;height:72px}}
   .op-sum{margin:10px 0 0;font-size:16px}.op-sum b{color:var(--rose);font-size:20px}
   .op-why,.op-steps{margin:0;padding-left:20px}.op-why li,.op-steps li{margin:4px 0}
 </style>
