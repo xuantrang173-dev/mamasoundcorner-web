@@ -27,7 +27,10 @@ const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.ti
   // Trong giỏ có Trọn bộ thì các học liệu lẻ đã nằm trong trọn bộ tính 0đ, tránh trả tiền hai lần
   // Cập nhật tên và loại theo bản mới nhất cho các món mẹ đã thêm từ trước
   const cat = JSON.parse(list.dataset.cat!) as Record<string, { t: string; sub: string }>;
-  { const c = getCart(); if (c.some((x) => cat[x.k] && (cat[x.k].t !== x.t || cat[x.k].sub !== x.sub))) setCart(c.map((x) => (cat[x.k] ? { ...x, ...cat[x.k] } : x))); }
+  const fresh = (x: { k: string; t: string; sub: string }) => cat[x.k] ? { ...x, ...cat[x.k] }
+    : x.k.startsWith('ML-') ? { ...x, sub: `Sách ngoại văn · ${x.k}` }
+    : x.k.startsWith('combo:') ? { ...x, sub: x.sub.replace(/^Mama Picks/, 'Combo sách ngoại văn') } : x;
+  { const c = getCart(), n = c.map(fresh); if (JSON.stringify(n) !== JSON.stringify(c)) setCart(n); }
   const bundle = JSON.parse(list.dataset.bundle!) as { k: string; title: string; items: string[] };
   const inBundle = (c: { k: string }[], k: string) => c.some((x) => x.k === bundle.k) && bundle.items.includes(k);
   const price = (c: { k: string; p: number }[], x: { k: string; p: number }) => (inBundle(c, x.k) ? 0 : x.p);

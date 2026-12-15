@@ -7,7 +7,7 @@ const items: PickItem[] = (await listedCombos()).map((c) => ({
   href: `/library/mama-picks/${c.slug}`, img: c.images[0], title: c.title,
   meta: `${c.books.length} cuốn · ${c.ages.join(', ')} tuổi`,
   badge: STOCK[c.stock], out: c.stock !== 'con', price: c.price, retail: c.retail,
-  cart: c.stock === 'con' && c.price ? { k: `combo:${c.slug}`, t: `Mama Picks: ${c.title}`, sub: `Mama Picks · ${c.books.length} cuốn`, p: c.price } : undefined,
+  cart: c.stock === 'con' && c.price ? { k: `combo:${c.slug}`, t: `Mama Picks: ${c.title}`, sub: `Combo sách ngoại văn · ${c.books.length} cuốn`, p: c.price } : undefined,
   age: c.ages, lv: uniq(c.books.flatMap((b) => levelsOf(b.kidLevels).map((l) => l[0]))), type: uniq(c.books.map((b) => b.type)), need: uniq(c.books.flatMap((b) => b.needs)), q: [c.title, ...c.books.flatMap((b) => [b.title, ...b.topics])].join(' '),
 }));
 ---

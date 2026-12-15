@@ -9,7 +9,7 @@ const items: PickItem[] = books.map((b) => ({
   meta: `${b.ages.join(', ')} tuổi · ${levelsOf(b.kidLevels).map((l) => l[0]).join(', ')}`,
   badge: b.stock === 'con' && b.qty > 1 ? `Còn ${b.qty} cuốn` : STOCK[b.stock], out: b.stock !== 'con',
   price: b.price, retail: b.oldPrice, priceText: b.combo ? 'Trong set Mama Picks' : undefined,
-  cart: !b.combo && b.stock === 'con' && b.price ? { k: b.sku, t: b.title, sub: `Mama's Library · ${b.sku}`, p: b.price } : undefined,
+  cart: !b.combo && b.stock === 'con' && b.price ? { k: b.sku, t: b.title, sub: `Sách ngoại văn · ${b.sku}`, p: b.price } : undefined,
   age: b.ages, lv: levelsOf(b.kidLevels).map((l) => l[0]), type: [b.type], need: b.needs,
   q: [b.title, b.series ?? '', b.sku, ...b.topics, ...b.needs, ...b.keywords.map((k) => `${k[0]} ${k[2]}`)].join(' '),
 }));

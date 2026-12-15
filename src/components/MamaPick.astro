@@ -213,7 +213,7 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
     $('mpAgain').addEventListener('click', () => { const before = new Set(shown.map((b) => b.k)); run('change'); if (shown.every((b) => before.has(b.k))) toast('Kệ sách chưa có thêm cuốn phù hợp, Mama giữ lại bộ cũ'); });
     $('mpAdd').addEventListener('click', () => {
       const c = getCart(); let n = 0;
-      for (const b of shown) if (!c.some((x) => x.k === b.k)) { c.push({ k: b.k, t: b.t, sub: `Mama's Library · ${b.k} · Mama pick`, p: b.p, col: '#b5646d' }); n++; }
+      for (const b of shown) if (!c.some((x) => x.k === b.k)) { c.push({ k: b.k, t: b.t, sub: `Sách ngoại văn · ${b.k}`, p: b.p, col: '#b5646d' }); n++; }
       setCart(c); toast(n ? `Đã thêm ${n} cuốn vào giỏ (${c.length} món)` : 'Các cuốn này đã có trong giỏ');
     });
   }
