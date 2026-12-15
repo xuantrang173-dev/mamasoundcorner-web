@@ -3,16 +3,18 @@ import Base from '../layouts/Base.astro';
 import LeadForm from '../components/LeadForm.astro';
 
 const days = [
-  { n: 1, ipa: '/iː/ /ɪ/', h: 'Sheep hay ship?', d: 'Mẹ ghi âm giọng đọc đầu tiên của mình.', img: '/img/sp/dt-1.webp' },
-  { n: 2, ipa: '/e/ /æ/', h: 'Âm không có trong tiếng Việt', d: 'Mẹ nói "apple" đúng lần đầu.', img: '/img/sp/dt-2.webp' },
-  { n: 3, ipa: '/uː/ /ʊ/ /ɔː/', h: 'Nghe mình tiến bộ', d: 'Ghi âm lại và nhận nhận xét riêng của Trang.', img: '/img/sp/eb-1.webp' },
+  { n: 1, ipa: '/iː/ /ɪ/', h: 'Sheep hay ship?', d: 'Mẹ phân biệt i dài, i ngắn.', img: '/img/sp/dt-1.webp', yt: '' },
+  { n: 2, ipa: '/e/ /æ/', h: 'Âm không có trong tiếng Việt', d: 'Mẹ nói "apple" đúng lần đầu.', img: '/img/sp/dt-2.webp', yt: '' },
+  { n: 3, ipa: '/uː/ /ʊ/ /ɔː/', h: 'Gửi Trang check', d: 'Ghi âm 7 âm vừa học, nhận nhận xét riêng của Trang.', img: '/img/sp/eb-1.webp', yt: '' },
 ];
 const steps = [
-  ['👄', 'Xem khẩu hình', '3 phút'],
-  ['🔤', 'Đọc 10 từ', '5 phút'],
-  ['💬', 'Nói 3 câu với con', '5 phút'],
-  ['✓', 'Tick vào Tracker', '1 giây'],
+  ['▶', 'Nghe video, đọc Ebook', 'Hướng dẫn âm của ngày'],
+  ['👄', 'Luyện theo Tracker', 'Khẩu hình, từ, câu với con'],
+  ['📖', 'Đọc truyện', 'Tìm câu có âm, nghe mẫu, đọc lại'],
+  ['✓', 'Tick vào Tracker', 'Xong một ngày'],
 ];
+// Thay bằng mã video YouTube không công khai của từng ngày khi có
+
 const weeks = [
   ['Tuần 1', '20 nguyên âm theo khẩu hình'],
   ['Tuần 2', 'Nguyên âm có R, giọng Mỹ'],
@@ -24,7 +26,7 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
 <Base title="Học thử 3 ngày phát âm cùng Mama" description="Miễn phí 3 ngày đầu của khóa 30 ngày chinh phục phát âm tiếng Anh. Mỗi ngày 15 phút. Ngày 3, Trang nghe ghi âm và nhận xét riêng cho mẹ.">
 <section class="band hero"><div class="wrap lp">
   <div>
-    <span class="tag s">Miễn phí</span><span class="tag">3 ngày</span><span class="tag">15 phút/ngày</span>
+    <span class="tag s">Miễn phí</span><span class="tag">3 ngày</span><span class="tag">30 phút/ngày</span>
     <h1 style="margin-top:10px">3 ngày, mẹ đọc đúng 7 âm đầu tiên</h1>
     <p class="lead">Học thử 3 ngày đầu của khóa 30 ngày chinh phục phát âm. Ngày 3, Trang nghe ghi âm và nhận xét riêng cho mẹ.</p>
     <div class="pages">{days.map((d) => <div class="shot"><img src={d.img} alt={`Trang Ngày ${d.n}`} loading="lazy" width="510" height="720" /></div>)}</div>
@@ -45,31 +47,27 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
 
 <section class="band hero"><div class="wrap">
   <h2>Mỗi ngày mẹ làm 4 việc</h2>
+  <p class="mute" style="margin:0">Khoảng 30 phút, bận thì làm ngắn hơn cũng được.</p>
   <div class="st">{steps.map(([i, t, m]) => <div class="si"><span class="sic">{i}</span><b>{t}</b><span class="mute">{m}</span></div>)}</div>
 </div></section>
 
-<section class="band"><div class="wrap lp" style="align-items:center">
-  <div>
-    <h2>Thử ngay 1 âm</h2>
-    <p>Câu đầu tiên mẹ nói với con trong Ngày 1:</p>
-    <p class="say">Sit here and eat your dinner.<br><span class="ipa">/sɪt hɪr ənd iːt jʊr ˈdɪnər/</span><br><span class="mute">Ngồi đây ăn tối đi con.</span></p>
-  </div>
-  <button type="button" class="yt" data-yt="8-M2r_l5JN8" aria-label="Phát video mẫu khẩu hình" style="background-image:url(https://i.ytimg.com/vi/8-M2r_l5JN8/hqdefault.jpg)"><span class="yt-play">▶</span></button>
+<section class="band"><div class="wrap">
+  <h2>Video hướng dẫn 7 âm</h2>
+  <p class="mute">Mỗi ngày mẹ xem video trước khi vào bài.</p>
+  <div class="dz">{days.map((d) => <div>
+    {d.yt ? <button type="button" class="yt" data-yt={d.yt} aria-label={`Phát video Ngày ${d.n}`} style={`background-image:url(https://i.ytimg.com/vi/${d.yt}/hqdefault.jpg)`}><span class="yt-play">▶</span></button>
+      : <div class="yt vph"><span>Video Ngày {d.n}<br><span class="ipa">{d.ipa}</span></span></div>}
+    <p style="margin:8px 0 0"><b>Ngày {d.n}</b> · <span class="ipa">{d.ipa}</span></p>
+  </div>)}</div>
 </div></section>
 
 <section class="band hero"><div class="wrap">
-  <h2>Hơn 300 ba mẹ đã chọn</h2>
-  <div class="fbs">{[1, 2, 3].map((i) => <div class="fb"><img src={`/img/feedback/fb-0${i}.webp`} alt="Tin nhắn cảm nhận của ba mẹ" loading="lazy" width="640" height="480" /></div>)}</div>
-</div></section>
-
-<section class="band"><div class="wrap lp">
-  <div>
+  <div style="max-width:640px">
     <h2>Sau 3 ngày, 27 ngày còn lại đang chờ mẹ</h2>
     <div class="wk">{weeks.map(([w, t]) => <div><b>{w}</b><span>{t}</span></div>)}</div>
     <p class="mute">Ngày 29–30: ôn lại toàn bộ 44 âm.</p>
-    <a class="btn" href="/goc-hoc/lo-trinh-phat-am-30-ngay">Xem khóa 30 ngày</a>
+    <div class="row" style="gap:10px"><a class="btn p" href="#z-qua">Học thử miễn phí</a><a class="btn" href="/goc-hoc/lo-trinh-phat-am-30-ngay">Xem khóa 30 ngày</a></div>
   </div>
-  <LeadForm src="qua-2" title="Nhận bài Ngày 1" cta="Bắt đầu Ngày 1 tối nay" msg={msg} />
 </div></section>
 
 </Base>
@@ -90,6 +88,7 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
   .st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
   .si{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:var(--card);border-radius:14px;padding:16px 8px}
   .sic{font-size:28px;line-height:1.2;color:var(--rose)}
+  .vph{display:grid;place-items:center;text-align:center;background:var(--roseBg);color:var(--mute);cursor:default}
   .say{font-family:Lora,serif;font-size:22px;line-height:1.5;border-left:3px solid var(--rose);padding-left:14px}
   .say .ipa,.say .mute{font-family:"Be Vietnam Pro",sans-serif;font-size:16px}
   .wk{display:grid;gap:8px;margin:14px 0}
