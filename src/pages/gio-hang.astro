@@ -1,13 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
-import { BUNDLE, PRODUCTS } from '../data/products';
+import { BUNDLE, PRODUCTS, cartCatalog } from '../data/products';
 const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.title };
 ---
-<Base title="Giỏ hàng" description="Giỏ học liệu và sách của mẹ. Gửi danh sách cho Mama qua Messenger để kiểm tra sách và chốt đơn.">
+<Base title="Giỏ hàng" description="Giỏ tài liệu và sách của mẹ. Gửi danh sách cho Mama qua Messenger để kiểm tra sách và chốt đơn.">
 <section class="band"><div class="wrap narrow">
   <h1>Giỏ của mẹ</h1>
   <p class="lead">Mẹ chọn xong thì gửi danh sách cho Mama qua Messenger. Mama sẽ kiểm tra sách, báo phí ship và chốt đơn với mẹ trong tin nhắn.</p>
-  <div id="cartList" data-bundle={JSON.stringify(bundle)}></div>
+  <div id="cartList" data-bundle={JSON.stringify(bundle)} data-cat={JSON.stringify(cartCatalog())}></div>
   <div id="cartFoot" hidden>
     <p style="display:flex;justify-content:space-between;font-size:18px;margin:16px 0"><span id="sumLabel">Tạm tính</span><b class="price" id="sum"></b></p>
     <p class="small mute">Sách cũ thường mỗi cuốn chỉ có một bản. Mama giữ sách cho mẹ ngay khi nhận được tin nhắn.</p>
@@ -25,6 +25,9 @@ const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.ti
   const vnd = (n: number) => n.toLocaleString('vi-VN') + 'đ';
   const list = document.getElementById('cartList')!, foot = document.getElementById('cartFoot')!;
   // Trong giỏ có Trọn bộ thì các học liệu lẻ đã nằm trong trọn bộ tính 0đ, tránh trả tiền hai lần
+  // Cập nhật tên và loại theo bản mới nhất cho các món mẹ đã thêm từ trước
+  const cat = JSON.parse(list.dataset.cat!) as Record<string, { t: string; sub: string }>;
+  { const c = getCart(); if (c.some((x) => cat[x.k] && (cat[x.k].t !== x.t || cat[x.k].sub !== x.sub))) setCart(c.map((x) => (cat[x.k] ? { ...x, ...cat[x.k] } : x))); }
   const bundle = JSON.parse(list.dataset.bundle!) as { k: string; title: string; items: string[] };
   const inBundle = (c: { k: string }[], k: string) => c.some((x) => x.k === bundle.k) && bundle.items.includes(k);
   const price = (c: { k: string; p: number }[], x: { k: string; p: number }) => (inBundle(c, x.k) ? 0 : x.p);

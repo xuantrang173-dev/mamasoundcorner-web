@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { PRODUCTS } from '../../data/products';
+import { kindOf, PRODUCTS } from '../../data/products';
 import { messenger, vnd } from '../../data/site';
 export const getStaticPaths = () => PRODUCTS.filter((p) => p.sample).map((p) => ({ params: { slug: p.slug }, props: { p } }));
 const { p } = Astro.props;
@@ -36,7 +36,7 @@ const pdf = p.versions?.[0];
   <div class="card" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
     <div style="flex:1 1 300px"><h2 style="margin:0 0 6px">Mẹ thích cuốn này?</h2><p style="margin:0">Trọn bộ {p.title} có 10 cuốn như vậy, kèm Mama's Guide và QR {p.slug === 'little-voice' ? 'nghe bài hát' : 'video hướng dẫn đọc'}.</p></div>
     <div class="row">
-      {pdf && <AddToCart k={`${p.slug}-0`} t={`${p.title} · ${pdf.name}`} sub="Học liệu" p={pdf.price} col={p.color} label={`Thêm bản PDF ${vnd(pdf.price)}`} />}
+      {pdf && <AddToCart k={`${p.slug}-0`} t={`${p.title} · ${pdf.name}`} sub={kindOf(p.slug)} p={pdf.price} col={p.color} label={`Thêm bản PDF ${vnd(pdf.price)}`} />}
       <a class="btn" href={`/goc-hoc/${p.slug}#phien-ban`}>Xem các phiên bản</a>
       <a class="btn" href={messenger(`Chào Mama, mình vừa đọc thử ${s.title} và muốn hỏi về bộ ${p.title}.`)}>Nhắn Mama</a>
     </div>

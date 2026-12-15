@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import OfferDetails from '../../components/OfferDetails.astro';
 import AddToCart from '../../components/AddToCart.astro';
-import { PRODUCTS, FREE, fromPrice } from '../../data/products';
+import { kindOf, PRODUCTS, FREE, fromPrice } from '../../data/products';
 import { SITE, vnd } from '../../data/site';
 const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
 const items = PRODUCTS.filter((p) => p !== combo);
@@ -22,7 +22,7 @@ const items = PRODUCTS.filter((p) => p !== combo);
         <div class="cd" aria-live="off"><span class="cd-l">Kết thúc sau</span>
           <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
         </div>
-        <div class="row"><AddToCart k={combo.slug} t={combo.title} sub="Học liệu" p={combo.price} col={combo.color} /><button type="button" class="btn" data-open-offer>Xem ưu đãi gồm gì</button></div>
+        <div class="row"><AddToCart k={combo.slug} t={combo.title} sub={kindOf(combo.slug)} p={combo.price} col={combo.color} /><button type="button" class="btn" data-open-offer>Xem ưu đãi gồm gì</button></div>
       </div>
     </div>
     <dialog class="offer-pop" id="offer-pop" aria-labelledby="op-t">
@@ -32,7 +32,7 @@ const items = PRODUCTS.filter((p) => p !== combo);
       <p class="op-lead">Khóa học phát âm và tài liệu thực hành của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.</p>
       <OfferDetails combo={combo} />
       <p class="op-end">Ưu đãi kết thúc 23:59 ngày 31/12/2026. <a href={`/goc-hoc/${combo.slug}`}>Xem trang chi tiết combo</a></p>
-      <div class="op-buy"><p><b>{vnd(combo.price)}</b><s>{vnd(combo.oldPrice)}</s></p><AddToCart k={combo.slug} t={combo.title} sub="Học liệu" p={combo.price} col={combo.color} /></div>
+      <div class="op-buy"><p><b>{vnd(combo.price)}</b><s>{vnd(combo.oldPrice)}</s></p><AddToCart k={combo.slug} t={combo.title} sub={kindOf(combo.slug)} p={combo.price} col={combo.color} /></div>
     </dialog>
   )}
   <h2>Học liệu trọn bộ</h2>
@@ -47,7 +47,7 @@ const items = PRODUCTS.filter((p) => p !== combo);
           </dl>
         ) : <p>{p.short}</p>}
         <p class="price" style="color:var(--rose);font-weight:600">{fromPrice(p) ? (p.versions ? `Từ ${vnd(fromPrice(p)!)}` : vnd(fromPrice(p)!) + (p.unit ?? '')) : 'Nhắn Mama để báo giá'}</p>
-        <div class="row">{p.versions ? <button type="button" class="btn p cart-btn" data-pick={p.slug}><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>Thêm vào giỏ</button> : <AddToCart k={p.slug} t={p.title} sub="Học liệu" p={p.price ?? 0} col={p.color} />}<a class="btn" href={`/goc-hoc/${p.slug}`}>Xem chi tiết</a></div></div>
+        <div class="row">{p.versions ? <button type="button" class="btn p cart-btn" data-pick={p.slug}><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>Thêm vào giỏ</button> : <AddToCart k={p.slug} t={p.title} sub={kindOf(p.slug)} p={p.price ?? 0} col={p.color} />}<a class="btn" href={`/goc-hoc/${p.slug}`}>Xem chi tiết</a></div></div>
     ))}
   </div>
 </div></section>
@@ -58,7 +58,7 @@ const items = PRODUCTS.filter((p) => p !== combo);
     <div class="vers">{p.versions!.map((v, i) => (
       <div class="card ver"><b>{v.name}</b><p class="price" style="font-size:22px;color:var(--rose);margin:4px 0">{vnd(v.price)}</p>
         <ul>{v.note.map((x) => <li>{x}</li>)}</ul>
-        <AddToCart k={`${p.slug}-${i}`} t={`${p.title} · ${v.name}`} sub="Học liệu" p={v.price} col={p.color} primary={i === 0} /></div>
+        <AddToCart k={`${p.slug}-${i}`} t={`${p.title} · ${v.name}`} sub={kindOf(p.slug)} p={v.price} col={p.color} primary={i === 0} /></div>
     ))}</div>
   </dialog>
 ))}
