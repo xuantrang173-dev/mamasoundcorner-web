@@ -1,6 +1,18 @@
 {
-  // Cloudflare Workers: phục vụ web tĩnh do Astro build ra trong thư mục dist
+  // Cloudflare Workers: phục vụ web tĩnh do Astro build ra trong thư mục dist.
+  // worker/index.ts chạy trước các đường dẫn học thử để kiểm tra link riêng của từng mẹ.
   "name": "mamasoundcorner-web",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/hoc-thu", "/hoc-thu/*", "/files/hoc-thu*", "/api/*"]
+  },
+  "vars": {
+    "LEAD_ENDPOINT": "https://script.google.com/macros/s/AKfycbzfrxbZv1RQ38KKqQXJZRfhZI9izNvWthcr-V-ALVvNHUtCPtfzfAnLr6uBNhHgeYBm/exec"
+  },
+  "durable_objects": { "bindings": [{ "name": "SEATS", "class_name": "Seats" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Seats"] }]
 }
