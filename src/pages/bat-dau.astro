@@ -23,7 +23,7 @@ const paths: Record<number, [string, string][]> = {
     <h1>Bắt đầu từ đâu?</h1>
   </div>
   <h2 id="trinh-do" class="lvh">Mẹ thấy mình đang ở đâu?</h2>
-  <p class="mute lvsub">Mẹ chọn một trình độ, phần hành trình bên dưới sẽ thay đổi theo.</p>
+  <p class="mute lvsub">Mama Sound Corner sẽ hướng dẫn lộ trình phù hợp cho từng mẹ.</p>
   <div class="lv">
     {LEVELS.map((l) => <div class="card" data-lv={l.n}><span class="n">{l.n}</span><h3>{l.title}</h3><p style="margin:0">{l.desc}</p><button class="btn" type="button" data-pick={l.n}><span class="t0">Đây là mình</span><span class="t1">Đang xem hành trình này</span></button></div>)}
   </div>
