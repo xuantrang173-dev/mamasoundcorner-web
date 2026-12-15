@@ -46,7 +46,18 @@ document.querySelectorAll<HTMLFormElement>('form.lead').forEach((f) => {
     er[2].textContent = c.checked ? '' : ((ok = false), 'Mẹ tick đồng ý để Mama gửi quà nhé.');
     if (!ok) return;
     const btn = f.querySelector<HTMLButtonElement>('[type=submit]')!; btn.disabled = true;
-    if (cfg.leadEndpoint) {
+    if (f.dataset.trial) {
+      // Form học thử: máy chủ lưu khách vào Sheet và cấp link học thử riêng
+      try {
+        const r = await fetch('/api/hoc-thu', { method: 'POST', body: new URLSearchParams({ zalo: zv, email: mv, source: f.dataset.src || '' }) });
+        const { link } = await r.json();
+        const done = f.nextElementSibling as HTMLElement;
+        if (link) {
+          done.querySelector<HTMLAnchorElement>('[data-trial-link]')!.href = link;
+          done.querySelector<HTMLButtonElement>('[data-copy]')!.onclick = () => navigator.clipboard?.writeText(link).then(() => toast('Đã sao chép link học thử'), () => {});
+        }
+      } catch { /* vẫn hiện lời cảm ơn, Mama sẽ nhắn link qua Zalo */ }
+    } else if (cfg.leadEndpoint) {
       try {
         await fetch(cfg.leadEndpoint, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ time: new Date().toISOString(), zalo: zv, email: mv, source: f.dataset.src || '', book: f.dataset.book || '' }) });
       } catch { /* vẫn cho mẹ nhận quà */ }
