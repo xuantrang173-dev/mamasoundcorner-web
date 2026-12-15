@@ -13,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
 ---
 <Base noindex={b.status !== 'dang-ban'} title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
 <section class="band"><div class="wrap">
-  <div class="crumb"><a href="/library">← Kho sách cho con</a><a class="pickbtn" href="/library?pick=1">Nhờ Mama chọn sách</a></div>
+  <div class="crumb"><a href="/library">← Kho sách ngoại văn</a><a class="pickbtn" href="/library?pick=1">Nhờ Mama chọn sách</a></div>
   {b.status === 'cho-duyet' && <p class="note">Bản nháp chờ Trang duyệt, chưa hiện trong danh mục. Duyệt xong, vào /admin đổi Trạng thái sang Đang bán.</p>}
   <div class="detail">
     <Gallery images={b.images} alt={`${b.title} - ảnh thật của cuốn sách`} ratio="4/5" />

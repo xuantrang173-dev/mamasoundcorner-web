@@ -7,13 +7,13 @@ const combo = PRODUCTS.find((p) => p.slug === 'combo-dong-hanh-thang-12');
 const MENU: Record<string, { h: string; img: string; cta: string }> = {
   'Khóa học phát âm': { h: '/goc-hoc/lo-trinh-phat-am-30-ngay', img: '/img/home/khoa-hoc.webp', cta: 'Khóa tự học 30 ngày' },
   'Tài liệu thực hành': { h: '/luyen-tap', img: '/img/home/tai-lieu.webp', cta: 'Truyện và worksheet có IPA' },
-  'Kho sách cho con': { h: '/library', img: '/img/home/kho-sach.webp', cta: "Mama's Library" },
+  'Kho sách ngoại văn': { h: '/library', img: '/img/home/kho-sach.webp', cta: "Mama's Library" },
   'Lời nhắn cho mẹ': { h: '/dear-mama', img: '/img/bia/lv-twinkle-twinkle-little-star.webp', cta: 'Dear Mama' },
 };
 const paths: Record<number, [string, string][]> = {
-  1: [['Khóa học phát âm', 'Học đọc phiên âm và phát âm đúng 44 âm, mỗi ngày một bài ngắn.'], ['Tài liệu thực hành', 'Âm nào học xong, dùng ngay khi đọc truyện, hát, tô màu cùng con.'], ['Kho sách cho con', 'Quen phiên âm rồi, mẹ chọn sách cho con, cuốn nào cũng có từ khóa IPA.']],
-  2: [['Tài liệu thực hành', 'Đọc truyện, hát cùng con để ôn những âm hay nhầm.'], ['Kho sách cho con', 'Đọc sách ngoại văn cùng con, có từ khóa IPA khi cần.']],
-  3: [['Kho sách cho con', 'Chọn sách theo tuổi con, làm theo hướng dẫn đọc và câu hỏi gợi mở.'], ['Tài liệu thực hành', 'Con còn nhỏ thì đọc truyện, hát, tô màu cùng con.']],
+  1: [['Khóa học phát âm', 'Học đọc phiên âm và phát âm đúng 44 âm, mỗi ngày một bài ngắn.'], ['Tài liệu thực hành', 'Âm nào học xong, dùng ngay khi đọc truyện, hát, tô màu cùng con.'], ['Kho sách ngoại văn', 'Quen phiên âm rồi, mẹ chọn sách cho con, cuốn nào cũng có từ khóa IPA.']],
+  2: [['Tài liệu thực hành', 'Đọc truyện, hát cùng con để ôn những âm hay nhầm.'], ['Kho sách ngoại văn', 'Đọc sách ngoại văn cùng con, có từ khóa IPA khi cần.']],
+  3: [['Kho sách ngoại văn', 'Chọn sách theo tuổi con, làm theo hướng dẫn đọc và câu hỏi gợi mở.'], ['Tài liệu thực hành', 'Con còn nhỏ thì đọc truyện, hát, tô màu cùng con.']],
 };
 ---
 <Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
