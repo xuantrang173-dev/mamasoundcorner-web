@@ -61,10 +61,9 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
 
 <section class="band hero"><div class="wrap">
   <h2>Vì sao mẹ nên học IPA trước?</h2>
-  <div class="vs">
-    <div class="card"><p style="margin-top:0"><b>Học mẫu câu, từ vựng trước</b><br>Nhớ cách đọc từng từ. Gặp từ mới lại phải hỏi, phải nghe lại. Mất nhiều thời gian.</p></div>
-    <div class="card on"><p style="margin-top:0"><b>Nắm chắc 44 âm trước</b><br>Nhìn phiên âm là tự đọc đúng mọi từ. Có nền tảng rồi, học từ, học câu nhanh hơn.</p></div>
-  </div>
+  <p class="lead">Tiếng Anh viết một đằng, đọc một nẻo. Cùng chữ "a" nhưng "cat" <span class="ipa">/kæt/</span>, "car" <span class="ipa">/kɑːr/</span>, "cake" <span class="ipa">/keɪk/</span> đọc khác nhau. Nếu chỉ học thuộc cách đọc từng từ, mẹ sẽ luôn phải hỏi lại mỗi khi gặp từ mới.</p>
+  <p class="lead">IPA thì khác: mỗi ký hiệu chỉ có một cách đọc. Khi mẹ nắm chắc 44 âm, nhìn phiên âm trong từ điển là tự đọc đúng mọi từ, không cần ai đọc mẫu.</p>
+  <p class="lead" style="margin-bottom:0">Có nền tảng này rồi, mẹ học từ, học câu nhanh hơn, đọc truyện cho con tự tin hơn, và con nghe được cách phát âm chuẩn ngay từ đầu.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -123,9 +122,6 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
   .vph{display:grid;place-items:center;text-align:center;background:var(--roseBg);color:var(--mute);cursor:default}
   .p4{grid-template-columns:repeat(4,minmax(0,1fr))}
   .pg{margin:0}.pg figcaption{font-size:14px;margin-top:6px;line-height:1.35}.pg figcaption b{color:var(--rose)}
-  .vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-  .vs p{margin:6px 0 0}
-  .vs .on{border:2px solid var(--rose)}
   .say{font-family:Lora,serif;font-size:22px;line-height:1.5;border-left:3px solid var(--rose);padding-left:14px}
   .say .ipa,.say .mute{font-family:"Be Vietnam Pro",sans-serif;font-size:16px}
   .wk{display:grid;gap:8px;margin:14px 0}
@@ -138,7 +134,7 @@ const msg = 'Chào Mama, mình muốn học thử 3 ngày ạ.';
   .ix{display:inline-grid;place-items:center;min-width:52px;height:44px;padding:0 8px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:20px;color:var(--ink)}
   .ix.on{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:600}
   @media(max-width:760px){
-    .dz,.vs{grid-template-columns:minmax(0,1fr)}
+    .dz{grid-template-columns:minmax(0,1fr)}
     .ig{grid-template-columns:minmax(0,1fr);gap:6px}
     .ix{min-width:44px;height:40px;font-size:18px}
     .wk div{grid-template-columns:90px 1fr}.wk .tag{grid-column:1/-1;justify-self:start}
