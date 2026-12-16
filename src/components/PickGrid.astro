@@ -161,7 +161,9 @@ const groups = [['age', 'Tuổi của con', has('age', AGES)], ['need', 'Mẹ đ
     const apply = (reset = true) => {
       if (reset) limit = PAGE;
       const words = fold(qIn.value).split(/\s+/).filter(Boolean);
-      const ok = cards.filter((c) => Object.entries(sel).every(([k, vs]) => !vs.size || (c.dataset[k] || '').split('|').some((v) => vs.has(v))) && (!only.checked || c.dataset.stock === '1') && words.every((w) => (c.dataset.q || '').includes(w)));
+      // Sách hết hàng chỉ hiện ở danh sách mặc định; khi mẹ tìm, lọc hoặc đổi cách sắp xếp thì bỏ ra.
+      const busy = only.checked || words.length > 0 || sortSel.value !== 'new' || Object.values(sel).some((vs) => vs.size > 0);
+      const ok = cards.filter((c) => Object.entries(sel).every(([k, vs]) => !vs.size || (c.dataset[k] || '').split('|').some((v) => vs.has(v))) && (!busy || c.dataset.stock === '1') && words.every((w) => (c.dataset.q || '').includes(w)));
       const so = sortSel.value, pr = (c: HTMLElement) => (c.dataset.p ? +c.dataset.p : so === 'asc' ? Infinity : -1);
       const order = [...cards].sort((a, b) => so === 'new' ? +a.dataset.i! - +b.dataset.i! : so === 'asc' ? pr(a) - pr(b) || +a.dataset.i! - +b.dataset.i! : pr(b) - pr(a) || +a.dataset.i! - +b.dataset.i!);
       grid.append(...order);
