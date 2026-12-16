@@ -1,0 +1,26 @@
+---
+// Nút loa đọc mẫu bằng giọng tiếng Anh Mỹ có sẵn trên máy (Web Speech API). Dùng: <Say text="leaves" />
+interface Props { text: string; slow?: boolean }
+const { text, slow } = Astro.props;
+---
+<button type="button" class="say" data-say={text} data-slow={slow ? '1' : undefined} aria-label={`Nghe đọc mẫu: ${text}`}>🔊</button>
+<style>
+  .say{width:30px;height:30px;flex:0 0 30px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px;line-height:1;padding:0;vertical-align:middle;margin-right:8px}
+  .say:hover,.say.on{background:var(--roseBg);border-color:var(--rose)}
+</style>
+<script>
+  const tts = 'speechSynthesis' in window;
+  let voice: SpeechSynthesisVoice | undefined;
+  const pick = () => { const v = speechSynthesis.getVoices().filter((x) => x.lang.replace('_', '-').startsWith('en-US'));
+    voice = v.find((x) => /Samantha|Google US English|Aria|Jenny|Ava|Allison/i.test(x.name)) || v.find((x) => x.localService) || v[0]; };
+  if (tts) { pick(); speechSynthesis.addEventListener('voiceschanged', pick); } else document.querySelectorAll('.say').forEach((b) => b.remove());
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.say'); if (!b || !tts) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(b.dataset.say!.replace(/["“”]/g, ''));
+    u.lang = 'en-US'; u.rate = b.dataset.slow ? 0.75 : 0.85; if (voice) u.voice = voice;
+    document.querySelectorAll('.say.on').forEach((x) => x.classList.remove('on')); b.classList.add('on');
+    u.onend = u.onerror = () => b.classList.remove('on');
+    speechSynthesis.speak(u);
+  });
+</script>
