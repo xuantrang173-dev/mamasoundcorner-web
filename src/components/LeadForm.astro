@@ -1,7 +1,7 @@
 ---
 import { messenger } from '../data/site';
-interface Props { src: string; title: string; cta: string; msg: string; file?: string; trial?: boolean }
-const { src, title, cta, msg, file, trial } = Astro.props;
+interface Props { src: string; title: string; cta: string; msg: string; file?: string; view?: string; trial?: boolean }
+const { src, title, cta, msg, file, view, trial } = Astro.props;
 ---
 <div class="card lpf">
   <form class="lead" data-src={src} data-trial={trial ? '1' : undefined} novalidate>
@@ -17,7 +17,8 @@ const { src, title, cta, msg, file, trial } = Astro.props;
   </form>
   <div hidden>
     <h3>Cảm ơn mẹ!</h3>
-    {file && <p><a class="btn p" href={file} download>Tải quà ngay</a></p>}
+    {view && <p><a class="btn" href={view} target="_blank" rel="noopener" style="width:100%">Xem ebook</a></p>}
+    {file && <p><a class="btn p" href={file} download target={view ? '_blank' : undefined} rel={view ? 'noopener' : undefined} style={view ? 'width:100%' : undefined}>{view ? 'Tải ebook về máy' : 'Tải quà ngay'}</a></p>}
     {trial ? <div class="trial">
       <p>Đây là link học thử riêng của mẹ, dùng được 7 ngày trên tối đa 2 máy. Mẹ lưu lại link này nhé.</p>
       <p><a class="btn p" data-trial-link href="/hoc-thu" style="width:100%">Vào học Ngày 1</a></p>
