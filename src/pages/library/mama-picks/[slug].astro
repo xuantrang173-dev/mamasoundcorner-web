@@ -1,4 +1,5 @@
 ---
+import Say from '../../../components/Say.astro';
 import Base from '../../../layouts/Base.astro';
 import Gallery from '../../../components/Gallery.astro';
 import AddToCart from '../../../components/AddToCart.astro';
@@ -54,7 +55,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Mama P
     </section>
     {c.keywords.length > 0 && <details class="sec" open>
       <summary><h2>Từ khóa chung của cả set</h2><span class="more"></span></summary>
-      <div class="scroll"><table><thead><tr><th>Từ</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{c.keywords.map(([w, i, v]) => <tr><td>{w}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+      <div class="scroll"><table><thead><tr><th>Từ</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{c.keywords.map(([w, i, v]) => <tr><td class="w"><Say text={w} slow />{w}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
     </details>}
     {c.plan.length > 0 && <details class="sec">
       <summary><h2>Lịch đọc gợi ý</h2><span class="more"></span></summary>
@@ -62,7 +63,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Mama P
     </details>}
     {c.questions.length > 0 && <details class="sec">
       <summary><h2>Câu hỏi mẹ hỏi con</h2><span class="more"></span></summary>
-      <div class="scroll"><table><thead><tr><th>Câu hỏi</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{c.questions.map(([e, i, v]) => <tr><td>{e}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
+      <div class="scroll"><table><thead><tr><th>Câu hỏi</th><th>IPA</th><th>Nghĩa</th></tr></thead><tbody>{c.questions.map(([e, i, v]) => <tr><td class="w"><Say text={e} />{e}</td><td class="ipa">{i}</td><td>{v}</td></tr>)}</tbody></table></div>
     </details>}
     {c.activities.length > 0 && <details class="sec">
       <summary><h2>Chơi tiếp sau khi đọc</h2><span class="more"></span></summary>
