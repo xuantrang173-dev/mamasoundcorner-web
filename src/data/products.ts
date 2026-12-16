@@ -16,7 +16,7 @@ export const PRODUCTS: Product[] = [
     inside: ['Daily Tracker 30 ngày Chinh phục phát âm tiếng Anh', 'Ebook Hướng dẫn phát âm tiếng Anh chuẩn Mỹ theo IPA: 44 âm, cụm phụ âm, quy luật trong câu, bài tập', '400 câu tiếng Anh thông dụng mẹ dùng với bé', '44 video hướng dẫn khẩu hình (bản nâng cao)'],
     plan: [['Tuần 1', '20 nguyên âm theo khẩu hình'], ['Tuần 2', 'Nguyên âm có R giọng Mỹ'], ['Tuần 3', 'Phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/'], ['Tuần 4', 'Cụm phụ âm, nối âm, rút gọn, nhấn nhá'], ['Ngày 29–30', 'Tổng kết 44 âm']],
     versions: [
-      { name: 'Daily Tracker', price: 125000, note: ['Daily Tracker gồm từ vựng luyện tập', '400 câu tiếng Anh thông dụng mẹ dùng với bé hằng ngày', 'Tặng kèm ebook hướng dẫn phát âm', 'Lộ trình 30 ngày khoa học, dễ thực hành'] },
+      { name: 'Daily Tracker PDF', price: 125000, note: ['File PDF để mẹ tự học, gửi qua email', 'Bài luyện mỗi ngày trong 30 ngày, có từ vựng và IPA', '400 câu tiếng Anh thông dụng mẹ dùng với bé', 'Tặng kèm ebook hướng dẫn phát âm', 'Không kèm video hướng dẫn'] },
       { name: 'Daily Tracker nâng cao', price: 350000, note: ['Daily Tracker đầy đủ', 'Tặng kèm ebook hướng dẫn phát âm', '44 video hướng dẫn chi tiết cách phát âm từng âm', 'Hỗ trợ, chăm sóc qua Zalo trong 30 ngày'] },
     ],
     steps: ['Đọc phần khẩu hình trong ebook và tập theo (5 phút).', 'Luyện từ vựng, ghi âm, nghe lại, luyện đến khi ổn hơn một chút (10 phút).', 'Thử tongue twister cho cơ miệng quen (5 phút).', 'Luyện mẫu câu dùng ngay với con (10 phút), rồi tick vào Tracker.'],
