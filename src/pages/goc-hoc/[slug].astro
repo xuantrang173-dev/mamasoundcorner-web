@@ -62,6 +62,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
       {!isOffer && <>
       <h3 style="margin-top:26px">Phù hợp với</h3><p>{p.fit}</p>
       <h3>Bên trong có gì</h3><ul>{p.inside.map((x) => <li>{x}</li>)}</ul>
+      {p.plan && <><h3>Lộ trình 30 ngày</h3><dl class="plan">{p.plan.map(([w, d]) => <div><dt>{w}</dt><dd>{d}</dd></div>)}</dl></>}
       <h3>Mẹ sẽ làm gì với con</h3><ol>{p.steps.map((x) => <li>{x}</li>)}</ol>
       <h3>{p.sentencesTitle ?? 'Câu mẫu mẹ dùng'}</h3>
       <div class="scroll"><table><thead><tr><th>Tiếng Anh</th><th>IPA</th><th>{p.sentencesTitle ? "Cách đọc" : "Nghĩa"}</th></tr></thead><tbody>
@@ -106,6 +107,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
   }
 </script>
 <style>
+  .plan{margin:0 0 8px;display:grid;gap:0}.plan div{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line,#eadfdc)}.plan div:last-child{border-bottom:0}.plan dt{font-weight:700;flex:0 0 108px;white-space:nowrap}.plan dd{margin:0}
   .offer-tag{background:var(--rose);color:#fff}
   .save{margin:-4px 0 10px;font-weight:600;color:var(--rose)}
   .cd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 4px}
