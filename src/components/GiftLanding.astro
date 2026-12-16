@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import LeadForm from './LeadForm.astro';
-interface Props { src: string; title: string; h1: string; lead: string; inside: string[]; fit: string; formTitle: string; cta: string; next: { h: string; d: string; href: string; btn: string }; description: string; pages?: string[] }
+interface Props { src: string; title: string; h1: string; lead: string; inside: string[]; fit: string; formTitle: string; cta: string; next: { h: string; d: string; href: string; btn: string }; description: string; pages?: string[]; file?: string; view?: string }
 const p = Astro.props;
 ---
 <Base title={p.title} description={p.description}>
@@ -16,7 +16,7 @@ const p = Astro.props;
     <h3>Phù hợp với</h3>
     <p>{p.fit}</p>
   </div>
-  <LeadForm src={p.src} title={p.formTitle} cta={p.cta} msg={`Chào Mama, mình muốn nhận ${p.title.toLowerCase()} ạ.`} />
+  <LeadForm src={p.src} title={p.formTitle} cta={p.cta} msg={`Chào Mama, mình muốn nhận ${p.title.toLowerCase()} ạ.`} file={p.file} view={p.view} />
 </div></section>
 <section class="band"><div class="wrap row" style="align-items:center;justify-content:space-between;gap:16px">
   <div style="flex:1 1 320px"><h2>{p.next.h}</h2><p style="margin:0">{p.next.d}</p></div>
