@@ -17,7 +17,7 @@ export const PRODUCTS: Product[] = [
     plan: [['Tuần 1', '20 nguyên âm theo khẩu hình'], ['Tuần 2', 'Nguyên âm có R giọng Mỹ'], ['Tuần 3', 'Phụ âm khó /θ/ /ð/ /f/ /v/ /r/ /l/'], ['Tuần 4', 'Cụm phụ âm, nối âm, rút gọn, nhấn nhá'], ['Ngày 29–30', 'Tổng kết 44 âm']],
     versions: [
       { name: 'Daily Tracker PDF', price: 125000, note: ['File PDF để mẹ tự học, gửi qua email', 'Bài luyện mỗi ngày trong 30 ngày, có từ vựng và IPA', '400 câu tiếng Anh thông dụng mẹ dùng với bé', 'Tặng kèm ebook hướng dẫn phát âm', 'Không kèm video hướng dẫn'] },
-      { name: 'Daily Tracker nâng cao', price: 350000, note: ['Daily Tracker đầy đủ', 'Tặng kèm ebook hướng dẫn phát âm', '44 video hướng dẫn chi tiết cách phát âm từng âm', 'Hỗ trợ, chăm sóc qua Zalo trong 30 ngày'] },
+      { name: 'Daily Tracker nâng cao', price: 350000, note: ['44 video hướng dẫn phát âm 44 âm trong tiếng Anh, đi kèm từng ngày trong Tracker', 'Daily Tracker PDF 30 ngày, có từ vựng và IPA', '400 câu tiếng Anh thông dụng mẹ dùng với bé', 'Tặng kèm ebook hướng dẫn phát âm', 'Hỗ trợ, chăm sóc qua Zalo trong 30 ngày'] },
     ],
     steps: ['Đọc phần khẩu hình trong ebook và tập theo (5 phút).', 'Luyện từ vựng, ghi âm, nghe lại, luyện đến khi ổn hơn một chút (10 phút).', 'Thử tongue twister cho cơ miệng quen (5 phút).', 'Luyện mẫu câu dùng ngay với con (10 phút), rồi tick vào Tracker.'],
     color: '#c0727a', sentencesTitle: 'Ví dụ trong ebook',
