@@ -1,0 +1,139 @@
+{
+  "title": "Bible Tales: The Lamb's Tale",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi cắt hình, có chi tiết lông cừu nổi để sờ; mép và gáy mòn nhẹ; ruột sạch, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0049",
+  "series": "Bible Tales",
+  "images": [
+    "/img/library/ML-0049/1.webp",
+    "/img/library/ML-0049/2.webp",
+    "/img/library/ML-0049/3.webp",
+    "/img/library/ML-0049/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Động vật",
+    "Yêu thương",
+    "Kinh Thánh"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Bible Tales (4 cuốn: The Camels' Tale, The Donkey's Tale, The Lamb's Tale, The Lions' Tale)"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Sarah Connor"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Flying Frog Publishing, © 2013 small world creations"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-60745-843-2"
+    }
+  ],
+  "aboutText": "Sách bồi cắt hình kể lại dụ ngôn Con chiên lạc cho bé nhỏ, có lớp lông cừu nổi để bé sờ. Câu chuyện nhẹ nhàng về việc người chăn chiên đi tìm một chú cừu bị lạc.",
+  "hook": "Người chăn cừu đếm đàn cừu và thấy thiếu một chú. Ông để cả đàn ở lại an toàn rồi lên đồi đi tìm. Chú cừu nhỏ đang ở đâu?",
+  "story": "\"My other sheep will be safe here,\" said the shepherd. \"And he set off into the hills to look for the lost lamb.\" Ông tìm thấy chú cừu, bế về nhà trong vòng tay: \"The good shepherd was so happy, he carried the lamb all the way home.\" Ông gọi bạn bè: \"I've found my lost lamb! Let's celebrate!\"",
+  "gives": [
+    "Câu chuyện ấm áp về sự quan tâm và không bỏ rơi ai.",
+    "Lông cừu nổi để bé sờ, kích thích xúc giác.",
+    "Từ vựng về nông trại: sheep, lamb, hill, shepherd.",
+    "Sách bồi cắt hình, bé cầm chắc tay."
+  ],
+  "keywords": [
+    {
+      "word": "lamb",
+      "ipa": "/læm/",
+      "vi": "cừu non"
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "vi": "con cừu"
+    },
+    {
+      "word": "shepherd",
+      "ipa": "/ˈʃep.ɚd/",
+      "vi": "người chăn cừu"
+    },
+    {
+      "word": "lost",
+      "ipa": "/lɑːst/",
+      "vi": "bị lạc"
+    },
+    {
+      "word": "found",
+      "ipa": "/faʊnd/",
+      "vi": "đã tìm thấy"
+    },
+    {
+      "word": "hill",
+      "ipa": "/hɪl/",
+      "vi": "ngọn đồi"
+    },
+    {
+      "word": "safe",
+      "ipa": "/seɪf/",
+      "vi": "an toàn"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui"
+    }
+  ],
+  "sound": "\"Lamb\" đọc /læm/, chữ b cuối câm, không đọc. Tương tự \"climb\", \"thumb\".",
+  "questions": [
+    {
+      "en": "Where is the lost lamb?",
+      "ipa": "/wer ɪz ðə lɑːst læm/",
+      "vi": "Chú cừu lạc ở đâu?"
+    },
+    {
+      "en": "How many sheep can you see?",
+      "ipa": "/haʊ ˈmen.i ʃiːp kæn juː siː/",
+      "vi": "Con thấy mấy con cừu?"
+    },
+    {
+      "en": "Is the shepherd happy?",
+      "ipa": "/ɪz ðə ˈʃep.ɚd ˈhæp.i/",
+      "vi": "Người chăn cừu có vui không?"
+    },
+    {
+      "en": "What does a sheep say?",
+      "ipa": "/wʌt dʌz ə ʃiːp seɪ/",
+      "vi": "Con cừu kêu thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Cho bé sờ lông cừu, mẹ kêu \"Baa baa!\" và chỉ: lamb, sheep."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Đếm cừu trên mỗi trang, kể lại chuyện người chăn cừu đi tìm chú cừu lạc."
+    }
+  ],
+  "activities": [
+    "Chơi trốn tìm với thú bông cừu: \"Where is the lost lamb?\".",
+    "Dán bông gòn lên hình con cừu vẽ trên giấy.",
+    "Đếm và xếp các con thú nhồi bông thành \"đàn cừu\"."
+  ]
+}

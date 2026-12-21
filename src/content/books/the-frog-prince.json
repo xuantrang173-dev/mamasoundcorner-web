@@ -1,0 +1,140 @@
+{
+  "title": "The Frog Prince",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi cắt hình in năm 1995, mép và góc mòn nhẹ theo thời gian; ruột sạch, tranh còn đẹp, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0052",
+  "series": "A Pudgy Pal Board Book",
+  "images": [
+    "/img/library/ML-0052/1.webp",
+    "/img/library/ML-0052/2.webp",
+    "/img/library/ML-0052/3.webp",
+    "/img/library/ML-0052/4.webp",
+    "/img/library/ML-0052/5.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Cổ tích",
+    "Công chúa",
+    "Lòng tốt"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "A Pudgy Pal Board Book"
+    },
+    {
+      "label": "Tác giả và minh họa",
+      "value": "Jerry Smath"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Grosset & Dunlap, © 1995"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-448-40856-2"
+    }
+  ],
+  "aboutText": "Pudgy Pal là dòng sách bồi cắt hình của Grosset & Dunlap kể lại các truyện cổ tích kinh điển bằng câu ngắn và tranh chi tiết, đầy màu sắc.",
+  "hook": "Công chúa đánh rơi quả bóng vàng xuống ao. Một chú ếch hứa nhặt giúp nếu được về sống trong lâu đài. Công chúa đồng ý, nhưng rồi lại bỏ chạy...",
+  "story": "\"Suddenly, a large frog appeared. 'If you let me come back to your palace with you, I will find your ball.'\" Công chúa nhận bóng rồi chạy mất. Ếch nhảy đến bàn tiệc hoàng gia, ăn chung đĩa với công chúa khiến nàng không nuốt nổi. Đêm đó, \"a tear rolled down the frog's cheek. Now the princess was sorry. She kissed the frog on his head\", và chú ếch biến thành hoàng tử.",
+  "gives": [
+    "Truyện cổ tích kinh điển với bài học giữ lời hứa.",
+    "Tranh chi tiết, lộng lẫy, nhiều thứ để chỉ và gọi tên.",
+    "Từ vựng về lâu đài: palace, princess, king, table.",
+    "Sách bồi chắc chắn cho bé tự lật."
+  ],
+  "keywords": [
+    {
+      "word": "frog",
+      "ipa": "/frɑːɡ/",
+      "vi": "con ếch"
+    },
+    {
+      "word": "prince",
+      "ipa": "/prɪns/",
+      "vi": "hoàng tử"
+    },
+    {
+      "word": "princess",
+      "ipa": "/ˈprɪn.ses/",
+      "vi": "công chúa"
+    },
+    {
+      "word": "ball",
+      "ipa": "/bɑːl/",
+      "vi": "quả bóng"
+    },
+    {
+      "word": "palace",
+      "ipa": "/ˈpæl.ɪs/",
+      "vi": "cung điện"
+    },
+    {
+      "word": "pond",
+      "ipa": "/pɑːnd/",
+      "vi": "cái ao"
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɑː.mɪs/",
+      "vi": "lời hứa"
+    },
+    {
+      "word": "sorry",
+      "ipa": "/ˈsɑːr.i/",
+      "vi": "hối lỗi, xin lỗi"
+    }
+  ],
+  "sound": "\"Prince\" đọc /prɪns/, âm cuối /ns/ nghe như \"n-x\", còn \"princess\" thêm âm /es/: /ˈprɪn.ses/. Nghe kỹ để phân biệt hai từ.",
+  "questions": [
+    {
+      "en": "What did the princess drop?",
+      "ipa": "/wʌt dɪd ðə ˈprɪn.ses drɑːp/",
+      "vi": "Công chúa làm rơi gì?"
+    },
+    {
+      "en": "Where does the frog live?",
+      "ipa": "/wer dʌz ðə frɑːɡ lɪv/",
+      "vi": "Chú ếch sống ở đâu?"
+    },
+    {
+      "en": "Why is the frog sad?",
+      "ipa": "/waɪ ɪz ðə frɑːɡ sæd/",
+      "vi": "Vì sao chú ếch buồn?"
+    },
+    {
+      "en": "Should we keep our promises?",
+      "ipa": "/ʃʊd wiː kiːp aʊr ˈprɑː.mɪ.sɪz/",
+      "vi": "Mình có nên giữ lời hứa không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "2–3 tuổi",
+      "how": "Mẹ chỉ tranh và gọi tên: frog, princess, ball, cake. Bắt chước ếch kêu \"ribbit\"."
+    },
+    {
+      "age": "4–5 tuổi",
+      "how": "Con kể lại câu chuyện, nói về việc giữ lời hứa và xin lỗi."
+    }
+  ],
+  "activities": [
+    "Chơi nhảy ếch và đếm số bước nhảy bằng tiếng Anh.",
+    "Lăn bóng qua lại, mỗi lần bắt được thì nói \"Here's your ball!\".",
+    "Đóng vai công chúa và ếch, tập nói \"I promise\" và \"I'm sorry\"."
+  ]
+}

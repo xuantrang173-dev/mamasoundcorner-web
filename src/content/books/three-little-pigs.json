@@ -1,0 +1,140 @@
+{
+  "title": "Walt Disney's Three Little Pigs",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Bìa cứng gáy vàng, bìa và gáy mòn nhẹ theo thời gian; ruột sạch, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0047",
+  "series": "Little Golden Book",
+  "images": [
+    "/img/library/ML-0047/1.webp",
+    "/img/library/ML-0047/2.webp",
+    "/img/library/ML-0047/3.webp",
+    "/img/library/ML-0047/4.webp",
+    "/img/library/ML-0047/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Cổ tích",
+    "Disney",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Little Golden Book (Golden Books, Random House)"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Walt Disney Studio, chuyển thể bởi Milt Banta và Al Dempster"
+    },
+    {
+      "label": "Bản quyền",
+      "value": "© 1933, 1948 Disney Enterprises"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-7364-2312-0"
+    }
+  ],
+  "aboutText": "Little Golden Book là dòng sách thiếu nhi kinh điển của Mỹ với gáy vàng đặc trưng. Cuốn này chuyển thể từ phim hoạt hình Three Little Pigs của Disney năm 1933, có bài hát nổi tiếng \"Who's afraid of the big bad wolf?\".",
+  "hook": "Ba chú heo con đi xây nhà. Hai chú lười làm nhà rơm, nhà gỗ để còn đi chơi, còn chú út chăm chỉ xây nhà gạch. Rồi sói xám xuất hiện...",
+  "story": "\"Once upon a time there were three little pigs who went out into the big world to build their homes and seek their fortunes.\" Chú heo thứ nhất xây nhà rơm, chú thứ hai xây nhà cành cây, cả hai vừa nhảy múa vừa hát \"Who's afraid of the big bad wolf?\". Chú út chăm chỉ xây nhà bằng gạch. Sói thổi bay hai căn nhà đầu, hai anh chạy sang nhà em út và cả ba được an toàn.",
+  "gives": [
+    "Truyện cổ tích quen thuộc, giúp con hiểu bài học chăm chỉ và cẩn thận.",
+    "Có câu lặp và bài hát vui để con hát theo.",
+    "Tranh Disney cổ điển màu nước rất đẹp.",
+    "Từ vựng về vật liệu xây nhà: straw, sticks, bricks."
+  ],
+  "keywords": [
+    {
+      "word": "pig",
+      "ipa": "/pɪɡ/",
+      "vi": "con heo"
+    },
+    {
+      "word": "wolf",
+      "ipa": "/wʊlf/",
+      "vi": "con sói"
+    },
+    {
+      "word": "house",
+      "ipa": "/haʊs/",
+      "vi": "ngôi nhà"
+    },
+    {
+      "word": "straw",
+      "ipa": "/strɑː/",
+      "vi": "rơm"
+    },
+    {
+      "word": "sticks",
+      "ipa": "/stɪks/",
+      "vi": "cành cây"
+    },
+    {
+      "word": "bricks",
+      "ipa": "/brɪks/",
+      "vi": "gạch"
+    },
+    {
+      "word": "build",
+      "ipa": "/bɪld/",
+      "vi": "xây"
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "vi": "sợ"
+    }
+  ],
+  "sound": "\"Wolf\" đọc /wʊlf/, tròn môi cho âm /w/, nguyên âm /ʊ/ ngắn, rồi bật lưỡi /l/ trước khi ra /f/. Đừng đọc thành \"vôn\".",
+  "questions": [
+    {
+      "en": "How many pigs are there?",
+      "ipa": "/haʊ ˈmen.i pɪɡz ɑːr ðer/",
+      "vi": "Có mấy chú heo?"
+    },
+    {
+      "en": "Which house is the strongest?",
+      "ipa": "/wɪtʃ haʊs ɪz ðə ˈstrɔːŋ.ɡəst/",
+      "vi": "Ngôi nhà nào chắc nhất?"
+    },
+    {
+      "en": "Who's afraid of the big bad wolf?",
+      "ipa": "/huːz əˈfreɪd əv ðə bɪɡ bæd wʊlf/",
+      "vi": "Ai sợ sói xám nào?"
+    },
+    {
+      "en": "What would you build your house with?",
+      "ipa": "/wʌt wʊd juː bɪld jʊr haʊs wɪð/",
+      "vi": "Con sẽ xây nhà bằng gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc và cùng con giả tiếng sói thổi \"huff and puff\", hát câu \"Who's afraid of the big bad wolf?\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc các câu ngắn và kể lại theo thứ tự: straw, sticks, bricks."
+    }
+  ],
+  "activities": [
+    "Xây ba ngôi nhà bằng giấy, que kem và lego, thử thổi xem nhà nào đứng vững.",
+    "Đóng vai ba chú heo và sói, con nói câu \"Little pig, let me come in!\".",
+    "Hát bài \"Who's afraid of the big bad wolf?\" cùng nhau."
+  ]
+}

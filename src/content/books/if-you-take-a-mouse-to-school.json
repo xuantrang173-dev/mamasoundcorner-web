@@ -1,0 +1,144 @@
+{
+  "title": "If You Take a Mouse to School",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi, góc và mép bìa mòn nhẹ; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0056",
+  "series": "If You Give...",
+  "images": [
+    "/img/library/ML-0056/1.webp",
+    "/img/library/ML-0056/2.webp",
+    "/img/library/ML-0056/3.webp",
+    "/img/library/ML-0056/4.webp",
+    "/img/library/ML-0056/5.webp",
+    "/img/library/ML-0056/6.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Trường học",
+    "Chuỗi sự kiện",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "If You Give... (cùng tác giả với If You Give a Mouse a Cookie)"
+    },
+    {
+      "label": "Tác giả",
+      "value": "Laura Numeroff"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Felicia Bond"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Laura Geringer Books, HarperCollins; bản sách bồi đầu tiên năm 2007"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-06-117478-0"
+    }
+  ],
+  "aboutText": "Laura Numeroff và Felicia Bond là cặp tác giả của bộ truyện \"If You Give...\" nổi tiếng ở Mỹ, kể theo kiểu chuỗi: việc này dẫn đến việc kia, vòng một vòng rồi quay về đầu.",
+  "hook": "Nếu con đưa chú chuột đến trường, chú sẽ xin luôn hộp cơm trưa. Có hộp cơm rồi chú lại cần cái bánh sandwich, rồi một cuốn sổ, rồi... một ngày học thật bận rộn!",
+  "story": "Cậu bé mang chú chuột đến trường. Chú cần đồ ăn vặt, cần sổ và bút chì, rồi \"He'll probably want to share your backpack, too.\" Ở trường, chú làm toán, tập đánh vần, \"he'll be ready for his lunch\", rồi \"On the way to the lunchroom, he'll see some building blocks\" và \"build a little mouse house\". Chuỗi việc cứ thế tiếp nối cho đến cuối ngày.",
+  "gives": [
+    "Làm quen sinh hoạt ở trường: lunch, backpack, building blocks.",
+    "Rèn tư duy chuỗi nguyên nhân và kết quả.",
+    "Câu chuyện hài hước, dễ đoán trước nên bé thích đọc lại.",
+    "Mẫu câu \"If..., he'll...\" lặp lại dễ nhớ."
+  ],
+  "keywords": [
+    {
+      "word": "mouse",
+      "ipa": "/maʊs/",
+      "vi": "con chuột"
+    },
+    {
+      "word": "school",
+      "ipa": "/skuːl/",
+      "vi": "trường học"
+    },
+    {
+      "word": "backpack",
+      "ipa": "/ˈbæk.pæk/",
+      "vi": "ba lô"
+    },
+    {
+      "word": "lunch",
+      "ipa": "/lʌntʃ/",
+      "vi": "bữa trưa"
+    },
+    {
+      "word": "snack",
+      "ipa": "/snæk/",
+      "vi": "đồ ăn vặt"
+    },
+    {
+      "word": "notebook",
+      "ipa": "/ˈnoʊt.bʊk/",
+      "vi": "quyển vở"
+    },
+    {
+      "word": "blocks",
+      "ipa": "/blɑːks/",
+      "vi": "khối xếp hình"
+    },
+    {
+      "word": "build",
+      "ipa": "/bɪld/",
+      "vi": "xây"
+    }
+  ],
+  "sound": "\"School\" đọc /skuːl/, âm /sk/ không bật hơi mạnh, /uː/ kéo dài, kết thúc bằng /l/ cong lưỡi. Đừng thêm âm \"ơ\" sau /s/.",
+  "questions": [
+    {
+      "en": "Where does the mouse go?",
+      "ipa": "/wer dʌz ðə maʊs ɡoʊ/",
+      "vi": "Chú chuột đi đâu?"
+    },
+    {
+      "en": "What's in your backpack?",
+      "ipa": "/wʌts ɪn jʊr ˈbæk.pæk/",
+      "vi": "Trong ba lô con có gì?"
+    },
+    {
+      "en": "What will the mouse want next?",
+      "ipa": "/wʌt wɪl ðə maʊs wɑːnt nekst/",
+      "vi": "Tiếp theo chú chuột sẽ muốn gì?"
+    },
+    {
+      "en": "What do you do at school?",
+      "ipa": "/wʌt duː juː duː æt skuːl/",
+      "vi": "Ở trường con làm gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–4 tuổi",
+      "how": "Mẹ đọc và dừng lại hỏi \"What's next?\", để bé đoán chú chuột sẽ làm gì."
+    },
+    {
+      "age": "5–6 tuổi",
+      "how": "Con kể lại chuỗi sự kiện theo đúng thứ tự, rồi tự nghĩ một chuỗi mới \"If you take a mouse to the park...\"."
+    }
+  ],
+  "activities": [
+    "Soạn ba lô đi học cùng con, gọi tên từng món bằng tiếng Anh.",
+    "Xây \"nhà chuột\" bằng khối xếp hình.",
+    "Vẽ chuỗi 4 bức tranh kể lại ngày đi học của chú chuột."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "title": "Ladybird Learners: My First ABC",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi bìa cứng, mép bìa mòn nhẹ; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0048",
+  "series": "Ladybird Learners",
+  "images": [
+    "/img/library/ML-0048/1.webp",
+    "/img/library/ML-0048/2.webp",
+    "/img/library/ML-0048/3.webp",
+    "/img/library/ML-0048/4.webp",
+    "/img/library/ML-0048/5.webp",
+    "/img/library/ML-0048/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Bảng chữ cái",
+    "Từ vựng đầu đời"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Ladybird Learners"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Martina Hogan"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Ladybird Books (Penguin Random House), 2015"
+    },
+    {
+      "label": "Độ tuổi",
+      "value": "Từ 18 tháng"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-7232-9960-8"
+    }
+  ],
+  "aboutText": "Ladybird Learners là dòng sách bồi của Ladybird (Anh) cho bé mới tập nhận biết chữ, số, màu và con vật. Mỗi chữ cái đi kèm một hình to, rõ và một từ đơn giản.",
+  "hook": "Từ A đến Z, mỗi chữ cái là một người bạn: quả táo, chú chim, mèo con, chuột túi, cá voi... Con lật trang và gọi tên từng hình nhé!",
+  "story": "Sách đi lần lượt 26 chữ cái, mỗi trang có chữ hoa và chữ thường kèm một hình minh họa: Aa apple, Bb bird, Cc cat, Hh house, Ii igloo, Jj jelly, Kk kangaroo, Tt train, Uu umbrella, Vv van, Ww whale... Trang cuối gom tất cả hình để bé ôn lại.",
+  "gives": [
+    "Làm quen 26 chữ cái với hình to, rõ, màu tươi.",
+    "Mỗi chữ cái gắn với một từ quen thuộc, dễ nhớ âm đầu.",
+    "Sách bồi dày, bé nhỏ tự lật được.",
+    "Trang tổng hợp cuối sách để chơi tìm hình."
+  ],
+  "keywords": [
+    {
+      "word": "apple",
+      "ipa": "/ˈæp.əl/",
+      "vi": "quả táo"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɝːd/",
+      "vi": "con chim"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "vi": "con mèo"
+    },
+    {
+      "word": "house",
+      "ipa": "/haʊs/",
+      "vi": "ngôi nhà"
+    },
+    {
+      "word": "igloo",
+      "ipa": "/ˈɪɡ.luː/",
+      "vi": "nhà băng"
+    },
+    {
+      "word": "kangaroo",
+      "ipa": "/ˌkæŋ.ɡəˈruː/",
+      "vi": "chuột túi"
+    },
+    {
+      "word": "umbrella",
+      "ipa": "/ʌmˈbrel.ə/",
+      "vi": "cái ô"
+    },
+    {
+      "word": "whale",
+      "ipa": "/weɪl/",
+      "vi": "cá voi"
+    }
+  ],
+  "sound": "\"Apple\" đọc /ˈæp.əl/, âm /æ/ mở miệng rộng, giữa \"a\" và \"e\". Nhấn mạnh âm đầu và nuốt nhẹ âm cuối /əl/.",
+  "questions": [
+    {
+      "en": "What letter is this?",
+      "ipa": "/wʌt ˈlet̬.ɚ ɪz ðɪs/",
+      "vi": "Đây là chữ gì?"
+    },
+    {
+      "en": "Can you find the whale?",
+      "ipa": "/kæn juː faɪnd ðə weɪl/",
+      "vi": "Con tìm được cá voi không?"
+    },
+    {
+      "en": "What starts with B?",
+      "ipa": "/wʌt stɑːrts wɪð biː/",
+      "vi": "Từ nào bắt đầu bằng chữ B?"
+    },
+    {
+      "en": "What color is the apple?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ði ˈæp.əl/",
+      "vi": "Quả táo màu gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ hình và gọi tên: apple, cat, train. Bé chỉ theo và bắt chước âm."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Đọc chữ cái và âm đầu: \"A, /æ/, apple\". Con tìm đồ vật trong nhà bắt đầu bằng chữ đó."
+    }
+  ],
+  "activities": [
+    "Đi săn chữ cái trong nhà: tìm một món đồ bắt đầu bằng A, B, C.",
+    "Hát bài ABC song, mẹ dừng ở chữ nào con chỉ hình chữ đó.",
+    "Dùng trang tổng hợp cuối sách chơi \"I spy something beginning with...\"."
+  ]
+}

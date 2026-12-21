@@ -1,0 +1,139 @@
+{
+  "title": "Clever Sliders: Jungle Colours",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "nhu-moi",
+  "conditionNote": "Gần như mới, các thanh trượt màu hoạt động tốt; bìa và ruột sạch, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0053",
+  "series": "Clever Sliders",
+  "images": [
+    "/img/library/ML-0053/1.webp",
+    "/img/library/ML-0053/2.webp",
+    "/img/library/ML-0053/3.webp",
+    "/img/library/ML-0053/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Màu sắc",
+    "Động vật",
+    "Sách tương tác"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Clever Sliders (cùng bộ: Farmyard Counting, Ocean Shapes, Forest Friends)"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Veronique Petit"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "I am Bookworm, © 2021, in năm 2023"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-988-76518-2-6"
+    }
+  ],
+  "aboutText": "Sách bồi có thanh trượt: bé kéo thanh màu để đổi màu cho cây cối và con vật trong rừng, vừa chơi vừa học tên màu. Bìa sau có bảng kỹ năng học tập cho ba mẹ theo dõi.",
+  "hook": "Cây lá màu gì? Bờm sư tử màu gì? Con kéo thanh trượt, màu sẽ hiện ra trong khung cửa sổ!",
+  "story": "Mỗi trang là một con vật trong rừng với một câu hỏi màu: \"Elephant nibbles on the leafy trees. What colour are the trees? They're green!\", \"Lion has a big fluffy mane. What colour is his mane? It's yellow!\", \"Leopard is sitting under a tree. She's yellow!\", \"The birds fly up high in the jungle. They're red!\"",
+  "gives": [
+    "Học 6 màu cơ bản qua thanh trượt bé tự kéo.",
+    "Rèn vận động tinh của ngón tay.",
+    "Mẫu câu hỏi và trả lời đơn giản về màu.",
+    "Hình vẽ dễ thương, nét to, dễ nhìn."
+  ],
+  "keywords": [
+    {
+      "word": "colour",
+      "ipa": "/ˈkʌl.ɚ/",
+      "vi": "màu sắc"
+    },
+    {
+      "word": "green",
+      "ipa": "/ɡriːn/",
+      "vi": "màu xanh lá"
+    },
+    {
+      "word": "yellow",
+      "ipa": "/ˈjel.oʊ/",
+      "vi": "màu vàng"
+    },
+    {
+      "word": "red",
+      "ipa": "/red/",
+      "vi": "màu đỏ"
+    },
+    {
+      "word": "orange",
+      "ipa": "/ˈɔːr.ɪndʒ/",
+      "vi": "màu cam"
+    },
+    {
+      "word": "pink",
+      "ipa": "/pɪŋk/",
+      "vi": "màu hồng"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    },
+    {
+      "word": "mane",
+      "ipa": "/meɪn/",
+      "vi": "bờm"
+    }
+  ],
+  "sound": "\"Yellow\" đọc /ˈjel.oʊ/, âm đầu /j/ như \"d\" nhẹ trong \"dê\" giọng Nam, cuối /oʊ/ trượt từ \"ô\" sang \"u\".",
+  "questions": [
+    {
+      "en": "What colour is it?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ɪt/",
+      "vi": "Cái này màu gì?"
+    },
+    {
+      "en": "Can you slide it?",
+      "ipa": "/kæn juː slaɪd ɪt/",
+      "vi": "Con kéo được không?"
+    },
+    {
+      "en": "Is the lion yellow?",
+      "ipa": "/ɪz ðə ˈlaɪ.ən ˈjel.oʊ/",
+      "vi": "Sư tử có màu vàng không?"
+    },
+    {
+      "en": "What's your favorite colour?",
+      "ipa": "/wʌts jʊr ˈfeɪ.vɚ.ɪt ˈkʌl.ɚ/",
+      "vi": "Con thích màu gì nhất?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ kéo thanh trượt cùng bé, gọi tên màu: \"Green! Yellow!\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tự trả lời câu hỏi trong sách và tìm đồ vật cùng màu quanh nhà."
+    }
+  ],
+  "activities": [
+    "Săn màu trong nhà: \"Find something red!\".",
+    "Phân loại đồ chơi theo màu vào các rổ.",
+    "Vẽ khu rừng và tô màu theo đúng câu trong sách."
+  ]
+}

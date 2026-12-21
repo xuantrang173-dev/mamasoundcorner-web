@@ -1,0 +1,138 @@
+{
+  "title": "Isabella's Toybox: Opposites",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách bồi, bìa sau đổi màu và có vết ố, mép mòn; ruột sạch, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0055",
+  "series": "Isabella's Toybox",
+  "images": [
+    "/img/library/ML-0055/1.webp",
+    "/img/library/ML-0055/2.webp",
+    "/img/library/ML-0055/3.webp",
+    "/img/library/ML-0055/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Từ trái nghĩa",
+    "Đồ chơi"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Isabella's Toybox"
+    },
+    {
+      "label": "Tác giả và minh họa",
+      "value": "Emma Thomson"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Hodder Children's Books (Anh), 2007"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-340-91824-1"
+    }
+  ],
+  "aboutText": "Isabella's Toybox là bộ sách của họa sĩ Anh Emma Thomson về các món đồ chơi trong hộp đồ chơi của cô bé Isabella. Tranh màu pastel nhẹ nhàng, mỗi trang đôi là một cặp từ trái nghĩa.",
+  "hook": "Hươu cao cổ lúc thì ở trên, lúc thì ở dưới. Chú rùa lúc buồn, lúc vui vì có bánh cupcake. Cùng các bạn đồ chơi học từ trái nghĩa nhé!",
+  "story": "Mỗi trang đôi là một cặp từ trái nghĩa đi kèm tranh các bạn đồ chơi: Up và Down với chú hươu cao cổ, Sad và Happy với chú rùa đội bánh cupcake... Chỉ một hai chữ mỗi trang, rất hợp cho bé mới tập nói.",
+  "gives": [
+    "Học từ trái nghĩa qua hình ảnh dễ hiểu.",
+    "Mỗi trang chỉ một từ, bé dễ nhắc lại.",
+    "Tranh pastel dịu mắt, nhân vật đồ chơi đáng yêu.",
+    "Bé học so sánh và mô tả cảm xúc."
+  ],
+  "keywords": [
+    {
+      "word": "up",
+      "ipa": "/ʌp/",
+      "vi": "lên trên"
+    },
+    {
+      "word": "down",
+      "ipa": "/daʊn/",
+      "vi": "xuống dưới"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui"
+    },
+    {
+      "word": "sad",
+      "ipa": "/sæd/",
+      "vi": "buồn"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to"
+    },
+    {
+      "word": "small",
+      "ipa": "/smɑːl/",
+      "vi": "nhỏ"
+    },
+    {
+      "word": "toy",
+      "ipa": "/tɔɪ/",
+      "vi": "đồ chơi"
+    },
+    {
+      "word": "opposite",
+      "ipa": "/ˈɑː.pə.zɪt/",
+      "vi": "trái nghĩa"
+    }
+  ],
+  "sound": "\"Happy\" và \"sad\" đều có âm /æ/: mở miệng rộng, khóe môi kéo ngang. Đọc /ˈhæp.i/ và /sæd/, không đọc \"háp-pi\" kéo dài.",
+  "questions": [
+    {
+      "en": "Is the giraffe up or down?",
+      "ipa": "/ɪz ðə dʒɪˈræf ʌp ɔːr daʊn/",
+      "vi": "Hươu cao cổ ở trên hay ở dưới?"
+    },
+    {
+      "en": "Is the turtle happy or sad?",
+      "ipa": "/ɪz ðə ˈtɝː.t̬əl ˈhæp.i ɔːr sæd/",
+      "vi": "Chú rùa vui hay buồn?"
+    },
+    {
+      "en": "Why is the turtle happy?",
+      "ipa": "/waɪ ɪz ðə ˈtɝː.t̬əl ˈhæp.i/",
+      "vi": "Vì sao chú rùa vui?"
+    },
+    {
+      "en": "Can you show me a happy face?",
+      "ipa": "/kæn juː ʃoʊ miː ə ˈhæp.i feɪs/",
+      "vi": "Con làm mặt vui cho mẹ xem nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ làm động tác theo từng từ: giơ tay lên \"up\", cúi xuống \"down\", cười \"happy\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tự nói cặp từ trái nghĩa và tìm thêm cặp mới quanh nhà: hot/cold, big/small."
+    }
+  ],
+  "activities": [
+    "Chơi \"Up and down\": mẹ hô, con làm theo.",
+    "Làm mặt cảm xúc happy, sad, angry để bé đoán.",
+    "Tìm đồ vật to và nhỏ trong nhà, xếp thành từng cặp."
+  ]
+}

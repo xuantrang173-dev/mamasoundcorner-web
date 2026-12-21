@@ -1,0 +1,132 @@
+{
+  "title": "I Love My Daddy",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi, bìa sau còn dán nhãn giá của tiệm cũ, mép mòn nhẹ; ruột sạch, màu đẹp, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0054",
+  "series": "Love Them All",
+  "images": [
+    "/img/library/ML-0054/1.webp",
+    "/img/library/ML-0054/2.webp",
+    "/img/library/ML-0054/3.webp",
+    "/img/library/ML-0054/4.webp",
+    "/img/library/ML-0054/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Gia đình",
+    "Yêu thương",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Love Them All (cùng bộ: I Love My Mommy, I Love My Grandpa, I Love My Grandma)"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "The Clever Factory, Nashville, © 2021"
+    }
+  ],
+  "aboutText": "Sách bồi vẽ sư tử bố và sư tử con giữa thảo nguyên, kể những điều bé yêu ở bố bằng câu ngắn có vần. Hợp để tặng bố hoặc đọc cùng bố trước giờ ngủ.",
+  "hook": "Bố sư tử khỏe mạnh, luôn ở bên con. Hai bố con vật nhau dưới nắng, và cuối ngày cùng nằm ngắm trăng. Bố là tuyệt nhất!",
+  "story": "\"My dad is strong and watches me close. I like to surprise him with a kiss on the nose.\" \"We wrestle in the sun, and I always win. I'm starting to think I'm his best friend.\" Đến cuối ngày: \"At the end of the day, as we lie down to rest, he watches over me. My dad is truly the best!\"",
+  "gives": [
+    "Câu chuyện ấm áp về tình cha con.",
+    "Câu có vần, dễ đọc to và nhớ.",
+    "Từ vựng về cảm xúc và hoạt động của gia đình.",
+    "Tranh thảo nguyên đẹp, ánh sáng dịu."
+  ],
+  "keywords": [
+    {
+      "word": "daddy",
+      "ipa": "/ˈdæd.i/",
+      "vi": "bố"
+    },
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "yêu"
+    },
+    {
+      "word": "strong",
+      "ipa": "/strɑːŋ/",
+      "vi": "khỏe"
+    },
+    {
+      "word": "kiss",
+      "ipa": "/kɪs/",
+      "vi": "nụ hôn"
+    },
+    {
+      "word": "nose",
+      "ipa": "/noʊz/",
+      "vi": "cái mũi"
+    },
+    {
+      "word": "sun",
+      "ipa": "/sʌn/",
+      "vi": "mặt trời"
+    },
+    {
+      "word": "rest",
+      "ipa": "/rest/",
+      "vi": "nghỉ ngơi"
+    },
+    {
+      "word": "best",
+      "ipa": "/best/",
+      "vi": "tuyệt nhất"
+    }
+  ],
+  "sound": "\"Love\" đọc /lʌv/, âm /ʌ/ ngắn như \"ă\", cuối là /v/ chạm răng trên vào môi dưới. Đừng đọc thành \"lốp\".",
+  "questions": [
+    {
+      "en": "Who is strong?",
+      "ipa": "/huː ɪz strɑːŋ/",
+      "vi": "Ai khỏe?"
+    },
+    {
+      "en": "Where is the baby lion?",
+      "ipa": "/wer ɪz ðə ˈbeɪ.bi ˈlaɪ.ən/",
+      "vi": "Sư tử con ở đâu?"
+    },
+    {
+      "en": "Do you love Daddy?",
+      "ipa": "/duː juː lʌv ˈdæd.i/",
+      "vi": "Con có yêu bố không?"
+    },
+    {
+      "en": "Can you give Daddy a kiss?",
+      "ipa": "/kæn juː ɡɪv ˈdæd.i ə kɪs/",
+      "vi": "Con hôn bố một cái được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Bố đọc chậm, chỉ sư tử bố và sư tử con, ôm và hôn bé khi đọc đến chữ kiss."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con kể những điều con thích làm cùng bố và nói \"I love my daddy because...\"."
+    }
+  ],
+  "activities": [
+    "Bố và con vật nhẹ nhàng như sư tử, bé nói \"I win!\".",
+    "Vẽ tặng bố một bức tranh và viết \"I love you, Daddy\".",
+    "Trước khi ngủ, bé hôn lên mũi bố và nói \"Good night, Daddy!\"."
+  ]
+}

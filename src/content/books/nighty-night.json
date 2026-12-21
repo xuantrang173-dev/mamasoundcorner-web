@@ -1,0 +1,137 @@
+{
+  "title": "Sesame Beginnings: Nighty-Night",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách bồi cắt hình, bìa trước trầy và bong lớp giấy ở góc dưới trái, mép bìa mòn; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0046",
+  "series": "Sesame Beginnings",
+  "images": [
+    "/img/library/ML-0046/1.webp",
+    "/img/library/ML-0046/2.webp",
+    "/img/library/ML-0046/3.webp",
+    "/img/library/ML-0046/4.webp"
+  ],
+  "ages": [
+    "0–2"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Giờ đi ngủ",
+    "Sesame Street"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Sesame Beginnings (dòng sách Sesame Street cho em bé)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cắt theo hình nhân vật"
+    },
+    {
+      "label": "Nhà phát hành",
+      "value": "Bendon, Ashland, Ohio"
+    },
+    {
+      "label": "Bản quyền",
+      "value": "© 2009 Sesame Workshop"
+    }
+  ],
+  "aboutText": "Sesame Beginnings là dòng sách Sesame Workshop làm riêng cho em bé và ba mẹ, vẽ các nhân vật Sesame Street lúc còn nhỏ xíu. Bìa sau có mục Parenting Tips gợi ý ba mẹ đọc và vỗ về bé trước giờ ngủ.",
+  "hook": "Đến giờ đi ngủ rồi! Elmo ôm chú thỏ bông, Bert quấn chặt tấm chăn nhỏ. Mỗi bạn đều có một món đồ thân yêu giúp mình ngủ ngon.",
+  "story": "Mỗi trang là một bạn nhỏ Sesame Street chuẩn bị đi ngủ cùng món đồ yêu thích: \"Elmo has a bunny who helps him get to sleep. The bunny's soft and comfy, and never makes a peep.\" Rồi đến Bert: \"Bert snuggles with his blanky, oh so very tight. It keeps him safe and warm, all throughout the night.\" Câu văn có vần, đọc nhẹ nhàng như ru.",
+  "gives": [
+    "Một cuốn sách ru ngủ nhẹ nhàng, câu có vần dễ đọc to.",
+    "Sách bồi dày, cắt hình nhân vật, bé nhỏ tự cầm và lật được.",
+    "Từ vựng về giờ ngủ: blanket, bunny, soft, warm.",
+    "Gắn việc đọc sách vào thói quen trước khi ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "sleep",
+      "ipa": "/sliːp/",
+      "vi": "ngủ"
+    },
+    {
+      "word": "night",
+      "ipa": "/naɪt/",
+      "vi": "ban đêm"
+    },
+    {
+      "word": "bunny",
+      "ipa": "/ˈbʌn.i/",
+      "vi": "thỏ con"
+    },
+    {
+      "word": "blanket",
+      "ipa": "/ˈblæŋ.kɪt/",
+      "vi": "cái chăn"
+    },
+    {
+      "word": "soft",
+      "ipa": "/sɑːft/",
+      "vi": "mềm"
+    },
+    {
+      "word": "warm",
+      "ipa": "/wɔːrm/",
+      "vi": "ấm"
+    },
+    {
+      "word": "snuggle",
+      "ipa": "/ˈsnʌɡ.əl/",
+      "vi": "rúc vào, ôm ấp"
+    },
+    {
+      "word": "tight",
+      "ipa": "/taɪt/",
+      "vi": "chặt"
+    }
+  ],
+  "sound": "\"Night\" đọc /naɪt/, nguyên âm đôi /aɪ/ như \"ai\", âm /t/ cuối chỉ chặn nhẹ. Đọc \"nighty-night\" thì nhấn vào âm đầu: /ˈnaɪ.t̬i naɪt/.",
+  "questions": [
+    {
+      "en": "Who has a bunny?",
+      "ipa": "/huː hæz ə ˈbʌn.i/",
+      "vi": "Ai có chú thỏ bông?"
+    },
+    {
+      "en": "Is the blanket soft?",
+      "ipa": "/ɪz ðə ˈblæŋ.kɪt sɑːft/",
+      "vi": "Tấm chăn có mềm không?"
+    },
+    {
+      "en": "Are you sleepy?",
+      "ipa": "/ɑːr juː ˈsliː.pi/",
+      "vi": "Con buồn ngủ chưa?"
+    },
+    {
+      "en": "What helps you sleep?",
+      "ipa": "/wʌt helps juː sliːp/",
+      "vi": "Món gì giúp con ngủ ngon?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–1 tuổi",
+      "how": "Mẹ đọc thì thầm, cho bé sờ và cầm sách, chỉ vào Elmo, Bert rồi nói \"Nighty-night!\"."
+    },
+    {
+      "age": "1–2 tuổi",
+      "how": "Bé chỉ chú thỏ, tấm chăn; mẹ hỏi \"Where is the bunny?\" và để bé tìm thú bông của mình."
+    }
+  ],
+  "activities": [
+    "Trước khi ngủ, cho thú bông \"đi ngủ\" và cùng nói \"Nighty-night, bunny!\".",
+    "Sờ các đồ trong phòng và nói soft hay hard.",
+    "Đắp chăn cho bé, vừa đắp vừa nói \"Snuggle tight!\"."
+  ]
+}

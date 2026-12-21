@@ -1,0 +1,136 @@
+{
+  "title": "Hide-and-Seek: In the Jungle",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi, bờm sư tử trên bìa là chi tiết nổi để sờ; mép mòn nhẹ; ruột sạch, màu tươi, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0051",
+  "series": "Hide-and-Seek (Igloo Books)",
+  "images": [
+    "/img/library/ML-0051/1.webp",
+    "/img/library/ML-0051/2.webp",
+    "/img/library/ML-0051/3.webp",
+    "/img/library/ML-0051/4.webp",
+    "/img/library/ML-0051/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Động vật",
+    "Trốn tìm",
+    "Rừng xanh"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Hide-and-Seek (cùng bộ: On the Farm, Playful Pets, Under the Sea)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Igloo Books (Anh), © 2014, in năm 2020"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-78343-215-8"
+    }
+  ],
+  "aboutText": "Sách bồi của Igloo Books với tranh màu rực rỡ và câu ngắn, xoay quanh trò trốn tìm giữa các con vật trong rừng.",
+  "hook": "Sư tử đang chơi trốn tìm với các bạn rừng xanh. \"Ready or not, here I come!\" Ai đang nấp sau bụi cây gai? Ai trốn dưới thác nước?",
+  "story": "\"Lion is playing hide-and-seek with his jungle friends.\" Sư tử tìm thấy Hổ sau bụi cây: \"Found you, Tiger!\" Hai bạn ra sông và thấy Voi trốn dưới thác: \"Trumpety-trump! It's Elephant.\" Cuối cùng cả nhóm đồng ý: \"hide-and-seek is the best fun ever!\"",
+  "gives": [
+    "Câu ngắn, lặp lại, dễ nhớ cho bé mới học.",
+    "Từ vựng về con vật rừng xanh.",
+    "Rèn mắt quan sát qua trò tìm con vật.",
+    "Chi tiết nổi trên bìa để bé sờ."
+  ],
+  "keywords": [
+    {
+      "word": "lion",
+      "ipa": "/ˈlaɪ.ən/",
+      "vi": "sư tử"
+    },
+    {
+      "word": "tiger",
+      "ipa": "/ˈtaɪ.ɡɚ/",
+      "vi": "con hổ"
+    },
+    {
+      "word": "elephant",
+      "ipa": "/ˈel.ə.fənt/",
+      "vi": "con voi"
+    },
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋ.ki/",
+      "vi": "con khỉ"
+    },
+    {
+      "word": "jungle",
+      "ipa": "/ˈdʒʌŋ.ɡəl/",
+      "vi": "rừng rậm"
+    },
+    {
+      "word": "hide",
+      "ipa": "/haɪd/",
+      "vi": "trốn"
+    },
+    {
+      "word": "seek",
+      "ipa": "/siːk/",
+      "vi": "tìm"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪv.ɚ/",
+      "vi": "dòng sông"
+    }
+  ],
+  "sound": "\"Jungle\" đọc /ˈdʒʌŋ.ɡəl/, âm /dʒ/ như \"ch\" có rung, /ʌ/ ngắn như \"ă\". Đừng đọc thành \"giun-gồ\".",
+  "questions": [
+    {
+      "en": "Who is hiding?",
+      "ipa": "/huː ɪz ˈhaɪ.dɪŋ/",
+      "vi": "Ai đang trốn?"
+    },
+    {
+      "en": "Can you find Tiger?",
+      "ipa": "/kæn juː faɪnd ˈtaɪ.ɡɚ/",
+      "vi": "Con tìm được Hổ không?"
+    },
+    {
+      "en": "Where is Elephant?",
+      "ipa": "/wer ɪz ˈel.ə.fənt/",
+      "vi": "Voi ở đâu?"
+    },
+    {
+      "en": "Do you like hide-and-seek?",
+      "ipa": "/duː juː laɪk ˌhaɪd.ənˈsiːk/",
+      "vi": "Con có thích trốn tìm không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ từng con vật và bắt chước tiếng kêu: roar, trumpety-trump."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con đọc theo câu \"Found you, Tiger!\" và kể lại ai trốn ở đâu."
+    }
+  ],
+  "activities": [
+    "Chơi trốn tìm thật, mẹ đếm \"one to ten\" rồi nói \"Ready or not, here I come!\".",
+    "Giấu thú bông quanh nhà để con đi tìm và gọi tên.",
+    "Bắt chước dáng đi và tiếng kêu của sư tử, hổ, voi, khỉ."
+  ]
+}

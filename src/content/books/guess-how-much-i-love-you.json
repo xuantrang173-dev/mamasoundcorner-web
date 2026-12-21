@@ -1,0 +1,145 @@
+{
+  "title": "Guess How Much I Love You",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi bản kỷ niệm 25 năm, góc và mép bìa mòn nhẹ; ruột sạch, đủ trang.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0057",
+  "series": "",
+  "images": [
+    "/img/library/ML-0057/1.webp",
+    "/img/library/ML-0057/2.webp",
+    "/img/library/ML-0057/3.webp",
+    "/img/library/ML-0057/4.webp",
+    "/img/library/ML-0057/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Yêu thương",
+    "Gia đình",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Sam McBratney"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Anita Jeram"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Candlewick Press, bản sách bồi kỷ niệm 25 năm"
+    },
+    {
+      "label": "Độ tuổi",
+      "value": "0–3 tuổi (in trên bìa sau)"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-5362-1063-7"
+    }
+  ],
+  "aboutText": "Một trong những cuốn sách tranh được yêu thích nhất thế giới, bán hơn 50 triệu bản và dịch ra hơn 50 thứ tiếng. Câu nói \"I love you right up to the moon and back\" trong sách đã trở thành câu nói quen thuộc của nhiều gia đình.",
+  "hook": "Thỏ Nâu con muốn cho Thỏ Nâu bố biết mình yêu bố nhiều thế nào. Con dang tay, nhảy thật cao... nhưng lần nào bố cũng yêu con nhiều hơn một chút!",
+  "story": "\"'This much,' said Little Nutbrown Hare, stretching out his arms as wide as they could go.\" Big Nutbrown Hare có cánh tay dài hơn: \"But I love you this much.\" Thỏ con với tay cao nhất có thể, \"I love you as high as I can reach\", rồi nhảy lên: \"I love you as high as I can hop!\" Cuối cùng, sắp ngủ, thỏ con nói \"I love you right up to the moon\", và bố thì thầm: \"I love you right up to the moon... and back.\"",
+  "gives": [
+    "Cuốn sách kinh điển về tình yêu thương giữa bố mẹ và con.",
+    "Mẫu câu so sánh đơn giản: as high as, as wide as.",
+    "Tranh màu nước dịu dàng của Anita Jeram.",
+    "Bé học các động từ chỉ cử động: stretch, reach, hop."
+  ],
+  "keywords": [
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "yêu"
+    },
+    {
+      "word": "hare",
+      "ipa": "/her/",
+      "vi": "con thỏ rừng"
+    },
+    {
+      "word": "guess",
+      "ipa": "/ɡes/",
+      "vi": "đoán"
+    },
+    {
+      "word": "high",
+      "ipa": "/haɪ/",
+      "vi": "cao"
+    },
+    {
+      "word": "wide",
+      "ipa": "/waɪd/",
+      "vi": "rộng"
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɑːp/",
+      "vi": "nhảy lò cò"
+    },
+    {
+      "word": "reach",
+      "ipa": "/riːtʃ/",
+      "vi": "với tới"
+    },
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    }
+  ],
+  "sound": "\"Guess\" đọc /ɡes/, chữ u câm, âm /ɡ/ không bật hơi, /e/ ngắn. Không đọc thành \"gu-ét\".",
+  "questions": [
+    {
+      "en": "How much do you love me?",
+      "ipa": "/haʊ mʌtʃ duː juː lʌv miː/",
+      "vi": "Con yêu mẹ nhiều thế nào?"
+    },
+    {
+      "en": "Can you hop like a hare?",
+      "ipa": "/kæn juː hɑːp laɪk ə her/",
+      "vi": "Con nhảy được như thỏ không?"
+    },
+    {
+      "en": "How high can you reach?",
+      "ipa": "/haʊ haɪ kæn juː riːtʃ/",
+      "vi": "Con với tới cao đến đâu?"
+    },
+    {
+      "en": "Where is the moon?",
+      "ipa": "/wer ɪz ðə muːn/",
+      "vi": "Mặt trăng ở đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ dang tay, với cao, nhảy theo từng câu và ôm bé khi đọc đến \"I love you\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con nói theo mẫu \"I love you as high as...\" và tự nghĩ câu so sánh mới."
+    }
+  ],
+  "activities": [
+    "Thi dang tay, với cao, nhảy xa với con và nói \"This much!\".",
+    "Trước khi ngủ, nói với nhau \"I love you to the moon and back\".",
+    "Vẽ mặt trăng và hai chú thỏ, dán lên tường phòng ngủ."
+  ]
+}

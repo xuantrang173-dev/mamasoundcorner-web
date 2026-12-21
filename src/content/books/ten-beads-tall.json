@@ -1,0 +1,140 @@
+{
+  "title": "Ten Beads Tall",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Bìa cứng, còn đủ dây và 10 hạt gỗ màu gắn kèm sách. Bìa sau có vết keo nhãn dán cũ, mép mòn nhẹ; ruột sạch. Có hạt nhỏ, không dành cho trẻ dưới 3 tuổi, cần người lớn trông.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0050",
+  "series": "Child's Play",
+  "images": [
+    "/img/library/ML-0050/1.webp",
+    "/img/library/ML-0050/2.webp",
+    "/img/library/ML-0050/3.webp",
+    "/img/library/ML-0050/4.webp",
+    "/img/library/ML-0050/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Đo lường",
+    "Đếm số",
+    "Kích thước"
+  ],
+  "about": [
+    {
+      "label": "Minh họa",
+      "value": "Pam Adams"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Child's Play (Anh)"
+    },
+    {
+      "label": "Đặc biệt",
+      "value": "Kèm sợi dây xâu 10 hạt gỗ để đo các hình trong sách"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-85953-242-9"
+    }
+  ],
+  "aboutText": "Sách của Child's Play giới thiệu khái niệm đo lường bằng cách chạm và nhìn: mỗi trang có các đồ vật, con vật để bé dùng chuỗi hạt đo xem dài, rộng, cao bao nhiêu hạt.",
+  "hook": "Cái ô rộng 10 hạt. Còn chú cú, cái trống, con rắn thì sao? Con cầm chuỗi hạt và tự đo mọi thứ trong sách nhé!",
+  "story": "Mỗi trang đặt một thử thách: \"The umbrella is 10 beads wide. How wide are George and his friends?\", \"The snake is 10 beads long. How long is everything on this page?\", \"Put the toys in the boxes. Find the right box for each toy.\" Bé kéo chuỗi hạt ra đặt cạnh từng hình để đếm.",
+  "gives": [
+    "Làm quen khái niệm đo lường: long, wide, tall.",
+    "Luyện đếm từ 1 đến 10 bằng tay.",
+    "Từ vựng về đồ vật và con vật quen thuộc.",
+    "Trò chơi tương tác, bé tự khám phá."
+  ],
+  "keywords": [
+    {
+      "word": "bead",
+      "ipa": "/biːd/",
+      "vi": "hạt"
+    },
+    {
+      "word": "tall",
+      "ipa": "/tɑːl/",
+      "vi": "cao"
+    },
+    {
+      "word": "long",
+      "ipa": "/lɑːŋ/",
+      "vi": "dài"
+    },
+    {
+      "word": "wide",
+      "ipa": "/waɪd/",
+      "vi": "rộng"
+    },
+    {
+      "word": "measure",
+      "ipa": "/ˈmeʒ.ɚ/",
+      "vi": "đo"
+    },
+    {
+      "word": "count",
+      "ipa": "/kaʊnt/",
+      "vi": "đếm"
+    },
+    {
+      "word": "box",
+      "ipa": "/bɑːks/",
+      "vi": "cái hộp"
+    },
+    {
+      "word": "snake",
+      "ipa": "/sneɪk/",
+      "vi": "con rắn"
+    }
+  ],
+  "sound": "\"Measure\" đọc /ˈmeʒ.ɚ/, âm /ʒ/ giống \"gi\" rung nhẹ, môi hơi tròn. Âm cuối /ɚ/ cong lưỡi kiểu Mỹ.",
+  "questions": [
+    {
+      "en": "How many beads long is the snake?",
+      "ipa": "/haʊ ˈmen.i biːdz lɑːŋ ɪz ðə sneɪk/",
+      "vi": "Con rắn dài mấy hạt?"
+    },
+    {
+      "en": "Which one is taller?",
+      "ipa": "/wɪtʃ wʌn ɪz ˈtɑː.lɚ/",
+      "vi": "Cái nào cao hơn?"
+    },
+    {
+      "en": "Can you count to ten?",
+      "ipa": "/kæn juː kaʊnt tə ten/",
+      "vi": "Con đếm đến mười được không?"
+    },
+    {
+      "en": "Which box fits the teddy?",
+      "ipa": "/wɪtʃ bɑːks fɪts ðə ˈted.i/",
+      "vi": "Hộp nào vừa với gấu bông?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ cầm chuỗi hạt, cùng con đếm to \"one, two, three...\" khi đo từng hình."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đo, so sánh longer/shorter và ghi số hạt của mỗi hình."
+    }
+  ],
+  "activities": [
+    "Đo đồ vật trong nhà bằng chuỗi hạt hoặc bằng bàn tay con.",
+    "Xếp đồ chơi từ nhỏ đến lớn và nói \"big, bigger, biggest\".",
+    "Đo chiều cao cả nhà và so sánh ai tall nhất."
+  ]
+}
