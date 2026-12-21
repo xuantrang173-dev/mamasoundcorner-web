@@ -1,0 +1,141 @@
+{
+  "title": "The Fire Station",
+  "photos": [],
+  "price": 45000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0075",
+  "series": "Munsch for Kids",
+  "images": [
+    "/img/library/ML-0075/1.webp",
+    "/img/library/ML-0075/2.webp",
+    "/img/library/ML-0075/3.webp",
+    "/img/library/ML-0075/4.webp",
+    "/img/library/ML-0075/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Lính cứu hỏa",
+    "Phiêu lưu",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Robert Munsch"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Michael Martchenko"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Annick Press"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-55451-423-6"
+    }
+  ],
+  "aboutText": "Một trong những truyện nổi tiếng nhất của Robert Munsch, tác giả thiếu nhi được yêu thích bậc nhất Canada, với tranh vui nhộn của Michael Martchenko. Đây là bản sách bồi của Annick Press, lời văn có nhịp lặp và tiếng động vui tai.",
+  "hook": "Cùng Sheila và Michael đi thăm trạm cứu hỏa và lạc vào một chuyến phiêu lưu không ngờ! The Fire Station của Robert Munsch là câu chuyện hài hước với tiếng gõ cửa \"BLAM BLAM BLAM\" mà bé nào cũng thích hô theo.",
+  "story": "Sheila rủ Michael ghé trạm cứu hỏa. Bác lính cứu hỏa dẫn hai bạn đi xem, nhưng Sheila tò mò trèo vào xe cứu hỏa. Chuông báo cháy reo, chiếc xe lao đi với hai bạn ở phía sau! Đến đám cháy lớn, khói làm Sheila và Michael bị nhuộm đủ màu. Về nhà, ai cũng không nhận ra hai bạn, và Sheila vẫn khẳng định: mình chẳng sợ chút nào!",
+  "gives": [
+    "Fun sound words: Tiếng động như \"BLAM BLAM BLAM\" giúp bé hứng thú đọc theo.",
+    "Community helpers: Làm quen với công việc của lính cứu hỏa.",
+    "Colors: Ôn màu sắc qua đoạn khói nhuộm màu các bạn nhỏ.",
+    "Humor: Câu chuyện hài hước giúp bé yêu sách và thích đọc.",
+    "Sturdy board book: Bản sách bồi bền chắc của Annick Press."
+  ],
+  "keywords": [
+    {
+      "word": "fire",
+      "ipa": "/faɪɚ/",
+      "vi": "lửa, đám cháy"
+    },
+    {
+      "word": "station",
+      "ipa": "/ˈsteɪ.ʃən/",
+      "vi": "trạm"
+    },
+    {
+      "word": "firefighter",
+      "ipa": "/ˈfaɪɚˌfaɪ.t̬ɚ/",
+      "vi": "lính cứu hỏa"
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "vi": "xe tải, xe cứu hỏa"
+    },
+    {
+      "word": "smoke",
+      "ipa": "/smoʊk/",
+      "vi": "khói"
+    },
+    {
+      "word": "knock",
+      "ipa": "/nɑːk/",
+      "vi": "gõ cửa"
+    },
+    {
+      "word": "dirty",
+      "ipa": "/ˈdɝː.t̬i/",
+      "vi": "bẩn"
+    },
+    {
+      "word": "scared",
+      "ipa": "/skerd/",
+      "vi": "sợ hãi"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʃən/ cuối trong “station” và “nation”: station /ˈsteɪ.ʃən/, nation /ˈneɪ.ʃən/. Mẹ hướng dẫn bé đọc /ʃ/ bằng cách chu môi đẩy hơi như “suỵt”, rồi đọc “ần” thật nhẹ, không đọc thành “xi-ân”. Mẹ đọc chậm rồi đọc lại trong câu: “Let's go into the fire station!” /lets ɡoʊ ˈɪn.tuː ðə faɪɚ ˈsteɪ.ʃən/ (Mình vào trạm cứu hỏa nhé!)",
+  "questions": [
+    {
+      "en": "Where do Sheila and Michael go?",
+      "ipa": "/wer duː ˈʃiː.lə ənd ˈmaɪ.kəl ɡoʊ/",
+      "vi": "Sheila và Michael đi đâu?"
+    },
+    {
+      "en": "What color is the fire truck?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə faɪɚ trʌk/",
+      "vi": "Xe cứu hỏa màu gì?"
+    },
+    {
+      "en": "What colors did the smoke make them?",
+      "ipa": "/wʌt ˈkʌl.ɚz dɪd ðə smoʊk meɪk ðem/",
+      "vi": "Khói nhuộm hai bạn thành màu gì?"
+    },
+    {
+      "en": "Was Sheila scared?",
+      "ipa": "/wʌz ˈʃiː.lə skerd/",
+      "vi": "Sheila có sợ không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc diễn cảm, bé hô theo \"BLAM BLAM BLAM\" và gọi tên màu."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ các đoạn hội thoại và kể lại chuyến phiêu lưu."
+    }
+  ],
+  "activities": [
+    "Gõ cửa theo nhịp \"BLAM BLAM BLAM\" và đọc to lời Sheila.",
+    "Vẽ xe cứu hỏa và tô màu đỏ, đếm bánh xe.",
+    "Kể về một người giúp đỡ cộng đồng mà con biết."
+  ]
+}

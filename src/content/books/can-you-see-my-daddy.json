@@ -1,0 +1,142 @@
+{
+  "title": "Can You See My Daddy?",
+  "photos": [],
+  "price": 45000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0069",
+  "series": "",
+  "images": [
+    "/img/library/ML-0069/1.webp",
+    "/img/library/ML-0069/2.webp",
+    "/img/library/ML-0069/3.webp",
+    "/img/library/ML-0069/4.webp",
+    "/img/library/ML-0069/5.webp",
+    "/img/library/ML-0069/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Gia đình",
+    "Đại dương",
+    "Trốn tìm"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Becky Davies"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Mel Armstrong"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Random House (bản Mỹ, 2021), gốc Little Tiger Press"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi có lỗ khoét xuyên trang"
+    }
+  ],
+  "aboutText": "Sách bồi của Becky Davies và Mel Armstrong, cùng bộ với Can You See My Mommy?. Mỗi trang có một lỗ khoét để bé nhìn xuyên qua, đoán xem bố của các bạn sinh vật biển đang trốn ở đâu.",
+  "hook": "Cùng bé lặn xuống đại dương và đi tìm bố với Can You See My Daddy?! Những lỗ khoét xinh xắn trên trang sách giúp bé nhìn xuyên qua, đoán và tìm ra các ông bố đang trốn giữa rạn san hô.",
+  "story": "Các bạn nhỏ dưới biển lần lượt đi tìm bố: cá hề, cá ngựa, cá thiên thần… Mỗi trang có lời đố nhẹ nhàng \"Can you see my daddy?\" và một lỗ khoét để bé nhìn qua. Lật trang, bố hiện ra, và cuối sách là lời yêu thương: dù ở đâu, mình luôn muốn ở bên nhau.",
+  "gives": [
+    "Peek-through holes: Lỗ khoét giúp bé đoán và khám phá, tăng hứng thú đọc.",
+    "Ocean vocabulary: Học tên sinh vật biển như fish, seahorse, turtle.",
+    "Repetitive question: Câu hỏi \"Can you see…?\" lặp lại, bé dễ nói theo.",
+    "Family love: Gợi tình cảm gắn bó giữa bé và bố.",
+    "Sturdy board book: Sách bồi cứng, góc bo, an toàn cho bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "daddy",
+      "ipa": "/ˈdæd.i/",
+      "vi": "bố"
+    },
+    {
+      "word": "see",
+      "ipa": "/siː/",
+      "vi": "nhìn thấy"
+    },
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "con cá"
+    },
+    {
+      "word": "seahorse",
+      "ipa": "/ˈsiː.hɔːrs/",
+      "vi": "cá ngựa"
+    },
+    {
+      "word": "turtle",
+      "ipa": "/ˈtɝː.t̬əl/",
+      "vi": "con rùa"
+    },
+    {
+      "word": "hiding",
+      "ipa": "/ˈhaɪ.dɪŋ/",
+      "vi": "đang trốn"
+    },
+    {
+      "word": "near",
+      "ipa": "/nɪr/",
+      "vi": "gần"
+    },
+    {
+      "word": "together",
+      "ipa": "/təˈɡeð.ɚ/",
+      "vi": "cùng nhau"
+    }
+  ],
+  "sound": "Tập trung vào âm /æ/ trong “daddy” và “can”: daddy /ˈdæd.i/, can /kæn/. Mẹ hướng dẫn bé mở miệng rộng, hạ hàm dưới, đọc âm giữa “a” và “e” rõ ràng, không đọc thành “đa-đi”. Mẹ đọc chậm rồi đọc lại trong câu: “Can you see my daddy?” /kæn juː siː maɪ ˈdæd.i/ (Con có thấy bố của tớ không?)",
+  "questions": [
+    {
+      "en": "Can you see the daddy?",
+      "ipa": "/kæn juː siː ðə ˈdæd.i/",
+      "vi": "Con có thấy ông bố không?"
+    },
+    {
+      "en": "Where is he hiding?",
+      "ipa": "/wer ɪz hiː ˈhaɪ.dɪŋ/",
+      "vi": "Bố đang trốn ở đâu?"
+    },
+    {
+      "en": "What color is the fish?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə fɪʃ/",
+      "vi": "Con cá màu gì?"
+    },
+    {
+      "en": "Where is your daddy?",
+      "ipa": "/wer ɪz jʊr ˈdæd.i/",
+      "vi": "Bố của con đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ cho bé thò ngón tay qua lỗ khoét và gọi tên con vật hiện ra."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con đoán bố đang trốn sau đâu trước khi lật trang rồi kể lại."
+    }
+  ],
+  "activities": [
+    "Chơi trốn tìm với bố: \"Can you see Daddy?\".",
+    "Làm ống nhòm bằng lõi giấy và tìm đồ vật trong nhà.",
+    "Vẽ đại dương với cá bố và cá con."
+  ]
+}

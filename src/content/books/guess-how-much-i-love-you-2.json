@@ -1,0 +1,144 @@
+{
+  "title": "Guess How Much I Love You",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách board book đã qua sử dụng; bìa có chỗ bong/tróc và trầy xước, giấy có dấu ngả vàng và một vài vết bẩn; phần gáy/khớp nối có dấu hao mòn. Chữ và hình ảnh bên trong vẫn đọc/quan sát được.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0065",
+  "series": "",
+  "images": [
+    "/img/library/ML-0065/1.webp",
+    "/img/library/ML-0065/2.webp",
+    "/img/library/ML-0065/3.webp",
+    "/img/library/ML-0065/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Yêu thương",
+    "Gia đình",
+    "Giờ đi ngủ"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Sam McBratney"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Anita Jeram"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Candlewick Press"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-7636-4264-8"
+    },
+    {
+      "label": "Ghi chú",
+      "value": "Đây là bản thứ hai của cuốn sách này trong kho, bản in cũ hơn và giá mềm hơn"
+    }
+  ],
+  "aboutText": "Một trong những cuốn sách tranh về tình yêu thương được yêu thích nhất thế giới, đã bán hơn 50 triệu bản. Đây là bản sách bồi của Candlewick Press, minh họa màu nước dịu dàng của Anita Jeram.",
+  "hook": "“I love you right up to the moon – and back.” Một câu chuyện dịu dàng về tình yêu giữa Thỏ Nâu Bé và Thỏ Nâu Lớn, hợp để mẹ đọc chậm rãi, ôm bé vào lòng trước giờ ngủ.",
+  "story": "Thỏ Nâu Bé muốn nói với Thỏ Nâu Lớn rằng mình yêu bố thật nhiều. Bé dang tay, nhảy cao, vươn xa để đo tình yêu ấy, nhưng Thỏ Nâu Lớn luôn làm được nhiều hơn một chút. Cuối cùng, bé thì thầm: con yêu bố đến tận mặt trăng. Và bố đáp: bố yêu con đến tận mặt trăng, rồi quay về.",
+  "gives": [
+    "Love words: Làm quen với cách nói lời yêu thương bằng tiếng Anh.",
+    "Action words: Học từ chỉ hành động và khoảng cách như reach, hop, high, far.",
+    "Repetition: Câu văn lặp lại nhịp nhàng, bé dễ đọc theo.",
+    "Emotional bonding: Tạo khoảnh khắc gắn kết ấm áp giữa bé và ba mẹ.",
+    "Sturdy board book: Sách bồi cứng, hợp cho bé nhỏ cầm."
+  ],
+  "keywords": [
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "yêu"
+    },
+    {
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "vi": "nhiều"
+    },
+    {
+      "word": "reach",
+      "ipa": "/riːtʃ/",
+      "vi": "với tới"
+    },
+    {
+      "word": "high",
+      "ipa": "/haɪ/",
+      "vi": "cao"
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɑːp/",
+      "vi": "nhảy lò cò"
+    },
+    {
+      "word": "arms",
+      "ipa": "/ɑːrmz/",
+      "vi": "cánh tay"
+    },
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    },
+    {
+      "word": "hare",
+      "ipa": "/her/",
+      "vi": "con thỏ rừng"
+    }
+  ],
+  "sound": "Tập trung vào âm cuối /tʃ/ trong “much” và “reach”: much /mʌtʃ/, reach /riːtʃ/. Mẹ hướng dẫn bé đặt đầu lưỡi sau răng trên, bật âm /t/ rồi chuyển nhẹ sang /ʃ/. Mẹ đọc chậm rồi đọc lại trong câu: “I love you this much!” /aɪ lʌv juː ðɪs mʌtʃ/ (Con yêu mẹ nhiều như thế này!)",
+  "questions": [
+    {
+      "en": "How much do you love me?",
+      "ipa": "/haʊ mʌtʃ duː juː lʌv miː/",
+      "vi": "Con yêu mẹ nhiều thế nào?"
+    },
+    {
+      "en": "Can you reach up high?",
+      "ipa": "/kæn juː riːtʃ ʌp haɪ/",
+      "vi": "Con với lên cao được không?"
+    },
+    {
+      "en": "Can you hop like a hare?",
+      "ipa": "/kæn juː hɑːp laɪk ə her/",
+      "vi": "Con nhảy như thỏ được không?"
+    },
+    {
+      "en": "Where is the moon?",
+      "ipa": "/wer ɪz ðə muːn/",
+      "vi": "Mặt trăng ở đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc chậm, dang tay và ôm bé theo từng câu \"this much\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con làm động tác theo sách và tự nghĩ ra cách nói con yêu mẹ nhiều thế nào."
+    }
+  ],
+  "activities": [
+    "Chơi \"I love you this much\": thi dang tay rộng nhất.",
+    "Nhảy cao như thỏ và đếm số lần nhảy.",
+    "Trước giờ ngủ, cùng nhìn mặt trăng và nói \"to the moon and back\"."
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "title": "My First Word Sticker Board Book",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách board book đã qua sử dụng. Cả 25 miếng sticker có thể tái sử dụng đều đã được dùng hết; một số trang có vết bẩn/dấu sử dụng, bìa và góc sách có dấu hao mòn.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0064",
+  "series": "DK My First",
+  "images": [
+    "/img/library/ML-0064/1.webp",
+    "/img/library/ML-0064/2.webp",
+    "/img/library/ML-0064/3.webp",
+    "/img/library/ML-0064/4.webp",
+    "/img/library/ML-0064/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Từ vựng đầu đời",
+    "Đồ chơi",
+    "Tìm hình"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Dorling Kindersley (DK), 2002"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-7513-4139-8"
+    },
+    {
+      "label": "Lưu ý",
+      "value": "Sticker đi kèm đã được dùng hết"
+    }
+  ],
+  "aboutText": "Sách thuộc dòng My First của DK, nổi tiếng với ảnh chụp đồ vật thật trên nền trắng, rất rõ ràng cho trẻ nhỏ. Bản gốc có 25 sticker dán lại được; ở cuốn này sticker đã dùng hết, nhưng các trang vẫn là bộ từ vựng bằng hình ảnh rất đẹp để mẹ và bé chỉ, gọi tên.",
+  "hook": "Cùng bé khám phá thế giới đồ vật quen thuộc qua ảnh chụp thật với My First Word Sticker Board Book của DK! Đồ chơi, hoa lá, dụng cụ vẽ được chụp rõ nét, kèm tên tiếng Anh để bé vừa nhìn vừa học.",
+  "story": "Mỗi trang đôi là một chủ đề vui chơi: giờ chơi đồ chơi với khối gỗ, gấu bông, tàu hỏa; trồng hoa với chậu, chong chóng, bướm; giờ vẽ tranh với bút màu, cọ, màu nước. Mỗi trang có lời nhắc nhỏ để bé tìm và chỉ đồ vật.",
+  "gives": [
+    "Real photos: Ảnh chụp đồ vật thật giúp bé nhận biết chính xác.",
+    "First words: Học từ về đồ chơi, hoa và dụng cụ vẽ như blocks, teddy bear, flowerpot, brushes.",
+    "Look and find: Câu hỏi nhỏ trên mỗi trang giúp bé luyện quan sát.",
+    "Play themes: Từ vựng gắn với các hoạt động vui chơi hằng ngày.",
+    "Sturdy board book: Sách bồi cứng, trang dày, bé lật dễ dàng."
+  ],
+  "keywords": [
+    {
+      "word": "toys",
+      "ipa": "/tɔɪz/",
+      "vi": "đồ chơi"
+    },
+    {
+      "word": "blocks",
+      "ipa": "/blɑːks/",
+      "vi": "khối gỗ"
+    },
+    {
+      "word": "teddy bear",
+      "ipa": "/ˈted.i ber/",
+      "vi": "gấu bông"
+    },
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "tàu hỏa"
+    },
+    {
+      "word": "flower",
+      "ipa": "/ˈflaʊ.ɚ/",
+      "vi": "bông hoa"
+    },
+    {
+      "word": "butterfly",
+      "ipa": "/ˈbʌt̬.ɚ.flaɪ/",
+      "vi": "con bướm"
+    },
+    {
+      "word": "pencils",
+      "ipa": "/ˈpen.səlz/",
+      "vi": "bút chì màu"
+    },
+    {
+      "word": "paint",
+      "ipa": "/peɪnt/",
+      "vi": "màu vẽ"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɔɪ/ trong “toys” và “boy”: toys /tɔɪz/, boy /bɔɪ/. Mẹ hướng dẫn bé tròn môi đọc “o” rồi trượt nhanh sang “i”, giống “oi” nhưng mở miệng rộng hơn. Âm cuối /z/ của “toys” có rung cổ, không đọc thành “s”. Mẹ đọc chậm rồi đọc lại trong câu: “Put the toys in the box.” /pʊt ðə tɔɪz ɪn ðə bɑːks/ (Con cất đồ chơi vào hộp nhé.)",
+  "questions": [
+    {
+      "en": "Where is the teddy bear?",
+      "ipa": "/wer ɪz ðə ˈted.i ber/",
+      "vi": "Gấu bông ở đâu?"
+    },
+    {
+      "en": "How many flowers?",
+      "ipa": "/haʊ ˈmen.i ˈflaʊ.ɚz/",
+      "vi": "Có mấy bông hoa?"
+    },
+    {
+      "en": "What color is the train?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə treɪn/",
+      "vi": "Tàu hỏa màu gì?"
+    },
+    {
+      "en": "Which toy do you like?",
+      "ipa": "/wɪtʃ tɔɪ duː juː laɪk/",
+      "vi": "Con thích đồ chơi nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ ảnh và gọi tên đồ vật, bé chỉ theo hoặc bắt chước âm."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con trả lời câu hỏi trên mỗi trang và tìm đồ vật giống vậy trong nhà."
+    }
+  ],
+  "activities": [
+    "Tìm đồ chơi thật giống trong sách: \"Find your teddy bear!\".",
+    "Dán sticker mới hoặc vẽ thêm đồ vật vào các ô trống trong sách.",
+    "Chơi xếp khối gỗ và đếm bằng tiếng Anh."
+  ]
+}

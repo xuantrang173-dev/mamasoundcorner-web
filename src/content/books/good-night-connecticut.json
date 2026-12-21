@@ -1,0 +1,142 @@
+{
+  "title": "Good Night Connecticut",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0070",
+  "series": "Good Night Our World",
+  "images": [
+    "/img/library/ML-0070/1.webp",
+    "/img/library/ML-0070/2.webp",
+    "/img/library/ML-0070/3.webp",
+    "/img/library/ML-0070/4.webp",
+    "/img/library/ML-0070/5.webp",
+    "/img/library/ML-0070/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Giờ đi ngủ",
+    "Du lịch",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Christina Vrba"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Anne Rosen"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Our World of Books, © 2009"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-60219-035-1"
+    }
+  ],
+  "aboutText": "Sách thuộc bộ Good Night Our World nổi tiếng, mỗi cuốn đưa bé đi qua những địa danh của một vùng đất trong một ngày rồi chúc ngủ ngon. Cuốn này là bang Connecticut ở Mỹ, với hải đăng, thủy cung, tàu ngầm và lâu đài.",
+  "hook": "Cùng bé du lịch khắp bang Connecticut từ sáng đến tối với Good Night Connecticut! Hải đăng, thuyền buồm, cá voi trắng, tàu ngầm, lâu đài trên đồi… và cuối cùng là lời chúc ngủ ngon ấm áp.",
+  "story": "Hai bạn nhỏ chào buổi sáng với vùng biển Long Island Sound, rồi đi thăm thuyền buồm cổ ở Mystic Seaport, nhìn cá voi trắng ở thủy cung, ngắm tàu ngầm Nautilus và đi phà qua sông khi trời tối. Cuối ngày, mỗi nơi đều được chúc \"good night\".",
+  "gives": [
+    "Greeting routine: Làm quen với good morning, good evening, good night.",
+    "Place words: Học từ về địa danh như lighthouse, ship, river, castle.",
+    "Calm bedtime: Nhịp đọc chậm rãi, hợp để đọc trước giờ ngủ.",
+    "World knowledge: Mở rộng hiểu biết về nước Mỹ qua hình ảnh.",
+    "Sturdy board book: Sách bồi cứng, bé nhỏ tự lật được."
+  ],
+  "keywords": [
+    {
+      "word": "morning",
+      "ipa": "/ˈmɔːr.nɪŋ/",
+      "vi": "buổi sáng"
+    },
+    {
+      "word": "night",
+      "ipa": "/naɪt/",
+      "vi": "buổi tối"
+    },
+    {
+      "word": "lighthouse",
+      "ipa": "/ˈlaɪt.haʊs/",
+      "vi": "hải đăng"
+    },
+    {
+      "word": "boat",
+      "ipa": "/boʊt/",
+      "vi": "con thuyền"
+    },
+    {
+      "word": "whale",
+      "ipa": "/weɪl/",
+      "vi": "cá voi"
+    },
+    {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "vi": "con tàu"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪv.ɚ/",
+      "vi": "dòng sông"
+    },
+    {
+      "word": "castle",
+      "ipa": "/ˈkæs.əl/",
+      "vi": "lâu đài"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪt/ cuối trong “night” và “light”: night /naɪt/, light /laɪt/. Mẹ hướng dẫn bé mở miệng đọc “a” rồi trượt sang “i”, kết thúc bằng âm /t/ chạm nhẹ đầu lưỡi sau răng trên, không bỏ mất âm cuối. Mẹ đọc chậm rồi đọc lại trong câu: “Good night, lighthouse!” /ɡʊd naɪt ˈlaɪt.haʊs/ (Chúc hải đăng ngủ ngon!)",
+  "questions": [
+    {
+      "en": "What do you see in the morning?",
+      "ipa": "/wʌt duː juː siː ɪn ðə ˈmɔːr.nɪŋ/",
+      "vi": "Buổi sáng con thấy gì?"
+    },
+    {
+      "en": "Where is the lighthouse?",
+      "ipa": "/wer ɪz ðə ˈlaɪt.haʊs/",
+      "vi": "Hải đăng ở đâu?"
+    },
+    {
+      "en": "What color is the whale?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə weɪl/",
+      "vi": "Cá voi màu gì?"
+    },
+    {
+      "en": "Who do you say good night to?",
+      "ipa": "/huː duː juː seɪ ɡʊd naɪt tuː/",
+      "vi": "Con chúc ai ngủ ngon?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ hình và gọi tên: boat, whale, moon; đọc chậm trước giờ ngủ."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con nói \"Good morning\" và \"Good night\" với từng nơi trong sách."
+    }
+  ],
+  "activities": [
+    "Trước giờ ngủ, chúc ngủ ngon từng đồ vật trong phòng.",
+    "Gấp thuyền giấy và thả trong chậu nước.",
+    "Tìm Connecticut trên bản đồ và kể một nơi con muốn đến."
+  ]
+}

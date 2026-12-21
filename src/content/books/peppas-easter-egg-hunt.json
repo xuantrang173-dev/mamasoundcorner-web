@@ -1,0 +1,134 @@
+{
+  "title": "Peppa's Easter Egg Hunt",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0077",
+  "series": "Peppa Pig",
+  "images": [
+    "/img/library/ML-0077/1.webp",
+    "/img/library/ML-0077/2.webp",
+    "/img/library/ML-0077/3.webp",
+    "/img/library/ML-0077/4.webp",
+    "/img/library/ML-0077/5.webp",
+    "/img/library/ML-0077/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Lễ Phục Sinh",
+    "Gia đình",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Peppa Pig (eOne)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Ladybird (Penguin Random House UK)"
+    }
+  ],
+  "aboutText": "Sách bồi Peppa Pig của Ladybird, dựa trên phim hoạt hình nổi tiếng. Câu chuyện mùa xuân nhẹ nhàng về trò săn trứng Phục Sinh trong vườn nhà ông bà, có nhiều đoạn hội thoại ngắn rất hợp để bé tập nói.",
+  "hook": "Cùng Peppa và các bạn tham gia cuộc săn trứng Phục Sinh trong vườn nhà ông bà Pig! Một câu chuyện mùa xuân vui vẻ với giỏ trứng, trứng sô-cô-la và những chú gà con đáng yêu.",
+  "story": "Mùa xuân đến, ông Pig tổ chức cuộc săn trứng Phục Sinh cho Peppa và các bạn. Ông dặn các bạn nhỏ cẩn thận đừng giẫm lên cây. Các bạn chạy khắp vườn tìm trứng sô-cô-la, rồi giả làm gà con kêu \"cheep, cheep\". Cuối cùng, trứng đều đã nằm gọn… trong bụng các bạn!",
+  "gives": [
+    "Spring words: Học từ về mùa xuân và lễ Phục Sinh như egg, basket, chick.",
+    "Short dialogues: Hội thoại ngắn giúp bé tập nói câu tiếng Anh.",
+    "Searching game: Gợi ý trò săn trứng để bé luyện quan sát.",
+    "Family time: Câu chuyện ấm áp bên ông bà và bạn bè.",
+    "Sturdy board book: Sách bồi cứng, nhân vật quen thuộc bé rất thích."
+  ],
+  "keywords": [
+    {
+      "word": "Easter",
+      "ipa": "/ˈiː.stɚ/",
+      "vi": "lễ Phục Sinh"
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "vi": "quả trứng"
+    },
+    {
+      "word": "hunt",
+      "ipa": "/hʌnt/",
+      "vi": "cuộc săn tìm"
+    },
+    {
+      "word": "basket",
+      "ipa": "/ˈbæs.kɪt/",
+      "vi": "cái giỏ"
+    },
+    {
+      "word": "chocolate",
+      "ipa": "/ˈtʃɑːk.lət/",
+      "vi": "sô-cô-la"
+    },
+    {
+      "word": "garden",
+      "ipa": "/ˈɡɑːr.dən/",
+      "vi": "khu vườn"
+    },
+    {
+      "word": "chick",
+      "ipa": "/tʃɪk/",
+      "vi": "gà con"
+    },
+    {
+      "word": "careful",
+      "ipa": "/ˈker.fəl/",
+      "vi": "cẩn thận"
+    }
+  ],
+  "sound": "Tập trung vào âm /tʃ/ đầu từ trong “chick” và “chocolate”: chick /tʃɪk/, chocolate /ˈtʃɑːk.lət/. Mẹ hướng dẫn bé chạm đầu lưỡi sau răng trên, chu môi nhẹ rồi bật hơi mạnh, giống “ch” nhưng bật hơn, không đọc thành “tr”. Mẹ đọc chậm rồi đọc lại trong câu: “I'm a little chick!” /aɪm ə ˈlɪt̬.əl tʃɪk/ (Con là chú gà con!)",
+  "questions": [
+    {
+      "en": "Where are the eggs?",
+      "ipa": "/wer ɑːr ði eɡz/",
+      "vi": "Trứng ở đâu?"
+    },
+    {
+      "en": "How many eggs can you find?",
+      "ipa": "/haʊ ˈmen.i eɡz kæn juː faɪnd/",
+      "vi": "Con tìm được mấy quả trứng?"
+    },
+    {
+      "en": "What is in the basket?",
+      "ipa": "/wʌt ɪz ɪn ðə ˈbæs.kɪt/",
+      "vi": "Trong giỏ có gì?"
+    },
+    {
+      "en": "Can you say \"cheep, cheep\"?",
+      "ipa": "/kæn juː seɪ tʃiːp tʃiːp/",
+      "vi": "Con kêu \"cheep, cheep\" được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ Peppa, quả trứng, cái giỏ và gọi tên."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con đếm trứng trên mỗi trang và đóng vai gà con như các bạn trong sách."
+    }
+  ],
+  "activities": [
+    "Tổ chức săn trứng trong nhà với trứng nhựa hoặc bóng nhỏ.",
+    "Tô màu trứng giấy và đếm bằng tiếng Anh.",
+    "Đóng vai gà con: \"cheep, cheep\" và nhảy quanh phòng."
+  ]
+}

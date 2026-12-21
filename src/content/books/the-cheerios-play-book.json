@@ -1,0 +1,141 @@
+{
+  "title": "The Cheerios Play Book",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0071",
+  "series": "",
+  "images": [
+    "/img/library/ML-0071/1.webp",
+    "/img/library/ML-0071/2.webp",
+    "/img/library/ML-0071/3.webp",
+    "/img/library/ML-0071/4.webp",
+    "/img/library/ML-0071/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Sách tương tác",
+    "Số đếm",
+    "Toán vui"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Lee Wade"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Little Simon (Simon & Schuster)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi có các lỗ tròn để đặt bánh Cheerios"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-689-82280-3"
+    }
+  ],
+  "aboutText": "Một cuốn sách tương tác kinh điển của Lee Wade. Mỗi trang có các lỗ tròn nhỏ để bé tự đặt bánh ngũ cốc Cheerios vào đúng chỗ: làm bánh xe ô tô, nút áo cho gấu, ô bàn cờ… Vừa chơi vừa luyện ngón tay và đếm số.",
+  "hook": "Vừa ăn vừa học với The Cheerios Play Book! Bé dùng bánh ngũ cốc Cheerios để \"sửa\" những trang sách còn thiếu: lắp bánh xe, cài nút áo, xếp bàn cờ. Một cuốn sách biến giờ ăn vặt thành giờ học vui.",
+  "story": "Đây là sách chơi, không phải truyện. Mỗi trang là một thử thách nhỏ: một chiếc xe không có bánh, một bạn gấu thiếu nút áo pyjama, một bàn cờ cần đặt bánh vào ô đỏ. Bé đặt bánh Cheerios vào các lỗ để hoàn thành bức tranh.",
+  "gives": [
+    "Fine motor skills: Nhặt và đặt bánh nhỏ giúp luyện các ngón tay.",
+    "Counting: Đếm số bánh, số nút áo, số bánh xe bằng tiếng Anh.",
+    "Problem solving: Tìm chỗ còn thiếu và hoàn thành bức tranh.",
+    "Colors and shapes: Nhận biết màu và hình tròn qua từng trang.",
+    "Sturdy board book: Sách bồi cứng, lỗ tròn chắc chắn, dùng được nhiều lần."
+  ],
+  "keywords": [
+    {
+      "word": "missing",
+      "ipa": "/ˈmɪs.ɪŋ/",
+      "vi": "bị thiếu"
+    },
+    {
+      "word": "wheels",
+      "ipa": "/wiːlz/",
+      "vi": "bánh xe"
+    },
+    {
+      "word": "car",
+      "ipa": "/kɑːr/",
+      "vi": "ô tô"
+    },
+    {
+      "word": "buttons",
+      "ipa": "/ˈbʌt.ənz/",
+      "vi": "nút áo"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "fix",
+      "ipa": "/fɪks/",
+      "vi": "sửa"
+    },
+    {
+      "word": "add",
+      "ipa": "/æd/",
+      "vi": "thêm vào"
+    },
+    {
+      "word": "red",
+      "ipa": "/red/",
+      "vi": "màu đỏ"
+    }
+  ],
+  "sound": "Tập trung vào âm /ks/ cuối trong “fix” và “six”: fix /fɪks/, six /sɪks/. Mẹ hướng dẫn bé đọc “i” ngắn, rồi chặn hơi ở cuống lưỡi cho ra /k/ và đẩy hơi tiếp thành /s/, không bỏ mất âm cuối. Mẹ đọc chậm rồi đọc lại trong câu: “Can you fix it?” /kæn juː fɪks ɪt/ (Con sửa được không?)",
+  "questions": [
+    {
+      "en": "What is missing?",
+      "ipa": "/wʌt ɪz ˈmɪs.ɪŋ/",
+      "vi": "Cái gì đang bị thiếu?"
+    },
+    {
+      "en": "How many wheels?",
+      "ipa": "/haʊ ˈmen.i wiːlz/",
+      "vi": "Có mấy bánh xe?"
+    },
+    {
+      "en": "Can you add some buttons?",
+      "ipa": "/kæn juː æd sʌm ˈbʌt.ənz/",
+      "vi": "Con thêm nút áo được không?"
+    },
+    {
+      "en": "Which squares are red?",
+      "ipa": "/wɪtʃ skwerz ɑːr red/",
+      "vi": "Ô nào màu đỏ?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ đặt bánh cùng bé, đếm \"one, two\" (lưu ý trông bé để tránh hóc)."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tự hoàn thành từng trang và đếm số bánh đã dùng."
+    }
+  ],
+  "activities": [
+    "Dùng bánh Cheerios hoặc hạt to xếp thành hình tròn, đường thẳng.",
+    "Đếm bánh trước khi ăn: \"One, two, three… yum!\".",
+    "Vẽ hình còn thiếu và cho bé dán nút giấy vào."
+  ]
+}

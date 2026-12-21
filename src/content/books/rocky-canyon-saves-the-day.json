@@ -1,0 +1,141 @@
+{
+  "title": "Rescue Heroes: Rocky Canyon Saves the Day",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi cứng đã qua sử dụng, có dấu hiệu hao mòn ở bìa và các góc. Có chi tiết móc kéo tương tác. Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0074",
+  "series": "Fisher-Price Rescue Heroes Action Tool Books",
+  "images": [
+    "/img/library/ML-0074/1.webp",
+    "/img/library/ML-0074/2.webp",
+    "/img/library/ML-0074/3.webp",
+    "/img/library/ML-0074/4.webp",
+    "/img/library/ML-0074/5.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Giải cứu",
+    "Sách tương tác",
+    "Lòng dũng cảm"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Matt Mitter"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Rob Berry"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Reader's Digest Children's Books"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cắt theo hình nhân vật, có móc kéo tương tác ở đầu sách"
+    }
+  ],
+  "aboutText": "Sách thuộc bộ Action Tool Books của Fisher-Price Rescue Heroes. Sách cắt theo hình anh hùng cứu hộ Rocky Canyon, phía trên có chiếc móc kéo bé có thể bật ra mỗi khi Rocky dùng móc để cứu người.",
+  "hook": "Cùng anh hùng cứu hộ Rocky Canyon tuần tra vùng núi đá và giải cứu mọi người! Chiếc móc kéo trên đầu sách giúp bé \"bắn móc\" cùng Rocky, vừa đọc vừa chơi.",
+  "story": "Rocky Canyon tuần tra núi đồi, sẵn sàng giúp những người gặp nạn. Một chiếc máy bay rơi xuống hẻm núi, Rocky móc dây kéo máy bay về nơi an toàn. Đàn gia súc hoảng loạn, Rocky căng dây chặn lại. Cuối cùng, mọi người được đưa về an toàn và Rocky lên đường trở về căn cứ.",
+  "gives": [
+    "Interactive tool: Móc kéo trên đầu sách giúp bé tham gia vào câu chuyện.",
+    "Rescue vocabulary: Học từ về cứu hộ như rescue, hook, safe, danger.",
+    "Courage and helping: Truyền cảm hứng dũng cảm và giúp đỡ người khác.",
+    "Action words: Làm quen với pull, stretch, climb, save.",
+    "Shaped board book: Sách bồi cắt hình nhân vật, bé thích cầm chơi."
+  ],
+  "keywords": [
+    {
+      "word": "rescue",
+      "ipa": "/ˈres.kjuː/",
+      "vi": "giải cứu"
+    },
+    {
+      "word": "hero",
+      "ipa": "/ˈhɪr.oʊ/",
+      "vi": "anh hùng"
+    },
+    {
+      "word": "hook",
+      "ipa": "/hʊk/",
+      "vi": "cái móc"
+    },
+    {
+      "word": "plane",
+      "ipa": "/pleɪn/",
+      "vi": "máy bay"
+    },
+    {
+      "word": "canyon",
+      "ipa": "/ˈkæn.jən/",
+      "vi": "hẻm núi"
+    },
+    {
+      "word": "safe",
+      "ipa": "/seɪf/",
+      "vi": "an toàn"
+    },
+    {
+      "word": "pull",
+      "ipa": "/pʊl/",
+      "vi": "kéo"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʊ/ ngắn trong “hook” và “pull”: hook /hʊk/, pull /pʊl/. Mẹ hướng dẫn bé tròn môi nhẹ, đọc “u” thật ngắn và thả lỏng, không kéo dài thành “uu”. Mẹ đọc chậm rồi đọc lại trong câu: “Pull the hook!” /pʊl ðə hʊk/ (Kéo cái móc đi con!)",
+  "questions": [
+    {
+      "en": "Who saves the day?",
+      "ipa": "/huː seɪvz ðə deɪ/",
+      "vi": "Ai là người giải cứu?"
+    },
+    {
+      "en": "What does Rocky use?",
+      "ipa": "/wʌt dʌz ˈrɑː.ki juːz/",
+      "vi": "Rocky dùng gì để cứu người?"
+    },
+    {
+      "en": "Is everyone safe?",
+      "ipa": "/ɪz ˈev.ri.wʌn seɪf/",
+      "vi": "Mọi người an toàn chưa?"
+    },
+    {
+      "en": "Can you pull the hook?",
+      "ipa": "/kæn juː pʊl ðə hʊk/",
+      "vi": "Con kéo móc được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–4 tuổi",
+      "how": "Mẹ đọc ngắn, cho bé kéo móc mỗi khi Rocky ra tay giúp đỡ."
+    },
+    {
+      "age": "5 tuổi",
+      "how": "Con kể lại Rocky đã cứu những ai và bằng cách nào."
+    }
+  ],
+  "activities": [
+    "Chơi cứu hộ: dùng dây kéo xe đồ chơi \"bị kẹt\" về nơi an toàn.",
+    "Đóng vai anh hùng cứu hộ và nói \"I can help!\".",
+    "Vẽ huy hiệu Rescue Hero của riêng bé."
+  ]
+}

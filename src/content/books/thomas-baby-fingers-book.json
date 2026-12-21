@@ -1,0 +1,141 @@
+{
+  "title": "Thomas & Friends: A Baby-Fingers Book",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách board book có tab nhân vật đã qua sử dụng; bìa và cạnh sách có dấu hao mòn, trầy xước.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0067",
+  "series": "Thomas & Friends",
+  "images": [
+    "/img/library/ML-0067/1.webp",
+    "/img/library/ML-0067/2.webp",
+    "/img/library/ML-0067/3.webp",
+    "/img/library/ML-0067/4.webp",
+    "/img/library/ML-0067/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Tàu hỏa",
+    "Tình bạn",
+    "Sách tương tác"
+  ],
+  "about": [
+    {
+      "label": "Minh họa",
+      "value": "Josie Yee"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Random House, 2000"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi có tab hình nhân vật ở mép sách"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-375-80344-0"
+    }
+  ],
+  "aboutText": "Sách thuộc dòng Baby-Fingers Book của Random House, dựa trên bộ truyện The Railway Series của Rev. W. Awdry. Mép sách có các tab nhỏ in hình từng đầu tàu để bé dùng ngón tay lật thẳng đến trang của bạn tàu mình thích.",
+  "hook": "Cùng bé gặp gỡ Thomas và các bạn tàu hỏa với cuốn sách có tab xinh xắn ở mép! Bé dùng ngón tay nhỏ lật tab để tìm từng bạn tàu: Percy, Gordon, James và chính Thomas.",
+  "story": "Mỗi trang giới thiệu một bạn tàu trên đảo Sodor: Percy chăm chỉ giúp các đầu tàu lớn, Gordon là đầu tàu to và nhanh nhất, và Thomas nhỏ bé luôn vui vẻ \"Peep, peep!\". Câu văn ngắn, mỗi trang một ý, rất hợp với bé mới làm quen sách.",
+  "gives": [
+    "Finger tabs: Tab nhân vật giúp bé luyện ngón tay và tự lật trang.",
+    "Describing words: Học từ mô tả như big, fast, little.",
+    "Train vocabulary: Làm quen với engine, train, track, station.",
+    "Character recognition: Nhận biết nhân vật qua màu sắc và số trên đầu tàu.",
+    "Sturdy board book: Sách bồi cứng, bền với tay bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "tàu hỏa"
+    },
+    {
+      "word": "engine",
+      "ipa": "/ˈen.dʒɪn/",
+      "vi": "đầu máy"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to"
+    },
+    {
+      "word": "fast",
+      "ipa": "/fæst/",
+      "vi": "nhanh"
+    },
+    {
+      "word": "little",
+      "ipa": "/ˈlɪt̬.əl/",
+      "vi": "nhỏ"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    },
+    {
+      "word": "track",
+      "ipa": "/træk/",
+      "vi": "đường ray"
+    },
+    {
+      "word": "peep",
+      "ipa": "/piːp/",
+      "vi": "tiếng còi tàu"
+    }
+  ],
+  "sound": "Tập trung vào âm /æ/ trong “fast” và “track”: fast /fæst/, track /træk/. Mẹ hướng dẫn bé mở miệng rộng, hạ hàm dưới, đọc âm nằm giữa “a” và “e”, không đọc thành “a” ngắn. Mẹ đọc chậm rồi đọc lại trong câu: “Gordon is big and fast.” /ˈɡɔːr.dən ɪz bɪɡ ənd fæst/ (Gordon to lớn và chạy nhanh.)",
+  "questions": [
+    {
+      "en": "Who is the biggest engine?",
+      "ipa": "/huː ɪz ðə ˈbɪɡ.ɪst ˈen.dʒɪn/",
+      "vi": "Đầu tàu nào to nhất?"
+    },
+    {
+      "en": "What number is Thomas?",
+      "ipa": "/wʌt ˈnʌm.bɚ ɪz ˈtɑː.məs/",
+      "vi": "Thomas mang số mấy?"
+    },
+    {
+      "en": "What color is Percy?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ˈpɝː.si/",
+      "vi": "Percy màu gì?"
+    },
+    {
+      "en": "Can you say \"Peep, peep\"?",
+      "ipa": "/kæn juː seɪ piːp piːp/",
+      "vi": "Con kêu \"Peep, peep\" được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ giúp bé lật tab, gọi tên từng bạn tàu và kêu \"choo choo\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tự lật tab tìm bạn tàu theo yêu cầu và nói màu, số của bạn ấy."
+    }
+  ],
+  "activities": [
+    "Xếp đường ray bằng băng keo trên sàn và cho tàu đồ chơi chạy.",
+    "Chơi \"big and little\": tìm đồ vật to và nhỏ trong nhà.",
+    "Đếm số trên các đầu tàu: 1, 3, 4, 6."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "PAW Patrol: Count on the Easter Pups!",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bồi cứng đã qua sử dụng, có dấu hiệu hao mòn ở các góc và mép bìa. Hình ảnh bên trong vẫn rõ ràng. Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0078",
+  "series": "PAW Patrol",
+  "images": [
+    "/img/library/ML-0078/1.webp",
+    "/img/library/ML-0078/2.webp",
+    "/img/library/ML-0078/3.webp",
+    "/img/library/ML-0078/4.webp",
+    "/img/library/ML-0078/5.webp",
+    "/img/library/ML-0078/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Lễ Phục Sinh",
+    "Số đếm",
+    "Chó"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "PAW Patrol (Nickelodeon)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Random House, © Spin Master"
+    }
+  ],
+  "aboutText": "Sách bồi đếm số của PAW Patrol, Random House. Mỗi trang là một con số trong buổi chuẩn bị săn trứng Phục Sinh ở Adventure Bay, giúp bé vừa đếm vừa theo dõi các chú cún quen thuộc.",
+  "hook": "Cùng đội cún PAW Patrol chuẩn bị cuộc săn trứng Phục Sinh và tập đếm số! Từ một chiếc giỏ, hai chiếc nơ, ba bông hoa đến bốn chú thỏ nhảy nhót, mỗi trang là một con số vui nhộn.",
+  "story": "Adventure Bay chuẩn bị cuộc săn trứng Phục Sinh. Ryder nói mọi người có thể tin vào đội PAW Patrol. Rocky tìm được một chiếc giỏ lớn, Tracker và Thị trưởng Goodway làm hai chiếc nơ, Marshall và Everest tưới ba chậu hoa, Rubble chơi với bốn chú thỏ… Các con số cứ thế tăng dần đến ngày hội vui vẻ.",
+  "gives": [
+    "Counting: Đếm số tăng dần từ 1 trở lên bằng tiếng Anh.",
+    "Easter words: Học từ về lễ Phục Sinh như basket, bow, bunny, egg hunt.",
+    "Teamwork: Mỗi chú cún góp một phần cho ngày hội.",
+    "Number recognition: Số được in nổi bật giúp bé nhận biết chữ số.",
+    "Sturdy board book: Sách bồi cứng, nhân vật quen thuộc bé rất thích."
+  ],
+  "keywords": [
+    {
+      "word": "one",
+      "ipa": "/wʌn/",
+      "vi": "số một"
+    },
+    {
+      "word": "two",
+      "ipa": "/tuː/",
+      "vi": "số hai"
+    },
+    {
+      "word": "three",
+      "ipa": "/θriː/",
+      "vi": "số ba"
+    },
+    {
+      "word": "four",
+      "ipa": "/fɔːr/",
+      "vi": "số bốn"
+    },
+    {
+      "word": "basket",
+      "ipa": "/ˈbæs.kɪt/",
+      "vi": "cái giỏ"
+    },
+    {
+      "word": "bow",
+      "ipa": "/boʊ/",
+      "vi": "cái nơ"
+    },
+    {
+      "word": "flowers",
+      "ipa": "/ˈflaʊ.ɚz/",
+      "vi": "những bông hoa"
+    },
+    {
+      "word": "bunny",
+      "ipa": "/ˈbʌn.i/",
+      "vi": "thỏ con"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “three” và “thank”: three /θriː/, thank /θæŋk/. Mẹ hướng dẫn bé đặt đầu lưỡi nhẹ giữa hai hàm răng rồi thổi hơi ra, không rung cổ, không đọc thành “th” tiếng Việt hay “s”. Mẹ đọc chậm rồi đọc lại trong câu: “Marshall waters three flowers.” /ˈmɑːr.ʃəl ˈwɑː.t̬ɚz θriː ˈflaʊ.ɚz/ (Marshall tưới ba bông hoa.)",
+  "questions": [
+    {
+      "en": "How many bunnies?",
+      "ipa": "/haʊ ˈmen.i ˈbʌn.iz/",
+      "vi": "Có mấy chú thỏ?"
+    },
+    {
+      "en": "Who finds one big basket?",
+      "ipa": "/huː faɪndz wʌn bɪɡ ˈbæs.kɪt/",
+      "vi": "Ai tìm được một chiếc giỏ lớn?"
+    },
+    {
+      "en": "Can you count to five?",
+      "ipa": "/kæn juː kaʊnt tə faɪv/",
+      "vi": "Con đếm đến năm được không?"
+    },
+    {
+      "en": "What color are the bows?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɑːr ðə boʊz/",
+      "vi": "Những chiếc nơ màu gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ và đếm chậm từng đồ vật: \"one, two, three\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tự đếm trên mỗi trang và tìm số tương ứng."
+    }
+  ],
+  "activities": [
+    "Đếm trứng hoặc đồ chơi bỏ vào giỏ: \"one egg, two eggs…\".",
+    "Nhảy như thỏ đúng số lần mẹ gọi.",
+    "Vẽ số từ 1 đến 5 và dán số đồ vật tương ứng."
+  ]
+}

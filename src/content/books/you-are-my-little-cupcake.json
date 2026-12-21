@@ -1,0 +1,137 @@
+{
+  "title": "You Are My Little Cupcake",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0072",
+  "series": "",
+  "images": [
+    "/img/library/ML-0072/1.webp",
+    "/img/library/ML-0072/2.webp",
+    "/img/library/ML-0072/3.webp",
+    "/img/library/ML-0072/4.webp",
+    "/img/library/ML-0072/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Yêu thương",
+    "Gia đình",
+    "Giờ đi ngủ"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Amy E. Sklansky"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Talitha Shipman"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Little, Brown and Company"
+    }
+  ],
+  "aboutText": "Sách bồi của Amy E. Sklansky, minh họa bởi Talitha Shipman, ví em bé như một chiếc bánh cupcake ngọt ngào. Lời văn có vần, mỗi trang là một khoảnh khắc âu yếm giữa ba mẹ và bé.",
+  "hook": "“Your smile is sweet as frosting.” You Are My Little Cupcake là lời thủ thỉ yêu thương của ba mẹ dành cho bé, ví mọi điều ở bé ngọt ngào như một chiếc bánh cupcake. Sách hợp để đọc khi ôm bé vào lòng.",
+  "story": "Mỗi trang là một khoảnh khắc hằng ngày: bế bé lên, tắm cho bé, ôm bé thật chặt. Ba mẹ so sánh từng điều ở bé với một phần của chiếc bánh: nụ cười ngọt như kem phủ, làn da mịn như bơ, tiếng cười giòn như đường. Bé chính là chiếc cupcake nhỏ của ba mẹ.",
+  "gives": [
+    "Rhyming text: Câu văn có vần, nhịp nhàng, bé dễ nghe và nhớ.",
+    "Sweet words: Học từ về bánh ngọt như cupcake, frosting, butter, sugar.",
+    "Body words: Làm quen với smile, skin, hug.",
+    "Emotional bonding: Lời yêu thương giúp bé cảm thấy an toàn, được yêu.",
+    "Sturdy board book: Sách bồi cứng, hợp với bé sơ sinh và bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "cupcake",
+      "ipa": "/ˈkʌp.keɪk/",
+      "vi": "bánh cupcake"
+    },
+    {
+      "word": "sweet",
+      "ipa": "/swiːt/",
+      "vi": "ngọt ngào"
+    },
+    {
+      "word": "smile",
+      "ipa": "/smaɪl/",
+      "vi": "nụ cười"
+    },
+    {
+      "word": "frosting",
+      "ipa": "/ˈfrɑː.stɪŋ/",
+      "vi": "lớp kem phủ"
+    },
+    {
+      "word": "butter",
+      "ipa": "/ˈbʌt̬.ɚ/",
+      "vi": "bơ"
+    },
+    {
+      "word": "sugar",
+      "ipa": "/ˈʃʊɡ.ɚ/",
+      "vi": "đường"
+    },
+    {
+      "word": "hug",
+      "ipa": "/hʌɡ/",
+      "vi": "cái ôm"
+    },
+    {
+      "word": "treat",
+      "ipa": "/triːt/",
+      "vi": "món quà ngọt"
+    }
+  ],
+  "sound": "Tập trung vào âm /sw/ đầu từ trong “sweet” và “swim”: sweet /swiːt/, swim /swɪm/. Mẹ hướng dẫn bé đọc /s/ rồi tròn môi ngay thành /w/, hai âm dính liền, không chèn thêm âm “xu”. Mẹ đọc chậm rồi đọc lại trong câu: “You are so sweet!” /juː ɑːr soʊ swiːt/ (Con thật ngọt ngào!)",
+  "questions": [
+    {
+      "en": "Are you my little cupcake?",
+      "ipa": "/ɑːr juː maɪ ˈlɪt̬.əl ˈkʌp.keɪk/",
+      "vi": "Con có phải bánh cupcake nhỏ của mẹ không?"
+    },
+    {
+      "en": "Where is your smile?",
+      "ipa": "/wer ɪz jʊr smaɪl/",
+      "vi": "Nụ cười của con đâu?"
+    },
+    {
+      "en": "Can I have a hug?",
+      "ipa": "/kæn aɪ hæv ə hʌɡ/",
+      "vi": "Mẹ ôm con được không?"
+    },
+    {
+      "en": "What color is the cupcake?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə ˈkʌp.keɪk/",
+      "vi": "Bánh cupcake màu gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc chậm, vuốt má, ôm bé theo từng câu trong sách."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tìm cupcake trên mỗi trang và nói \"You are my cupcake\" với ba mẹ."
+    }
+  ],
+  "activities": [
+    "Làm bánh cupcake cùng bé và gọi tên: flour, butter, sugar.",
+    "Chơi ôm thật chặt: \"Big hug!\".",
+    "Vẽ chiếc cupcake của bé và trang trí kem màu."
+  ]
+}

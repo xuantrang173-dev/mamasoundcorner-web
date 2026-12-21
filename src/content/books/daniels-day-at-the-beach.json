@@ -1,0 +1,142 @@
+{
+  "title": "Daniel's Day at the Beach",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Hiện chưa có ghi chú chi tiết về mức độ hao mòn của cuốn sách.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0062",
+  "series": "Daniel Tiger's Neighborhood",
+  "images": [
+    "/img/library/ML-0062/1.webp",
+    "/img/library/ML-0062/2.webp",
+    "/img/library/ML-0062/3.webp",
+    "/img/library/ML-0062/4.webp",
+    "/img/library/ML-0062/5.webp",
+    "/img/library/ML-0062/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Biển",
+    "Gia đình",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả chuyển thể",
+      "value": "Becky Friedman"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Simon Spotlight, 2015"
+    },
+    {
+      "label": "Dựa trên",
+      "value": "Phim hoạt hình Daniel Tiger's Neighborhood (PBS Kids)"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4814-3683-2"
+    }
+  ],
+  "aboutText": "Sách chuyển thể từ tập phim Daniel Tiger's Neighborhood, loạt phim được lấy cảm hứng từ chương trình Mister Rogers' Neighborhood nổi tiếng. Cuối sách có trang Look and Find để bé tìm lại các đồ vật đã gặp trên bãi biển.",
+  "hook": "Cùng hổ con Daniel và bạn Katerina đi biển một ngày! Cuốn sách nhẹ nhàng dạy bé cách vui chơi an toàn: ở gần người lớn, nghe lời mẹ dặn, và tận hưởng cát, nắng, sóng biển.",
+  "story": "Daniel và Katerina đi biển cùng mẹ. Trước khi chơi, mẹ dặn các con luôn ở gần người lớn. Hai bạn xây lâu đài cát, tìm vỏ sò, Daniel còn tưởng tượng mình sống trong một chiếc vỏ cua thật to. Cuối ngày, cả nhà vui vẻ ra về sau một ngày an toàn và đáng nhớ.",
+  "gives": [
+    "Beach vocabulary: Học từ về biển như beach, shell, starfish, sand.",
+    "Safety habits: Dạy bé luôn ở gần người lớn khi ra ngoài.",
+    "Look and Find: Trang cuối giúp bé luyện quan sát và tìm đồ vật.",
+    "Familiar characters: Nhân vật hoạt hình quen thuộc khiến bé hứng thú đọc.",
+    "Sturdy board book: Sách bồi cứng, bé nhỏ tự lật dễ dàng."
+  ],
+  "keywords": [
+    {
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "vi": "bãi biển"
+    },
+    {
+      "word": "shell",
+      "ipa": "/ʃel/",
+      "vi": "vỏ sò"
+    },
+    {
+      "word": "starfish",
+      "ipa": "/ˈstɑːr.fɪʃ/",
+      "vi": "sao biển"
+    },
+    {
+      "word": "sand",
+      "ipa": "/sænd/",
+      "vi": "cát"
+    },
+    {
+      "word": "crab",
+      "ipa": "/kræb/",
+      "vi": "con cua"
+    },
+    {
+      "word": "ball",
+      "ipa": "/bɑːl/",
+      "vi": "quả bóng"
+    },
+    {
+      "word": "stay",
+      "ipa": "/steɪ/",
+      "vi": "ở lại"
+    },
+    {
+      "word": "safe",
+      "ipa": "/seɪf/",
+      "vi": "an toàn"
+    }
+  ],
+  "sound": "Tập trung vào âm /iː/ dài trong “beach” và “sea”: beach /biːtʃ/, sea /siː/. Mẹ hướng dẫn bé kéo hai khóe môi sang hai bên như đang cười, giữ âm “i” dài hơn bình thường. Âm cuối /tʃ/ của “beach” bật nhẹ như “ch”. Mẹ đọc chậm rồi đọc lại trong câu: “Let's go to the beach!” /lets ɡoʊ tə ðə biːtʃ/ (Mình đi biển nhé!)",
+  "questions": [
+    {
+      "en": "What can you find at the beach?",
+      "ipa": "/wʌt kæn juː faɪnd æt ðə biːtʃ/",
+      "vi": "Con tìm được gì ở bãi biển?"
+    },
+    {
+      "en": "Where is the starfish?",
+      "ipa": "/wer ɪz ðə ˈstɑːr.fɪʃ/",
+      "vi": "Sao biển ở đâu?"
+    },
+    {
+      "en": "Who do you stay with?",
+      "ipa": "/huː duː juː steɪ wɪð/",
+      "vi": "Con ở gần ai?"
+    },
+    {
+      "en": "Do you like the sea?",
+      "ipa": "/duː juː laɪk ðə siː/",
+      "vi": "Con có thích biển không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ và gọi tên: \"Daniel\", \"shell\", \"crab\", \"ball\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con chơi trang Look and Find và nhắc lại luật \"stay close\" khi đi chơi."
+    }
+  ],
+  "activities": [
+    "Chơi tìm vỏ sò: giấu vài món đồ trong khay cát hoặc gạo cho bé tìm.",
+    "Trước khi ra ngoài, tập nói \"I stay close to Mommy\".",
+    "Vẽ bãi biển và dán vỏ sò, sao biển bằng giấy."
+  ]
+}

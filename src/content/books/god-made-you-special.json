@@ -1,0 +1,142 @@
+{
+  "title": "VeggieTales: God Made You Special!",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0076",
+  "series": "VeggieTales",
+  "images": [
+    "/img/library/ML-0076/1.webp",
+    "/img/library/ML-0076/2.webp",
+    "/img/library/ML-0076/3.webp",
+    "/img/library/ML-0076/4.webp",
+    "/img/library/ML-0076/5.webp",
+    "/img/library/ML-0076/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Kinh Thánh",
+    "Tính cách",
+    "Yêu thương"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Greg Fritz"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "WorthyKids / Ideals"
+    },
+    {
+      "label": "Dựa trên",
+      "value": "Bài hát \"God Made You Special\" của VeggieTales"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-8249-1947-4"
+    }
+  ],
+  "aboutText": "Sách bồi VeggieTales dựa trên bài hát quen thuộc \"God Made You Special\", với các nhân vật rau củ Bob (cà chua), Larry (dưa leo) và các bạn. Lời văn có vần, nhẹ nhàng nhắc bé rằng mỗi người đều được tạo ra thật đặc biệt và được yêu thương.",
+  "hook": "Cùng cà chua Bob, dưa leo Larry và các bạn rau củ VeggieTales hát vang thông điệp: con thật đặc biệt! Một cuốn sách vui tươi giúp bé tự tin, yêu bản thân và biết mình luôn được yêu thương.",
+  "story": "Bob và Larry kể cho các bạn nghe rằng mỗi người đều được tạo ra theo một cách riêng: từ nụ cười, đôi mắt, cái mũi đến từng ngón chân. Có lúc ta thấy mình chưa đủ tốt, nhưng rồi được nhắc rằng mình đã được tạo ra đúng như mình đang là, và điều đó làm mọi người vui.",
+  "gives": [
+    "Rhyming text: Lời văn có vần dựa trên bài hát, bé dễ thuộc.",
+    "Body words: Học từ về khuôn mặt như smile, eyes, nose, toes.",
+    "Self-esteem: Giúp bé tự tin và yêu chính mình.",
+    "Faith values: Lồng ghép thông điệp yêu thương nhẹ nhàng.",
+    "Sturdy board book: Sách bồi cứng, nhân vật rau củ ngộ nghĩnh."
+  ],
+  "keywords": [
+    {
+      "word": "special",
+      "ipa": "/ˈspeʃ.əl/",
+      "vi": "đặc biệt"
+    },
+    {
+      "word": "smile",
+      "ipa": "/smaɪl/",
+      "vi": "nụ cười"
+    },
+    {
+      "word": "eyes",
+      "ipa": "/aɪz/",
+      "vi": "đôi mắt"
+    },
+    {
+      "word": "nose",
+      "ipa": "/noʊz/",
+      "vi": "cái mũi"
+    },
+    {
+      "word": "toes",
+      "ipa": "/toʊz/",
+      "vi": "ngón chân"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui"
+    },
+    {
+      "word": "plan",
+      "ipa": "/plæn/",
+      "vi": "kế hoạch"
+    },
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "yêu thương"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʃ/ ở giữa từ trong “special” và “ocean”: special /ˈspeʃ.əl/, ocean /ˈoʊ.ʃən/. Mẹ hướng dẫn bé chu môi ra trước, đẩy hơi nhẹ như “suỵt”, không đọc thành “s” hay “x”. Âm cuối /əl/ của “special” để lưỡi chạm sau răng trên. Mẹ đọc chậm rồi đọc lại trong câu: “You are special!” /juː ɑːr ˈspeʃ.əl/ (Con thật đặc biệt!)",
+  "questions": [
+    {
+      "en": "Who is the tomato?",
+      "ipa": "/huː ɪz ðə təˈmeɪ.t̬oʊ/",
+      "vi": "Ai là quả cà chua?"
+    },
+    {
+      "en": "Where is your nose?",
+      "ipa": "/wer ɪz jʊr noʊz/",
+      "vi": "Mũi của con đâu?"
+    },
+    {
+      "en": "What makes you special?",
+      "ipa": "/wʌt meɪks juː ˈspeʃ.əl/",
+      "vi": "Điều gì làm con đặc biệt?"
+    },
+    {
+      "en": "Are you happy?",
+      "ipa": "/ɑːr juː ˈhæp.i/",
+      "vi": "Con có vui không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ mắt, mũi, ngón chân của bé theo từng trang."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con hát theo và kể một điều đặc biệt ở bản thân."
+    }
+  ],
+  "activities": [
+    "Soi gương và gọi tên: eyes, nose, smile.",
+    "Nghe bài hát \"God Made You Special\" và nhún nhảy theo.",
+    "Vẽ chân dung bé và viết một điều đặc biệt về con."
+  ]
+}

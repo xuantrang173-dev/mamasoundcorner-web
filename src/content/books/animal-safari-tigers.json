@@ -1,0 +1,140 @@
+{
+  "title": "Animal Safari: Tigers",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách board book đã qua sử dụng; bìa có dấu hao mòn nhẹ ở cạnh và góc. Hình ảnh bên trong vẫn quan sát được.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0068",
+  "series": "National Geographic Animal Safari",
+  "images": [
+    "/img/library/ML-0068/1.webp",
+    "/img/library/ML-0068/2.webp",
+    "/img/library/ML-0068/3.webp",
+    "/img/library/ML-0068/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Động vật",
+    "Khoa học",
+    "Rừng nhiệt đới"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Animal Safari"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "National Geographic Society"
+    },
+    {
+      "label": "Độ tuổi in trên bìa",
+      "value": "2–5 tuổi"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-7922-7107-6"
+    }
+  ],
+  "aboutText": "Sách khoa học đầu đời của National Geographic với ảnh chụp hổ thật ngoài thiên nhiên, mỗi trang một câu ngắn. Bìa sau có tranh so sánh các loài mèo lớn và câu hỏi gợi mở: có 38 loài mèo, hổ là loài lớn nhất.",
+  "hook": "Cùng bé khám phá loài hổ qua những bức ảnh thật tuyệt đẹp của National Geographic! Bé được nhìn hổ đi trong rừng, xuống nước cho mát và chạy thật nhanh, kèm những câu tiếng Anh ngắn gọn.",
+  "story": "Đây là sách kiến thức, không phải truyện. Mỗi trang là một ảnh chụp hổ thật cùng một sự thật đơn giản: hổ xuống nước để làm mát trong rừng nóng, đôi chân khỏe giúp hổ chạy thật nhanh. Bìa sau so sánh hổ với sư tử, báo và các loài mèo khác.",
+  "gives": [
+    "Real photos: Ảnh chụp hổ thật giúp bé quan sát động vật chính xác.",
+    "Science facts: Làm quen kiến thức đơn giản về cách hổ sống.",
+    "Action words: Học từ chỉ hành động như run, swim, race, hide.",
+    "Big cats: So sánh hổ với sư tử, báo và các loài mèo khác.",
+    "Sturdy board book: Sách bồi cứng của National Geographic, hợp với bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "tiger",
+      "ipa": "/ˈtaɪ.ɡɚ/",
+      "vi": "con hổ"
+    },
+    {
+      "word": "stripes",
+      "ipa": "/straɪps/",
+      "vi": "vằn sọc"
+    },
+    {
+      "word": "jungle",
+      "ipa": "/ˈdʒʌŋ.ɡəl/",
+      "vi": "rừng rậm"
+    },
+    {
+      "word": "water",
+      "ipa": "/ˈwɑː.t̬ɚ/",
+      "vi": "nước"
+    },
+    {
+      "word": "cool",
+      "ipa": "/kuːl/",
+      "vi": "mát"
+    },
+    {
+      "word": "hot",
+      "ipa": "/hɑːt/",
+      "vi": "nóng"
+    },
+    {
+      "word": "legs",
+      "ipa": "/leɡz/",
+      "vi": "đôi chân"
+    },
+    {
+      "word": "race",
+      "ipa": "/reɪs/",
+      "vi": "chạy đua"
+    }
+  ],
+  "sound": "Tập trung vào âm /dʒ/ trong “jungle” và “jump”: jungle /ˈdʒʌŋ.ɡəl/, jump /dʒʌmp/. Mẹ hướng dẫn bé chạm đầu lưỡi sau răng trên, chu môi nhẹ rồi bật ra có rung cổ, giống “ch” nhưng nặng hơn, không đọc thành “gi”. Mẹ đọc chậm rồi đọc lại trong câu: “The tiger lives in the jungle.” /ðə ˈtaɪ.ɡɚ lɪvz ɪn ðə ˈdʒʌŋ.ɡəl/ (Con hổ sống trong rừng.)",
+  "questions": [
+    {
+      "en": "Where does the tiger live?",
+      "ipa": "/wer dʌz ðə ˈtaɪ.ɡɚ lɪv/",
+      "vi": "Hổ sống ở đâu?"
+    },
+    {
+      "en": "Why does the tiger go in the water?",
+      "ipa": "/waɪ dʌz ðə ˈtaɪ.ɡɚ ɡoʊ ɪn ðə ˈwɑː.t̬ɚ/",
+      "vi": "Vì sao hổ xuống nước?"
+    },
+    {
+      "en": "Can a tiger run fast?",
+      "ipa": "/kæn ə ˈtaɪ.ɡɚ rʌn fæst/",
+      "vi": "Hổ chạy nhanh không?"
+    },
+    {
+      "en": "How many stripes can you see?",
+      "ipa": "/haʊ ˈmen.i straɪps kæn juː siː/",
+      "vi": "Con thấy bao nhiêu sọc vằn?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ ảnh và gầm như hổ \"Roar!\", gọi tên tiger, eyes, nose."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con nói lại các sự thật trong sách và so sánh hổ với sư tử ở bìa sau."
+    }
+  ],
+  "activities": [
+    "Vẽ con hổ và tô các sọc vằn, đếm số sọc bằng tiếng Anh.",
+    "Chơi \"Tiger says\": bò như hổ, chạy như hổ, gầm như hổ.",
+    "Tìm hình hổ, sư tử, báo trong sách khác và so sánh."
+  ]
+}

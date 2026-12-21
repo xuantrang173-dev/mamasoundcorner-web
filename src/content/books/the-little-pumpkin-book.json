@@ -1,0 +1,141 @@
+{
+  "title": "The Little Pumpkin Book",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách board book dạng chunky đã qua sử dụng; bìa, cạnh và góc sách có dấu hao mòn.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0066",
+  "series": "A Chunky Shape Book",
+  "images": [
+    "/img/library/ML-0066/1.webp",
+    "/img/library/ML-0066/2.webp",
+    "/img/library/ML-0066/3.webp",
+    "/img/library/ML-0066/4.webp",
+    "/img/library/ML-0066/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Mùa thu",
+    "Halloween",
+    "Khu vườn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Katharine Ross"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Katy Bratun"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Random House (bộ A Chunky Shape Book)"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-679-83384-6"
+    }
+  ],
+  "aboutText": "Sách thuộc bộ A Chunky Shape Book của Random House: sách bồi dày, cắt theo hình quả bí ngô, rất vừa tay trẻ nhỏ. Tranh màu ấm áp của Katy Bratun đưa bé đi qua cả mùa thu.",
+  "hook": "Cùng bé theo dõi một hạt bí nhỏ lớn lên thành quả bí ngô to tròn với The Little Pumpkin Book! Sách hình quả bí dày dặn, đưa bé từ khu vườn đến ngày khắc đèn bí ngô vui nhộn.",
+  "story": "Hai bạn nhỏ gieo hạt bí, tưới nước và chờ đợi. Hạt nảy mầm thành dây leo, dây nở hoa, mỗi bông hoa thành một quả bí bé xíu rồi lớn dần. Mùa thu đến, các bạn hái bí, khắc mặt cười lên quả bí và dùng phần còn lại làm bánh.",
+  "gives": [
+    "Life cycle: Hiểu vòng đời cây bí từ hạt, dây leo, hoa đến quả.",
+    "Autumn words: Học từ về mùa thu như pumpkin, seed, vine, carve.",
+    "Sequencing: Làm quen trình tự trước sau qua từng bước cây lớn lên.",
+    "Shape book: Sách cắt theo hình quả bí, bé thích cầm và lật.",
+    "Chunky board book: Trang dày, bền, hợp với bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "pumpkin",
+      "ipa": "/ˈpʌmp.kɪn/",
+      "vi": "quả bí ngô"
+    },
+    {
+      "word": "seed",
+      "ipa": "/siːd/",
+      "vi": "hạt giống"
+    },
+    {
+      "word": "vine",
+      "ipa": "/vaɪn/",
+      "vi": "dây leo"
+    },
+    {
+      "word": "blossom",
+      "ipa": "/ˈblɑː.səm/",
+      "vi": "bông hoa"
+    },
+    {
+      "word": "grow",
+      "ipa": "/ɡroʊ/",
+      "vi": "lớn lên"
+    },
+    {
+      "word": "tiny",
+      "ipa": "/ˈtaɪ.ni/",
+      "vi": "bé xíu"
+    },
+    {
+      "word": "carve",
+      "ipa": "/kɑːrv/",
+      "vi": "khắc, tỉa"
+    },
+    {
+      "word": "pie",
+      "ipa": "/paɪ/",
+      "vi": "bánh nướng"
+    }
+  ],
+  "sound": "Tập trung vào âm /v/ trong “vine” và “carve”: vine /vaɪn/, carve /kɑːrv/. Mẹ hướng dẫn bé đặt răng trên chạm nhẹ môi dưới rồi phát âm có rung cổ, không đọc thành “ph” hay bỏ mất âm cuối. Mẹ đọc chậm rồi đọc lại trong câu: “The vine bloomed.” /ðə vaɪn bluːmd/ (Dây bí nở hoa.)",
+  "questions": [
+    {
+      "en": "What grows from a seed?",
+      "ipa": "/wʌt ɡroʊz frəm ə siːd/",
+      "vi": "Từ hạt mọc ra gì?"
+    },
+    {
+      "en": "What color is the pumpkin?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə ˈpʌmp.kɪn/",
+      "vi": "Quả bí màu gì?"
+    },
+    {
+      "en": "Is the pumpkin big or tiny?",
+      "ipa": "/ɪz ðə ˈpʌmp.kɪn bɪɡ ɔːr ˈtaɪ.ni/",
+      "vi": "Quả bí to hay bé?"
+    },
+    {
+      "en": "What do they make?",
+      "ipa": "/wʌt duː ðeɪ meɪk/",
+      "vi": "Các bạn làm gì với quả bí?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ quả bí, con mèo, các bạn nhỏ và gọi tên, bé sờ hình quả bí."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con kể lại các bước hạt bí lớn lên theo đúng thứ tự."
+    }
+  ],
+  "activities": [
+    "Gieo hạt (bí, đậu) vào cốc và quan sát mỗi ngày.",
+    "Vẽ mặt cười lên quả cam hoặc giấy hình bí ngô.",
+    "Xếp tranh vòng đời cây bí theo thứ tự: seed, vine, blossom, pumpkin."
+  ]
+}

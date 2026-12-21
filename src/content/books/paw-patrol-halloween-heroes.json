@@ -1,0 +1,134 @@
+{
+  "title": "PAW Patrol: Halloween Heroes!",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Tình trạng vẫn tốt, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0073",
+  "series": "PAW Patrol",
+  "images": [
+    "/img/library/ML-0073/1.webp",
+    "/img/library/ML-0073/2.webp",
+    "/img/library/ML-0073/3.webp",
+    "/img/library/ML-0073/4.webp",
+    "/img/library/ML-0073/5.webp",
+    "/img/library/ML-0073/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Halloween",
+    "Chó",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "PAW Patrol (Nickelodeon)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Random House, © 2017 Spin Master"
+    }
+  ],
+  "aboutText": "Sách bồi PAW Patrol của Random House, dựa trên phim hoạt hình Nickelodeon. Các chú cún hóa trang dự tiệc Halloween và cùng giải quyết một bí ẩn nhỏ trên con tàu cướp biển, vừa vui vừa không đáng sợ.",
+  "hook": "Cùng các chú cún PAW Patrol hóa trang đón Halloween! Rocky thành người Viking, Rubble thành ngôi sao nhạc rock, Chase thành siêu anh hùng, Marshall thành quả bí ngô… và cả đội cùng khám phá bí ẩn trên con tàu ma.",
+  "story": "Cả thị trấn Adventure Bay đi dự tiệc Halloween của thuyền trưởng Turbot trên một con tàu cướp biển. Các chú cún hóa trang thật ngộ nghĩnh. Rồi những chuyện lạ xảy ra: bánh biến mất, có tiếng động ma quái, con tàu tự trôi ra biển. Đội PAW Patrol vào cuộc và phát hiện ra bí mật đằng sau.",
+  "gives": [
+    "Costume words: Học từ hóa trang như pirate, pumpkin, superhero, rock star.",
+    "Halloween vocabulary: Làm quen với ghost, spooky, party, costume.",
+    "Teamwork: Đội cún cùng nhau giải quyết vấn đề.",
+    "Gentle mystery: Câu chuyện bí ẩn nhẹ nhàng, không đáng sợ với bé nhỏ.",
+    "Sturdy board book: Sách bồi cứng, nhân vật quen thuộc bé rất thích."
+  ],
+  "keywords": [
+    {
+      "word": "Halloween",
+      "ipa": "/ˌhæl.oʊˈiːn/",
+      "vi": "lễ Halloween"
+    },
+    {
+      "word": "costume",
+      "ipa": "/ˈkɑː.stuːm/",
+      "vi": "đồ hóa trang"
+    },
+    {
+      "word": "pumpkin",
+      "ipa": "/ˈpʌmp.kɪn/",
+      "vi": "quả bí ngô"
+    },
+    {
+      "word": "pirate",
+      "ipa": "/ˈpaɪ.rət/",
+      "vi": "cướp biển"
+    },
+    {
+      "word": "superhero",
+      "ipa": "/ˈsuː.pɚˌhɪr.oʊ/",
+      "vi": "siêu anh hùng"
+    },
+    {
+      "word": "ghost",
+      "ipa": "/ɡoʊst/",
+      "vi": "con ma"
+    },
+    {
+      "word": "spooky",
+      "ipa": "/ˈspuː.ki/",
+      "vi": "rùng rợn"
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːr.t̬i/",
+      "vi": "bữa tiệc"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “ghost” và “go”: ghost /ɡoʊst/, go /ɡoʊ/. Mẹ hướng dẫn bé tròn môi đọc “ô” rồi khép dần môi trượt sang “u”, không đọc thành “ô” ngắn. Âm cuối /st/ của “ghost” cần đủ cả /s/ và /t/. Mẹ đọc chậm rồi đọc lại trong câu: “Is there a ghost on board?” /ɪz ðer ə ɡoʊst ɑːn bɔːrd/ (Có con ma trên tàu không?)",
+  "questions": [
+    {
+      "en": "What is Marshall's costume?",
+      "ipa": "/wʌt ɪz ˈmɑːr.ʃəlz ˈkɑː.stuːm/",
+      "vi": "Marshall hóa trang thành gì?"
+    },
+    {
+      "en": "Who is a superhero?",
+      "ipa": "/huː ɪz ə ˈsuː.pɚˌhɪr.oʊ/",
+      "vi": "Ai hóa trang thành siêu anh hùng?"
+    },
+    {
+      "en": "Is there a ghost?",
+      "ipa": "/ɪz ðer ə ɡoʊst/",
+      "vi": "Có con ma thật không?"
+    },
+    {
+      "en": "What will you be for Halloween?",
+      "ipa": "/wʌt wɪl juː biː fɔːr ˌhæl.oʊˈiːn/",
+      "vi": "Halloween con sẽ hóa trang thành gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ và gọi tên các chú cún, nói costume của từng bạn."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con kể lại bí ẩn trên tàu và đoán ai đứng sau chuyện lạ."
+    }
+  ],
+  "activities": [
+    "Hóa trang cùng bé bằng đồ có sẵn trong nhà và nói \"I am a…\".",
+    "Khắc hoặc vẽ mặt bí ngô.",
+    "Chơi tìm \"con ma\" (khăn trắng) giấu trong nhà."
+  ]
+}

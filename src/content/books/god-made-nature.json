@@ -1,0 +1,133 @@
+{
+  "title": "God Made Nature",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Hiện chưa có ghi chú chi tiết về mức độ hao mòn của cuốn sách.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0059",
+  "series": "God Made",
+  "images": [
+    "/img/library/ML-0059/1.webp",
+    "/img/library/ML-0059/2.webp",
+    "/img/library/ML-0059/3.webp",
+    "/img/library/ML-0059/4.webp",
+    "/img/library/ML-0059/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Thiên nhiên",
+    "Kinh Thánh",
+    "Từ vựng đầu đời"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "God Made (cùng bộ: God Made Friends, God Made Family, God Cares for Me)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "The Clever Factory, © 2015"
+    }
+  ],
+  "aboutText": "Sách thuộc bộ God Made của The Clever Factory, giúp trẻ nhỏ nhận ra những điều quen thuộc quanh mình qua những câu rất ngắn. Bìa sau trích Sáng Thế Ký 1:31. Mỗi trang đôi là một cặp hình: bầu trời và chim, biển và cá, rồi cả thế giới và chính bé.",
+  "hook": "Cùng bé ngắm nhìn thiên nhiên quanh mình với God Made Nature! Bầu trời, mặt trời, chim chóc, biển cả và cá được vẽ to, màu tươi, kèm những câu ngắn để bé gọi tên mọi thứ bằng tiếng Anh.",
+  "story": "Sách đi từ bầu trời và mặt trời, đến những chú chim, biển xanh và đàn cá, rồi kết lại bằng hình ảnh các bạn nhỏ chạy chơi giữa thiên nhiên. Mỗi cặp trang dùng mẫu câu đơn giản \"God made the… He made the…\", giúp bé nối hai sự vật với nhau.",
+  "gives": [
+    "Nature vocabulary: Học từ về thiên nhiên như sky, sun, birds, sea, fish.",
+    "Simple patterns: Mẫu câu \"He made the…\" lặp lại, dễ nhớ, dễ nói theo.",
+    "Observation skills: Quan sát và nối các cặp hình: bầu trời với chim, biển với cá.",
+    "Gratitude: Gợi cho bé lòng biết ơn với thế giới xung quanh.",
+    "Sturdy board book: Sách bồi cứng, phù hợp bé nhỏ tự lật."
+  ],
+  "keywords": [
+    {
+      "word": "sky",
+      "ipa": "/skaɪ/",
+      "vi": "bầu trời"
+    },
+    {
+      "word": "sun",
+      "ipa": "/sʌn/",
+      "vi": "mặt trời"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɝːd/",
+      "vi": "con chim"
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "vi": "biển"
+    },
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "con cá"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    },
+    {
+      "word": "made",
+      "ipa": "/meɪd/",
+      "vi": "đã tạo ra"
+    },
+    {
+      "word": "everything",
+      "ipa": "/ˈev.ri.θɪŋ/",
+      "vi": "mọi thứ"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʃ/ cuối trong “fish” và “wish”: fish /fɪʃ/, wish /wɪʃ/. Mẹ hướng dẫn bé chu môi tròn ra phía trước, răng khép hờ rồi đẩy hơi nhẹ như khi ra hiệu “suỵt”. Không đọc thành “s” hay “x” tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “He made the fish.” /hiː meɪd ðə fɪʃ/ (Chúa đã tạo ra những chú cá.)",
+  "questions": [
+    {
+      "en": "Where is the sun?",
+      "ipa": "/wer ɪz ðə sʌn/",
+      "vi": "Mặt trời ở đâu?"
+    },
+    {
+      "en": "What color is the sea?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə siː/",
+      "vi": "Biển màu gì?"
+    },
+    {
+      "en": "How many fish?",
+      "ipa": "/haʊ ˈmen.i fɪʃ/",
+      "vi": "Có mấy con cá?"
+    },
+    {
+      "en": "Can you fly like a bird?",
+      "ipa": "/kæn juː flaɪ laɪk ə bɝːd/",
+      "vi": "Con bay như chim được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ từng hình và gọi tên: \"sun\", \"bird\", \"fish\"; bé chỉ theo."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con nói cả câu \"He made the birds\" và kể thêm con vật mình thích."
+    }
+  ],
+  "activities": [
+    "Đi dạo ngắm trời, chỉ \"sky\", \"tree\", \"bird\" thật ngoài sân.",
+    "Vẽ bầu trời và biển, dán thêm chim và cá cắt từ giấy màu.",
+    "Chơi \"bay như chim, bơi như cá\" theo lời mẹ gọi."
+  ]
+}

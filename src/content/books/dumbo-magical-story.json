@@ -1,0 +1,139 @@
+{
+  "title": "Disney Dumbo: Magical Story",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách bìa cứng đã qua sử dụng; bìa có vết trầy xước và hao mòn nhìn thấy ở cạnh, góc. Các trang ruột xuất hiện trong ảnh rõ ràng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0063",
+  "series": "Disney Magical Story",
+  "images": [
+    "/img/library/ML-0063/1.webp",
+    "/img/library/ML-0063/2.webp",
+    "/img/library/ML-0063/3.webp",
+    "/img/library/ML-0063/4.webp",
+    "/img/library/ML-0063/5.webp",
+    "/img/library/ML-0063/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Phim Disney",
+    "Động vật",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Disney Magical Story"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Parragon, 2012"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, bìa trước có ảnh 3D chuyển động"
+    }
+  ],
+  "aboutText": "Sách thuộc bộ Disney Magical Story của Parragon, kể lại bộ phim hoạt hình kinh điển Dumbo (1941). Bìa trước có ô ảnh 3D lấp lánh, đổi hình khi nghiêng sách. Lời văn dài hơn sách tranh thông thường, hợp để mẹ đọc cho bé nghe trước giờ ngủ.",
+  "hook": "Cùng bé theo chân chú voi con tai to Dumbo, từ bị mọi người chê cười trở thành ngôi sao của rạp xiếc! Một câu chuyện cảm động về tình mẹ con, tình bạn và sự tự tin vào điều làm mình khác biệt.",
+  "story": "Bác cò mang đến cho bà voi Jumbo một em bé có đôi tai khổng lồ, và cả rạp xiếc cười chê, đặt tên là Dumbo. Khi mẹ bị nhốt vì bảo vệ con, Dumbo chỉ còn người bạn là chú chuột Timothy. Timothy giúp Dumbo phát hiện đôi tai to giúp mình bay được. Dumbo trở thành ngôi sao, mẹ được thả ra, và hai mẹ con lại được ở bên nhau.",
+  "gives": [
+    "Classic story: Làm quen với câu chuyện Disney kinh điển bằng tiếng Anh.",
+    "Emotions: Hiểu cảm xúc buồn, cô đơn, tự hào qua hành trình của Dumbo.",
+    "Self-confidence: Dạy bé rằng điều khác biệt có thể trở thành điểm mạnh.",
+    "Friendship and family: Trân trọng tình bạn và tình mẹ con.",
+    "Longer text: Câu văn dài hơn, giúp bé quen nghe kể chuyện liền mạch."
+  ],
+  "keywords": [
+    {
+      "word": "elephant",
+      "ipa": "/ˈel.ə.fənt/",
+      "vi": "con voi"
+    },
+    {
+      "word": "ears",
+      "ipa": "/ɪrz/",
+      "vi": "đôi tai"
+    },
+    {
+      "word": "circus",
+      "ipa": "/ˈsɝː.kəs/",
+      "vi": "rạp xiếc"
+    },
+    {
+      "word": "mouse",
+      "ipa": "/maʊs/",
+      "vi": "con chuột"
+    },
+    {
+      "word": "mother",
+      "ipa": "/ˈmʌð.ɚ/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "fly",
+      "ipa": "/flaɪ/",
+      "vi": "bay"
+    },
+    {
+      "word": "star",
+      "ipa": "/stɑːr/",
+      "vi": "ngôi sao"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɪr/ trong “ears” và “here”: ears /ɪrz/, here /hɪr/. Mẹ hướng dẫn bé đọc “i” ngắn rồi cong nhẹ đầu lưỡi lên cho ra âm “r”, không đọc thành “ia” như tiếng Việt. Âm cuối /z/ của “ears” có rung cổ. Mẹ đọc chậm rồi đọc lại trong câu: “Dumbo has big ears!” /ˈdʌm.boʊ hæz bɪɡ ɪrz/ (Dumbo có đôi tai thật to!)",
+  "questions": [
+    {
+      "en": "Why do they laugh at Dumbo?",
+      "ipa": "/waɪ duː ðeɪ læf æt ˈdʌm.boʊ/",
+      "vi": "Vì sao mọi người cười Dumbo?"
+    },
+    {
+      "en": "Who is Dumbo's friend?",
+      "ipa": "/huː ɪz ˈdʌm.boʊz frend/",
+      "vi": "Bạn của Dumbo là ai?"
+    },
+    {
+      "en": "Can Dumbo fly?",
+      "ipa": "/kæn ˈdʌm.boʊ flaɪ/",
+      "vi": "Dumbo bay được không?"
+    },
+    {
+      "en": "How does Dumbo feel at the end?",
+      "ipa": "/haʊ dʌz ˈdʌm.boʊ fiːl æt ði end/",
+      "vi": "Cuối truyện Dumbo cảm thấy thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể ngắn theo tranh, nhấn các từ elephant, ears, fly, mother."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ từng đoạn và kể lại vì sao Dumbo trở thành ngôi sao."
+    }
+  ],
+  "activities": [
+    "Làm đôi tai voi bằng giấy, đội lên và \"bay\" quanh nhà như Dumbo.",
+    "Hỏi bé: \"What makes you special?\" và cùng viết ra một điều.",
+    "Xem cùng bé vài đoạn phim Dumbo rồi so sánh với sách."
+  ]
+}

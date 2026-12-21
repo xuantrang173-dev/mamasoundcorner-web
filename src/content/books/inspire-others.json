@@ -1,0 +1,133 @@
+{
+  "title": "Inspire Others",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Hiện chưa có ghi chú chi tiết về mức độ hao mòn của cuốn sách.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0058",
+  "series": "",
+  "images": [
+    "/img/library/ML-0058/1.webp",
+    "/img/library/ML-0058/2.webp",
+    "/img/library/ML-0058/3.webp",
+    "/img/library/ML-0058/4.webp",
+    "/img/library/ML-0058/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Lòng tốt",
+    "Cảm xúc",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "The Clever Factory, © 2023"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, bìa có lớp kim tuyến lấp lánh"
+    }
+  ],
+  "aboutText": "Inspire Others nằm trong bộ sách bồi nhỏ về giá trị sống của The Clever Factory (cùng bộ: Follow Your Dreams, Believe in Yourself, You Can Do Good). Mỗi trang là một câu ngắn bắt đầu bằng \"I can…\", đi kèm tranh động vật ngộ nghĩnh, rất hợp để mẹ đọc cho bé từ sớm.",
+  "hook": "Cùng bé học cách trở thành người truyền cảm hứng cho người khác với Inspire Others! Chú ếch đeo kính và các bạn thú nhỏ cho bé thấy những việc làm tử tế hằng ngày: giúp đỡ, động viên, làm bạn mình vui lên.",
+  "story": "Mỗi trang là một việc tốt bé có thể làm: tử tế và truyền cảm hứng làm điều tốt, làm bạn vui lên khi bạn buồn, cổ vũ bạn khi bạn thi chạy. Câu văn ngắn, lặp lại mẫu \"I can…\" nên bé dễ nhớ và dễ nói theo.",
+  "gives": [
+    "Kindness words: Làm quen với các từ về lòng tốt như kind, cheer up, encourage.",
+    "\"I can…\" sentences: Mẫu câu \"I can…\" lặp lại giúp bé tự tin nói tiếng Anh.",
+    "Emotional skills: Nhận biết cảm xúc vui, buồn của bạn bè và cách quan tâm.",
+    "Positive mindset: Gieo cho bé thói quen nghĩ tích cực và giúp đỡ người khác.",
+    "Sturdy board book: Sách bồi cứng, bìa lấp lánh, bé nhỏ cầm và lật dễ dàng."
+  ],
+  "keywords": [
+    {
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "vi": "tử tế"
+    },
+    {
+      "word": "inspire",
+      "ipa": "/ɪnˈspaɪɚ/",
+      "vi": "truyền cảm hứng"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn bè"
+    },
+    {
+      "word": "sad",
+      "ipa": "/sæd/",
+      "vi": "buồn"
+    },
+    {
+      "word": "cheer up",
+      "ipa": "/tʃɪr ʌp/",
+      "vi": "làm vui lên"
+    },
+    {
+      "word": "encourage",
+      "ipa": "/ɪnˈkɝː.ɪdʒ/",
+      "vi": "động viên"
+    },
+    {
+      "word": "win",
+      "ipa": "/wɪn/",
+      "vi": "chiến thắng"
+    },
+    {
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "vi": "tốt"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪ/ trong “kind” và “I”: kind /kaɪnd/, I /aɪ/. Mẹ hướng dẫn bé mở miệng rộng như nói “a”, rồi trượt nhẹ sang “i”, không đọc thành “ai” ngắn cụt. Âm cuối /nd/ của “kind” cần chạm lưỡi sau răng trên. Mẹ đọc chậm rồi đọc lại trong câu: “I can be kind.” /aɪ kæn biː kaɪnd/ (Con có thể sống tử tế.)",
+  "questions": [
+    {
+      "en": "How do you feel?",
+      "ipa": "/haʊ duː juː fiːl/",
+      "vi": "Con thấy thế nào?"
+    },
+    {
+      "en": "Is the friend sad?",
+      "ipa": "/ɪz ðə frend sæd/",
+      "vi": "Bạn ấy có buồn không?"
+    },
+    {
+      "en": "How can you help?",
+      "ipa": "/haʊ kæn juː help/",
+      "vi": "Con có thể giúp thế nào?"
+    },
+    {
+      "en": "Can you say \"You can do it\"?",
+      "ipa": "/kæn juː seɪ juː kæn duː ɪt/",
+      "vi": "Con nói được câu \"Bạn làm được mà\" không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ tranh và nói từ đơn: \"frog\", \"sad\", \"happy\", làm mặt vui buồn cho bé bắt chước."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con nói theo câu \"I can…\" và kể một việc tốt con đã làm hôm nay."
+    }
+  ],
+  "activities": [
+    "Làm bảng \"việc tốt mỗi ngày\", mỗi lần bé giúp ai thì dán một sticker.",
+    "Chơi đóng vai: một người buồn, người kia nói \"Cheer up!\" và ôm bạn.",
+    "Cổ vũ nhau khi thi chạy trong nhà: \"You can do it!\"."
+  ]
+}

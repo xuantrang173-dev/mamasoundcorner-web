@@ -1,0 +1,141 @@
+{
+  "title": "Baby's First Words / Mis primeras palabras",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Bản sách vật lý có nội dung song ngữ Anh–Tây Ban Nha; phần giới thiệu học tiếng Anh trên website chỉ tập trung vào tiếng Anh.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0060",
+  "series": "Barefoot Books",
+  "images": [
+    "/img/library/ML-0060/1.webp",
+    "/img/library/ML-0060/2.webp",
+    "/img/library/ML-0060/3.webp",
+    "/img/library/ML-0060/4.webp",
+    "/img/library/ML-0060/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Từ vựng đầu đời",
+    "Gia đình",
+    "Cảm xúc"
+  ],
+  "about": [
+    {
+      "label": "Minh họa",
+      "value": "Christiane Engel"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Barefoot Books"
+    },
+    {
+      "label": "Ngôn ngữ",
+      "value": "Song ngữ Anh – Tây Ban Nha"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-78285-878-2"
+    }
+  ],
+  "aboutText": "Sách của Barefoot Books, minh họa bởi Christiane Engel, theo chân một em bé và hai người bố trong một ngày bận rộn. Mỗi trang đôi là một khung cảnh đông vui với hàng chục đồ vật được ghi tên, rất hợp để mẹ và bé chơi chỉ và gọi tên.",
+  "hook": "Cùng bé đi qua một ngày thật bận rộn với Baby's First Words! Từ lúc thức dậy, mặc quần áo, chơi đùa đến giờ ăn, mỗi trang là một thế giới nhỏ đầy đồ vật để bé chỉ tay và học tên tiếng Anh.",
+  "story": "Một ngày của bé bắt đầu với \"Good morning!\", rồi đến giờ mặc đồ với đủ loại quần áo, giờ nói về cảm xúc vui, buồn, buồn ngủ, đói bụng… Mỗi khung cảnh có nhiều đồ vật quen thuộc được ghi tên rõ ràng.",
+  "gives": [
+    "First words: Hàng trăm từ vựng đầu đời về đồ vật, quần áo, cảm xúc.",
+    "Daily routines: Làm quen với các hoạt động trong ngày của bé.",
+    "Feelings words: Học cách gọi tên cảm xúc như happy, sad, scared, hungry.",
+    "Look and point: Tranh chi tiết giúp bé tập quan sát và chỉ đúng đồ vật.",
+    "Sturdy board book: Sách bồi cứng, góc bo tròn, an toàn cho bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "baby",
+      "ipa": "/ˈbeɪ.bi/",
+      "vi": "em bé"
+    },
+    {
+      "word": "clock",
+      "ipa": "/klɑːk/",
+      "vi": "đồng hồ"
+    },
+    {
+      "word": "shirt",
+      "ipa": "/ʃɝːt/",
+      "vi": "áo sơ mi"
+    },
+    {
+      "word": "socks",
+      "ipa": "/sɑːks/",
+      "vi": "đôi tất"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui"
+    },
+    {
+      "word": "sad",
+      "ipa": "/sæd/",
+      "vi": "buồn"
+    },
+    {
+      "word": "hungry",
+      "ipa": "/ˈhʌŋ.ɡri/",
+      "vi": "đói"
+    },
+    {
+      "word": "book",
+      "ipa": "/bʊk/",
+      "vi": "quyển sách"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɝː/ trong “shirt” và “bird”: shirt /ʃɝːt/, bird /bɝːd/. Mẹ hướng dẫn bé cong nhẹ đầu lưỡi lên, không chạm vòm miệng, giữ âm “ơ” kéo dài có chút “r”. Không đọc thành “sớt” cụt. Mẹ đọc chậm rồi đọc lại trong câu: “Put on your shirt!” /pʊt ɑːn jʊr ʃɝːt/ (Con mặc áo vào nhé!)",
+  "questions": [
+    {
+      "en": "Where are the socks?",
+      "ipa": "/wer ɑːr ðə sɑːks/",
+      "vi": "Đôi tất ở đâu?"
+    },
+    {
+      "en": "How do you feel?",
+      "ipa": "/haʊ duː juː fiːl/",
+      "vi": "Con thấy thế nào?"
+    },
+    {
+      "en": "Are you hungry?",
+      "ipa": "/ɑːr juː ˈhʌŋ.ɡri/",
+      "vi": "Con đói không?"
+    },
+    {
+      "en": "Can you find the clock?",
+      "ipa": "/kæn juː faɪnd ðə klɑːk/",
+      "vi": "Con tìm được đồng hồ không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ và gọi tên từng đồ vật, bé chỉ theo và bắt chước âm đầu."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tìm đồ vật theo lời mẹ gọi và kể cảm xúc của mình hôm nay."
+    }
+  ],
+  "activities": [
+    "Khi mặc đồ buổi sáng, mẹ gọi tên từng món: \"shirt\", \"socks\", \"shoes\".",
+    "Chơi \"I spy\" với tranh trong sách: \"I spy a clock!\".",
+    "Làm mặt cảm xúc trước gương: happy, sad, sleepy."
+  ]
+}

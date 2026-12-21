@@ -1,0 +1,146 @@
+{
+  "title": "Pots of Paint",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng. Hiện chưa có ghi chú chi tiết về mức độ hao mòn của cuốn sách.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0061",
+  "series": "Brimax",
+  "images": [
+    "/img/library/ML-0061/1.webp",
+    "/img/library/ML-0061/2.webp",
+    "/img/library/ML-0061/3.webp",
+    "/img/library/ML-0061/4.webp",
+    "/img/library/ML-0061/5.webp",
+    "/img/library/ML-0061/6.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Màu sắc",
+    "Gia đình",
+    "Thơ vần"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Gill Davies"
+    },
+    {
+      "label": "Minh họa",
+      "value": "Andrew Geeson"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Brimax Books, Newmarket, England, 1995"
+    },
+    {
+      "label": "Độ tuổi in trên bìa",
+      "value": "1–3 tuổi"
+    },
+    {
+      "label": "ISBN",
+      "value": "1-85854-208-1"
+    }
+  ],
+  "aboutText": "Sách bồi khổ nhỏ của Brimax (Anh), viết bởi Gill Davies và minh họa bởi Andrew Geeson. Bìa sau ghi rõ đây là bộ sách bồi bền chắc dành cho trẻ rất nhỏ, tranh tươi sáng và lời văn vần đơn giản.",
+  "hook": "Cùng các chú chuột nhỏ bày màu ra vẽ với Pots of Paint! Một ngày vẽ tranh vui nhộn, lấm lem khắp tay chân, và kết thúc bằng một phòng triển lãm tranh do chính các bạn nhỏ tạo ra.",
+  "story": "Các chú chuột nhỏ xin mẹ cho vẽ tranh. Mẹ dặn mặc đồ cũ và đừng làm đổ màu, nhưng rồi cả nhà lấm lem: sơn dính lên tay, mũi, áo, có bạn còn trèo cây vẽ và làm rách váy. Cuối ngày, mẹ treo tranh của các con lên tường cho mọi người cùng xem.",
+  "gives": [
+    "Rhyming text: Lời văn có vần giúp bé cảm nhận nhịp điệu tiếng Anh.",
+    "Art vocabulary: Học từ về vẽ tranh như paint, picture, brush.",
+    "Body words: Ôn các bộ phận cơ thể như hands, nose, ears.",
+    "Creativity: Khuyến khích bé tự do vẽ và tự hào về sản phẩm của mình.",
+    "Sturdy board book: Sách bồi cứng khổ nhỏ, vừa tay bé."
+  ],
+  "keywords": [
+    {
+      "word": "paint",
+      "ipa": "/peɪnt/",
+      "vi": "màu vẽ, sơn"
+    },
+    {
+      "word": "picture",
+      "ipa": "/ˈpɪk.tʃɚ/",
+      "vi": "bức tranh"
+    },
+    {
+      "word": "mice",
+      "ipa": "/maɪs/",
+      "vi": "những con chuột"
+    },
+    {
+      "word": "mother",
+      "ipa": "/ˈmʌð.ɚ/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "clothes",
+      "ipa": "/kloʊðz/",
+      "vi": "quần áo"
+    },
+    {
+      "word": "hands",
+      "ipa": "/hændz/",
+      "vi": "đôi tay"
+    },
+    {
+      "word": "nose",
+      "ipa": "/noʊz/",
+      "vi": "cái mũi"
+    },
+    {
+      "word": "wall",
+      "ipa": "/wɑːl/",
+      "vi": "bức tường"
+    }
+  ],
+  "sound": "Tập trung vào âm /ð/ trong “mother” và “clothes”: mother /ˈmʌð.ɚ/, clothes /kloʊðz/. Mẹ hướng dẫn bé đặt đầu lưỡi nhẹ giữa hai hàm răng rồi phát âm có rung cổ, không đọc thành “đ” hay “d”. Mẹ đọc chậm rồi đọc lại trong câu: “Wear your oldest clothes.” /wer jʊr ˈoʊl.dɪst kloʊðz/ (Mặc bộ đồ cũ nhất của con vào nhé.)",
+  "questions": [
+    {
+      "en": "What color is the paint?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə peɪnt/",
+      "vi": "Màu vẽ màu gì?"
+    },
+    {
+      "en": "Where is the paint?",
+      "ipa": "/wer ɪz ðə peɪnt/",
+      "vi": "Sơn dính ở đâu?"
+    },
+    {
+      "en": "What did they paint?",
+      "ipa": "/wʌt dɪd ðeɪ peɪnt/",
+      "vi": "Các bạn đã vẽ gì?"
+    },
+    {
+      "en": "Do you like painting?",
+      "ipa": "/duː juː laɪk ˈpeɪn.tɪŋ/",
+      "vi": "Con có thích vẽ không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ các chú chuột và vết màu, gọi tên màu và bộ phận cơ thể."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con kể lại các bạn chuột bị dính màu ở đâu và tự vẽ một bức tranh."
+    }
+  ],
+  "activities": [
+    "Vẽ tranh bằng ngón tay, vừa vẽ vừa nói \"red paint\", \"blue paint\".",
+    "Treo tranh của bé lên tường như phòng triển lãm, mời cả nhà xem.",
+    "Chơi chỉ bộ phận cơ thể: \"Paint on your nose!\"."
+  ]
+}
