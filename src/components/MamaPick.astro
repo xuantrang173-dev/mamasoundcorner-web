@@ -134,45 +134,60 @@ const data = JSON.stringify({ books, budgets: BUDGETS, needs: NEEDS, interests }
       root.querySelectorAll<HTMLButtonElement>('.chip[data-g]').forEach((c) => c.setAttribute('aria-pressed', String(c.classList.contains('on'))));
     }));
 
-    let shown: (B & { why: string[] })[] = [], drop = new Set<string>(), ask = '';
-    // mode: 'new' lần đầu; 'change' đổi bộ khác (ưu tiên tựa mới, giữ số cuốn và tổng tiền gần bộ trước); 'keep' sau khi mẹ bỏ 1 cuốn (giữ các cuốn còn lại, bù cuốn khác)
+    let shown: (B & { why: string[] })[] = [], drop = new Set<string>(), ask = '', lastSum = 0;
+    // Bé trai / bé gái: chỉ ưu tiên nhẹ vài chủ đề, không loại cuốn nào
+    const SEX: Record<string, string[]> = {
+      'Bé gái': ['cong chua', 'tien', 'ky lan', 'bup be', 'lam banh', 'ngua', 'phep thuat', 'co tich', 'am nhac', 'khu vuon'],
+      'Bé trai': ['xe co', 'dua xe', 'tau hoa', 'khung long', 'sieu anh hung', 'lego', 'khong gian', 'vu tru', 'the thao', 'phieu luu'],
+    };
+    // mode: 'new' lần đầu; 'change' đổi bộ khác (ưu tiên tựa mới, tổng tiền khác bộ trước); 'keep' sau khi mẹ bỏ 1 cuốn (giữ các cuốn còn lại, bù cuốn khác)
     const run = (mode: 'new' | 'change' | 'keep' = 'new') => {
       const age = sel.age, need = sel.need;
       const [bl, lo, hi] = budgets[sel.budget];
       const rand = sel.like.has('__rand'), likes = [...sel.like].filter((l) => l !== '__rand');
       const wanted = need.size > 0 || likes.length > 0;
-      const prev = new Set(shown.map((b) => b.k)), prevN = shown.length, prevSum = shown.reduce((a, b) => a + b.p, 0);
+      const prev = new Set(shown.map((b) => b.k)), prevSum = shown.reduce((a, b) => a + b.p, 0);
+      const sexTp = SEX[sel.sex] ?? [];
       const scored = books.filter((b) => !drop.has(b.k) && (!age || b.age.includes(age))).map((b) => {
         const lk = interests.filter(([l, ts]) => sel.like.has(l) && ts.some((t) => b.tp.some((x) => has(x, t)))).map(([l]) => l);
         const nm = b.need.filter((n) => need.has(n));
-        return { ...b, why: [...lk, ...nm], rel: lk.length + nm.length };
+        const sx = sexTp.some((t) => b.tp.some((x) => has(x, t))) ? 1 : 0;
+        return { ...b, why: [...lk, ...nm], rel: lk.length + nm.length, sx };
       });
-      // Thử nhiều bộ ngẫu nhiên, mỗi bộ nhét sách cho tới sát ngân sách, rồi chọn bộ tốt nhất:
-      // tổng tiền sát mức trên của ngân sách, nhiều cuốn, đúng sở thích/nhu cầu; khi đổi bộ thì thêm điểm cho tựa mới.
-      type T = { out: typeof scored; sum: number; fresh: number; rel: number };
+      const avgP = scored.reduce((a, b) => a + b.p, 0) / (scored.length || 1);
+      // Mỗi lần chọn lấy một mức tổng tiền ngẫu nhiên trong khoảng ngân sách (không phải lúc nào cũng sát mức trên),
+      // và một kiểu bộ: ít cuốn dày/đắt hơn, hay nhiều cuốn mỏng/rẻ hơn. Nhờ vậy mỗi lần đổi đáp án là ra bộ và giá khác.
+      const floor = lo > 0 ? lo : Math.round(hi * 0.5 / 1000) * 1000;
+      const pickTarget = () => mode === 'keep' && prevSum ? prevSum : floor + Math.random() * (hi - floor);
+      type T = { out: typeof scored; sum: number; fresh: number; rel: number; target: number };
       const trials: T[] = [];
       for (let t = 0; t < 400; t++) {
+        const target = pickTarget(), style = [-1.2, 0, 1.2][t % 3];
         const order = scored.map((b) => {
-          let w = 1 + (wanted ? b.rel * (rand ? 1 : 3) : 0);
+          let w = (1 + (wanted ? b.rel * (rand ? 1 : 3) : 0)) * (b.sx ? 1.8 : 1) * Math.pow(b.p / avgP, style);
           if (mode === 'change') w *= prev.has(b.k) ? 0.35 : 2.5;
           if (mode === 'keep' && prev.has(b.k)) w *= 50;
           return { b, key: Math.pow(Math.random(), 1 / w) };
         }).sort((x, y) => y.key - x.key).map((x) => x.b);
+        const cap = Math.min(hi, target + 5000);
         const out: typeof scored = []; let sum = 0;
-        if (wanted && !rand) for (const b of order) if (b.rel && sum + b.p <= hi) { out.push(b); sum += b.p; }
-        for (const b of order) if (!out.includes(b) && sum + b.p <= hi) { out.push(b); sum += b.p; }
-        trials.push({ out, sum, fresh: out.filter((b) => !prev.has(b.k)).length, rel: out.reduce((a, b) => a + (b.rel ? 1 : 0), 0) });
+        const fill = (only: boolean) => { for (const b of order) if (sum < target && !out.includes(b) && (!only || b.rel) && sum + b.p <= cap) { out.push(b); sum += b.p; } };
+        if (wanted && !rand) fill(true);
+        fill(false);
+        trials.push({ out, sum, target, fresh: out.filter((b) => !prev.has(b.k)).length, rel: out.reduce((a, b) => a + (b.rel ? 1 : 0), 0) });
       }
-      const val = (x: T) => x.sum + x.out.length * 3000 + x.rel * 4000 + (mode === 'change' ? x.fresh * 6000 : 0) + (mode === 'keep' ? (x.out.length - x.fresh) * 20000 : 0);
-      let cand = trials;
-      if (mode === 'change' && prevN) {
-        // Không đưa ra bộ chênh lệch nhiều về số cuốn hay tổng tiền so với bộ trước
-        const near = trials.filter((x) => Math.abs(x.out.length - prevN) <= 1 && x.sum >= Math.min(prevSum, hi) - Math.max(15000, hi * 0.08));
-        if (near.length) cand = near;
-      }
+      // Bộ tốt: tổng tiền sát mức đã bốc, nằm trong khoảng ngân sách, đúng sở thích/nhu cầu; khi đổi bộ thì thêm điểm cho tựa mới.
+      // Điểm sở thích/tựa mới tính theo tỉ lệ trong bộ (không theo số cuốn) để không kéo bộ nào cũng lên sát mức trên.
+      const val = (x: T) => { const n = x.out.length || 1;
+        return -Math.abs(x.sum - x.target) - (x.sum < lo ? 50000 : 0) + (x.rel / n) * 20000 + (x.out.reduce((a, b) => a + b.sx, 0) / n) * 8000 +
+          (mode === 'change' ? (x.fresh / n) * 25000 : 0) + (mode === 'keep' ? (x.out.length - x.fresh) * 20000 : 0) + Math.random() * 3000; };
+      let cand = trials.filter((x) => x.out.length);
+      // Lần chọn mới hoặc đổi bộ: tránh ra đúng tổng tiền như lần trước để mẹ thấy phương án khác
+      if (mode !== 'keep' && lastSum) { const diff = cand.filter((x) => Math.abs(x.sum - lastSum) >= 5000); if (diff.length) cand = diff; }
+      if (!cand.length) cand = trials;
       const best = cand.reduce((a, b) => (val(b) > val(a) ? b : a));
       const out = best.out.sort((a, b) => b.rel - a.rel || a.p - b.p); const sum = best.sum;
-      shown = out;
+      shown = out; if (out.length) lastSum = sum;
 
       const list = $('mpList'); list.replaceChildren();
       for (const b of out) {
