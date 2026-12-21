@@ -1,0 +1,136 @@
+{
+  "title": "Looney Tunes: The Kidnap of Tweety",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0141",
+  "series": "Looney Tunes",
+  "images": [
+    "/img/library/ML-0141/1.webp",
+    "/img/library/ML-0141/2.webp",
+    "/img/library/ML-0141/3.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Hài hước",
+    "Tình bạn",
+    "Phiêu lưu"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Looney Tunes, Warner Bros."
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic (ấn bản Happy Meal)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, tranh hoạt hình màu toàn trang"
+    }
+  ],
+  "aboutText": "Truyện ngắn vui nhộn với cặp đôi kinh điển mèo Sylvester và chim Tweety. Câu văn rõ ràng, nhiều lời thoại, tranh hoạt hình quen thuộc, hợp cho bé tập đọc truyện có đoạn văn.",
+  "hook": "Tweety bị bọn gangster bắt cóc! Đây có phải cơ hội để Sylvester cuối cùng tóm được chú chim vàng nhỏ? Hay mèo và chim sẽ học cách hòa thuận với nhau?",
+  "story": "Hai tên gangster Rocky và Mugsy bắt cóc Tweety. Sylvester lần theo dấu vết, vừa muốn tóm Tweety vừa phải đối phó với bọn xấu. Qua hàng loạt pha rượt đuổi buồn cười trong tòa nhà, cảnh sát ập đến, và Sylvester bỗng thấy mình giúp Tweety thoát khỏi nguy hiểm.",
+  "gives": [
+    "Classic cartoon: Làm quen với nhân vật hoạt hình kinh điển.",
+    "Dialogue reading: Nhiều lời thoại giúp bé đọc diễn cảm.",
+    "Action vocabulary: Học chase, catch, run, help.",
+    "Humour: Tình huống hài hước giữ bé hứng thú đến trang cuối.",
+    "Getting along: Thông điệp về việc hòa thuận với người khác."
+  ],
+  "keywords": [
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "vi": "con mèo"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɝːd/",
+      "vi": "con chim"
+    },
+    {
+      "word": "catch",
+      "ipa": "/kætʃ/",
+      "vi": "bắt"
+    },
+    {
+      "word": "cage",
+      "ipa": "/keɪdʒ/",
+      "vi": "cái lồng"
+    },
+    {
+      "word": "police",
+      "ipa": "/pəˈliːs/",
+      "vi": "cảnh sát"
+    },
+    {
+      "word": "chase",
+      "ipa": "/tʃeɪs/",
+      "vi": "rượt đuổi"
+    },
+    {
+      "word": "yellow",
+      "ipa": "/ˈjel.oʊ/",
+      "vi": "màu vàng"
+    },
+    {
+      "word": "lift",
+      "ipa": "/lɪft/",
+      "vi": "thang máy"
+    }
+  ],
+  "sound": "Tập trung vào âm /æ/ trong “cat” và “catch”: cat /kæt/, catch /kætʃ/. Mẹ hướng dẫn bé mở miệng rộng, kéo khóe môi sang hai bên, lưỡi hạ thấp, đọc âm giữa “a” và “e”. Mẹ đọc chậm rồi đọc lại trong câu: “The cat can't catch the bird.” /ðə kæt kænt kætʃ ðə bɝːd/ (Con mèo không bắt được chú chim.)",
+  "questions": [
+    {
+      "en": "Who took Tweety?",
+      "ipa": "/huː tʊk ˈtwiː.t̬i/",
+      "vi": "Ai đã bắt Tweety?"
+    },
+    {
+      "en": "What does Sylvester want?",
+      "ipa": "/wʌt dʌz sɪlˈves.tɚ wɑːnt/",
+      "vi": "Sylvester muốn gì?"
+    },
+    {
+      "en": "What color is Tweety?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ˈtwiː.t̬i/",
+      "vi": "Tweety màu gì?"
+    },
+    {
+      "en": "Who came to help?",
+      "ipa": "/huː keɪm tuː help/",
+      "vi": "Ai đến giúp?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể theo tranh, cho bé gọi tên cat, bird và bắt chước tiếng kêu."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc lời thoại của từng nhân vật bằng giọng khác nhau."
+    }
+  ],
+  "activities": [
+    "Đóng kịch ngắn: một người làm Sylvester, một người làm Tweety, nói \"I tawt I taw a puddy tat!\"",
+    "Vẽ chiếc lồng chim và đặt Tweety vào, rồi \"giải cứu\" bằng cách mở cửa lồng.",
+    "Chơi đuổi bắt và nói \"Catch me if you can!\""
+  ]
+}

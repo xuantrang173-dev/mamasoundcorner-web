@@ -1,0 +1,135 @@
+{
+  "title": "Marcos Counts: One, Two, Three",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0157",
+  "series": "The Barker Twins",
+  "images": [
+    "/img/library/ML-0157/1.webp",
+    "/img/library/ML-0157/2.webp",
+    "/img/library/ML-0157/3.webp",
+    "/img/library/ML-0157/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Đếm số",
+    "Song ngữ Anh – Tây Ban Nha"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Tomie dePaola"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "The Barker Twins"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, số đếm tiếng Anh kèm tiếng Tây Ban Nha"
+    }
+  ],
+  "aboutText": "Sách bồi đếm số của Tomie dePaola với chú chó nhỏ Marcos và chị Moffie. Mỗi trang một con số từ 1 đến 10, có cả tiếng Anh và tiếng Tây Ban Nha, tranh dễ thương, chữ số to rõ.",
+  "hook": "\"Marcos, I am going to teach you to count!\" Cùng Marcos và chị Moffie đếm từ một đến mười, bằng tiếng Anh và cả tiếng Tây Ban Nha: uno, dos, tres!",
+  "story": "Moffie dạy em trai Marcos đếm số. Mỗi trang là một con số với những đồ vật tương ứng: ba chú vịt trong chậu, bốn quả táo trên ghế… Moffie đọc số bằng tiếng Anh và Marcos nhắc lại bằng tiếng Tây Ban Nha. Cuối sách Marcos đếm được đến mười.",
+  "gives": [
+    "Counting 1–10: Học đếm từ một đến mười.",
+    "Bilingual bonus: Làm quen số đếm tiếng Tây Ban Nha.",
+    "Number recognition: Nhận biết chữ số to rõ.",
+    "Sibling bond: Tình cảm chị dạy em dễ thương.",
+    "Sturdy board book: Sách bồi bền, hợp bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "one",
+      "ipa": "/wʌn/",
+      "vi": "số một"
+    },
+    {
+      "word": "two",
+      "ipa": "/tuː/",
+      "vi": "số hai"
+    },
+    {
+      "word": "three",
+      "ipa": "/θriː/",
+      "vi": "số ba"
+    },
+    {
+      "word": "four",
+      "ipa": "/fɔːr/",
+      "vi": "số bốn"
+    },
+    {
+      "word": "five",
+      "ipa": "/faɪv/",
+      "vi": "số năm"
+    },
+    {
+      "word": "count",
+      "ipa": "/kaʊnt/",
+      "vi": "đếm"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "vi": "con vịt"
+    },
+    {
+      "word": "apple",
+      "ipa": "/ˈæp.əl/",
+      "vi": "quả táo"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “three” và “thank”: three /θriː/, thank /θæŋk/. Mẹ hướng dẫn bé đặt đầu lưỡi nhẹ giữa hai hàm răng, thổi hơi ra rồi chuyển sang “r”, không đọc thành “tri” hay “sri”. Mẹ đọc chậm rồi đọc lại trong câu: “One, two, three ducks!” /wʌn tuː θriː dʌks/ (Một, hai, ba chú vịt!)",
+  "questions": [
+    {
+      "en": "How many ducks?",
+      "ipa": "/haʊ ˈmen.i dʌks/",
+      "vi": "Có bao nhiêu chú vịt?"
+    },
+    {
+      "en": "What number is this?",
+      "ipa": "/wʌt ˈnʌm.bɚ ɪz ðɪs/",
+      "vi": "Đây là số mấy?"
+    },
+    {
+      "en": "Can you count to ten?",
+      "ipa": "/kæn juː kaʊnt tuː ten/",
+      "vi": "Con đếm đến mười được không?"
+    },
+    {
+      "en": "Who is teaching Marcos?",
+      "ipa": "/huː ɪz ˈtiː.tʃɪŋ ˈmɑːr.koʊs/",
+      "vi": "Ai đang dạy Marcos?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đếm chậm và chạm vào từng đồ vật trong tranh."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé tự đếm bằng tiếng Anh, rồi thử đếm bằng tiếng Tây Ban Nha cùng mẹ."
+    }
+  ],
+  "activities": [
+    "Đếm đồ vật trong nhà: \"One spoon, two spoons…\"",
+    "Xếp táo hoặc đồ chơi theo số trong sách.",
+    "Hát bài \"Ten Little Fingers\" và giơ ngón tay đếm."
+  ]
+}

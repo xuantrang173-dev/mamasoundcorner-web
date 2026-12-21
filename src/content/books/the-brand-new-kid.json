@@ -1,0 +1,136 @@
+{
+  "title": "The Brand New Kid",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0133",
+  "series": "",
+  "images": [
+    "/img/library/ML-0133/1.webp",
+    "/img/library/ML-0133/2.webp",
+    "/img/library/ML-0133/3.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Trường học",
+    "Tình bạn",
+    "Lòng tốt"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Katie Couric"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Marjorie Priceman"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, văn có vần, tranh màu sinh động"
+    }
+  ],
+  "aboutText": "Sách tranh văn vần về cậu bé mới chuyển trường bị các bạn trêu chọc, cho đến khi một bạn gái quyết định làm quen. Câu chuyện nhẹ nhàng dạy bé về lòng tử tế và cách đón nhận người khác biệt.",
+  "hook": "Lazlo là học sinh mới. Cậu trông khác, nói khác nên các bạn cứ trêu chọc. Liệu có ai đủ can đảm để đến gần và làm bạn với Lazlo?",
+  "story": "Lazlo S. Gasky mới chuyển đến trường và bị cả lớp lảng tránh, chế giễu. Ellie McSnelly cảm thấy không ổn, cô bé đến nhà Lazlo chơi và phát hiện cậu cũng thích những điều giống mình. Từ đó Ellie giúp cả lớp hiểu và kết bạn với Lazlo.",
+  "gives": [
+    "Kindness: Hiểu cảm giác của bạn mới và cách đối xử tử tế.",
+    "School vocabulary: Học từ school, class, friend, new.",
+    "Rhyming text: Văn vần giúp bé nhớ câu và thích nghe đọc to.",
+    "Courage to include: Khuyến khích bé chủ động làm quen bạn mới.",
+    "Discussion starter: Mở đầu cuộc trò chuyện về bắt nạt ở trường."
+  ],
+  "keywords": [
+    {
+      "word": "new",
+      "ipa": "/nuː/",
+      "vi": "mới"
+    },
+    {
+      "word": "kid",
+      "ipa": "/kɪd/",
+      "vi": "đứa trẻ"
+    },
+    {
+      "word": "school",
+      "ipa": "/skuːl/",
+      "vi": "trường học"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "vi": "tốt bụng"
+    },
+    {
+      "word": "lonely",
+      "ipa": "/ˈloʊn.li/",
+      "vi": "cô đơn"
+    },
+    {
+      "word": "play",
+      "ipa": "/pleɪ/",
+      "vi": "chơi"
+    },
+    {
+      "word": "class",
+      "ipa": "/klæs/",
+      "vi": "lớp học"
+    }
+  ],
+  "sound": "Tập trung vào cụm /sk/ trong “school” và “sky”: school /skuːl/, sky /skaɪ/. Mẹ hướng dẫn bé xì hơi “s” rồi bật ngay “k” mà không chèn âm “ơ”, tránh đọc thành “sờ-kun”. Mẹ đọc chậm rồi đọc lại trong câu: “He is new at school.” /hiː ɪz nuː æt skuːl/ (Bạn ấy mới đến trường.)",
+  "questions": [
+    {
+      "en": "Who is the new kid?",
+      "ipa": "/huː ɪz ðə nuː kɪd/",
+      "vi": "Bạn mới là ai?"
+    },
+    {
+      "en": "How does Lazlo feel?",
+      "ipa": "/haʊ dʌz ˈlæz.loʊ fiːl/",
+      "vi": "Lazlo cảm thấy thế nào?"
+    },
+    {
+      "en": "Who is kind to Lazlo?",
+      "ipa": "/huː ɪz kaɪnd tuː ˈlæz.loʊ/",
+      "vi": "Ai đối xử tốt với Lazlo?"
+    },
+    {
+      "en": "What would you say to a new friend?",
+      "ipa": "/wʌt wʊd juː seɪ tuː ə nuː frend/",
+      "vi": "Con sẽ nói gì với một bạn mới?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc theo vần, dừng ở tranh để hỏi bé: \"Is he happy or sad?\""
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ, rồi đóng vai Ellie làm quen với bạn mới bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Tập câu làm quen: \"Hi, I'm… What's your name? Do you want to play?\"",
+    "Vẽ \"tấm thiệp chào bạn mới\" để tặng một bạn trong lớp.",
+    "Chơi đoán cảm xúc: mẹ làm mặt, bé nói happy, sad, lonely."
+  ]
+}

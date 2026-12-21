@@ -1,0 +1,135 @@
+{
+  "title": "Eyes & Nose, Fingers & Toes",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0151",
+  "series": "Sesame Beginnings",
+  "images": [
+    "/img/library/ML-0151/1.webp",
+    "/img/library/ML-0151/2.webp",
+    "/img/library/ML-0151/3.webp",
+    "/img/library/ML-0151/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Bộ phận cơ thể",
+    "Vận động"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Sesame Street, Sesame Beginnings"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Bendon"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt hình, có trang gợi ý cho bố mẹ ở bìa sau"
+    }
+  ],
+  "aboutText": "Sách bồi cắt hình với Big Bird, Elmo, Grover và các bạn Sesame lúc còn bé. Mỗi trang là một lời mời vận động: vỗ tay, nhúc nhích ngón tay, chỉ mũi, cúi chạm ngón chân. Bé vừa nghe vừa làm theo, học bộ phận cơ thể rất tự nhiên.",
+  "hook": "Vỗ tay nào, nhúc nhích ngón tay nào, đứng thẳng chỉ vào mũi nào! Cùng các bạn nhỏ Sesame vừa vận động vừa học tên các bộ phận cơ thể.",
+  "story": "Không có cốt truyện dài. Mỗi trang các bạn Sesame lúc nhỏ làm một động tác: Big Bird vỗ tay, Zoe nhúc nhích ngón tay, Elmo đứng thẳng chỉ vào mũi, Grover cúi xuống chạm ngón chân. Bé làm theo từng trang cùng mẹ.",
+  "gives": [
+    "Body parts: Học eyes, nose, fingers, toes, hands.",
+    "Total Physical Response: Vừa nghe vừa vận động, nhớ từ lâu hơn.",
+    "Action verbs: Học clap, wiggle, point, touch.",
+    "Parent tips: Bìa sau có gợi ý đọc cùng con cho bố mẹ.",
+    "Shaped board book: Sách bồi cắt hình, bé nhỏ cầm vừa tay."
+  ],
+  "keywords": [
+    {
+      "word": "eyes",
+      "ipa": "/aɪz/",
+      "vi": "mắt"
+    },
+    {
+      "word": "nose",
+      "ipa": "/noʊz/",
+      "vi": "mũi"
+    },
+    {
+      "word": "fingers",
+      "ipa": "/ˈfɪŋ.ɡɚz/",
+      "vi": "ngón tay"
+    },
+    {
+      "word": "toes",
+      "ipa": "/toʊz/",
+      "vi": "ngón chân"
+    },
+    {
+      "word": "hands",
+      "ipa": "/hændz/",
+      "vi": "bàn tay"
+    },
+    {
+      "word": "clap",
+      "ipa": "/klæp/",
+      "vi": "vỗ tay"
+    },
+    {
+      "word": "wiggle",
+      "ipa": "/ˈwɪɡ.əl/",
+      "vi": "ngọ nguậy"
+    },
+    {
+      "word": "touch",
+      "ipa": "/tʌtʃ/",
+      "vi": "chạm"
+    }
+  ],
+  "sound": "Tập trung vào âm /z/ cuối từ trong “eyes” và “toes”: eyes /aɪz/, toes /toʊz/. Mẹ hướng dẫn bé kết thúc từ bằng tiếng “z” rung nhẹ ở cổ, giống tiếng ong vo ve, không bỏ âm cuối. Mẹ đọc chậm rồi đọc lại trong câu: “Touch your toes!” /tʌtʃ jɔːr toʊz/ (Chạm vào ngón chân nào!)",
+  "questions": [
+    {
+      "en": "Where is your nose?",
+      "ipa": "/wer ɪz jɔːr noʊz/",
+      "vi": "Mũi của con đâu?"
+    },
+    {
+      "en": "Can you clap your hands?",
+      "ipa": "/kæn juː klæp jɔːr hændz/",
+      "vi": "Con vỗ tay được không?"
+    },
+    {
+      "en": "How many fingers?",
+      "ipa": "/haʊ ˈmen.i ˈfɪŋ.ɡɚz/",
+      "vi": "Có bao nhiêu ngón tay?"
+    },
+    {
+      "en": "Can you touch your toes?",
+      "ipa": "/kæn juː tʌtʃ jɔːr toʊz/",
+      "vi": "Con chạm được ngón chân không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc và làm động tác trên người bé, nói tên bộ phận thật chậm."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé tự làm theo từng trang và chỉ vào bộ phận khi mẹ gọi tên."
+    }
+  ],
+  "activities": [
+    "Hát \"Head, Shoulders, Knees and Toes\" sau khi đọc sách.",
+    "Chơi \"Simon says\": \"Simon says touch your nose!\"",
+    "Đếm ngón tay, ngón chân bằng tiếng Anh từ 1 đến 10."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": "Hello, Baby Penguin!",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0149",
+  "series": "Say Hello! Baby Animals",
+  "images": [
+    "/img/library/ML-0149/1.webp",
+    "/img/library/ML-0149/2.webp",
+    "/img/library/ML-0149/3.webp",
+    "/img/library/ML-0149/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Động vật",
+    "Chim cánh cụt",
+    "Ảnh thật"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Sleeping Bear Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Say Hello! Baby Animals"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng khổ ngang, ảnh chụp thật"
+    }
+  ],
+  "aboutText": "Sách bồi khổ ngang với ảnh chụp thật về chim cánh cụt con và mẹ. Mỗi trang một câu ngắn kèm sự thật thú vị, rất hợp cho bé nhỏ làm quen thế giới động vật qua hình ảnh chân thực.",
+  "hook": "Hello, baby penguin! Cùng bé gặp gỡ những chú chim cánh cụt con mềm mại qua ảnh thật: được mẹ chăm, đi lạch bạch trên băng và ngủ ngon lành.",
+  "story": "Sách theo chân chim cánh cụt con từ lúc chào đời: mẹ chỉ có một con mỗi lần, chim con nép bên chân bố mẹ cho ấm, tập đi trên băng, ăn và ngủ. Mỗi trang là một bức ảnh lớn cùng một câu ngắn giản dị.",
+  "gives": [
+    "Real photos: Ảnh thật giúp bé nhận biết con vật chính xác.",
+    "Baby animals: Học từ baby, mama, penguin, ice.",
+    "Simple facts: Mỗi trang một sự thật thú vị về chim cánh cụt.",
+    "Sturdy board book: Sách bồi cứng, bé nhỏ tự lật.",
+    "Bonding: Hình ảnh mẹ con ấm áp, hợp đọc trước giờ ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "penguin",
+      "ipa": "/ˈpeŋ.ɡwɪn/",
+      "vi": "chim cánh cụt"
+    },
+    {
+      "word": "baby",
+      "ipa": "/ˈbeɪ.bi/",
+      "vi": "em bé, con non"
+    },
+    {
+      "word": "mama",
+      "ipa": "/ˈmɑː.mə/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "ice",
+      "ipa": "/aɪs/",
+      "vi": "băng"
+    },
+    {
+      "word": "cold",
+      "ipa": "/koʊld/",
+      "vi": "lạnh"
+    },
+    {
+      "word": "sleep",
+      "ipa": "/sliːp/",
+      "vi": "ngủ"
+    },
+    {
+      "word": "walk",
+      "ipa": "/wɑːk/",
+      "vi": "đi bộ"
+    },
+    {
+      "word": "hello",
+      "ipa": "/heˈloʊ/",
+      "vi": "xin chào"
+    }
+  ],
+  "sound": "Tập trung vào âm /eɪ/ trong “baby” và “say”: baby /ˈbeɪ.bi/, say /seɪ/. Mẹ hướng dẫn bé bắt đầu bằng “ê” rồi trượt nhẹ sang “i”, khóe miệng hơi kéo ngang. Mẹ đọc chậm rồi đọc lại trong câu: “Say hello, baby penguin!” /seɪ heˈloʊ ˈbeɪ.bi ˈpeŋ.ɡwɪn/ (Chào đi nào, chim cánh cụt con!)",
+  "questions": [
+    {
+      "en": "Where is the baby penguin?",
+      "ipa": "/wer ɪz ðə ˈbeɪ.bi ˈpeŋ.ɡwɪn/",
+      "vi": "Chim cánh cụt con ở đâu?"
+    },
+    {
+      "en": "Is it cold?",
+      "ipa": "/ɪz ɪt koʊld/",
+      "vi": "Ở đó có lạnh không?"
+    },
+    {
+      "en": "Who is with the baby?",
+      "ipa": "/huː ɪz wɪð ðə ˈbeɪ.bi/",
+      "vi": "Ai ở cùng chim con?"
+    },
+    {
+      "en": "Can you walk like a penguin?",
+      "ipa": "/kæn juː wɑːk laɪk ə ˈpeŋ.ɡwɪn/",
+      "vi": "Con đi lạch bạch như chim cánh cụt được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ ảnh, nói \"penguin\", \"baby\", \"mama\" thật chậm và vẫy tay \"hello\"."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé gọi tên, bắt chước dáng đi và nói một câu ngắn về chim cánh cụt."
+    }
+  ],
+  "activities": [
+    "Đi lạch bạch như chim cánh cụt quanh phòng và nói \"I am a penguin!\"",
+    "Cho bé chạm đá lạnh và nói \"cold, cold!\" như chim cánh cụt trên băng.",
+    "Vẽ chim cánh cụt mẹ và con, tô đen trắng."
+  ]
+}

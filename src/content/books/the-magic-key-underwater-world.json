@@ -1,0 +1,141 @@
+{
+  "title": "The Magic Key: Underwater World",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0144",
+  "series": "The Magic Key (Oxford Reading Tree)",
+  "images": [
+    "/img/library/ML-0144/1.webp",
+    "/img/library/ML-0144/2.webp",
+    "/img/library/ML-0144/3.webp",
+    "/img/library/ML-0144/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Đại dương",
+    "Phép thuật"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Chip, Biff, Kipper và chú chó Floppy của Oxford Reading Tree"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Nguồn gốc",
+      "value": "Dựa trên phim hoạt hình The Magic Key của đài BBC"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ vuông, tranh màu toàn trang"
+    }
+  ],
+  "aboutText": "Truyện phiêu lưu với các nhân vật quen thuộc của bộ Oxford Reading Tree, bộ sách dạy đọc nổi tiếng trong trường học ở Anh. Câu văn vừa sức, tranh sinh động, rất hợp với bé đang học đọc hoặc đã quen Biff, Chip và Kipper.",
+  "hook": "Khi chiếc chìa khóa thần trên cổ Floppy phát sáng, các bạn nhỏ bị cuốn vào một cuộc phiêu lưu mới. Lần này là một thế giới dưới nước kỳ lạ, nơi có người ngoài hành tinh, diễn viên nhào lộn và cả trái cây đang bơi!",
+  "story": "Chìa khóa thần phát sáng và đưa Chip, Biff cùng Floppy đến một thế giới dưới nước kỳ lạ. Ở đó mọi thứ lộn xộn: một người ngoài hành tinh, một diễn viên nhào lộn và trái cây đều đang bơi quanh. Biff phải tìm cách giúp mọi người, và cả nhóm trở về nhà an toàn.",
+  "gives": [
+    "Reading scheme favourite: Nhân vật của bộ dạy đọc Oxford Reading Tree.",
+    "Ocean vocabulary: Học underwater, fish, swim, bubble.",
+    "Problem solving: Theo dõi cách các nhân vật giải quyết rắc rối.",
+    "Imagination: Thế giới phép thuật khơi gợi trí tưởng tượng.",
+    "Reading confidence: Câu vừa sức giúp bé tự tin đọc."
+  ],
+  "keywords": [
+    {
+      "word": "key",
+      "ipa": "/kiː/",
+      "vi": "chìa khóa"
+    },
+    {
+      "word": "magic",
+      "ipa": "/ˈmædʒ.ɪk/",
+      "vi": "phép thuật"
+    },
+    {
+      "word": "underwater",
+      "ipa": "/ˌʌn.dɚˈwɑː.t̬ɚ/",
+      "vi": "dưới nước"
+    },
+    {
+      "word": "swim",
+      "ipa": "/swɪm/",
+      "vi": "bơi"
+    },
+    {
+      "word": "alien",
+      "ipa": "/ˈeɪ.li.ən/",
+      "vi": "người ngoài hành tinh"
+    },
+    {
+      "word": "fruit",
+      "ipa": "/fruːt/",
+      "vi": "trái cây"
+    },
+    {
+      "word": "glow",
+      "ipa": "/ɡloʊ/",
+      "vi": "phát sáng"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "nhà"
+    }
+  ],
+  "sound": "Tập trung vào cụm /sw/ trong “swim” và “sweet”: swim /swɪm/, sweet /swiːt/. Mẹ hướng dẫn bé xì hơi “s” rồi chu môi tròn ngay sang “w”, nối liền một hơi, không tách thành hai tiếng. Mẹ đọc chậm rồi đọc lại trong câu: “The fish can swim.” /ðə fɪʃ kæn swɪm/ (Con cá biết bơi.)",
+  "questions": [
+    {
+      "en": "What made the key glow?",
+      "ipa": "/wʌt meɪd ðə kiː ɡloʊ/",
+      "vi": "Điều gì làm chìa khóa phát sáng?"
+    },
+    {
+      "en": "Where did they go?",
+      "ipa": "/wer dɪd ðeɪ ɡoʊ/",
+      "vi": "Các bạn đã đến đâu?"
+    },
+    {
+      "en": "What was swimming?",
+      "ipa": "/wʌt wʌz ˈswɪm.ɪŋ/",
+      "vi": "Cái gì đang bơi?"
+    },
+    {
+      "en": "How did they get home?",
+      "ipa": "/haʊ dɪd ðeɪ ɡet hoʊm/",
+      "vi": "Các bạn về nhà bằng cách nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm, chỉ tranh các vật đang bơi và cho bé gọi tên."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc từng trang, rồi kể lại theo thứ tự đầu, giữa, cuối."
+    }
+  ],
+  "activities": [
+    "Làm chiếc \"magic key\" bằng giấy bạc và kể một cuộc phiêu lưu con muốn đến.",
+    "Vẽ thế giới dưới nước với cá, trái cây và người ngoài hành tinh.",
+    "Chơi \"Swim like a…\": bé bơi như cá, như bạch tuộc, nói tên tiếng Anh."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Little Grey Rabbit's Christmas",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0140",
+  "series": "Little Grey Rabbit (Colour Cubs)",
+  "images": [
+    "/img/library/ML-0140/1.webp",
+    "/img/library/ML-0140/2.webp",
+    "/img/library/ML-0140/3.webp",
+    "/img/library/ML-0140/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Giáng sinh",
+    "Mùa đông",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Alison Uttley"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Margaret Tempest"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Collins (Colour Cubs)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ nhỏ, tranh màu nước cổ điển"
+    }
+  ],
+  "aboutText": "Truyện cổ điển nước Anh về cô thỏ xám nhỏ và những người bạn trong rừng. Tranh màu nước dịu dàng, giọng kể ấm áp, rất hợp đọc vào mùa đông và dịp Giáng sinh.",
+  "hook": "Tuyết rơi trắng xóa, Thỏ Xám nhỏ cùng Sóc và Thỏ Rừng chuẩn bị đón Giáng sinh. Trượt tuyết, hát mừng, trang trí cây thông… một mùa lễ thật ấm cúng giữa rừng.",
+  "story": "Mùa đông đến, Thỏ Xám, Sóc và Thỏ Rừng cùng chuẩn bị đón Giáng sinh. Các bạn làm xe trượt tuyết, chơi đùa trên đồi tuyết, gặp những người bạn trong rừng và có một vài chuyện rắc rối nho nhỏ. Cuối cùng cả nhóm quây quần bên nhau trong một đêm Giáng sinh ấm áp.",
+  "gives": [
+    "Seasonal vocabulary: Học snow, sledge, Christmas, cold.",
+    "Classic story: Làm quen với văn học thiếu nhi cổ điển nước Anh.",
+    "Friendship: Cảm nhận tình bạn và sự chia sẻ.",
+    "Gentle reading: Giọng kể ấm áp, hợp đọc trước giờ ngủ.",
+    "Watercolour art: Tranh màu nước tinh tế, nuôi dưỡng thẩm mỹ."
+  ],
+  "keywords": [
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræb.ɪt/",
+      "vi": "con thỏ"
+    },
+    {
+      "word": "snow",
+      "ipa": "/snoʊ/",
+      "vi": "tuyết"
+    },
+    {
+      "word": "sledge",
+      "ipa": "/sledʒ/",
+      "vi": "xe trượt tuyết"
+    },
+    {
+      "word": "Christmas",
+      "ipa": "/ˈkrɪs.məs/",
+      "vi": "Giáng sinh"
+    },
+    {
+      "word": "squirrel",
+      "ipa": "/ˈskwɝː.əl/",
+      "vi": "con sóc"
+    },
+    {
+      "word": "hare",
+      "ipa": "/her/",
+      "vi": "thỏ rừng"
+    },
+    {
+      "word": "cold",
+      "ipa": "/koʊld/",
+      "vi": "lạnh"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “snow” và “cold”: snow /snoʊ/, cold /koʊld/. Mẹ hướng dẫn bé bắt đầu bằng “ô” rồi khép môi tròn dần sang “u”, nghe như “âu” nhẹ, không đọc thành “ô” ngắn. Mẹ đọc chậm rồi đọc lại trong câu: “The snow is cold.” /ðə snoʊ ɪz koʊld/ (Tuyết thật lạnh.)",
+  "questions": [
+    {
+      "en": "What season is it?",
+      "ipa": "/wʌt ˈsiː.zən ɪz ɪt/",
+      "vi": "Đây là mùa gì?"
+    },
+    {
+      "en": "What do they ride on?",
+      "ipa": "/wʌt duː ðeɪ raɪd ɑːn/",
+      "vi": "Các bạn ngồi lên gì để trượt?"
+    },
+    {
+      "en": "Who are Grey Rabbit's friends?",
+      "ipa": "/huː ɑːr ɡreɪ ˈræb.ɪts frendz/",
+      "vi": "Bạn của Thỏ Xám là ai?"
+    },
+    {
+      "en": "Do you like snow?",
+      "ipa": "/duː juː laɪk snoʊ/",
+      "vi": "Con có thích tuyết không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể tóm tắt từng trang, chỉ tranh tuyết, xe trượt, cây thông và gọi tên."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc từng đoạn ngắn, rồi kể lại việc các bạn làm để đón Giáng sinh."
+    }
+  ],
+  "activities": [
+    "Làm bông tuyết bằng giấy cắt và treo lên, nói \"Snow, snow, snow!\"",
+    "Vẽ thiệp Giáng sinh tặng bạn và viết \"Merry Christmas\".",
+    "Chơi trượt tuyết tưởng tượng trên chăn: \"Down the hill we go!\""
+  ]
+}

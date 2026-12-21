@@ -1,0 +1,136 @@
+{
+  "title": "Minnie: A Day in the Park",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước còn nhãn giá của tiệm cũ.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0150",
+  "series": "Disney Minnie",
+  "images": [
+    "/img/library/ML-0150/1.webp",
+    "/img/library/ML-0150/2.webp",
+    "/img/library/ML-0150/3.webp",
+    "/img/library/ML-0150/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Công viên",
+    "Vui chơi",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Disney, Minnie Mouse"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Bendon"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt hình (shaped board book), câu ngắn"
+    }
+  ],
+  "aboutText": "Sách bồi cắt hình nhỏ gọn với Minnie, Mickey và Pluto. Mỗi trang một câu ngắn theo mẫu \"I'll…\" kể các hoạt động ở công viên. Viền sách cắt lượn sóng, bé nhỏ cầm và lật dễ dàng.",
+  "hook": "Hôm nay Minnie và các bạn ra công viên chơi! Trượt patin, chơi ném đĩa, dắt chó đi dạo… bé sẽ làm gì ở công viên nhỉ?",
+  "story": "Minnie cùng Mickey, Daisy và Pluto dành cả ngày ở công viên. Mỗi bạn kể việc mình sẽ làm: Minnie trượt patin, Mickey chơi ném bắt, Daisy dắt Pluto đi dạo. Cuối ngày, các bạn cùng nhau nghỉ ngơi vui vẻ.",
+  "gives": [
+    "Pattern sentence: Mẫu câu \"I'll + hoạt động\" lặp lại dễ học.",
+    "Action words: Học skate, catch, walk, play.",
+    "Favourite characters: Minnie và Mickey giúp bé thích đọc.",
+    "Shaped board book: Sách bồi cắt hình, bền, hợp bé nhỏ.",
+    "Outdoor play: Gợi ý hoạt động vui chơi ngoài trời."
+  ],
+  "keywords": [
+    {
+      "word": "park",
+      "ipa": "/pɑːrk/",
+      "vi": "công viên"
+    },
+    {
+      "word": "skate",
+      "ipa": "/skeɪt/",
+      "vi": "trượt patin"
+    },
+    {
+      "word": "catch",
+      "ipa": "/kætʃ/",
+      "vi": "bắt"
+    },
+    {
+      "word": "walk",
+      "ipa": "/wɑːk/",
+      "vi": "đi dạo"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    },
+    {
+      "word": "play",
+      "ipa": "/pleɪ/",
+      "vi": "chơi"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɑːr/ trong “park” và “car”: park /pɑːrk/, car /kɑːr/. Mẹ hướng dẫn bé mở miệng rộng như “a”, rồi cuối âm cong nhẹ đầu lưỡi lên phía sau. Mẹ đọc chậm rồi đọc lại trong câu: “Let's go to the park!” /lets ɡoʊ tuː ðə pɑːrk/ (Mình ra công viên nào!)",
+  "questions": [
+    {
+      "en": "Where is Minnie?",
+      "ipa": "/wer ɪz ˈmɪn.i/",
+      "vi": "Minnie đang ở đâu?"
+    },
+    {
+      "en": "What will Mickey do?",
+      "ipa": "/wʌt wɪl ˈmɪk.i duː/",
+      "vi": "Mickey sẽ làm gì?"
+    },
+    {
+      "en": "Who is the dog?",
+      "ipa": "/huː ɪz ðə dɑːɡ/",
+      "vi": "Chú chó tên là gì?"
+    },
+    {
+      "en": "What do you like to do at the park?",
+      "ipa": "/wʌt duː juː laɪk tuː duː æt ðə pɑːrk/",
+      "vi": "Con thích làm gì ở công viên?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc câu ngắn, chỉ nhân vật và gọi tên Minnie, Mickey, Pluto."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé nói theo mẫu \"I'll…\" với hoạt động con thích, ví dụ \"I'll run!\"."
+    }
+  ],
+  "activities": [
+    "Ra công viên và chơi \"I'll…\": I'll run, I'll jump, I'll swing.",
+    "Chơi ném bắt bóng và nói \"Catch!\" mỗi lần ném.",
+    "Vẽ chiếc nơ chấm bi của Minnie và tô màu đỏ trắng."
+  ]
+}

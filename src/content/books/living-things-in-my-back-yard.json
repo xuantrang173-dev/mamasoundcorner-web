@@ -1,0 +1,141 @@
+{
+  "title": "Living Things in My Back Yard",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước và bìa sau còn nhãn dán của tiệm cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0123",
+  "series": "Introducing Living Things",
+  "images": [
+    "/img/library/ML-0123/1.webp",
+    "/img/library/ML-0123/2.webp",
+    "/img/library/ML-0123/3.webp",
+    "/img/library/ML-0123/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Khoa học",
+    "Động vật",
+    "Thiên nhiên"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Bobbie Kalman"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Crabtree Publishing"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Introducing Living Things"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, ảnh chụp thật trên mọi trang, có mục lục và bảng từ vựng"
+    }
+  ],
+  "aboutText": "Sách khoa học nhập môn với ảnh chụp thật về những sinh vật quanh sân nhà: sóc, chim, côn trùng, ếch, cây cỏ. Mỗi trang một chủ đề nhỏ, câu ngắn rõ ràng, rất hợp cho bé bắt đầu đọc sách thông tin bằng tiếng Anh.",
+  "hook": "Cùng bé khám phá khu vườn sau nhà! Sóc, chim, bướm, ếch và cả cây cỏ đều là những sinh vật sống. Cuốn sách giúp bé phân biệt vật sống và vật không sống qua những bức ảnh thật sống động.",
+  "story": "Sách dẫn bé đi một vòng quanh sân sau. Bé tìm hiểu sinh vật sống cần gì để tồn tại (thức ăn, nước, không khí, ánh nắng), gặp gỡ sóc, chuột chũi, chim, côn trùng, ếch, rắn, và quan sát cây cối thay đổi theo mùa. Cuối sách có bảng từ để bé ôn lại.",
+  "gives": [
+    "Real photos: Ảnh chụp thật giúp bé quan sát chi tiết con vật và cây cối.",
+    "Science basics: Hiểu thế nào là vật sống và vật không sống.",
+    "Nature vocabulary: Học từ squirrel, bird, insect, frog, plant.",
+    "Non-fiction reading: Làm quen với sách thông tin có mục lục và bảng từ.",
+    "Observation skills: Khuyến khích bé ra vườn tìm và gọi tên sinh vật quanh mình."
+  ],
+  "keywords": [
+    {
+      "word": "living",
+      "ipa": "/ˈlɪv.ɪŋ/",
+      "vi": "sống"
+    },
+    {
+      "word": "squirrel",
+      "ipa": "/ˈskwɝː.əl/",
+      "vi": "con sóc"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɝːd/",
+      "vi": "con chim"
+    },
+    {
+      "word": "insect",
+      "ipa": "/ˈɪn.sekt/",
+      "vi": "côn trùng"
+    },
+    {
+      "word": "frog",
+      "ipa": "/frɑːɡ/",
+      "vi": "con ếch"
+    },
+    {
+      "word": "plant",
+      "ipa": "/plænt/",
+      "vi": "cây"
+    },
+    {
+      "word": "food",
+      "ipa": "/fuːd/",
+      "vi": "thức ăn"
+    },
+    {
+      "word": "yard",
+      "ipa": "/jɑːrd/",
+      "vi": "sân"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɝː/ trong “bird” và “squirrel”: bird /bɝːd/, squirrel /ˈskwɝː.əl/. Mẹ hướng dẫn bé cong nhẹ đầu lưỡi lên phía sau, không chạm vòm miệng, môi hơi tròn, giữ hơi dài để ra âm “ơ” có uốn lưỡi. Mẹ đọc chậm rồi đọc lại trong câu: “I see a bird.” /aɪ siː ə bɝːd/ (Con thấy một con chim.)",
+  "questions": [
+    {
+      "en": "What do living things need?",
+      "ipa": "/wʌt duː ˈlɪv.ɪŋ θɪŋz niːd/",
+      "vi": "Sinh vật sống cần gì?"
+    },
+    {
+      "en": "Is a rock a living thing?",
+      "ipa": "/ɪz ə rɑːk ə ˈlɪv.ɪŋ θɪŋ/",
+      "vi": "Hòn đá có phải vật sống không?"
+    },
+    {
+      "en": "What does the squirrel eat?",
+      "ipa": "/wʌt dʌz ðə ˈskwɝː.əl iːt/",
+      "vi": "Con sóc ăn gì?"
+    },
+    {
+      "en": "Can you find a bird?",
+      "ipa": "/kæn juː faɪnd ə bɝːd/",
+      "vi": "Con tìm được con chim không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ ảnh, gọi tên con vật bằng tiếng Anh và để bé nhắc lại, bỏ qua phần chữ dài."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc từng trang ngắn rồi kể lại một điều mới học được về con vật đó."
+    }
+  ],
+  "activities": [
+    "Đi dạo quanh nhà hoặc công viên, tìm 3 vật sống và 3 vật không sống, nói to bằng tiếng Anh.",
+    "Chơi \"Living or not?\": mẹ nói tên một đồ vật, bé trả lời \"living\" hoặc \"not living\".",
+    "Vẽ một khu vườn có sóc, chim và ếch, rồi ghi tên từng con vật."
+  ]
+}

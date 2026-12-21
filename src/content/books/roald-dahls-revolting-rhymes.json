@@ -1,0 +1,139 @@
+{
+  "title": "Roald Dahl's Revolting Rhymes",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0146",
+  "series": "",
+  "images": [
+    "/img/library/ML-0146/1.webp",
+    "/img/library/ML-0146/2.webp",
+    "/img/library/ML-0146/3.webp",
+    "/img/library/ML-0146/4.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Flyers"
+  ],
+  "topics": [
+    "Thơ",
+    "Cổ tích hài hước"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Roald Dahl"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Quentin Blake"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Puffin"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ lớn, thơ có vần, tranh của Quentin Blake"
+    }
+  ],
+  "aboutText": "Sáu truyện cổ tích quen thuộc được Roald Dahl kể lại bằng thơ vần với những cú twist bất ngờ, hài hước và có phần \"kinh dị\" kiểu Dahl. Phù hợp cho bé lớn đọc to, cảm nhận nhịp điệu và sự dí dỏm của tiếng Anh.",
+  "hook": "Con nghĩ con biết chuyện Cô bé Lọ Lem? Hãy nghĩ lại! Roald Dahl kể lại sáu truyện cổ tích nổi tiếng theo cách không ai ngờ, vừa hài hước vừa \"ghê ghê\".",
+  "story": "Sách gồm sáu bài thơ kể lại các truyện Cinderella, Jack and the Beanstalk, Snow White and the Seven Dwarfs, Goldilocks and the Three Bears, Little Red Riding Hood and the Wolf, và The Three Little Pigs. Mỗi bài giữ khung truyện quen thuộc nhưng có cái kết bất ngờ, nhân vật thông minh và lém lỉnh hơn.",
+  "gives": [
+    "Rhyme and rhythm: Thơ vần giúp bé cảm nhận nhịp điệu tiếng Anh.",
+    "Famous author: Làm quen với Roald Dahl và Quentin Blake.",
+    "Twisted tales: So sánh với bản cổ tích gốc, rèn tư duy phản biện.",
+    "Rich vocabulary: Học nhiều từ miêu tả sinh động.",
+    "Read aloud: Rất hợp để bé lớn đọc diễn cảm."
+  ],
+  "keywords": [
+    {
+      "word": "rhyme",
+      "ipa": "/raɪm/",
+      "vi": "vần"
+    },
+    {
+      "word": "wolf",
+      "ipa": "/wʊlf/",
+      "vi": "con sói"
+    },
+    {
+      "word": "giant",
+      "ipa": "/ˈdʒaɪ.ənt/",
+      "vi": "người khổng lồ"
+    },
+    {
+      "word": "beanstalk",
+      "ipa": "/ˈbiːn.stɑːk/",
+      "vi": "cây đậu thần"
+    },
+    {
+      "word": "pig",
+      "ipa": "/pɪɡ/",
+      "vi": "con lợn"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "prince",
+      "ipa": "/prɪns/",
+      "vi": "hoàng tử"
+    },
+    {
+      "word": "clever",
+      "ipa": "/ˈklev.ɚ/",
+      "vi": "thông minh"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʊ/ ngắn trong “wolf” và “good”: wolf /wʊlf/, good /ɡʊd/. Mẹ hướng dẫn bé chu môi tròn nhẹ, lưỡi thả lỏng, phát âm “u” ngắn và hơi buông, không kéo dài như “oo” trong “food”. Mẹ đọc chậm rồi đọc lại trong câu: “The wolf is not good.” /ðə wʊlf ɪz nɑːt ɡʊd/ (Con sói không tốt.)",
+  "questions": [
+    {
+      "en": "Which fairy tale do you know?",
+      "ipa": "/wɪtʃ ˈfer.i teɪl duː juː noʊ/",
+      "vi": "Con biết truyện cổ tích nào?"
+    },
+    {
+      "en": "Is this ending different?",
+      "ipa": "/ɪz ðɪs ˈen.dɪŋ ˈdɪf.ɚ.ənt/",
+      "vi": "Cái kết này có khác không?"
+    },
+    {
+      "en": "Which words rhyme?",
+      "ipa": "/wɪtʃ wɝːdz raɪm/",
+      "vi": "Những từ nào vần với nhau?"
+    },
+    {
+      "en": "Who is the cleverest character?",
+      "ipa": "/huː ɪz ðə ˈklev.ɚ.ɪst ˈker.ək.tɚ/",
+      "vi": "Nhân vật nào thông minh nhất?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–8 tuổi",
+      "how": "Mẹ đọc to một bài thơ mỗi tối, dừng lại để bé đoán từ vần tiếp theo."
+    },
+    {
+      "age": "9+ tuổi",
+      "how": "Con tự đọc, so sánh với bản cổ tích gốc và chọn bài con thích nhất."
+    }
+  ],
+  "activities": [
+    "Chơi \"Rhyme time\": mẹ nói một từ, bé tìm từ vần (pig, big, dig).",
+    "Vẽ lại cái kết bất ngờ của một bài thơ con thích.",
+    "Tập đọc diễn cảm một đoạn ngắn và ghi âm lại."
+  ]
+}

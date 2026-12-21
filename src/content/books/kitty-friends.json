@@ -1,0 +1,136 @@
+{
+  "title": "Kitty Friends",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0153",
+  "series": "",
+  "images": [
+    "/img/library/ML-0153/1.webp",
+    "/img/library/ML-0153/2.webp",
+    "/img/library/ML-0153/3.webp",
+    "/img/library/ML-0153/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Mèo con",
+    "Thơ vần",
+    "Ảnh thật"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "K. R. Knight"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Bendon"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt hình, ảnh mèo con thật, thơ vần ngắn"
+    }
+  ],
+  "aboutText": "Sách bồi cắt hình với ảnh chụp những chú mèo con đáng yêu và những câu thơ vần ngắn, ngọt ngào. Rất hợp cho bé nhỏ mê mèo, vừa ngắm ảnh vừa nghe nhịp điệu tiếng Anh.",
+  "hook": "Những chú mèo con lông xù đáng yêu đang chờ bé! Mỗi trang là một bức ảnh mèo con thật cùng một câu thơ vần dễ thương.",
+  "story": "Không có cốt truyện dài. Mỗi trang là một chú mèo con với một câu thơ vần: mèo con xinh xắn, mèo con muốn có thêm bạn, mèo con thơm má nhau. Bé ngắm ảnh và nghe mẹ đọc theo nhịp.",
+  "gives": [
+    "Rhyming verses: Thơ vần ngắn giúp bé cảm nhận nhịp điệu.",
+    "Real photos: Ảnh mèo con thật, sinh động.",
+    "Feelings words: Học cute, love, kiss, shy.",
+    "Shaped board book: Sách bồi cắt hình, bé nhỏ dễ cầm.",
+    "Bedtime reading: Nội dung ngọt ngào, hợp đọc trước giờ ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "kitty",
+      "ipa": "/ˈkɪt̬.i/",
+      "vi": "mèo con"
+    },
+    {
+      "word": "cute",
+      "ipa": "/kjuːt/",
+      "vi": "dễ thương"
+    },
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "yêu"
+    },
+    {
+      "word": "kiss",
+      "ipa": "/kɪs/",
+      "vi": "hôn"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "soft",
+      "ipa": "/sɑːft/",
+      "vi": "mềm mại"
+    },
+    {
+      "word": "shy",
+      "ipa": "/ʃaɪ/",
+      "vi": "nhút nhát"
+    },
+    {
+      "word": "more",
+      "ipa": "/mɔːr/",
+      "vi": "thêm nữa"
+    }
+  ],
+  "sound": "Tập trung vào âm /k/ bật hơi trong “kitty” và “kiss”: kitty /ˈkɪt̬.i/, kiss /kɪs/. Mẹ hướng dẫn bé nâng phần sau lưỡi chạm vòm miệng rồi bật mạnh hơi ra, đặt tay trước miệng sẽ cảm thấy luồng hơi. Mẹ đọc chậm rồi đọc lại trong câu: “Kitty gives a kiss.” /ˈkɪt̬.i ɡɪvz ə kɪs/ (Mèo con thơm một cái.)",
+  "questions": [
+    {
+      "en": "How many kittens?",
+      "ipa": "/haʊ ˈmen.i ˈkɪt.ənz/",
+      "vi": "Có bao nhiêu chú mèo con?"
+    },
+    {
+      "en": "Is the kitty cute?",
+      "ipa": "/ɪz ðə ˈkɪt̬.i kjuːt/",
+      "vi": "Mèo con có dễ thương không?"
+    },
+    {
+      "en": "What color is this kitty?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðɪs ˈkɪt̬.i/",
+      "vi": "Chú mèo này màu gì?"
+    },
+    {
+      "en": "What does a cat say?",
+      "ipa": "/wʌt dʌz ə kæt seɪ/",
+      "vi": "Con mèo kêu thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc chậm câu thơ, chỉ mèo con và kêu \"meow\"."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé đếm mèo con, nói màu lông và đọc theo từ vần."
+    }
+  ],
+  "activities": [
+    "Ôm thú bông mèo và nói \"I love my kitty\".",
+    "Đếm mèo con trong mỗi trang bằng tiếng Anh.",
+    "Vẽ mèo con và đặt tên cho nó."
+  ]
+}

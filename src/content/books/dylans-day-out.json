@@ -1,0 +1,136 @@
+{
+  "title": "Dylan's Day Out",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Trang đầu có nhãn dán và chữ ký viết tay của chủ cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0131",
+  "series": "",
+  "images": [
+    "/img/library/ML-0131/1.webp",
+    "/img/library/ML-0131/2.webp",
+    "/img/library/ML-0131/3.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Chó",
+    "Phiêu lưu",
+    "Màu đen trắng"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Peter Catalanotto"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Southpaw Books"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ ngang, tranh màu nước, rất ít chữ"
+    }
+  ],
+  "aboutText": "Sách tranh gần như không lời về chú chó đốm Dylan trốn ra ngoài chơi. Tranh màu nước khéo léo giấu các nhân vật đen trắng như chim cánh cụt, chồn hôi giữa khung cảnh, bé phải nhìn thật kỹ mới thấy.",
+  "hook": "Một ngày đẹp trời, chú chó đốm Dylan thấy cửa mở và chạy ra ngoài. Trên đường đi, những con vật đen trắng khác đang chuẩn bị một trận bóng. Bé có tìm ra chúng trong tranh không?",
+  "story": "Dylan chán ở nhà một mình nên lẻn ra ngoài khi cửa mở. Chú chạy qua phố, qua công viên và lạc vào một trận bóng giữa đội chim cánh cụt và đội chồn hôi. Với bộ lông đen trắng, Dylan hòa lẫn vào trận đấu, gây ra một loạt tình huống bất ngờ.",
+  "gives": [
+    "Wordless storytelling: Tranh gần như không chữ, giúp bé tự kể chuyện.",
+    "Visual puzzles: Tìm nhân vật đen trắng ẩn trong tranh, rèn quan sát.",
+    "Colour words: Học black, white và các màu khác.",
+    "Animal vocabulary: Học dog, penguin, skunk.",
+    "Language practice: Mẹ dùng tranh để hỏi đáp tiếng Anh."
+  ],
+  "keywords": [
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    },
+    {
+      "word": "spot",
+      "ipa": "/spɑːt/",
+      "vi": "đốm"
+    },
+    {
+      "word": "black",
+      "ipa": "/blæk/",
+      "vi": "màu đen"
+    },
+    {
+      "word": "white",
+      "ipa": "/waɪt/",
+      "vi": "màu trắng"
+    },
+    {
+      "word": "door",
+      "ipa": "/dɔːr/",
+      "vi": "cánh cửa"
+    },
+    {
+      "word": "penguin",
+      "ipa": "/ˈpeŋ.ɡwɪn/",
+      "vi": "chim cánh cụt"
+    },
+    {
+      "word": "skunk",
+      "ipa": "/skʌŋk/",
+      "vi": "chồn hôi"
+    },
+    {
+      "word": "run",
+      "ipa": "/rʌn/",
+      "vi": "chạy"
+    }
+  ],
+  "sound": "Tập trung vào cụm phụ âm /bl/ trong “black” và “blue”: black /blæk/, blue /bluː/. Mẹ hướng dẫn bé mím môi bật “b”, rồi ngay lập tức đưa đầu lưỡi chạm sau răng trên để ra “l”, không chèn âm “ơ” vào giữa. Mẹ đọc chậm rồi đọc lại trong câu: “Dylan has black spots.” /ˈdɪl.ən hæz blæk spɑːts/ (Dylan có những đốm đen.)",
+  "questions": [
+    {
+      "en": "What color is Dylan?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ˈdɪl.ən/",
+      "vi": "Dylan màu gì?"
+    },
+    {
+      "en": "Where did Dylan go?",
+      "ipa": "/wer dɪd ˈdɪl.ən ɡoʊ/",
+      "vi": "Dylan đã đi đâu?"
+    },
+    {
+      "en": "Can you find the penguin?",
+      "ipa": "/kæn juː faɪnd ðə ˈpeŋ.ɡwɪn/",
+      "vi": "Con tìm thấy chim cánh cụt không?"
+    },
+    {
+      "en": "Is the door open?",
+      "ipa": "/ɪz ðə dɔːr ˈoʊ.pən/",
+      "vi": "Cửa có mở không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ và bé ngắm tranh, tìm Dylan và các con vật đen trắng, nói \"Here it is!\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự kể lại câu chuyện bằng tiếng Anh từ tranh, mỗi trang một câu."
+    }
+  ],
+  "activities": [
+    "Chơi \"Black or white?\": mẹ chỉ đồ vật trong nhà, bé nói màu bằng tiếng Anh.",
+    "Vẽ một chú chó đốm và đếm số đốm: \"One spot, two spots…\"",
+    "Trốn tìm đồ chơi đen trắng trong phòng như các nhân vật trong tranh."
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Big Bird's Color Game",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0154",
+  "series": "Sesame Street",
+  "images": [
+    "/img/library/ML-0154/1.webp",
+    "/img/library/ML-0154/2.webp",
+    "/img/library/ML-0154/3.webp",
+    "/img/library/ML-0154/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Màu sắc",
+    "Đoán đồ vật"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Sesame Street, nhân vật Muppets của Jim Henson"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Tom Cooke"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt hình theo dáng Big Bird"
+    }
+  ],
+  "aboutText": "Sách bồi cổ điển của Sesame Street với trò chơi đoán màu. Big Bird nghĩ đến một đồ vật có màu nào đó và mời bé đoán trong số các đồ vật cùng màu trên trang. Tranh của Tom Cooke rõ nét, nhiều đồ vật quen thuộc.",
+  "hook": "\"Would you like to play a game with me?\" Big Bird đang nghĩ đến một thứ màu đỏ… Bé có đoán ra đó là gì không?",
+  "story": "Big Bird mời bé chơi trò đoán màu. Mỗi trang Big Bird nghĩ đến một đồ vật có màu đỏ, xanh dương, vàng… và đưa ra gợi ý như \"It is something to wear\" hay \"It is good to eat\". Bé nhìn các đồ vật cùng màu và đoán. Trang sau là đáp án và màu tiếp theo.",
+  "gives": [
+    "Colour words: Học red, blue, yellow, green.",
+    "Everyday objects: Học tên đồ vật quen thuộc như boots, apple, wagon.",
+    "Reasoning: Dùng gợi ý để đoán, rèn tư duy.",
+    "Interactive reading: Bé tham gia trả lời trong lúc đọc.",
+    "Shaped board book: Sách bồi cắt hình Big Bird độc đáo."
+  ],
+  "keywords": [
+    {
+      "word": "red",
+      "ipa": "/red/",
+      "vi": "màu đỏ"
+    },
+    {
+      "word": "blue",
+      "ipa": "/bluː/",
+      "vi": "màu xanh dương"
+    },
+    {
+      "word": "yellow",
+      "ipa": "/ˈjel.oʊ/",
+      "vi": "màu vàng"
+    },
+    {
+      "word": "green",
+      "ipa": "/ɡriːn/",
+      "vi": "màu xanh lá"
+    },
+    {
+      "word": "boots",
+      "ipa": "/buːts/",
+      "vi": "đôi ủng"
+    },
+    {
+      "word": "apple",
+      "ipa": "/ˈæp.əl/",
+      "vi": "quả táo"
+    },
+    {
+      "word": "wagon",
+      "ipa": "/ˈwæɡ.ən/",
+      "vi": "xe kéo"
+    },
+    {
+      "word": "guess",
+      "ipa": "/ɡes/",
+      "vi": "đoán"
+    }
+  ],
+  "sound": "Tập trung vào âm /r/ trong “red” và “rain”: red /red/, rain /reɪn/. Mẹ hướng dẫn bé chu môi nhẹ, cong đầu lưỡi lên nhưng không chạm vòm miệng, không rung lưỡi. Mẹ đọc chậm rồi đọc lại trong câu: “I'm thinking of something red.” /aɪm ˈθɪŋ.kɪŋ əv ˈsʌm.θɪŋ red/ (Mình đang nghĩ đến một thứ màu đỏ.)",
+  "questions": [
+    {
+      "en": "What color is it?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ɪt/",
+      "vi": "Nó màu gì?"
+    },
+    {
+      "en": "Can you guess?",
+      "ipa": "/kæn juː ɡes/",
+      "vi": "Con đoán được không?"
+    },
+    {
+      "en": "Is the apple red?",
+      "ipa": "/ɪz ði ˈæp.əl red/",
+      "vi": "Quả táo có màu đỏ không?"
+    },
+    {
+      "en": "What is something blue?",
+      "ipa": "/wʌt ɪz ˈsʌm.θɪŋ bluː/",
+      "vi": "Cái gì có màu xanh dương?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ đồ vật, nói tên và màu: \"Red apple\", \"Blue boots\"."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé nghe gợi ý và đoán đồ vật, rồi tự ra câu đố màu cho mẹ."
+    }
+  ],
+  "activities": [
+    "Chơi \"I'm thinking of something…\" với đồ vật trong nhà.",
+    "Phân loại đồ chơi theo màu và nói tên màu.",
+    "Đi tìm 3 đồ vật màu đỏ trong nhà và nói \"red!\"."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Henry's Pirate Surprise",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0124",
+  "series": "",
+  "images": [
+    "/img/library/ML-0124/1.webp",
+    "/img/library/ML-0124/2.webp",
+    "/img/library/ML-0124/3.webp",
+    "/img/library/ML-0124/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Cướp biển",
+    "Gia đình",
+    "Đồ chơi"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Justin C H Birch"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Helen Poole"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Cupcake (Award Publications)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, tranh màu toàn trang"
+    }
+  ],
+  "aboutText": "Truyện tranh vui về cậu bé Henry mê đồ chơi và một chiếc thuyền cướp biển bất ngờ. Câu văn vừa phải, tranh tươi sáng, hợp để mẹ đọc cho bé mẫu giáo hoặc để bé lớp 1–2 tập đọc.",
+  "hook": "Henry là người thử đồ chơi chính ở cửa hàng của chú mình. Hôm nay chú Richard có một bất ngờ dành cho cậu: một chiến thuyền cướp biển thật lớn! Nhưng đó mới chỉ là bất ngờ đầu tiên…",
+  "story": "Henry thích nhất là được giúp chú Richard thử đồ chơi mới trong cửa hàng. Một ngày, chú làm ra chiếc thuyền cướp biển bằng gỗ tuyệt đẹp. Henry tưởng tượng mình là thuyền trưởng ra khơi, và câu chuyện còn dành cho cậu thêm những điều bất ngờ thú vị khác.",
+  "gives": [
+    "Imaginative play: Khơi gợi trí tưởng tượng qua trò chơi đóng vai cướp biển.",
+    "Pirate vocabulary: Học từ pirate, ship, sail, flag, captain.",
+    "Family bond: Cảm nhận tình cảm ấm áp giữa cậu bé và người chú.",
+    "Read-aloud fun: Lời thoại vui, hợp để mẹ đọc diễn cảm.",
+    "Colourful pictures: Tranh chi tiết giúp bé tìm và gọi tên đồ vật."
+  ],
+  "keywords": [
+    {
+      "word": "pirate",
+      "ipa": "/ˈpaɪ.rət/",
+      "vi": "cướp biển"
+    },
+    {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "vi": "con tàu"
+    },
+    {
+      "word": "toy",
+      "ipa": "/tɔɪ/",
+      "vi": "đồ chơi"
+    },
+    {
+      "word": "uncle",
+      "ipa": "/ˈʌŋ.kəl/",
+      "vi": "chú, bác"
+    },
+    {
+      "word": "surprise",
+      "ipa": "/sɚˈpraɪz/",
+      "vi": "bất ngờ"
+    },
+    {
+      "word": "flag",
+      "ipa": "/flæɡ/",
+      "vi": "lá cờ"
+    },
+    {
+      "word": "sail",
+      "ipa": "/seɪl/",
+      "vi": "cánh buồm"
+    },
+    {
+      "word": "captain",
+      "ipa": "/ˈkæp.tən/",
+      "vi": "thuyền trưởng"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɔɪ/ trong “toy” và “boy”: toy /tɔɪ/, boy /bɔɪ/. Mẹ hướng dẫn bé bắt đầu bằng âm “o” tròn môi rồi trượt nhanh sang “i”, miệng từ tròn chuyển sang hơi dẹt. Mẹ đọc chậm rồi đọc lại trong câu: “The boy loves his toy ship.” /ðə bɔɪ lʌvz hɪz tɔɪ ʃɪp/ (Cậu bé rất thích chiếc tàu đồ chơi.)",
+  "questions": [
+    {
+      "en": "Where does Henry help?",
+      "ipa": "/wer dʌz ˈhen.ri help/",
+      "vi": "Henry giúp việc ở đâu?"
+    },
+    {
+      "en": "What did Uncle Richard make?",
+      "ipa": "/wʌt dɪd ˈʌŋ.kəl ˈrɪtʃ.ɚd meɪk/",
+      "vi": "Chú Richard đã làm ra cái gì?"
+    },
+    {
+      "en": "Can you see the pirate flag?",
+      "ipa": "/kæn juː siː ðə ˈpaɪ.rət flæɡ/",
+      "vi": "Con có thấy lá cờ cướp biển không?"
+    },
+    {
+      "en": "What is your favorite toy?",
+      "ipa": "/wʌt ɪz jɔːr ˈfeɪ.vɚ.ɪt tɔɪ/",
+      "vi": "Đồ chơi con thích nhất là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm, chỉ tranh tàu, cờ, cánh buồm và cho bé nhắc lại từ."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ, mỗi người một trang, rồi đoán bất ngờ tiếp theo của Henry."
+    }
+  ],
+  "activities": [
+    "Gấp một chiếc thuyền giấy và chơi làm thuyền trưởng: \"I am the captain!\"",
+    "Vẽ lá cờ cướp biển của riêng con và đặt tên cho con tàu.",
+    "Chơi \"Toy shop\": bày đồ chơi ra, mẹ hỏi \"What is this?\" và bé trả lời bằng tiếng Anh."
+  ]
+}

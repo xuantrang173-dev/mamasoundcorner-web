@@ -1,0 +1,133 @@
+{
+  "title": "The Jungle Book (Disney Storybook)",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0127",
+  "series": "Disney",
+  "images": [
+    "/img/library/ML-0127/1.webp",
+    "/img/library/ML-0127/2.webp",
+    "/img/library/ML-0127/3.webp",
+    "/img/library/ML-0127/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Rừng xanh",
+    "Động vật",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Disney"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, tranh hoạt hình Disney màu sắc"
+    }
+  ],
+  "aboutText": "Truyện kể lại bộ phim hoạt hình kinh điển của Disney về cậu bé rừng xanh Mowgli. Câu văn rõ ràng, tranh quen thuộc, giúp bé vừa xem lại nhân vật yêu thích vừa tập nghe, đọc tiếng Anh.",
+  "hook": "Mowgli là cậu bé được bầy sói nuôi lớn trong rừng. Khi hổ Shere Khan muốn tìm cậu, gấu Baloo vui tính và báo đen Bagheera phải đưa Mowgli về làng người an toàn. Liệu Mowgli có muốn rời khu rừng thân yêu?",
+  "story": "Mowgli lớn lên giữa bầy sói. Hổ Shere Khan căm ghét con người nên báo đen Bagheera quyết định đưa Mowgli về làng. Trên đường đi, cậu gặp gấu Baloo, trăn Kaa và vua khỉ Louie. Cuối cùng Mowgli dũng cảm đối mặt với Shere Khan, rồi theo tiếng gọi về với làng người.",
+  "gives": [
+    "Classic story: Làm quen với câu chuyện kinh điển qua nhân vật Disney quen thuộc.",
+    "Animal vocabulary: Học từ bear, tiger, panther, wolf, snake.",
+    "Friendship: Hiểu về tình bạn và sự che chở giữa Mowgli, Baloo và Bagheera.",
+    "Listening practice: Câu văn rõ ràng, hợp để mẹ đọc to.",
+    "Retelling: Tranh nối tiếp giúp bé tự kể lại câu chuyện."
+  ],
+  "keywords": [
+    {
+      "word": "jungle",
+      "ipa": "/ˈdʒʌŋ.ɡəl/",
+      "vi": "rừng rậm"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "tiger",
+      "ipa": "/ˈtaɪ.ɡɚ/",
+      "vi": "con hổ"
+    },
+    {
+      "word": "panther",
+      "ipa": "/ˈpæn.θɚ/",
+      "vi": "con báo đen"
+    },
+    {
+      "word": "wolf",
+      "ipa": "/wʊlf/",
+      "vi": "con sói"
+    },
+    {
+      "word": "snake",
+      "ipa": "/sneɪk/",
+      "vi": "con rắn"
+    },
+    {
+      "word": "village",
+      "ipa": "/ˈvɪl.ɪdʒ/",
+      "vi": "ngôi làng"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    }
+  ],
+  "sound": "Tập trung vào âm /dʒ/ trong “jungle” và “village”: jungle /ˈdʒʌŋ.ɡəl/, village /ˈvɪl.ɪdʒ/. Mẹ hướng dẫn bé chu môi ra trước, đầu lưỡi chạm sau răng trên rồi bật ra kèm rung cổ họng, nghe như “chơ” nhưng có tiếng. Mẹ đọc chậm rồi đọc lại trong câu: “Mowgli lives in the jungle.” /ˈmoʊ.ɡli lɪvz ɪn ðə ˈdʒʌŋ.ɡəl/ (Mowgli sống trong rừng rậm.)",
+  "questions": [
+    {
+      "en": "Who looks after Mowgli?",
+      "ipa": "/huː lʊks ˈæf.tɚ ˈmoʊ.ɡli/",
+      "vi": "Ai chăm sóc Mowgli?"
+    },
+    {
+      "en": "Why is the tiger dangerous?",
+      "ipa": "/waɪ ɪz ðə ˈtaɪ.ɡɚ ˈdeɪn.dʒɚ.əs/",
+      "vi": "Vì sao con hổ nguy hiểm?"
+    },
+    {
+      "en": "What color is Baloo?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz bəˈluː/",
+      "vi": "Gấu Baloo màu gì?"
+    },
+    {
+      "en": "Where does Mowgli go at the end?",
+      "ipa": "/wer dʌz ˈmoʊ.ɡli ɡoʊ æt ði end/",
+      "vi": "Cuối truyện Mowgli đi đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể ngắn từng trang, chỉ con vật và cho bé bắt chước tiếng kêu của chúng."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ, rồi chọn một nhân vật và nói vì sao con thích nhân vật đó."
+    }
+  ],
+  "activities": [
+    "Đóng vai Baloo và hát nhún nhảy, nói \"I am a bear!\"",
+    "Chơi đoán con vật: mẹ tả \"It is big and orange with stripes\", bé đoán \"tiger\".",
+    "Vẽ khu rừng của Mowgli và ghi tên 4 con vật trong truyện."
+  ]
+}

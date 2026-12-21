@@ -1,0 +1,139 @@
+{
+  "title": "Pokémon: The ABC Book",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0137",
+  "series": "Little Golden Book",
+  "images": [
+    "/img/library/ML-0137/1.webp",
+    "/img/library/ML-0137/2.webp",
+    "/img/library/ML-0137/3.webp",
+    "/img/library/ML-0137/4.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Bảng chữ cái",
+    "Pokémon"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Steve Foxe"
+    },
+    {
+      "label": "Thương hiệu",
+      "value": "Pokémon"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Little Golden Book"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng nhỏ gáy vàng, mỗi chữ cái một Pokémon"
+    }
+  ],
+  "aboutText": "Sách học bảng chữ cái A–Z với các Pokémon nổi tiếng. Mỗi trang một chữ cái hoa và thường, kèm một Pokémon có tên bắt đầu bằng chữ đó và một câu ngắn. Bé mê Pokémon sẽ thích học chữ cái hơn.",
+  "hook": "A là Alcremie, B là Bulbasaur, C là Charmander! Cùng Pikachu và các bạn học bảng chữ cái từ A đến Z một cách thật vui.",
+  "story": "Sách đi lần lượt từ A đến Z. Mỗi trang có một chữ cái lớn, một Pokémon mở đầu bằng chữ cái đó và một câu ngắn kể Pokémon ấy thích làm gì. Cuối sách là cả đội Pokémon cùng Pikachu.",
+  "gives": [
+    "ABC practice: Nhận biết chữ cái hoa và thường từ A đến Z.",
+    "Letter sounds: Làm quen âm đầu của từ.",
+    "Motivation: Nhân vật Pokémon giúp bé hào hứng học chữ.",
+    "Short sentences: Mỗi trang một câu ngắn, dễ đọc.",
+    "Recall game: Bé tự đặt tên Pokémon cho từng chữ cái."
+  ],
+  "keywords": [
+    {
+      "word": "letter",
+      "ipa": "/ˈlet̬.ɚ/",
+      "vi": "chữ cái"
+    },
+    {
+      "word": "alphabet",
+      "ipa": "/ˈæl.fə.bet/",
+      "vi": "bảng chữ cái"
+    },
+    {
+      "word": "fire",
+      "ipa": "/faɪr/",
+      "vi": "lửa"
+    },
+    {
+      "word": "water",
+      "ipa": "/ˈwɑː.t̬ɚ/",
+      "vi": "nước"
+    },
+    {
+      "word": "leaf",
+      "ipa": "/liːf/",
+      "vi": "chiếc lá"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "sun",
+      "ipa": "/sʌn/",
+      "vi": "mặt trời"
+    },
+    {
+      "word": "electric",
+      "ipa": "/iˈlek.trɪk/",
+      "vi": "điện"
+    }
+  ],
+  "sound": "Tập trung vào âm /p/ bật hơi trong “Pikachu” và “pink”: Pikachu /ˈpiː.kə.tʃuː/, pink /pɪŋk/. Mẹ hướng dẫn bé mím môi rồi bật mạnh hơi ra, đặt tờ giấy trước miệng sẽ thấy giấy rung, khác “p” nhẹ của tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “P is for Pikachu!” /piː ɪz fɔːr ˈpiː.kə.tʃuː/ (P là Pikachu!)",
+  "questions": [
+    {
+      "en": "What letter is this?",
+      "ipa": "/wʌt ˈlet̬.ɚ ɪz ðɪs/",
+      "vi": "Đây là chữ cái gì?"
+    },
+    {
+      "en": "Which Pokémon starts with B?",
+      "ipa": "/wɪtʃ ˈpoʊ.keɪ.mɑːn stɑːrts wɪð biː/",
+      "vi": "Pokémon nào bắt đầu bằng chữ B?"
+    },
+    {
+      "en": "What color is Pikachu?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ˈpiː.kə.tʃuː/",
+      "vi": "Pikachu màu gì?"
+    },
+    {
+      "en": "Can you find the letter of your name?",
+      "ipa": "/kæn juː faɪnd ðə ˈlet̬.ɚ əv jɔːr neɪm/",
+      "vi": "Con tìm được chữ cái đầu tên con không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–4 tuổi",
+      "how": "Mẹ đọc chữ cái và tên Pokémon, bé chỉ vào chữ và nhắc lại âm đầu."
+    },
+    {
+      "age": "5 tuổi",
+      "how": "Con tự đọc chữ cái, nói một từ khác cũng bắt đầu bằng chữ đó."
+    }
+  ],
+  "activities": [
+    "Hát bài ABC rồi lật sách tìm chữ cái mẹ gọi.",
+    "Làm thẻ chữ cái tên con, mỗi chữ vẽ một Pokémon hoặc đồ vật.",
+    "Chơi \"I spy something that starts with…\" trong nhà."
+  ]
+}

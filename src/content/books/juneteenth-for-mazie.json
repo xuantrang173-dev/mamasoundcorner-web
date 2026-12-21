@@ -1,0 +1,137 @@
+{
+  "title": "Juneteenth for Mazie",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau còn nhãn giá của tiệm cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0126",
+  "series": "",
+  "images": [
+    "/img/library/ML-0126/1.webp",
+    "/img/library/ML-0126/2.webp",
+    "/img/library/ML-0126/3.webp",
+    "/img/library/ML-0126/4.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Lịch sử",
+    "Gia đình",
+    "Lễ hội"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Floyd Cooper"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Capstone"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, tranh minh hoạ màu ấm toàn trang"
+    }
+  ],
+  "aboutText": "Sách tranh giới thiệu ngày Juneteenth, ngày người Mỹ gốc Phi kỷ niệm sự kết thúc chế độ nô lệ. Qua cuộc trò chuyện giữa Mazie và bố, câu chuyện kể về tự do, lòng kiên cường và niềm tự hào gia đình bằng giọng văn dịu dàng.",
+  "hook": "Mazie háo hức chờ đến ngày mai, ngày cả nhà cùng ăn mừng. Bố kể cho cô bé nghe về ông cố, người đã đi qua những năm tháng khó khăn để đến ngày được tự do. Mazie hiểu vì sao Juneteenth đáng nhớ đến vậy.",
+  "story": "Mazie bực bội vì không được làm điều mình muốn. Bố ôm cô bé vào lòng và kể về tổ tiên của gia đình: những người từng không có tự do, rồi ngày 19 tháng 6 năm 1865 họ được tin mình đã tự do. Mazie hiểu rằng quyền được ước mơ hôm nay đến từ sự kiên cường của bao thế hệ, và cả nhà cùng vui vẻ ăn mừng.",
+  "gives": [
+    "History for kids: Giới thiệu một ngày lễ lịch sử bằng ngôn ngữ gần gũi với trẻ.",
+    "Family stories: Hiểu giá trị của những câu chuyện ông bà, tổ tiên.",
+    "Big ideas vocabulary: Học từ freedom, celebrate, family, proud.",
+    "Empathy: Cảm thông với những người từng chịu bất công.",
+    "Warm illustrations: Tranh màu ấm, giàu cảm xúc, hợp để trò chuyện cùng con."
+  ],
+  "keywords": [
+    {
+      "word": "freedom",
+      "ipa": "/ˈfriː.dəm/",
+      "vi": "sự tự do"
+    },
+    {
+      "word": "celebrate",
+      "ipa": "/ˈsel.ə.breɪt/",
+      "vi": "ăn mừng"
+    },
+    {
+      "word": "family",
+      "ipa": "/ˈfæm.əl.i/",
+      "vi": "gia đình"
+    },
+    {
+      "word": "proud",
+      "ipa": "/praʊd/",
+      "vi": "tự hào"
+    },
+    {
+      "word": "daddy",
+      "ipa": "/ˈdæd.i/",
+      "vi": "bố"
+    },
+    {
+      "word": "parade",
+      "ipa": "/pəˈreɪd/",
+      "vi": "cuộc diễu hành"
+    },
+    {
+      "word": "history",
+      "ipa": "/ˈhɪs.tɚ.i/",
+      "vi": "lịch sử"
+    },
+    {
+      "word": "dream",
+      "ipa": "/driːm/",
+      "vi": "giấc mơ, ước mơ"
+    }
+  ],
+  "sound": "Tập trung vào cụm phụ âm /fr/ trong “freedom” và “free”: freedom /ˈfriː.dəm/, free /friː/. Mẹ hướng dẫn bé đặt răng trên chạm nhẹ môi dưới để thổi “f”, rồi ngay lập tức cong lưỡi ra âm “r”, không chèn nguyên âm vào giữa. Mẹ đọc chậm rồi đọc lại trong câu: “We are free!” /wiː ɑːr friː/ (Chúng ta được tự do!)",
+  "questions": [
+    {
+      "en": "What day is Mazie waiting for?",
+      "ipa": "/wʌt deɪ ɪz ˈmeɪ.zi ˈweɪ.tɪŋ fɔːr/",
+      "vi": "Mazie đang chờ ngày nào?"
+    },
+    {
+      "en": "Who tells Mazie the story?",
+      "ipa": "/huː telz ˈmeɪ.zi ðə ˈstɔːr.i/",
+      "vi": "Ai kể chuyện cho Mazie?"
+    },
+    {
+      "en": "What does freedom mean?",
+      "ipa": "/wʌt dʌz ˈfriː.dəm miːn/",
+      "vi": "Tự do nghĩa là gì?"
+    },
+    {
+      "en": "How does your family celebrate?",
+      "ipa": "/haʊ dʌz jɔːr ˈfæm.əl.i ˈsel.ə.breɪt/",
+      "vi": "Gia đình con ăn mừng ngày lễ thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc và giải thích bằng tiếng Việt, tập trung vào tình cảm giữa Mazie và bố."
+    },
+    {
+      "age": "8–10 tuổi",
+      "how": "Con tự đọc, rồi cùng mẹ nói về một ngày lễ quan trọng của Việt Nam và lý do ta kỷ niệm nó."
+    }
+  ],
+  "activities": [
+    "Hỏi ông bà một câu chuyện ngày xưa và kể lại cho cả nhà nghe.",
+    "Vẽ một tấm thiệp \"Happy Juneteenth\" hoặc thiệp cho một ngày lễ con yêu thích.",
+    "Cùng mẹ làm danh sách \"I am free to…\" (Con được tự do để…) với 3 điều con thích làm."
+  ]
+}

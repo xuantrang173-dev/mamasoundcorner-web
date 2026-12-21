@@ -1,0 +1,136 @@
+{
+  "title": "An Easter Gift for Me",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0156",
+  "series": "",
+  "images": [
+    "/img/library/ML-0156/1.webp",
+    "/img/library/ML-0156/2.webp",
+    "/img/library/ML-0156/3.webp",
+    "/img/library/ML-0156/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Lễ Phục Sinh",
+    "Kinh Thánh cho trẻ em"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Crystal Bowman"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Claudine Gévry"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt hình, tranh màu tươi"
+    }
+  ],
+  "aboutText": "Sách bồi cắt hình kể câu chuyện Phục Sinh theo Kinh Thánh bằng ngôn ngữ đơn giản cho trẻ nhỏ. Tranh tươi sáng, câu ngắn, phù hợp với gia đình muốn giới thiệu ý nghĩa của lễ Phục Sinh cho bé.",
+  "hook": "Lễ Phục Sinh không chỉ có trứng màu và giỏ quà. Cuốn sách nhỏ này kể cho bé nghe câu chuyện về Chúa Giêsu và món quà tình yêu dành cho mọi người.",
+  "story": "Sách kể lại cuộc đời Chúa Giêsu theo cách đơn giản: Ngài dạy mọi người yêu thương nhau, chữa lành người bệnh, quây quần cùng trẻ em. Câu chuyện đi đến lễ Phục Sinh và thông điệp về tình yêu, kết thúc bằng hình ảnh mùa xuân tươi vui.",
+  "gives": [
+    "Holiday meaning: Giới thiệu ý nghĩa lễ Phục Sinh.",
+    "Easter vocabulary: Học Easter, egg, spring, gift.",
+    "Values: Thông điệp về yêu thương và giúp đỡ người khác.",
+    "Simple text: Câu ngắn, phù hợp trẻ nhỏ.",
+    "Shaped board book: Sách bồi cắt hình, bền và đẹp."
+  ],
+  "keywords": [
+    {
+      "word": "Easter",
+      "ipa": "/ˈiː.stɚ/",
+      "vi": "lễ Phục Sinh"
+    },
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "vi": "món quà"
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "vi": "quả trứng"
+    },
+    {
+      "word": "spring",
+      "ipa": "/sprɪŋ/",
+      "vi": "mùa xuân"
+    },
+    {
+      "word": "flower",
+      "ipa": "/ˈflaʊ.ɚ/",
+      "vi": "bông hoa"
+    },
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "tình yêu"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    },
+    {
+      "word": "children",
+      "ipa": "/ˈtʃɪl.drən/",
+      "vi": "trẻ em"
+    }
+  ],
+  "sound": "Tập trung vào âm /iː/ dài trong “Easter” và “see”: Easter /ˈiː.stɚ/, see /siː/. Mẹ hướng dẫn bé kéo khóe môi sang hai bên như cười, lưỡi nâng cao, giữ hơi dài. Mẹ đọc chậm rồi đọc lại trong câu: “Happy Easter to me!” /ˈhæp.i ˈiː.stɚ tuː miː/ (Chúc mừng lễ Phục Sinh!)",
+  "questions": [
+    {
+      "en": "What is Easter?",
+      "ipa": "/wʌt ɪz ˈiː.stɚ/",
+      "vi": "Lễ Phục Sinh là gì?"
+    },
+    {
+      "en": "Who loves the children?",
+      "ipa": "/huː lʌvz ðə ˈtʃɪl.drən/",
+      "vi": "Ai yêu thương trẻ em?"
+    },
+    {
+      "en": "Can you find an egg?",
+      "ipa": "/kæn juː faɪnd æn eɡ/",
+      "vi": "Con tìm được quả trứng không?"
+    },
+    {
+      "en": "What season is Easter?",
+      "ipa": "/wʌt ˈsiː.zən ɪz ˈiː.stɚ/",
+      "vi": "Lễ Phục Sinh vào mùa nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc câu ngắn, chỉ tranh hoa, trứng, giỏ quà và gọi tên."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ và nói về một việc tốt con có thể làm cho người khác."
+    }
+  ],
+  "activities": [
+    "Trang trí trứng giấy và nói màu bằng tiếng Anh.",
+    "Làm \"gift box\" nhỏ đựng một lời chúc tặng người thân.",
+    "Đi săn trứng trong nhà, đếm số trứng tìm được."
+  ]
+}

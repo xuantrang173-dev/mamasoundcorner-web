@@ -1,0 +1,141 @@
+{
+  "title": "Where the Forest Meets the Sea",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0125",
+  "series": "",
+  "images": [
+    "/img/library/ML-0125/1.webp",
+    "/img/library/ML-0125/2.webp",
+    "/img/library/ML-0125/3.webp",
+    "/img/library/ML-0125/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Thiên nhiên",
+    "Rừng mưa",
+    "Bảo vệ môi trường"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Jeannie Baker"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Walker Books"
+    },
+    {
+      "label": "Giải thưởng",
+      "value": "Bìa sau ghi sách đoạt giải thưởng sách tranh thiếu nhi của Úc"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ lớn, tranh cắt dán (collage) từ vật liệu tự nhiên"
+    }
+  ],
+  "aboutText": "Sách tranh nổi tiếng với những bức tranh cắt dán tỉ mỉ từ lá, cát, vỏ cây. Lời ít, tranh nhiều, mỗi trang như một bức ảnh để bé ngắm và tìm chi tiết ẩn. Câu chuyện nhẹ nhàng nhắc bé trân trọng rừng và biển.",
+  "hook": "Một cậu bé cùng bố đi thuyền đến nơi rừng mưa gặp biển. Ở đó cây cổ thụ đã đứng hàng trăm năm. Cậu bé tự hỏi: liệu khu rừng còn ở đó khi cậu lớn lên không?",
+  "story": "Cậu bé và bố lái thuyền tới một bãi biển chỉ đến được bằng đường thủy, nơi rừng mưa nhiệt đới chạm tới rạn san hô. Cậu khám phá khu rừng cổ, tưởng tượng về các loài vật và con người từng sống ở đây hàng nghìn năm trước. Trang cuối để lại câu hỏi về tương lai của khu rừng trước sự phát triển của con người.",
+  "gives": [
+    "Collage art: Tranh cắt dán độc đáo giúp bé cảm nhận chất liệu và màu sắc tự nhiên.",
+    "Nature vocabulary: Học từ forest, sea, tree, boat, beach.",
+    "Environmental awareness: Gợi cho bé ý thức giữ gìn rừng và biển.",
+    "Visual literacy: Tìm các hình ảnh ẩn trong tranh, rèn khả năng quan sát.",
+    "Calm reading: Lời văn ngắn, nhịp chậm, hợp đọc trước giờ ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "forest",
+      "ipa": "/ˈfɔːr.ɪst/",
+      "vi": "khu rừng"
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "vi": "biển"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    },
+    {
+      "word": "boat",
+      "ipa": "/boʊt/",
+      "vi": "con thuyền"
+    },
+    {
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "vi": "bãi biển"
+    },
+    {
+      "word": "father",
+      "ipa": "/ˈfɑː.ðɚ/",
+      "vi": "bố"
+    },
+    {
+      "word": "reef",
+      "ipa": "/riːf/",
+      "vi": "rạn san hô"
+    },
+    {
+      "word": "old",
+      "ipa": "/oʊld/",
+      "vi": "già, cổ"
+    }
+  ],
+  "sound": "Tập trung vào âm /iː/ dài trong “sea” và “tree”: sea /siː/, tree /triː/. Mẹ hướng dẫn bé kéo hai khóe môi sang hai bên như đang cười, lưỡi nâng cao, giữ hơi dài hơn chữ “i” tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “I can see the sea.” /aɪ kæn siː ðə siː/ (Con nhìn thấy biển.)",
+  "questions": [
+    {
+      "en": "How did they get there?",
+      "ipa": "/haʊ dɪd ðeɪ ɡet ðer/",
+      "vi": "Họ đến đó bằng gì?"
+    },
+    {
+      "en": "What can you see in the forest?",
+      "ipa": "/wʌt kæn juː siː ɪn ðə ˈfɔːr.ɪst/",
+      "vi": "Con thấy gì trong rừng?"
+    },
+    {
+      "en": "Is the tree very old?",
+      "ipa": "/ɪz ðə triː ˈver.i oʊld/",
+      "vi": "Cái cây có rất già không?"
+    },
+    {
+      "en": "Why should we keep the forest?",
+      "ipa": "/waɪ ʃʊd wiː kiːp ðə ˈfɔːr.ɪst/",
+      "vi": "Vì sao mình nên giữ gìn khu rừng?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ và bé ngắm tranh, chơi tìm con vật và hình ảnh ẩn, gọi tên bằng tiếng Anh."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc lời ngắn trên mỗi trang, rồi cùng mẹ nói về điều có thể làm để bảo vệ rừng."
+    }
+  ],
+  "activities": [
+    "Nhặt lá, cành nhỏ, cát để làm một bức tranh cắt dán \"forest\" của riêng con.",
+    "Chơi \"I spy\" với tranh trong sách: \"I spy something green.\"",
+    "Vẽ hai bức tranh: khu rừng hôm nay và khu rừng con mong muốn khi con lớn."
+  ]
+}

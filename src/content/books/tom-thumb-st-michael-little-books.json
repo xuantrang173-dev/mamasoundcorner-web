@@ -1,0 +1,136 @@
+{
+  "title": "Tom Thumb",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0147",
+  "series": "St Michael Little Books",
+  "images": [
+    "/img/library/ML-0147/1.webp",
+    "/img/library/ML-0147/2.webp",
+    "/img/library/ML-0147/3.webp",
+    "/img/library/ML-0147/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Cổ tích",
+    "Phép thuật"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Marks & Spencer (St Michael)"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Little Books, truyện cổ tích kinh điển"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, tranh màu cổ điển toàn trang"
+    }
+  ],
+  "aboutText": "Truyện cổ tích nước Anh về cậu bé tí hon chỉ to bằng ngón tay cái, kể bằng câu văn giản dị, tranh minh hoạ cổ điển đẹp. Bộ Little Books dành cho bé tự đọc hoặc nghe người lớn đọc.",
+  "hook": "Ngày xưa có hai vợ chồng bác nông dân ước có một đứa con, dù chỉ nhỏ bằng ngón tay cái. Và điều ước thành sự thật! Cậu bé Tom tí hon có những cuộc phiêu lưu không tưởng.",
+  "story": "Thời vua Arthur, một bà tiên giúp hai vợ chồng nông dân có cậu con trai bé xíu tên Tom Thumb. Tom rơi vào nồi bánh pudding, bị bò nuốt, bị chim mang đi, rồi được đến triều đình vua Arthur. Dù nhỏ bé, Tom luôn lanh lợi và dũng cảm vượt qua mọi rắc rối.",
+  "gives": [
+    "Classic tale: Làm quen truyện cổ tích nước Anh.",
+    "Size words: Học tiny, small, big, giant.",
+    "Courage: Nhỏ bé vẫn có thể dũng cảm và thông minh.",
+    "Story sequence: Chuỗi phiêu lưu giúp bé tập kể lại theo thứ tự.",
+    "Classic art: Tranh cổ điển đẹp, nhiều chi tiết."
+  ],
+  "keywords": [
+    {
+      "word": "thumb",
+      "ipa": "/θʌm/",
+      "vi": "ngón tay cái"
+    },
+    {
+      "word": "tiny",
+      "ipa": "/ˈtaɪ.ni/",
+      "vi": "tí hon"
+    },
+    {
+      "word": "farmer",
+      "ipa": "/ˈfɑːr.mɚ/",
+      "vi": "nông dân"
+    },
+    {
+      "word": "fairy",
+      "ipa": "/ˈfer.i/",
+      "vi": "bà tiên"
+    },
+    {
+      "word": "pudding",
+      "ipa": "/ˈpʊd.ɪŋ/",
+      "vi": "bánh pudding"
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "vi": "con bò"
+    },
+    {
+      "word": "king",
+      "ipa": "/kɪŋ/",
+      "vi": "nhà vua"
+    },
+    {
+      "word": "wish",
+      "ipa": "/wɪʃ/",
+      "vi": "điều ước"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “thumb” và “three”: thumb /θʌm/, three /θriː/. Mẹ hướng dẫn bé đặt đầu lưỡi nhẹ giữa hai hàm răng và thổi hơi ra, không rung cổ họng, không đọc thành “t” hay “s”. Mẹ đọc chậm rồi đọc lại trong câu: “Tom is as small as a thumb.” /tɑːm ɪz æz smɑːl æz ə θʌm/ (Tom nhỏ bằng ngón tay cái.)",
+  "questions": [
+    {
+      "en": "How big is Tom?",
+      "ipa": "/haʊ bɪɡ ɪz tɑːm/",
+      "vi": "Tom to cỡ nào?"
+    },
+    {
+      "en": "Who helped the farmer's wife?",
+      "ipa": "/huː helpt ðə ˈfɑːr.mɚz waɪf/",
+      "vi": "Ai đã giúp vợ bác nông dân?"
+    },
+    {
+      "en": "Where did Tom fall?",
+      "ipa": "/wer dɪd tɑːm fɑːl/",
+      "vi": "Tom đã rơi vào đâu?"
+    },
+    {
+      "en": "Show me your thumb.",
+      "ipa": "/ʃoʊ miː jɔːr θʌm/",
+      "vi": "Con giơ ngón tay cái lên nào."
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể ngắn từng trang, chỉ tranh và so sánh to nhỏ bằng tay."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc từng đoạn và kể lại 3 cuộc phiêu lưu của Tom theo thứ tự."
+    }
+  ],
+  "activities": [
+    "Vẽ khuôn mặt lên ngón tay cái làm Tom Thumb và kể chuyện bằng ngón tay.",
+    "Chơi \"Big or tiny?\" với đồ vật trong nhà.",
+    "Cùng mẹ làm bánh pudding đơn giản và kể lại đoạn Tom rơi vào nồi bánh."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Astronauts",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0143",
+  "series": "Community Helpers",
+  "images": [
+    "/img/library/ML-0143/1.webp",
+    "/img/library/ML-0143/2.webp",
+    "/img/library/ML-0143/3.webp",
+    "/img/library/ML-0143/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Nghề nghiệp",
+    "Vũ trụ",
+    "Khoa học"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Tami Deedrick"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Bridgestone Books (Capstone)"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Community Helpers"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ vuông, ảnh chụp thật, có mục lục, bảng từ và chỉ mục"
+    }
+  ],
+  "aboutText": "Sách thông tin nhập môn về nghề phi hành gia với ảnh chụp thật từ NASA. Mỗi trang trả lời một câu hỏi: phi hành gia làm gì, tập luyện ra sao, dùng dụng cụ gì, sống và làm việc ở đâu. Câu ngắn, rõ, rất hợp cho bé mê vũ trụ.",
+  "hook": "Phi hành gia làm gì trên không gian? Họ ăn, ngủ, làm việc ra sao khi không có trọng lực? Cùng bé khám phá nghề nghiệp đặc biệt nhất qua những bức ảnh thật.",
+  "story": "Sách giới thiệu nghề phi hành gia qua các phần ngắn: phi hành gia là ai, các loại phi hành gia, việc họ làm, quá trình huấn luyện, trang phục và dụng cụ, nơi làm việc, và những người hỗ trợ họ từ mặt đất. Cuối sách có bảng từ, trang tham khảo và một thí nghiệm nhỏ.",
+  "gives": [
+    "Real photos: Ảnh thật về phi hành gia và trạm vũ trụ.",
+    "Career awareness: Hiểu một nghề nghiệp trong cộng đồng.",
+    "Space vocabulary: Học astronaut, space, rocket, gravity.",
+    "Non-fiction features: Làm quen mục lục, bảng từ, chỉ mục.",
+    "Curiosity: Khơi gợi đam mê khoa học và khám phá."
+  ],
+  "keywords": [
+    {
+      "word": "astronaut",
+      "ipa": "/ˈæs.trə.nɑːt/",
+      "vi": "phi hành gia"
+    },
+    {
+      "word": "space",
+      "ipa": "/speɪs/",
+      "vi": "không gian"
+    },
+    {
+      "word": "rocket",
+      "ipa": "/ˈrɑː.kɪt/",
+      "vi": "tên lửa"
+    },
+    {
+      "word": "helmet",
+      "ipa": "/ˈhel.mət/",
+      "vi": "mũ bảo hiểm"
+    },
+    {
+      "word": "float",
+      "ipa": "/floʊt/",
+      "vi": "lơ lửng"
+    },
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "huấn luyện"
+    },
+    {
+      "word": "earth",
+      "ipa": "/ɝːθ/",
+      "vi": "Trái Đất"
+    },
+    {
+      "word": "experiment",
+      "ipa": "/ɪkˈsper.ə.mənt/",
+      "vi": "thí nghiệm"
+    }
+  ],
+  "sound": "Tập trung vào cụm /sp/ trong “space” và “spoon”: space /speɪs/, spoon /spuːn/. Mẹ hướng dẫn bé xì hơi “s” rồi mím môi bật “p” liền ngay, không chèn “ơ” vào giữa, và “p” sau “s” không bật hơi mạnh. Mẹ đọc chậm rồi đọc lại trong câu: “Astronauts work in space.” /ˈæs.trə.nɑːts wɝːk ɪn speɪs/ (Phi hành gia làm việc ngoài không gian.)",
+  "questions": [
+    {
+      "en": "What do astronauts do?",
+      "ipa": "/wʌt duː ˈæs.trə.nɑːts duː/",
+      "vi": "Phi hành gia làm gì?"
+    },
+    {
+      "en": "Why do they wear helmets?",
+      "ipa": "/waɪ duː ðeɪ wer ˈhel.məts/",
+      "vi": "Vì sao họ đội mũ bảo hiểm?"
+    },
+    {
+      "en": "Can you float in space?",
+      "ipa": "/kæn juː floʊt ɪn speɪs/",
+      "vi": "Ở ngoài không gian mình có lơ lửng không?"
+    },
+    {
+      "en": "Do you want to be an astronaut?",
+      "ipa": "/duː juː wɑːnt tuː biː æn ˈæs.trə.nɑːt/",
+      "vi": "Con có muốn làm phi hành gia không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ ảnh, gọi tên astronaut, rocket, helmet và cho bé \"bay\" quanh phòng."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc một phần ngắn rồi kể lại một điều thú vị về phi hành gia."
+    }
+  ],
+  "activities": [
+    "Làm mũ phi hành gia bằng hộp giấy và chơi đếm ngược \"10, 9, 8… blast off!\"",
+    "Thử thí nghiệm nhỏ cuối sách cùng mẹ.",
+    "Vẽ tên lửa và viết \"I want to go to space\"."
+  ]
+}

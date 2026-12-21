@@ -1,0 +1,137 @@
+{
+  "title": "PAW Patrol: Jurassic Bark!",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0136",
+  "series": "Little Golden Book",
+  "images": [
+    "/img/library/ML-0136/1.webp",
+    "/img/library/ML-0136/2.webp",
+    "/img/library/ML-0136/3.webp",
+    "/img/library/ML-0136/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Khủng long",
+    "Chó cứu hộ",
+    "Phiêu lưu"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Nickelodeon, PAW Patrol"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Little Golden Book"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng nhỏ gáy vàng, tranh hoạt hình màu"
+    }
+  ],
+  "aboutText": "Sách Little Golden Book với đội chó cứu hộ PAW Patrol và chủ đề khủng long được bé trai lẫn bé gái mê. Câu ngắn, hành động liên tục, giúp bé hứng thú đọc tiếng Anh.",
+  "hook": "Rubble và đội PAW Patrol đến một khu khai quật và phát hiện điều không tưởng: khủng long! Đội chó cứu hộ phải làm gì để giúp những người bạn khổng lồ này?",
+  "story": "Ryder và các chú chó lái xe PAW Patroller đến khu khai quật. Rubble đào và tìm thấy những quả trứng khủng long, rồi cả đội gặp những chú khủng long thật. Khi có rắc rối, mỗi chú chó dùng kỹ năng riêng để giải cứu, và Rubble trở thành người hùng của ngày hôm đó.",
+  "gives": [
+    "Dinosaur fun: Học từ dinosaur, egg, dig, roar.",
+    "Teamwork: Hiểu cách cả đội cùng nhau giải quyết vấn đề.",
+    "Action verbs: Học dig, help, run, rescue.",
+    "Favorite characters: Nhân vật quen thuộc giúp bé thích đọc sách tiếng Anh.",
+    "Short text: Câu ngắn, phù hợp bé mới bắt đầu."
+  ],
+  "keywords": [
+    {
+      "word": "dinosaur",
+      "ipa": "/ˈdaɪ.nə.sɔːr/",
+      "vi": "khủng long"
+    },
+    {
+      "word": "dig",
+      "ipa": "/dɪɡ/",
+      "vi": "đào"
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "vi": "quả trứng"
+    },
+    {
+      "word": "pup",
+      "ipa": "/pʌp/",
+      "vi": "chó con"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    },
+    {
+      "word": "rescue",
+      "ipa": "/ˈres.kjuː/",
+      "vi": "giải cứu"
+    },
+    {
+      "word": "roar",
+      "ipa": "/rɔːr/",
+      "vi": "gầm"
+    },
+    {
+      "word": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʌ/ ngắn trong “pup” và “dug”: pup /pʌp/, dug /dʌɡ/. Mẹ hướng dẫn bé mở miệng vừa phải, lưỡi thả lỏng ở giữa, phát âm nhanh và ngắn như “ă”. Mẹ đọc chậm rồi đọc lại trong câu: “The pup dug up an egg.” /ðə pʌp dʌɡ ʌp æn eɡ/ (Chú chó con đào được một quả trứng.)",
+  "questions": [
+    {
+      "en": "What did Rubble find?",
+      "ipa": "/wʌt dɪd ˈrʌb.əl faɪnd/",
+      "vi": "Rubble tìm thấy gì?"
+    },
+    {
+      "en": "Is the dinosaur big?",
+      "ipa": "/ɪz ðə ˈdaɪ.nə.sɔːr bɪɡ/",
+      "vi": "Khủng long có to không?"
+    },
+    {
+      "en": "Who is the leader?",
+      "ipa": "/huː ɪz ðə ˈliː.dɚ/",
+      "vi": "Ai là đội trưởng?"
+    },
+    {
+      "en": "Can you roar like a dinosaur?",
+      "ipa": "/kæn juː rɔːr laɪk ə ˈdaɪ.nə.sɔːr/",
+      "vi": "Con gầm như khủng long được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc ngắn, chỉ tranh và cho bé gầm, đào đất theo truyện."
+    },
+    {
+      "age": "6–7 tuổi",
+      "how": "Con đọc câu ngắn và kể tên các chú chó cùng việc từng chú làm."
+    }
+  ],
+  "activities": [
+    "Chơi khảo cổ: giấu đồ chơi khủng long trong khay cát, bé đào và nói \"I found a dinosaur!\"",
+    "Làm huy hiệu PAW Patrol bằng giấy và nói \"No job is too big!\"",
+    "Đếm trứng khủng long (bóng nhỏ) bằng tiếng Anh."
+  ]
+}

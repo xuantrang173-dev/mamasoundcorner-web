@@ -1,0 +1,140 @@
+{
+  "title": "Gorilla",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0132",
+  "series": "",
+  "images": [
+    "/img/library/ML-0132/1.webp",
+    "/img/library/ML-0132/2.webp",
+    "/img/library/ML-0132/3.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Gia đình",
+    "Động vật",
+    "Trí tưởng tượng"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Anthony Browne"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Alfred A. Knopf (Dragonfly Books)"
+    },
+    {
+      "label": "Giải thưởng",
+      "value": "Kate Greenaway Medal"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ ngang, tranh vẽ chi tiết đặc trưng của Anthony Browne"
+    }
+  ],
+  "aboutText": "Một trong những sách tranh nổi tiếng nhất của Anthony Browne. Câu chuyện cảm động về cô bé Hannah mong được bố dành thời gian, kể bằng tranh vẽ giàu chi tiết ẩn mà bé lớn sẽ thích soi tìm.",
+  "hook": "Hannah mê gorilla nhưng chưa bao giờ được nhìn thấy một con gorilla thật. Bố thì lúc nào cũng bận. Đêm trước sinh nhật, một điều kỳ diệu xảy ra với chú gorilla đồ chơi…",
+  "story": "Hannah rất yêu gorilla, nhưng bố quá bận nên chưa bao giờ đưa cô bé đi sở thú. Đêm trước sinh nhật, chú gorilla đồ chơi bỗng lớn lên thành gorilla thật, mặc áo khoác của bố và dẫn Hannah đi sở thú, xem phim, ăn tối. Sáng hôm sau, bố có một bất ngờ dành cho Hannah.",
+  "gives": [
+    "Award-winning art: Tranh đoạt giải Kate Greenaway, nhiều chi tiết ẩn để soi tìm.",
+    "Family love: Hiểu cảm giác mong được bố mẹ quan tâm.",
+    "Imagination: Câu chuyện giữa mơ và thực khơi gợi trí tưởng tượng.",
+    "Everyday vocabulary: Học từ zoo, birthday, coat, dad.",
+    "Emotional talk: Gợi mở trò chuyện về cảm xúc của bé."
+  ],
+  "keywords": [
+    {
+      "word": "gorilla",
+      "ipa": "/ɡəˈrɪl.ə/",
+      "vi": "khỉ đột"
+    },
+    {
+      "word": "zoo",
+      "ipa": "/zuː/",
+      "vi": "sở thú"
+    },
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɝːθ.deɪ/",
+      "vi": "sinh nhật"
+    },
+    {
+      "word": "busy",
+      "ipa": "/ˈbɪz.i/",
+      "vi": "bận rộn"
+    },
+    {
+      "word": "dad",
+      "ipa": "/dæd/",
+      "vi": "bố"
+    },
+    {
+      "word": "coat",
+      "ipa": "/koʊt/",
+      "vi": "áo khoác"
+    },
+    {
+      "word": "night",
+      "ipa": "/naɪt/",
+      "vi": "ban đêm"
+    },
+    {
+      "word": "toy",
+      "ipa": "/tɔɪ/",
+      "vi": "đồ chơi"
+    }
+  ],
+  "sound": "Tập trung vào âm /z/ trong “zoo” và “busy”: zoo /zuː/, busy /ˈbɪz.i/. Mẹ hướng dẫn bé để răng gần nhau, đầu lưỡi gần sau răng trên, đẩy hơi ra như “s” nhưng rung cổ họng (đặt tay lên cổ sẽ thấy rung). Mẹ đọc chậm rồi đọc lại trong câu: “Let's go to the zoo!” /lets ɡoʊ tuː ðə zuː/ (Mình đi sở thú nào!)",
+  "questions": [
+    {
+      "en": "What animal does Hannah love?",
+      "ipa": "/wʌt ˈæn.ɪ.məl dʌz ˈhæn.ə lʌv/",
+      "vi": "Hannah yêu con vật nào?"
+    },
+    {
+      "en": "Why is Dad sad?",
+      "ipa": "/waɪ ɪz dæd sæd/",
+      "vi": "Vì sao bố không chơi với Hannah?"
+    },
+    {
+      "en": "Where did they go?",
+      "ipa": "/wer dɪd ðeɪ ɡoʊ/",
+      "vi": "Họ đã đi đâu?"
+    },
+    {
+      "en": "What do you want for your birthday?",
+      "ipa": "/wʌt duː juː wɑːnt fɔːr jɔːr ˈbɝːθ.deɪ/",
+      "vi": "Sinh nhật con muốn gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể đơn giản, chỉ tranh gorilla, sở thú, bánh sinh nhật, cho bé gọi tên."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con soi tranh tìm hình gorilla ẩn khắp nơi và đếm bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Chơi trò tìm hình gorilla ẩn trong tranh: \"I found a gorilla!\"",
+    "Bố và bé dành một buổi \"Dad and me day\" làm một việc bé thích.",
+    "Vẽ con vật con muốn gặp ở sở thú và nói \"I want to see a…\"."
+  ]
+}

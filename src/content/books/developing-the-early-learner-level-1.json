@@ -1,0 +1,141 @@
+{
+  "title": "Developing the Early Learner, Level 1",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách bài tập còn nguyên, chưa viết hay tô, các trang đầy đủ. Bìa có vết sử dụng nhẹ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0129",
+  "series": "Developing the Early Learner",
+  "images": [
+    "/img/library/ML-0129/1.webp",
+    "/img/library/ML-0129/2.webp",
+    "/img/library/ML-0129/3.webp",
+    "/img/library/ML-0129/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Sách bài tập",
+    "Kỹ năng tiền tiểu học",
+    "Tư duy"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Simone Bibeau"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Perception Publications"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Level 1, có kèm đáp án"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bài tập bìa mềm, trang đen trắng để bé tô, nối, vẽ"
+    }
+  ],
+  "aboutText": "Sách bài tập rèn kỹ năng nền tảng trước khi vào lớp 1: phối hợp tay mắt, quan sát, nghe và tư duy. Các bài tập ngắn như nối đường đi, tìm điểm giống và khác, đi theo hướng trái phải. Sách còn nguyên, bé có thể dùng từ trang đầu.",
+  "hook": "Giúp bé chuẩn bị vào lớp 1 thật vững vàng! Cuốn sách bài tập này rèn tay, rèn mắt và rèn tư duy qua những trò chơi bút chì đơn giản mà vui.",
+  "story": "Đây là sách bài tập, không có cốt truyện. Mỗi trang là một bài tập nhỏ: dẫn chú thỏ đến củ cà rốt mà không chạm vạch, tìm hình giống nhau, nhận biết trái phải, sắp xếp theo thứ tự. Bài tập tăng dần độ khó và có đáp án cho bố mẹ.",
+  "gives": [
+    "Fine motor skills: Rèn cầm bút và điều khiển nét vẽ.",
+    "Visual skills: Tập quan sát, so sánh, tìm điểm giống và khác.",
+    "Left and right: Làm quen hướng trái, phải qua bài tập.",
+    "Focus: Mỗi bài ngắn, giúp bé tập trung từng chút.",
+    "Brand new: Sách còn nguyên, bé dùng được trọn vẹn."
+  ],
+  "keywords": [
+    {
+      "word": "left",
+      "ipa": "/left/",
+      "vi": "bên trái"
+    },
+    {
+      "word": "right",
+      "ipa": "/raɪt/",
+      "vi": "bên phải"
+    },
+    {
+      "word": "line",
+      "ipa": "/laɪn/",
+      "vi": "đường kẻ"
+    },
+    {
+      "word": "same",
+      "ipa": "/seɪm/",
+      "vi": "giống nhau"
+    },
+    {
+      "word": "different",
+      "ipa": "/ˈdɪf.ɚ.ənt/",
+      "vi": "khác nhau"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræb.ɪt/",
+      "vi": "con thỏ"
+    },
+    {
+      "word": "carrot",
+      "ipa": "/ˈker.ət/",
+      "vi": "củ cà rốt"
+    },
+    {
+      "word": "draw",
+      "ipa": "/drɑː/",
+      "vi": "vẽ"
+    }
+  ],
+  "sound": "Tập trung vào âm /r/ đầu từ trong “right” và “rabbit”: right /raɪt/, rabbit /ˈræb.ɪt/. Mẹ hướng dẫn bé chu môi tròn nhẹ, cong đầu lưỡi lên nhưng không chạm vòm miệng, phát âm êm, không rung lưỡi như “r” tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “The rabbit goes right.” /ðə ˈræb.ɪt ɡoʊz raɪt/ (Chú thỏ đi sang phải.)",
+  "questions": [
+    {
+      "en": "Can you draw a line to the carrot?",
+      "ipa": "/kæn juː drɑː ə laɪn tuː ðə ˈker.ət/",
+      "vi": "Con vẽ đường đến củ cà rốt được không?"
+    },
+    {
+      "en": "Which one is different?",
+      "ipa": "/wɪtʃ wʌn ɪz ˈdɪf.ɚ.ənt/",
+      "vi": "Hình nào khác?"
+    },
+    {
+      "en": "Show me your left hand.",
+      "ipa": "/ʃoʊ miː jɔːr left hænd/",
+      "vi": "Con giơ tay trái lên nào."
+    },
+    {
+      "en": "Are these the same?",
+      "ipa": "/ɑːr ðiːz ðə seɪm/",
+      "vi": "Hai hình này có giống nhau không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mỗi ngày làm 1–2 trang, mẹ đọc yêu cầu bằng tiếng Anh đơn giản và làm mẫu trước."
+    },
+    {
+      "age": "6 tuổi",
+      "how": "Con tự đọc yêu cầu ngắn, làm bài rồi cùng mẹ dò đáp án."
+    }
+  ],
+  "activities": [
+    "Chơi \"Simon says\" với trái phải: \"Touch your left ear!\"",
+    "Vẽ mê cung đơn giản cho mẹ giải, rồi đổi vai.",
+    "Tìm 2 đồ vật giống nhau và 1 đồ vật khác trong nhà, nói \"same\" và \"different\"."
+  ]
+}

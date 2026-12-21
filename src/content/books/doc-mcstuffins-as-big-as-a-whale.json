@@ -1,0 +1,137 @@
+{
+  "title": "Doc McStuffins: As Big as a Whale",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0134",
+  "series": "Little Golden Book",
+  "images": [
+    "/img/library/ML-0134/1.webp",
+    "/img/library/ML-0134/2.webp",
+    "/img/library/ML-0134/3.webp",
+    "/img/library/ML-0134/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Biển",
+    "Đồ chơi",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Disney Junior, Doc McStuffins"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Little Golden Book"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng nhỏ gáy vàng đặc trưng, tranh màu toàn trang"
+    }
+  ],
+  "aboutText": "Sách Little Golden Book nhỏ gọn với nhân vật Doc McStuffins được nhiều bé yêu thích. Câu ngắn, tranh tươi sáng, kể chuyến đi thủy cung vui nhộn của Doc và những người bạn đồ chơi.",
+  "hook": "Doc McStuffins háo hức đi thủy cung cùng các bạn đồ chơi! Ở đó có cá, cua và cả những sinh vật to như cá voi. Một chuyến đi đầy bất ngờ đang chờ đón.",
+  "story": "Doc rất mong đến ngày được đi thủy cung. Khi đến nơi, Doc và các bạn đồ chơi ngắm nhiều sinh vật biển. Một người bạn nhỏ mong mình to lớn như cá voi, và Doc giúp bạn hiểu rằng dù nhỏ hay lớn, ai cũng có điểm đặc biệt của riêng mình.",
+  "gives": [
+    "Ocean vocabulary: Học từ whale, fish, crab, aquarium.",
+    "Self-esteem: Hiểu rằng nhỏ bé vẫn đặc biệt.",
+    "Favorite character: Nhân vật quen thuộc giúp bé hứng thú với sách tiếng Anh.",
+    "Short sentences: Câu ngắn, hợp bé mới làm quen.",
+    "Classic format: Định dạng Little Golden Book bền, nhỏ gọn."
+  ],
+  "keywords": [
+    {
+      "word": "whale",
+      "ipa": "/weɪl/",
+      "vi": "cá voi"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to lớn"
+    },
+    {
+      "word": "small",
+      "ipa": "/smɑːl/",
+      "vi": "nhỏ bé"
+    },
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "con cá"
+    },
+    {
+      "word": "crab",
+      "ipa": "/kræb/",
+      "vi": "con cua"
+    },
+    {
+      "word": "aquarium",
+      "ipa": "/əˈkwer.i.əm/",
+      "vi": "thủy cung"
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɑːk.tɚ/",
+      "vi": "bác sĩ"
+    },
+    {
+      "word": "water",
+      "ipa": "/ˈwɑː.t̬ɚ/",
+      "vi": "nước"
+    }
+  ],
+  "sound": "Tập trung vào âm /w/ trong “whale” và “water”: whale /weɪl/, water /ˈwɑː.t̬ɚ/. Mẹ hướng dẫn bé chu tròn môi như thổi nến, rồi mở nhanh sang nguyên âm phía sau, không đọc thành “qu” hay “oa”. Mẹ đọc chậm rồi đọc lại trong câu: “The whale is in the water.” /ðə weɪl ɪz ɪn ðə ˈwɑː.t̬ɚ/ (Cá voi ở dưới nước.)",
+  "questions": [
+    {
+      "en": "Where does Doc go?",
+      "ipa": "/wer dʌz dɑːk ɡoʊ/",
+      "vi": "Doc đi đâu?"
+    },
+    {
+      "en": "Is a whale big or small?",
+      "ipa": "/ɪz ə weɪl bɪɡ ɔːr smɑːl/",
+      "vi": "Cá voi to hay nhỏ?"
+    },
+    {
+      "en": "Can you find a crab?",
+      "ipa": "/kæn juː faɪnd ə kræb/",
+      "vi": "Con tìm được con cua không?"
+    },
+    {
+      "en": "What sea animal do you like?",
+      "ipa": "/wʌt siː ˈæn.ɪ.məl duː juː laɪk/",
+      "vi": "Con thích con vật biển nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh, gọi tên sinh vật biển và cho bé so sánh \"big\" với \"small\"."
+    },
+    {
+      "age": "6–7 tuổi",
+      "how": "Con tự đọc câu ngắn và kể một con vật con muốn xem ở thủy cung."
+    }
+  ],
+  "activities": [
+    "Chơi \"Big or small?\": mẹ nêu tên con vật, bé dang tay to hoặc chụm tay nhỏ.",
+    "Làm bể cá giấy: vẽ cá, cua, cá voi và dán lên giấy xanh.",
+    "Đóng vai bác sĩ Doc khám cho thú bông: \"Time for your check-up!\""
+  ]
+}

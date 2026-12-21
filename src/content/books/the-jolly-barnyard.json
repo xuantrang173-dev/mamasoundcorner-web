@@ -1,0 +1,141 @@
+{
+  "title": "The Jolly Barnyard",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước còn nhãn giá của tiệm cũ.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0135",
+  "series": "Little Golden Book",
+  "images": [
+    "/img/library/ML-0135/1.webp",
+    "/img/library/ML-0135/2.webp",
+    "/img/library/ML-0135/3.webp",
+    "/img/library/ML-0135/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Nông trại",
+    "Động vật",
+    "Sinh nhật"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Annie North Bedford"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Tibor Gergely"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Little Golden Book Classic"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng nhỏ gáy vàng, tranh cổ điển"
+    }
+  ],
+  "aboutText": "Một Little Golden Book cổ điển với tranh của Tibor Gergely. Câu chuyện ấm áp ở nông trại, nhiều con vật quen thuộc, câu văn lặp lại nhịp nhàng, rất hợp cho bé học tên và tiếng kêu của con vật.",
+  "hook": "Hôm nay là sinh nhật bác nông dân Brown! Các con vật trong trang trại cùng nhau chuẩn bị món quà bất ngờ. Bò, gà, ngựa, cừu… mỗi con sẽ tặng gì nhỉ?",
+  "story": "Bác Brown luôn chăm sóc các con vật thật chu đáo. Biết hôm nay là sinh nhật bác, cả trang trại rủ nhau tặng quà: gà mái đẻ thêm trứng, bò cho thêm sữa, cừu cho len, ngựa kéo xe thật nhanh. Bác Brown cảm động vô cùng trước tấm lòng của các con vật.",
+  "gives": [
+    "Farm animals: Học tên con vật nông trại cow, hen, horse, sheep, pig.",
+    "Animal products: Biết con vật cho ta trứng, sữa, len.",
+    "Gratitude: Hiểu ý nghĩa của việc cho đi và biết ơn.",
+    "Repetitive text: Câu lặp lại giúp bé dễ nhớ và đọc theo.",
+    "Classic art: Tranh cổ điển của Tibor Gergely chi tiết, dễ thương."
+  ],
+  "keywords": [
+    {
+      "word": "farm",
+      "ipa": "/fɑːrm/",
+      "vi": "nông trại"
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "vi": "con bò"
+    },
+    {
+      "word": "hen",
+      "ipa": "/hen/",
+      "vi": "gà mái"
+    },
+    {
+      "word": "horse",
+      "ipa": "/hɔːrs/",
+      "vi": "con ngựa"
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "vi": "con cừu"
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "vi": "quả trứng"
+    },
+    {
+      "word": "milk",
+      "ipa": "/mɪlk/",
+      "vi": "sữa"
+    },
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɝːθ.deɪ/",
+      "vi": "sinh nhật"
+    }
+  ],
+  "sound": "Tập trung vào âm /aʊ/ trong “cow” và “how”: cow /kaʊ/, how /haʊ/. Mẹ hướng dẫn bé mở miệng rộng như “a” rồi khép dần, chu môi tròn sang “u”, nghe như “ao” kéo dài. Mẹ đọc chậm rồi đọc lại trong câu: “The cow says moo.” /ðə kaʊ sez muː/ (Con bò kêu ụm bò.)",
+  "questions": [
+    {
+      "en": "Whose birthday is it?",
+      "ipa": "/huːz ˈbɝːθ.deɪ ɪz ɪt/",
+      "vi": "Hôm nay là sinh nhật của ai?"
+    },
+    {
+      "en": "What does the hen give?",
+      "ipa": "/wʌt dʌz ðə hen ɡɪv/",
+      "vi": "Gà mái tặng gì?"
+    },
+    {
+      "en": "What does a cow say?",
+      "ipa": "/wʌt dʌz ə kaʊ sez/",
+      "vi": "Con bò kêu thế nào?"
+    },
+    {
+      "en": "Which animal gives wool?",
+      "ipa": "/wɪtʃ ˈæn.ɪ.məl ɡɪvz wʊl/",
+      "vi": "Con vật nào cho len?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ con vật, bé gọi tên và bắt chước tiếng kêu: moo, cluck, neigh, baa."
+    },
+    {
+      "age": "6–7 tuổi",
+      "how": "Con đọc câu lặp lại và nối con vật với món quà của nó."
+    }
+  ],
+  "activities": [
+    "Chơi \"Who says…?\": mẹ kêu \"moo\", bé trả lời \"cow\".",
+    "Làm thiệp sinh nhật cho bác Brown, vẽ con vật con thích.",
+    "Xếp đồ chơi con vật thành trang trại và đếm bằng tiếng Anh."
+  ]
+}

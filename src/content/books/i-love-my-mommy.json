@@ -1,0 +1,132 @@
+{
+  "title": "I Love My Mommy",
+  "photos": [],
+  "price": 45000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0155",
+  "series": "",
+  "images": [
+    "/img/library/ML-0155/1.webp",
+    "/img/library/ML-0155/2.webp",
+    "/img/library/ML-0155/3.webp",
+    "/img/library/ML-0155/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Gia đình",
+    "Tình mẹ",
+    "Giờ đi ngủ"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Sandy Creek"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng khổ lớn, tranh màu nước dịu nhẹ, \"A love and cuddles storybook\""
+    }
+  ],
+  "aboutText": "Sách bồi khổ lớn với tranh dịu dàng về thỏ con và mẹ. Mỗi trang một câu theo mẫu \"I love you, Mommy, because…\", kể những điều nhỏ bé mẹ làm cho con mỗi ngày. Rất hợp để mẹ ôm bé đọc trước giờ ngủ.",
+  "hook": "\"I love you, Mommy, because…\" Thỏ con kể ra thật nhiều lý do yêu mẹ: mẹ làm vịt cao su kêu quác quác, mẹ giặt sạch gấu bông lấm bùn… Một cuốn sách để mẹ và bé ôm nhau đọc.",
+  "story": "Thỏ con dành cả ngày bên mẹ. Mỗi trang, thỏ con nói một lý do yêu mẹ: mẹ chơi cùng con lúc tắm, mẹ giặt gấu bông bị bẩn, mẹ đọc truyện, mẹ ôm con khi con buồn. Cuối sách, hai mẹ con ôm nhau đi ngủ.",
+  "gives": [
+    "Pattern sentence: Mẫu câu \"I love you because…\" để bé tập nói.",
+    "Family love: Gắn kết tình cảm mẹ con.",
+    "Daily routine words: Học bath, teddy, bed, play.",
+    "Sturdy board book: Sách bồi khổ lớn, bền.",
+    "Bedtime ritual: Hợp đọc mỗi tối trước khi ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "yêu"
+    },
+    {
+      "word": "mommy",
+      "ipa": "/ˈmɑː.mi/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "bunny",
+      "ipa": "/ˈbʌn.i/",
+      "vi": "thỏ con"
+    },
+    {
+      "word": "bath",
+      "ipa": "/bæθ/",
+      "vi": "tắm"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "vi": "con vịt"
+    },
+    {
+      "word": "teddy",
+      "ipa": "/ˈted.i/",
+      "vi": "gấu bông"
+    },
+    {
+      "word": "muddy",
+      "ipa": "/ˈmʌd.i/",
+      "vi": "lấm bùn"
+    },
+    {
+      "word": "hug",
+      "ipa": "/hʌɡ/",
+      "vi": "ôm"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʌ/ trong “love” và “bunny”: love /lʌv/, bunny /ˈbʌn.i/. Mẹ hướng dẫn bé mở miệng vừa phải, lưỡi thả lỏng, phát âm ngắn như “ă”, không đọc “love” thành “lốp”. Mẹ đọc chậm rồi đọc lại trong câu: “I love you, Mommy.” /aɪ lʌv juː ˈmɑː.mi/ (Con yêu mẹ.)",
+  "questions": [
+    {
+      "en": "Why does bunny love Mommy?",
+      "ipa": "/waɪ dʌz ˈbʌn.i lʌv ˈmɑː.mi/",
+      "vi": "Vì sao thỏ con yêu mẹ?"
+    },
+    {
+      "en": "What goes quack?",
+      "ipa": "/wʌt ɡoʊz kwæk/",
+      "vi": "Cái gì kêu quác quác?"
+    },
+    {
+      "en": "Is the teddy muddy?",
+      "ipa": "/ɪz ðə ˈted.i ˈmʌd.i/",
+      "vi": "Gấu bông có bị lấm bùn không?"
+    },
+    {
+      "en": "Why do you love Mommy?",
+      "ipa": "/waɪ duː juː lʌv ˈmɑː.mi/",
+      "vi": "Vì sao con yêu mẹ?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc chậm, ôm bé và nói \"I love you\" ở mỗi trang."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé hoàn thành câu \"I love you, Mommy, because…\" bằng lý do của riêng con."
+    }
+  ],
+  "activities": [
+    "Mỗi tối nói một câu \"I love you because…\" trước khi ngủ.",
+    "Làm thiệp tặng mẹ có hình thỏ con và chữ \"I love you\".",
+    "Tắm cùng vịt cao su và nói \"Quack, quack!\"."
+  ]
+}

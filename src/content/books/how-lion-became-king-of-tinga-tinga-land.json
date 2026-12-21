@@ -1,0 +1,140 @@
+{
+  "title": "How Lion Became King of Tinga Tinga Land",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0128",
+  "series": "Tinga Tinga Tales",
+  "images": [
+    "/img/library/ML-0128/1.webp",
+    "/img/library/ML-0128/2.webp",
+    "/img/library/ML-0128/3.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Động vật",
+    "Châu Phi",
+    "Lòng dũng cảm"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Brian Hill, Matthew Howorth"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "D. W. Murray"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Tinga Tinga Tales"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ ngang, tranh màu rực rỡ"
+    }
+  ],
+  "aboutText": "Truyện dân gian kiểu châu Phi về vùng đất Tinga Tinga, nơi các loài vật cần chọn ra một vị vua. Văn có vần, nhịp đọc vui tai, tranh rực rỡ, rất hợp để mẹ đọc to cho bé.",
+  "hook": "Vùng đất Tinga Tinga cần một vị vua! Ai sẽ được chọn: hươu cao cổ, ngựa vằn hay một con vật không ai ngờ tới? Câu chuyện vui nhộn kể vì sao sư tử trở thành vua.",
+  "story": "Một mối nguy đe dọa vùng đất Tinga Tinga và các loài vật cần người lãnh đạo. Từng con vật thử sức nhưng đều chưa đủ dũng cảm. Cuối cùng sư tử đứng ra bảo vệ mọi người, và từ đó cả vùng đất chọn sư tử làm vua.",
+  "gives": [
+    "Rhyming text: Văn có vần giúp bé cảm nhận nhịp điệu tiếng Anh.",
+    "African animals: Học từ lion, giraffe, zebra, monkey, elephant.",
+    "Courage: Hiểu rằng người lãnh đạo là người dám bảo vệ người khác.",
+    "Folk tale style: Làm quen với truyện giải thích nguồn gốc (vì sao…).",
+    "Bright art: Tranh rực rỡ kích thích thị giác và trí tưởng tượng."
+  ],
+  "keywords": [
+    {
+      "word": "lion",
+      "ipa": "/ˈlaɪ.ən/",
+      "vi": "sư tử"
+    },
+    {
+      "word": "king",
+      "ipa": "/kɪŋ/",
+      "vi": "nhà vua"
+    },
+    {
+      "word": "giraffe",
+      "ipa": "/dʒəˈræf/",
+      "vi": "hươu cao cổ"
+    },
+    {
+      "word": "zebra",
+      "ipa": "/ˈziː.brə/",
+      "vi": "ngựa vằn"
+    },
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋ.ki/",
+      "vi": "con khỉ"
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "vi": "dũng cảm"
+    },
+    {
+      "word": "land",
+      "ipa": "/lænd/",
+      "vi": "vùng đất"
+    },
+    {
+      "word": "roar",
+      "ipa": "/rɔːr/",
+      "vi": "gầm"
+    }
+  ],
+  "sound": "Tập trung vào âm /ŋ/ trong “king” và “Tinga”: king /kɪŋ/, Tinga /ˈtɪŋ.ɡə/. Mẹ hướng dẫn bé nâng phần sau của lưỡi chạm vòm mềm, đẩy hơi ra đằng mũi, không bật thêm âm “g” ở cuối chữ “king”. Mẹ đọc chậm rồi đọc lại trong câu: “The lion is the king.” /ðə ˈlaɪ.ən ɪz ðə kɪŋ/ (Sư tử là nhà vua.)",
+  "questions": [
+    {
+      "en": "Who became the king?",
+      "ipa": "/huː bɪˈkeɪm ðə kɪŋ/",
+      "vi": "Ai đã trở thành vua?"
+    },
+    {
+      "en": "Was the lion brave?",
+      "ipa": "/wʌz ðə ˈlaɪ.ən breɪv/",
+      "vi": "Sư tử có dũng cảm không?"
+    },
+    {
+      "en": "Which animal has a long neck?",
+      "ipa": "/wɪtʃ ˈæn.ɪ.məl hæz ə lɑːŋ nek/",
+      "vi": "Con vật nào có cổ dài?"
+    },
+    {
+      "en": "Can you roar like a lion?",
+      "ipa": "/kæn juː rɔːr laɪk ə ˈlaɪ.ən/",
+      "vi": "Con gầm được như sư tử không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc theo vần, nhấn mạnh tên con vật và cho bé gầm, nhảy theo truyện."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc những câu có vần, tìm các cặp từ vần với nhau trong trang."
+    }
+  ],
+  "activities": [
+    "Làm vương miện bằng giấy và chơi \"I am the king of Tinga Tinga!\"",
+    "Chơi \"Animal parade\": bé bắt chước dáng đi của sư tử, hươu, khỉ và nói tên tiếng Anh.",
+    "Vẽ con vật con muốn làm vua và nói một lý do bằng tiếng Anh."
+  ]
+}

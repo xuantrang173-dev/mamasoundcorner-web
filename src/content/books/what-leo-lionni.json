@@ -1,0 +1,135 @@
+{
+  "title": "What?",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0148",
+  "series": "",
+  "images": [
+    "/img/library/ML-0148/1.webp",
+    "/img/library/ML-0148/2.webp",
+    "/img/library/ML-0148/3.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Đồ vật",
+    "Nhận biết",
+    "Đoán hình"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Leo Lionni"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Alfred A. Knopf"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, tranh cắt dán đặc trưng của Leo Lionni"
+    }
+  ],
+  "aboutText": "Sách bồi của Leo Lionni, tác giả Frederick và Swimmy. Hai chú chuột nhỏ mời bé đoán xem các đồ vật quen thuộc là gì. Tranh cắt dán đơn giản, rõ nét, rất hợp cho bé nhỏ tập gọi tên đồ vật.",
+  "hook": "Từ điện thoại đến mắt kính, có biết bao đồ vật thú vị quanh ta. Hai chú chuột nhỏ hỏi bé: \"Can you guess what these things are?\"",
+  "story": "Không có cốt truyện dài. Hai chú chuột của Leo Lionni xuất hiện trên mỗi trang cùng một đồ vật quen thuộc. Bé nhìn hình và đoán tên đồ vật, mẹ hỏi \"What is it?\" và cùng bé gọi tên bằng tiếng Anh.",
+  "gives": [
+    "First words: Học tên đồ vật quen thuộc trong nhà.",
+    "Guessing game: Rèn quan sát và suy luận qua trò đoán hình.",
+    "Q&A practice: Luyện mẫu câu \"What is it? It's a…\".",
+    "Sturdy board book: Sách bồi cứng, bé nhỏ tự lật trang an toàn.",
+    "Collage art: Tranh cắt dán đơn giản của Leo Lionni."
+  ],
+  "keywords": [
+    {
+      "word": "what",
+      "ipa": "/wʌt/",
+      "vi": "cái gì"
+    },
+    {
+      "word": "mouse",
+      "ipa": "/maʊs/",
+      "vi": "con chuột"
+    },
+    {
+      "word": "cheese",
+      "ipa": "/tʃiːz/",
+      "vi": "phô mai"
+    },
+    {
+      "word": "guess",
+      "ipa": "/ɡes/",
+      "vi": "đoán"
+    },
+    {
+      "word": "phone",
+      "ipa": "/foʊn/",
+      "vi": "điện thoại"
+    },
+    {
+      "word": "glasses",
+      "ipa": "/ˈɡlæs.ɪz/",
+      "vi": "mắt kính"
+    },
+    {
+      "word": "ball",
+      "ipa": "/bɑːl/",
+      "vi": "quả bóng"
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "vi": "cái cốc"
+    }
+  ],
+  "sound": "Tập trung vào âm /w/ trong “what” và “where”: what /wʌt/, where /wer/. Mẹ hướng dẫn bé chu tròn môi rồi mở nhanh, không đọc thành “oát” hay “quát”. Mẹ đọc chậm rồi đọc lại trong câu: “What is it?” /wʌt ɪz ɪt/ (Đây là cái gì?)",
+  "questions": [
+    {
+      "en": "What is it?",
+      "ipa": "/wʌt ɪz ɪt/",
+      "vi": "Đây là cái gì?"
+    },
+    {
+      "en": "Where is the mouse?",
+      "ipa": "/wer ɪz ðə maʊs/",
+      "vi": "Chú chuột ở đâu?"
+    },
+    {
+      "en": "Do mice like cheese?",
+      "ipa": "/duː maɪs laɪk tʃiːz/",
+      "vi": "Chuột có thích phô mai không?"
+    },
+    {
+      "en": "Can you guess?",
+      "ipa": "/kæn juː ɡes/",
+      "vi": "Con đoán được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ hình, gọi tên đồ vật thật chậm và để bé chạm vào tranh."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé tự đoán và trả lời \"It's a…\", sau đó đi tìm đồ vật thật trong nhà."
+    }
+  ],
+  "activities": [
+    "Chơi \"Mystery bag\": cho đồ vật vào túi, bé sờ và đoán \"It's a…\".",
+    "Đi tìm đồ vật thật giống trong sách và đặt cạnh trang sách.",
+    "Vẽ chú chuột nhỏ và một miếng phô mai, nói \"The mouse likes cheese\"."
+  ]
+}

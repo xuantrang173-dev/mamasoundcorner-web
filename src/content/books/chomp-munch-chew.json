@@ -1,0 +1,145 @@
+{
+  "title": "Chomp! Munch! Chew!",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0130",
+  "series": "Wonderwise",
+  "images": [
+    "/img/library/ML-0130/1.webp",
+    "/img/library/ML-0130/2.webp",
+    "/img/library/ML-0130/3.webp",
+    "/img/library/ML-0130/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Động vật",
+    "Khoa học",
+    "Ăn uống"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Karen Wallace"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Ross Collins"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Franklin Watts"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Wonderwise, sách khoa học dạng truyện"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ ngang, cuối sách có phần gợi ý hoạt động cho bố mẹ"
+    }
+  ],
+  "aboutText": "Sách khoa học vui nhộn về cách các loài vật ăn: gặm, nhai, mổ, nuốt. Chữ to, nhiều từ tượng thanh như chomp, munch, nibble, snap, đọc to rất vui. Cuối sách có trang gợi ý hoạt động cho bố mẹ.",
+  "hook": "Chomp! Munch! Chew! Con vật nào cũng phải ăn, nhưng mỗi con ăn một kiểu. Cá mập đớp, thỏ gặm, chim mổ… Bé sẽ cười thích thú khi đọc to những âm thanh ngộ nghĩnh này.",
+  "story": "Sách đi qua nhiều loài vật: gấu trúc nhai tre, vẹt bóc hạt, cá mập đớp mồi, hải cẩu nuốt cá, hươu gặm lá. Mỗi con vật có răng, mỏ hoặc lưỡi phù hợp với thức ăn của mình. Cuối sách bé thấy con người cũng có cách ăn riêng.",
+  "gives": [
+    "Sound words: Học từ tượng thanh chomp, munch, nibble, snap, crunch.",
+    "Animal science: Hiểu răng và mỏ của con vật phù hợp với thức ăn.",
+    "Food vocabulary: Học từ leaf, seed, fish, bamboo.",
+    "Read-aloud fun: Chữ to, nhịp vui, bé dễ đọc theo.",
+    "Parent notes: Trang cuối có gợi ý hoạt động mở rộng cho bố mẹ."
+  ],
+  "keywords": [
+    {
+      "word": "chomp",
+      "ipa": "/tʃɑːmp/",
+      "vi": "đớp"
+    },
+    {
+      "word": "munch",
+      "ipa": "/mʌntʃ/",
+      "vi": "nhai nhóp nhép"
+    },
+    {
+      "word": "chew",
+      "ipa": "/tʃuː/",
+      "vi": "nhai"
+    },
+    {
+      "word": "nibble",
+      "ipa": "/ˈnɪb.əl/",
+      "vi": "gặm từng chút"
+    },
+    {
+      "word": "teeth",
+      "ipa": "/tiːθ/",
+      "vi": "răng"
+    },
+    {
+      "word": "beak",
+      "ipa": "/biːk/",
+      "vi": "cái mỏ"
+    },
+    {
+      "word": "eat",
+      "ipa": "/iːt/",
+      "vi": "ăn"
+    },
+    {
+      "word": "food",
+      "ipa": "/fuːd/",
+      "vi": "thức ăn"
+    }
+  ],
+  "sound": "Tập trung vào âm /tʃ/ trong “chomp” và “munch”: chomp /tʃɑːmp/, munch /mʌntʃ/. Mẹ hướng dẫn bé chu môi, đặt đầu lưỡi sau răng trên, bật “t” rồi chuyển ngay sang “sh”, nghe như “ch” bật mạnh hơi. Mẹ đọc chậm rồi đọc lại trong câu: “Munch, munch! I chew my food.” /mʌntʃ mʌntʃ aɪ tʃuː maɪ fuːd/ (Nhóp nhép! Con nhai thức ăn.)",
+  "questions": [
+    {
+      "en": "What does the panda eat?",
+      "ipa": "/wʌt dʌz ðə ˈpæn.də iːt/",
+      "vi": "Gấu trúc ăn gì?"
+    },
+    {
+      "en": "Does a bird have teeth?",
+      "ipa": "/dʌz ə bɝːd hæv tiːθ/",
+      "vi": "Chim có răng không?"
+    },
+    {
+      "en": "How does a shark eat?",
+      "ipa": "/haʊ dʌz ə ʃɑːrk iːt/",
+      "vi": "Cá mập ăn như thế nào?"
+    },
+    {
+      "en": "What do you like to munch?",
+      "ipa": "/wʌt duː juː laɪk tuː mʌntʃ/",
+      "vi": "Con thích nhai món gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc to, nhấn mạnh từ tượng thanh, bé bắt chước động tác ăn của con vật."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc chữ to trên trang, rồi nối con vật với thức ăn của nó."
+    }
+  ],
+  "activities": [
+    "Giờ ăn nhẹ: mỗi lần cắn táo hay bánh, bé nói \"crunch\", \"munch\" hay \"nibble\".",
+    "Làm thẻ ghép đôi con vật và thức ăn: panda với bamboo, rabbit với carrot.",
+    "Soi gương xem răng của con và đếm bằng tiếng Anh."
+  ]
+}

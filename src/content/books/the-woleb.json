@@ -1,0 +1,139 @@
+{
+  "title": "The Woleb",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Cuối sách có trang trò chơi và sticker.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0139",
+  "series": "",
+  "images": [
+    "/img/library/ML-0139/1.webp",
+    "/img/library/ML-0139/2.webp",
+    "/img/library/ML-0139/3.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Sinh vật kỳ lạ",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Tom Fletcher"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Shane Devries"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Puffin"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, truyện ngắn có tranh màu, kèm trò chơi và sticker"
+    }
+  ],
+  "aboutText": "Truyện ngắn vui nhộn của Tom Fletcher, tác giả loạt The Christmasaurus, với tranh màu sinh động của Shane Devries. Chữ vừa phải, chương ngắn, hợp cho bé bắt đầu tự đọc truyện dài hơn. Cuối sách có phần trò chơi và sticker.",
+  "hook": "Có những sinh vật kỳ lạ sống ngay dưới chân chúng ta! Một cuộc phiêu lưu dưới lòng đất đầy tiếng cười đang chờ các bạn nhỏ trong cuốn sách này.",
+  "story": "Các bạn nhỏ vô tình bị cuốn vào một chuyến phiêu lưu sâu xuống dưới lòng đất. Ở đó các bạn gặp những sinh vật kỳ lạ, bộ xương khủng long và những tình huống dở khóc dở cười. Câu chuyện kết thúc bằng tình bạn bất ngờ giữa con người và sinh vật lạ.",
+  "gives": [
+    "Early chapter book: Bước chuyển từ sách tranh sang truyện chữ.",
+    "Humour: Giọng văn hài hước, bé cười khi đọc.",
+    "Adventure vocabulary: Học underground, creature, dinosaur, deep.",
+    "Activities: Trang trò chơi và sticker giúp bé ôn lại truyện.",
+    "Famous author: Làm quen với tác giả thiếu nhi nổi tiếng của Anh."
+  ],
+  "keywords": [
+    {
+      "word": "creature",
+      "ipa": "/ˈkriː.tʃɚ/",
+      "vi": "sinh vật"
+    },
+    {
+      "word": "underground",
+      "ipa": "/ˈʌn.dɚ.ɡraʊnd/",
+      "vi": "dưới lòng đất"
+    },
+    {
+      "word": "deep",
+      "ipa": "/diːp/",
+      "vi": "sâu"
+    },
+    {
+      "word": "dinosaur",
+      "ipa": "/ˈdaɪ.nə.sɔːr/",
+      "vi": "khủng long"
+    },
+    {
+      "word": "bone",
+      "ipa": "/boʊn/",
+      "vi": "xương"
+    },
+    {
+      "word": "scared",
+      "ipa": "/skerd/",
+      "vi": "sợ hãi"
+    },
+    {
+      "word": "down",
+      "ipa": "/daʊn/",
+      "vi": "xuống"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    }
+  ],
+  "sound": "Tập trung vào âm /ð/ trong “the” và “they”: the /ðə/, they /ðeɪ/. Mẹ hướng dẫn bé đặt đầu lưỡi nhẹ giữa hai hàm răng, thổi hơi ra và rung cổ họng, không đọc thành “d” hay “z”. Mẹ đọc chậm rồi đọc lại trong câu: “They went down, down, down.” /ðeɪ went daʊn daʊn daʊn/ (Họ đi xuống, xuống mãi.)",
+  "questions": [
+    {
+      "en": "Where did they go?",
+      "ipa": "/wer dɪd ðeɪ ɡoʊ/",
+      "vi": "Các bạn đã đi đâu?"
+    },
+    {
+      "en": "What did they find underground?",
+      "ipa": "/wʌt dɪd ðeɪ faɪnd ˈʌn.dɚ.ɡraʊnd/",
+      "vi": "Các bạn tìm thấy gì dưới lòng đất?"
+    },
+    {
+      "en": "Were they scared?",
+      "ipa": "/wɝː ðeɪ skerd/",
+      "vi": "Các bạn có sợ không?"
+    },
+    {
+      "en": "What would you name a creature?",
+      "ipa": "/wʌt wʊd juː neɪm ə ˈkriː.tʃɚ/",
+      "vi": "Con sẽ đặt tên sinh vật lạ là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc cùng con mỗi tối vài trang, dừng ở tranh để hỏi đáp."
+    },
+    {
+      "age": "8–9 tuổi",
+      "how": "Con tự đọc, làm phần trò chơi cuối sách và kể lại đoạn con thích nhất."
+    }
+  ],
+  "activities": [
+    "Dùng trang sticker cuối sách để kể lại câu chuyện bằng tiếng Anh.",
+    "Vẽ sinh vật kỳ lạ của riêng con và mô tả: \"It has… It likes…\"",
+    "Làm \"đường hầm\" bằng gối chăn và chơi trò thám hiểm dưới lòng đất."
+  ]
+}

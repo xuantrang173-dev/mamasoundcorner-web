@@ -1,0 +1,135 @@
+{
+  "title": "Playskool: Beginning Colors",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau có chữ viết tay của chủ cũ.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0158",
+  "series": "Playskool Beginning Board Books",
+  "images": [
+    "/img/library/ML-0158/1.webp",
+    "/img/library/ML-0158/2.webp",
+    "/img/library/ML-0158/3.webp",
+    "/img/library/ML-0158/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Màu sắc",
+    "Nhận biết"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Playskool (Hasbro)"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Beginning Board Books"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng góc bo tròn, tranh màu tươi"
+    }
+  ],
+  "aboutText": "Sách bồi học màu sắc với các nhân vật thú dễ thương. Mỗi trang giới thiệu một màu qua một cảnh vật quen thuộc và một câu hỏi để bé tìm đồ vật cùng màu trong tranh. Góc bo tròn an toàn cho bé nhỏ.",
+  "hook": "Quả táo màu gì? Ngôi nhà màu gì? Cùng các bạn thú Playskool học màu sắc và chơi trò tìm đồ vật trong mỗi bức tranh.",
+  "story": "Mỗi trang là một màu: mèo Kitty có quả táo màu đỏ, ngôi nhà của Digger màu vàng, hộp cát màu cam, rùa Tubby màu xanh lá. Mỗi trang có câu hỏi để bé tìm đồ vật cùng màu trong tranh.",
+  "gives": [
+    "Colour words: Học red, yellow, orange, green, blue.",
+    "Search and find: Tìm đồ vật cùng màu, rèn quan sát.",
+    "Question practice: Mẫu câu \"What color is…?\" và \"Can you find…?\".",
+    "Rounded corners: Sách bồi bo góc an toàn cho bé nhỏ.",
+    "Bright pictures: Tranh màu tươi thu hút bé."
+  ],
+  "keywords": [
+    {
+      "word": "red",
+      "ipa": "/red/",
+      "vi": "màu đỏ"
+    },
+    {
+      "word": "yellow",
+      "ipa": "/ˈjel.oʊ/",
+      "vi": "màu vàng"
+    },
+    {
+      "word": "orange",
+      "ipa": "/ˈɔːr.ɪndʒ/",
+      "vi": "màu cam"
+    },
+    {
+      "word": "green",
+      "ipa": "/ɡriːn/",
+      "vi": "màu xanh lá"
+    },
+    {
+      "word": "blue",
+      "ipa": "/bluː/",
+      "vi": "màu xanh dương"
+    },
+    {
+      "word": "apple",
+      "ipa": "/ˈæp.əl/",
+      "vi": "quả táo"
+    },
+    {
+      "word": "house",
+      "ipa": "/haʊs/",
+      "vi": "ngôi nhà"
+    },
+    {
+      "word": "turtle",
+      "ipa": "/ˈtɝː.t̬əl/",
+      "vi": "con rùa"
+    }
+  ],
+  "sound": "Tập trung vào âm /j/ trong “yellow” và “yes”: yellow /ˈjel.oʊ/, yes /jes/. Mẹ hướng dẫn bé nâng thân lưỡi gần vòm miệng như bắt đầu chữ “i” rồi trượt nhanh sang nguyên âm sau, không đọc thành “dê-lô”. Mẹ đọc chậm rồi đọc lại trong câu: “The house is yellow.” /ðə haʊs ɪz ˈjel.oʊ/ (Ngôi nhà màu vàng.)",
+  "questions": [
+    {
+      "en": "What color is the apple?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ði ˈæp.əl/",
+      "vi": "Quả táo màu gì?"
+    },
+    {
+      "en": "Can you find something red?",
+      "ipa": "/kæn juː faɪnd ˈsʌm.θɪŋ red/",
+      "vi": "Con tìm được thứ gì màu đỏ không?"
+    },
+    {
+      "en": "Is the turtle green?",
+      "ipa": "/ɪz ðə ˈtɝː.t̬əl ɡriːn/",
+      "vi": "Con rùa có màu xanh lá không?"
+    },
+    {
+      "en": "What is your favorite color?",
+      "ipa": "/wʌt ɪz jɔːr ˈfeɪ.vɚ.ɪt ˈkʌl.ɚ/",
+      "vi": "Màu con thích nhất là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ tranh và nói tên màu thật chậm, lặp lại nhiều lần."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé trả lời câu hỏi trong sách và tìm đồ vật cùng màu trong nhà."
+    }
+  ],
+  "activities": [
+    "Chơi \"Color hunt\": tìm đồ vật theo màu mẹ gọi.",
+    "Phân loại đồ chơi, bút màu theo từng màu và nói tên.",
+    "Tô màu một bức tranh đơn giản theo đúng màu trong sách."
+  ]
+}

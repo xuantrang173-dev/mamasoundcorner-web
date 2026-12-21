@@ -1,0 +1,143 @@
+{
+  "title": "The Princess and the Tree",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0145",
+  "series": "Seriously Silly Colour",
+  "images": [
+    "/img/library/ML-0145/1.webp",
+    "/img/library/ML-0145/2.webp",
+    "/img/library/ML-0145/3.webp",
+    "/img/library/ML-0145/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Cổ tích hài hước",
+    "Hoàng tử, công chúa"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Laurence Anholt"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Arthur Robins"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Orchard Books"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Seriously Silly Colour"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, tranh màu vui nhộn, chữ to"
+    }
+  ],
+  "aboutText": "Một truyện trong bộ Seriously Silly, chuyên kể lại cổ tích theo kiểu ngớ ngẩn, hài hước. Chữ to, tranh hí hoạ đầy màu sắc, câu văn giàu nhịp điệu, giúp bé bắt đầu tự đọc truyện dài hơn mà vẫn thích thú.",
+  "hook": "Ngày xửa ngày xưa có một hoàng tử nghịch ngợm. Cậu và người bạn Silly Willy lúc nào cũng gây ồn ào khủng khiếp. Liệu có nàng công chúa nào chịu cưới cậu không?",
+  "story": "Hoàng tử và anh hề Silly Willy suốt ngày đập phá, la hét khắp lâu đài. Đến tuổi lấy vợ, hàng dài công chúa xếp hàng ứng tuyển nhưng ai cũng chạy mất vì quá ồn. Câu chuyện xoay quanh một cái cây và một nàng công chúa đặc biệt, kết thúc theo kiểu bất ngờ và hài hước của bộ Seriously Silly.",
+  "gives": [
+    "Funny fairy tale: Cổ tích được kể lại hài hước, bé cười khi đọc.",
+    "Sound words: Học bang, crash, clang, pow.",
+    "Early reader: Chữ to, đoạn ngắn, giúp bé tự đọc.",
+    "Character traits: Học từ naughty, noisy, silly.",
+    "Creative thinking: Khuyến khích bé nghĩ cái kết khác cho truyện cổ."
+  ],
+  "keywords": [
+    {
+      "word": "prince",
+      "ipa": "/prɪns/",
+      "vi": "hoàng tử"
+    },
+    {
+      "word": "princess",
+      "ipa": "/ˈprɪn.ses/",
+      "vi": "công chúa"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    },
+    {
+      "word": "naughty",
+      "ipa": "/ˈnɑː.t̬i/",
+      "vi": "nghịch ngợm"
+    },
+    {
+      "word": "noisy",
+      "ipa": "/ˈnɔɪ.zi/",
+      "vi": "ồn ào"
+    },
+    {
+      "word": "castle",
+      "ipa": "/ˈkæs.əl/",
+      "vi": "lâu đài"
+    },
+    {
+      "word": "queue",
+      "ipa": "/kjuː/",
+      "vi": "hàng người"
+    },
+    {
+      "word": "marry",
+      "ipa": "/ˈmer.i/",
+      "vi": "kết hôn"
+    }
+  ],
+  "sound": "Tập trung vào cụm /pr/ trong “prince” và “princess”: prince /prɪns/, princess /ˈprɪn.ses/. Mẹ hướng dẫn bé mím môi bật “p”, rồi ngay lập tức cong lưỡi ra “r”, đọc liền một hơi, không thành “pơ-rin”. Mẹ đọc chậm rồi đọc lại trong câu: “The prince is very noisy.” /ðə prɪns ɪz ˈver.i ˈnɔɪ.zi/ (Hoàng tử rất ồn ào.)",
+  "questions": [
+    {
+      "en": "Is the prince quiet or noisy?",
+      "ipa": "/ɪz ðə prɪns ˈkwaɪ.ət ɔːr ˈnɔɪ.zi/",
+      "vi": "Hoàng tử yên lặng hay ồn ào?"
+    },
+    {
+      "en": "Who is Silly Willy?",
+      "ipa": "/huː ɪz ˈsɪl.i ˈwɪl.i/",
+      "vi": "Silly Willy là ai?"
+    },
+    {
+      "en": "Why did the princesses run away?",
+      "ipa": "/waɪ dɪd ðə ˈprɪn.ses.ɪz rʌn əˈweɪ/",
+      "vi": "Vì sao các công chúa bỏ chạy?"
+    },
+    {
+      "en": "What sound does a drum make?",
+      "ipa": "/wʌt saʊnd dʌz ə drʌm meɪk/",
+      "vi": "Cái trống kêu thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc cùng con, mỗi người một trang, đọc to các từ tượng thanh thật vui."
+    },
+    {
+      "age": "8–9 tuổi",
+      "how": "Con tự đọc cả truyện và viết một cái kết mới bằng 3–4 câu tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Làm ban nhạc \"Bang! Crash! Clang!\" bằng nồi, thìa và đọc to từ tượng thanh.",
+    "Vẽ hàng công chúa xếp hàng và đếm bằng tiếng Anh.",
+    "Đóng kịch hoàng tử và Silly Willy, rồi thử nói nhỏ \"Shh, be quiet!\""
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "title": "My Little Pony: Activity Fun",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0142",
+  "series": "My Little Pony",
+  "images": [
+    "/img/library/ML-0142/1.webp",
+    "/img/library/ML-0142/2.webp",
+    "/img/library/ML-0142/3.webp",
+    "/img/library/ML-0142/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Sách hoạt động",
+    "Ngựa Pony",
+    "Trò chơi trí tuệ"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "My Little Pony, Hasbro"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Centum Books"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách hoạt động bìa mềm: mê cung, ghép đôi, giải mật mã, tô màu"
+    }
+  ],
+  "aboutText": "Sách hoạt động với các nhân vật My Little Pony thế hệ mới. Mỗi trang là một trò chơi: tìm đường trong mê cung, ghép đôi hình giống nhau, giải mật thư bằng số, tô màu. Bé vừa chơi vừa làm quen với chỉ dẫn tiếng Anh đơn giản.",
+  "hook": "Cùng Sunny, Izzy, Pipp và các bạn Pony bước vào thế giới trò chơi! Mê cung, giải mật mã, tìm điểm giống nhau… mỗi trang là một thử thách nhỏ đầy màu sắc.",
+  "story": "Đây là sách hoạt động, không có cốt truyện liền mạch. Mỗi trang có một thử thách gắn với các nhân vật Pony: giúp Pony tìm đường, tìm hai hình giống nhau, dùng bảng mã số để giải câu bí mật, đếm và tô màu.",
+  "gives": [
+    "Puzzles: Rèn tư duy qua mê cung, ghép đôi, giải mật mã.",
+    "Following instructions: Đọc và làm theo chỉ dẫn tiếng Anh ngắn.",
+    "Fine motor: Luyện cầm bút khi tô, nối, vẽ đường.",
+    "Focus: Mỗi trò chơi ngắn giúp bé tập trung.",
+    "Favourite characters: Nhân vật Pony khiến bé thích thú."
+  ],
+  "keywords": [
+    {
+      "word": "pony",
+      "ipa": "/ˈpoʊ.ni/",
+      "vi": "ngựa pony"
+    },
+    {
+      "word": "maze",
+      "ipa": "/meɪz/",
+      "vi": "mê cung"
+    },
+    {
+      "word": "match",
+      "ipa": "/mætʃ/",
+      "vi": "ghép đôi"
+    },
+    {
+      "word": "find",
+      "ipa": "/faɪnd/",
+      "vi": "tìm"
+    },
+    {
+      "word": "secret",
+      "ipa": "/ˈsiː.krət/",
+      "vi": "bí mật"
+    },
+    {
+      "word": "message",
+      "ipa": "/ˈmes.ɪdʒ/",
+      "vi": "tin nhắn"
+    },
+    {
+      "word": "color",
+      "ipa": "/ˈkʌl.ɚ/",
+      "vi": "tô màu"
+    },
+    {
+      "word": "star",
+      "ipa": "/stɑːr/",
+      "vi": "ngôi sao"
+    }
+  ],
+  "sound": "Tập trung vào âm /eɪ/ trong “maze” và “play”: maze /meɪz/, play /pleɪ/. Mẹ hướng dẫn bé bắt đầu bằng “ê” rồi trượt nhẹ sang “i”, miệng hơi kéo ngang, nghe như “ây”. Mẹ đọc chậm rồi đọc lại trong câu: “Let's play the maze game!” /lets pleɪ ðə meɪz ɡeɪm/ (Mình chơi trò mê cung nhé!)",
+  "questions": [
+    {
+      "en": "Can you find the way out?",
+      "ipa": "/kæn juː faɪnd ðə weɪ aʊt/",
+      "vi": "Con tìm được đường ra không?"
+    },
+    {
+      "en": "Which two are the same?",
+      "ipa": "/wɪtʃ tuː ɑːr ðə seɪm/",
+      "vi": "Hai hình nào giống nhau?"
+    },
+    {
+      "en": "What is the secret message?",
+      "ipa": "/wʌt ɪz ðə ˈsiː.krət ˈmes.ɪdʒ/",
+      "vi": "Câu bí mật là gì?"
+    },
+    {
+      "en": "Which pony do you like?",
+      "ipa": "/wɪtʃ ˈpoʊ.ni duː juː laɪk/",
+      "vi": "Con thích Pony nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chỉ dẫn, làm mẫu một nửa rồi để bé hoàn thành, khen bằng tiếng Anh \"Well done!\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc chỉ dẫn và làm bài, rồi tự tạo một câu mật mã cho mẹ giải."
+    }
+  ],
+  "activities": [
+    "Tự vẽ mê cung đơn giản cho bạn hoặc mẹ giải.",
+    "Tạo bảng mật mã chữ cái bằng số và viết \"I love you\" cho mẹ.",
+    "Chơi \"Find a match\" với tất đôi hoặc thẻ hình trong nhà."
+  ]
+}

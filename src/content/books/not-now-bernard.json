@@ -1,0 +1,141 @@
+{
+  "title": "Not Now, Bernard",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0138",
+  "series": "Mini Treasures",
+  "images": [
+    "/img/library/ML-0138/1.webp",
+    "/img/library/ML-0138/2.webp",
+    "/img/library/ML-0138/3.webp",
+    "/img/library/ML-0138/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Gia đình",
+    "Quái vật",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "David McKee"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Red Fox"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Mini Treasures, khổ nhỏ"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ nhỏ, tranh màu"
+    }
+  ],
+  "aboutText": "Sách tranh kinh điển của David McKee, tác giả Elmer. Câu ngắn, lặp lại \"Not now, Bernard\" rất dễ nhớ. Truyện hài hước theo kiểu bất ngờ, đồng thời nhắc bố mẹ dành thời gian lắng nghe con.",
+  "hook": "\"Not now, Bernard!\" là câu bố mẹ Bernard luôn nói. Kể cả khi Bernard báo có một con quái vật ngoài vườn sắp ăn thịt cậu! Chuyện gì sẽ xảy ra tiếp theo?",
+  "story": "Bernard muốn nói chuyện với bố mẹ nhưng ai cũng bận và chỉ đáp \"Not now, Bernard\". Cậu ra vườn gặp một con quái vật, và quái vật ăn mất Bernard. Quái vật vào nhà, cắn, gầm gừ, nhưng bố mẹ vẫn không để ý và vẫn nói \"Not now\". Cái kết bất ngờ khiến cả bé lẫn bố mẹ bật cười rồi suy ngẫm.",
+  "gives": [
+    "Repetitive phrase: Câu lặp lại giúp bé nhớ và đọc theo.",
+    "Humour: Cái kết bất ngờ, hài hước kiểu Anh.",
+    "Everyday words: Học hello, not now, garden, bed.",
+    "Family reflection: Nhắc bố mẹ lắng nghe con nhiều hơn.",
+    "Pocket size: Khổ nhỏ, bé dễ cầm, mang theo."
+  ],
+  "keywords": [
+    {
+      "word": "monster",
+      "ipa": "/ˈmɑːn.stɚ/",
+      "vi": "quái vật"
+    },
+    {
+      "word": "garden",
+      "ipa": "/ˈɡɑːr.dən/",
+      "vi": "khu vườn"
+    },
+    {
+      "word": "hello",
+      "ipa": "/heˈloʊ/",
+      "vi": "xin chào"
+    },
+    {
+      "word": "now",
+      "ipa": "/naʊ/",
+      "vi": "bây giờ"
+    },
+    {
+      "word": "eat",
+      "ipa": "/iːt/",
+      "vi": "ăn"
+    },
+    {
+      "word": "bite",
+      "ipa": "/baɪt/",
+      "vi": "cắn"
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "vi": "giường"
+    },
+    {
+      "word": "roar",
+      "ipa": "/rɔːr/",
+      "vi": "gầm"
+    }
+  ],
+  "sound": "Tập trung vào âm /h/ trong “hello” và “here”: hello /heˈloʊ/, here /hɪr/. Mẹ hướng dẫn bé mở miệng và thở hơi nhẹ ra từ cổ họng như hà hơi vào kính, không đọc thành “kh”. Mẹ đọc chậm rồi đọc lại trong câu: “Hello, Dad!” /heˈloʊ dæd/ (Con chào bố!)",
+  "questions": [
+    {
+      "en": "What do Mum and Dad always say?",
+      "ipa": "/wʌt duː mʌm ænd dæd ˈɑːl.weɪz seɪ/",
+      "vi": "Bố mẹ luôn nói câu gì?"
+    },
+    {
+      "en": "Where is the monster?",
+      "ipa": "/wer ɪz ðə ˈmɑːn.stɚ/",
+      "vi": "Con quái vật ở đâu?"
+    },
+    {
+      "en": "Is the monster scary?",
+      "ipa": "/ɪz ðə ˈmɑːn.stɚ ˈsker.i/",
+      "vi": "Quái vật có đáng sợ không?"
+    },
+    {
+      "en": "What should Mum and Dad do?",
+      "ipa": "/wʌt ʃʊd mʌm ænd dæd duː/",
+      "vi": "Bố mẹ nên làm gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé đọc theo câu \"Not now, Bernard\" mỗi lần xuất hiện."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cả truyện, rồi nghĩ một cái kết khác và kể bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Đóng vai: bé là Bernard nói \"Hello, Mum!\", mẹ trả lời đúng như trong truyện, rồi đổi vai.",
+    "Vẽ con quái vật của riêng con và đặt tên cho nó.",
+    "Cả nhà dành 10 phút \"Yes now!\" mỗi tối để nghe bé kể chuyện."
+  ]
+}

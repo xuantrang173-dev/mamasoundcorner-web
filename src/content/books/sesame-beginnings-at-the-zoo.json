@@ -1,0 +1,134 @@
+{
+  "title": "At the Zoo (Sesame Beginnings)",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0152",
+  "series": "Sesame Beginnings",
+  "images": [
+    "/img/library/ML-0152/1.webp",
+    "/img/library/ML-0152/2.webp",
+    "/img/library/ML-0152/3.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Sở thú",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Thương hiệu",
+      "value": "Sesame Street, Sesame Beginnings"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Bendon"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt hình, có trang gợi ý cho bố mẹ ở bìa sau"
+    }
+  ],
+  "aboutText": "Sách bồi cắt hình với Elmo, Cookie Monster, Big Bird và các bạn Sesame lúc nhỏ đi sở thú. Câu ngắn miêu tả từng con vật, tranh màu tươi, giúp bé nhỏ học tên con vật và từ miêu tả đơn giản.",
+  "hook": "Ở sở thú có bao nhiêu là con vật! Elmo và các bạn sẽ dẫn bé đi xem voi, khỉ, gấu và nhiều bạn khác. Cùng đi nào!",
+  "story": "Elmo và các bạn Sesame cùng đi sở thú. Mỗi trang các bạn gặp một con vật và miêu tả nó: voi có vòi đung đưa và đôi tai to, khỉ leo trèo, gấu to lớn. Cuối chuyến đi, các bạn vui vẻ chào tạm biệt sở thú.",
+  "gives": [
+    "Zoo animals: Học elephant, monkey, bear, giraffe.",
+    "Describing words: Học big, floppy, long.",
+    "Favourite characters: Các bạn Sesame giúp bé hứng thú.",
+    "Parent tips: Bìa sau có gợi ý trò chuyện cùng con.",
+    "Shaped board book: Sách bồi cắt hình, bền, an toàn."
+  ],
+  "keywords": [
+    {
+      "word": "zoo",
+      "ipa": "/zuː/",
+      "vi": "sở thú"
+    },
+    {
+      "word": "elephant",
+      "ipa": "/ˈel.ə.fənt/",
+      "vi": "con voi"
+    },
+    {
+      "word": "trunk",
+      "ipa": "/trʌŋk/",
+      "vi": "vòi voi"
+    },
+    {
+      "word": "ears",
+      "ipa": "/ɪrz/",
+      "vi": "đôi tai"
+    },
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋ.ki/",
+      "vi": "con khỉ"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "feet",
+      "ipa": "/fiːt/",
+      "vi": "bàn chân"
+    },
+    {
+      "word": "animals",
+      "ipa": "/ˈæn.ɪ.məlz/",
+      "vi": "động vật"
+    }
+  ],
+  "sound": "Tập trung vào âm /f/ trong “feet” và “floppy”: feet /fiːt/, floppy /ˈflɑː.pi/. Mẹ hướng dẫn bé đặt răng trên chạm nhẹ môi dưới rồi thổi hơi ra, không đọc thành “ph” bằng hai môi. Mẹ đọc chậm rồi đọc lại trong câu: “The elephant has big feet.” /ði ˈel.ə.fənt hæz bɪɡ fiːt/ (Con voi có bàn chân to.)",
+  "questions": [
+    {
+      "en": "What animals are at the zoo?",
+      "ipa": "/wʌt ˈæn.ɪ.məlz ɑːr æt ðə zuː/",
+      "vi": "Ở sở thú có những con vật nào?"
+    },
+    {
+      "en": "What does the elephant have?",
+      "ipa": "/wʌt dʌz ði ˈel.ə.fənt hæv/",
+      "vi": "Con voi có gì?"
+    },
+    {
+      "en": "Where is Elmo?",
+      "ipa": "/wer ɪz ˈel.moʊ/",
+      "vi": "Elmo đâu rồi?"
+    },
+    {
+      "en": "Which animal do you like?",
+      "ipa": "/wɪtʃ ˈæn.ɪ.məl duː juː laɪk/",
+      "vi": "Con thích con vật nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ tranh, gọi tên con vật và bắt chước tiếng kêu."
+    },
+    {
+      "age": "3–4 tuổi",
+      "how": "Bé gọi tên và tả một đặc điểm: \"Big ears!\", \"Long trunk!\"."
+    }
+  ],
+  "activities": [
+    "Đi sở thú hoặc xem ảnh con vật, chỉ và gọi tên bằng tiếng Anh.",
+    "Làm vòi voi bằng ống giấy và đung đưa \"swing left and right\".",
+    "Chơi đoán con vật qua tiếng kêu."
+  ]
+}
