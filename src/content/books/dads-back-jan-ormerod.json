@@ -29,6 +29,9 @@
     "Bố và con",
     "Đời sống hằng ngày"
   ],
+  "needs": [
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

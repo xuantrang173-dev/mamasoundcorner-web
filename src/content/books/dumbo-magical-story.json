@@ -32,6 +32,9 @@
     "Động vật",
     "Gia đình"
   ],
+  "needs": [
+    "Nhân vật con mê"
+  ],
   "about": [
     {
       "label": "Bộ sách",

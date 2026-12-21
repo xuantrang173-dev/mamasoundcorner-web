@@ -29,6 +29,10 @@
     "Biển",
     "Giờ đi ngủ"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả",

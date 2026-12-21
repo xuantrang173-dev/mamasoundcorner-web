@@ -27,6 +27,11 @@
     "Giờ đi ngủ",
     "Sesame Street"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Nhân vật con mê",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Bộ sách",

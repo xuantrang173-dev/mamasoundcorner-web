@@ -29,6 +29,11 @@
     "Vui chơi",
     "Tình bạn"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Con mới làm quen",
+    "Cảm xúc, kỹ năng sống"
+  ],
   "about": [
     {
       "label": "Thương hiệu",

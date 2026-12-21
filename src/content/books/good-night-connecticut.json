@@ -31,6 +31,11 @@
     "Du lịch",
     "Gia đình"
   ],
+  "needs": [
+    "Con mới làm quen",
+    "Đọc trước giờ ngủ",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Tác giả",

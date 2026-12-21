@@ -30,6 +30,9 @@
     "Gia đình",
     "Đồ chơi"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả",

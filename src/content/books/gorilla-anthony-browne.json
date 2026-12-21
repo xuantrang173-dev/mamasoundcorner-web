@@ -29,6 +29,9 @@
     "Động vật",
     "Trí tưởng tượng"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

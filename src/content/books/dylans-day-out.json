@@ -29,6 +29,9 @@
     "Phiêu lưu",
     "Màu đen trắng"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

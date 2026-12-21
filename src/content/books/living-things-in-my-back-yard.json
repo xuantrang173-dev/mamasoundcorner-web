@@ -30,6 +30,9 @@
     "Động vật",
     "Thiên nhiên"
   ],
+  "needs": [
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Tác giả",

@@ -30,6 +30,11 @@
     "Trốn tìm",
     "Rừng xanh"
   ],
+  "needs": [
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Bộ sách",

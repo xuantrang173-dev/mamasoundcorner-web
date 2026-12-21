@@ -28,6 +28,11 @@
     "Màu sắc",
     "Đoán đồ vật"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Thương hiệu",

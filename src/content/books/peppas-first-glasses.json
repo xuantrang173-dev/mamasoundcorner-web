@@ -29,6 +29,10 @@
     "Đi khám mắt",
     "Nhân vật hoạt hình"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

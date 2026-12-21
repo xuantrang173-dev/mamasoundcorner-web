@@ -29,6 +29,10 @@
     "Sáng tạo",
     "Tên lửa"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Tác giả",

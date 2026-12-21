@@ -29,6 +29,11 @@
     "Thói quen",
     "Tình bạn"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Con mới làm quen",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

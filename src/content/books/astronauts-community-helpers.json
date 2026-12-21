@@ -30,6 +30,9 @@
     "Vũ trụ",
     "Khoa học"
   ],
+  "needs": [
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Tác giả",

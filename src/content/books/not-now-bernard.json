@@ -30,6 +30,9 @@
     "Quái vật",
     "Hài hước"
   ],
+  "needs": [
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

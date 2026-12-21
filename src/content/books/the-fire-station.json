@@ -30,6 +30,9 @@
     "Phiêu lưu",
     "Hài hước"
   ],
+  "needs": [
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Tác giả",

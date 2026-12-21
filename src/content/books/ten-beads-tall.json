@@ -30,6 +30,9 @@
     "Đếm số",
     "Kích thước"
   ],
+  "needs": [
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Minh họa",

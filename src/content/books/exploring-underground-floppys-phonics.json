@@ -29,6 +29,10 @@
     "Dưới lòng đất",
     "Ngữ âm"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Tác giả",

@@ -29,6 +29,11 @@
     "Biển",
     "Động vật có vỏ"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con tập tự đọc",
+    "Nhân vật con mê"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

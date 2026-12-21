@@ -30,6 +30,11 @@
     "Động vật",
     "Sinh nhật"
   ],
+  "needs": [
+    "Con mới làm quen",
+    "Đọc trước giờ ngủ",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Tác giả",

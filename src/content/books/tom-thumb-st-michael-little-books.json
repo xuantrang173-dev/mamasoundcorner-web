@@ -29,6 +29,9 @@
     "Cổ tích",
     "Phép thuật"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

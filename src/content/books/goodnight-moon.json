@@ -29,6 +29,11 @@
     "Vần điệu",
     "Đồ vật trong nhà"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con mới làm quen",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Tác giả",

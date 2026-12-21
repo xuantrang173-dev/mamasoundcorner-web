@@ -28,6 +28,9 @@
     "Vương quốc Anh",
     "Kiến thức"
   ],
+  "needs": [
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

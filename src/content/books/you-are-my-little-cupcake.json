@@ -30,6 +30,11 @@
     "Gia đình",
     "Giờ đi ngủ"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con mới làm quen",
+    "Cảm xúc, kỹ năng sống"
+  ],
   "about": [
     {
       "label": "Tác giả",
