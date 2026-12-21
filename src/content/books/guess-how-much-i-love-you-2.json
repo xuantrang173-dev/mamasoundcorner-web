@@ -2,7 +2,9 @@
   "title": "Guess How Much I Love You",
   "photos": [],
   "price": 30000,
+  "oldPrice": 45000,
   "qty": 1,
+  "held": false,
   "condition": "kha",
   "conditionNote": "Sách board book đã qua sử dụng; bìa có chỗ bong/tróc và trầy xước, giấy có dấu ngả vàng và một vài vết bẩn; phần gáy/khớp nối có dấu hao mòn. Chữ và hình ảnh bên trong vẫn đọc/quan sát được.",
   "type": "Bồi cứng",
@@ -29,6 +31,7 @@
     "Gia đình",
     "Giờ đi ngủ"
   ],
+  "needs": [],
   "about": [
     {
       "label": "Tác giả",
