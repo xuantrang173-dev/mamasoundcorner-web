@@ -2,7 +2,7 @@
   "title": "Cake Bake",
   "photos": [],
   "price": 10000,
-  "qty": 1,
+  "qty": 0,
   "condition": "tot",
   "conditionNote": "Sách mỏng đóng ghim, ruột sạch, đủ trang.",
   "type": "Bìa mềm",
@@ -148,5 +148,6 @@
     "Xếp \"bánh tầng\" bằng hộp hoặc khối gỗ, mỗi tầng con nói \"I set it on top!\".",
     "Cùng con làm một chiếc bánh đơn giản và dùng các từ bake, make, take khi làm.",
     "Chơi \"magic e\": viết từ cap, tap, mad lên giấy, con thêm chữ e vào cuối và đọc từ mới."
-  ]
+  ],
+  "held": false
 }

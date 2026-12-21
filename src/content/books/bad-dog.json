@@ -2,7 +2,7 @@
   "title": "Bad Dog!",
   "photos": [],
   "price": 15000,
-  "qty": 1,
+  "qty": 0,
   "condition": "tot",
   "conditionNote": "Ruột sạch, đủ trang; bìa trước có dán một nhãn tên đã bôi đen.",
   "type": "Bìa mềm",
@@ -154,5 +154,6 @@
     "Làm \"hộp của Tom\": con bỏ đồ chơi nhỏ vào hộp, lấy ra từng món và nói tên tiếng Anh.",
     "Chơi tìm từ cùng vần: cat, hat, rat, mat; hen, ten, pen.",
     "Xếp ghế thành xe buýt, mỗi thú bông lên xe con nói \"A ... on the bus!\"."
-  ]
+  ],
+  "held": false
 }

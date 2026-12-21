@@ -2,7 +2,7 @@
   "title": "I Smell Christmas",
   "photos": [],
   "price": 35000,
-  "qty": 1,
+  "qty": 0,
   "condition": "tot",
   "conditionNote": "",
   "type": "Bìa cứng",
@@ -145,5 +145,6 @@
     "Cùng con trang trí cây thông nhỏ hoặc vẽ một cây thông, vừa làm vừa nói tree, star, ball.",
     "Pha sô-cô-la nóng: mẹ cốc to, con cốc nhỏ, tập câu \"I drink a big cup\" và \"You drink a little cup\".",
     "Chơi đoán mùi: bịt mắt con, cho ngửi quế, cam, kẹo bạc hà rồi hỏi \"What can you smell?\"."
-  ]
+  ],
+  "held": false
 }

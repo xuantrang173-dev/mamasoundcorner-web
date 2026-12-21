@@ -2,7 +2,7 @@
   "title": "Blaze and the Monster Machines: Welcome to Axle City",
   "photos": [],
   "price": 25000,
-  "qty": 1,
+  "qty": 0,
   "condition": "tot",
   "conditionNote": "Bìa cứng còn đẹp, góc bìa sau trầy nhẹ; ruột sạch, màu tươi, đủ trang. Sách thuộc bộ Me Reader, chỉ có sách, không kèm máy đọc.",
   "type": "Bìa cứng",
@@ -141,5 +141,6 @@
     "Làm dốc bằng bìa cứng, thả xe đồ chơi và đo xem xe bay xa bao nhiêu.",
     "Chơi đua xe đồ chơi, cả nhà cùng hô \"On your mark, get set, GO!\".",
     "Vẽ bản đồ thành phố Axle City của con: garage, race track, truck wash."
-  ]
+  ],
+  "held": false
 }

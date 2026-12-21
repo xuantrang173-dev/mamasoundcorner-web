@@ -2,7 +2,7 @@
   "title": "The Itsy Bitsy Bunny",
   "photos": [],
   "price": 20000,
-  "qty": 1,
+  "qty": 0,
   "condition": "tot",
   "conditionNote": "Còn nhãn giá cũ ở bìa sau; ruột sạch, đủ trang.",
   "type": "Bìa cứng",
@@ -144,5 +144,6 @@
     "Hát và nhảy lò cò quanh nhà như thỏ con: \"Hop, hop, hop!\".",
     "Giấu vài quả trứng nhựa hoặc đồ chơi nhỏ, vẽ \"bản đồ\" đơn giản cho con đi tìm như trong sách.",
     "Cùng con trang trí vỏ trứng bằng bút màu, gọi tên màu bằng tiếng Anh."
-  ]
+  ],
+  "held": false
 }

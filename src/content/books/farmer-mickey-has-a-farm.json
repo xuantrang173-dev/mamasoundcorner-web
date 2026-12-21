@@ -2,7 +2,7 @@
   "title": "Mickey Mouse Clubhouse: Farmer Mickey Has a Farm",
   "photos": [],
   "price": 20000,
-  "qty": 1,
+  "qty": 0,
   "condition": "tot",
   "conditionNote": "Bìa cứng còn đẹp, mép bìa mòn nhẹ; ruột sạch, màu tươi, đủ trang. Sách thuộc bộ My First Music Fun, chỉ có sách, không kèm bàn phím nhạc.",
   "type": "Bìa cứng",
@@ -142,5 +142,6 @@
     "Chơi \"Farmer says\": mẹ nói tên con vật, con bắt chước tiếng kêu và dáng đi.",
     "Xếp đồ chơi thành một nông trại nhỏ, gọi tên từng con vật bằng tiếng Anh.",
     "Cùng con hát \"Old MacDonald Had a Farm\" và đổi tên thành \"Farmer Mickey\"."
-  ]
+  ],
+  "held": false
 }

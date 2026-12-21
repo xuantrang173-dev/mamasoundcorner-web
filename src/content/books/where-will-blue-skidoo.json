@@ -2,7 +2,7 @@
   "title": "Blue's Clues & You! Where Will Blue Skidoo?",
   "photos": [],
   "price": 25000,
-  "qty": 1,
+  "qty": 0,
   "condition": "tot",
   "conditionNote": "Bìa cứng còn đẹp, ruột sạch, màu tươi, đủ trang. Sách thuộc bộ Me Reader, chỉ có sách, không kèm máy đọc.",
   "type": "Bìa cứng",
@@ -142,5 +142,6 @@
     "Cắt ba dấu chân bằng giấy xanh, dán lên ba đồ vật trong nhà cho con tìm và đoán.",
     "Làm một cuốn \"Handy Dandy Notebook\" nhỏ để con vẽ manh mối mỗi khi chơi.",
     "Cả nhà hát \"Old MacDonald Had a Farm\" và thay tên các con vật."
-  ]
+  ],
+  "held": false
 }
