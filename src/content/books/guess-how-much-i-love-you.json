@@ -1,8 +1,10 @@
 {
   "title": "Guess How Much I Love You",
   "photos": [],
-  "price": 35000,
+  "price": 45000,
+  "oldPrice": null,
   "qty": 1,
+  "held": false,
   "condition": "tot",
   "conditionNote": "Sách bồi bản kỷ niệm 25 năm, góc và mép bìa mòn nhẹ; ruột sạch, đủ trang.",
   "type": "Bồi cứng",
@@ -31,6 +33,7 @@
     "Gia đình",
     "Động vật"
   ],
+  "needs": [],
   "about": [
     {
       "label": "Chủ đề",
@@ -73,7 +76,7 @@
       "value": "978-1-5362-1063-7"
     }
   ],
-  "aboutText": null,
+  "aboutText": "",
   "hook": "“I love you right up to the moon – and back.” Một câu chuyện dịu dàng về tình yêu giữa Thỏ Nâu Bé (Little Nutbrown Hare) và Thỏ Nâu Lớn (Big Nutbrown Hare). Qua những cử chỉ đáng yêu và lời đối đáp ngọt ngào, hai bố con cùng tìm cách diễn tả tình yêu dành cho nhau. Cuốn sách phù hợp để mẹ đọc chậm rãi, ôm bé vào lòng và tạo nên một khoảng thời gian kết nối ấm áp trước giờ ngủ.",
   "story": "Thỏ Nâu Bé muốn nói với Thỏ Nâu Lớn rằng mình yêu bố thật nhiều. Bé so sánh tình yêu ấy với những điều mình có thể làm: nhảy cao, vươn xa và dang rộng đôi tay. Nhưng Thỏ Nâu Lớn luôn có thể làm nhiều hơn một chút. Cuối cùng, tình yêu được diễn tả bằng hình ảnh thật đáng nhớ: “right up to the moon – and back”. Qua câu chuyện, bé có thể:",
   "gives": [
