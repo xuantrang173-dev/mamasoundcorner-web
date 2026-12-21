@@ -53,40 +53,48 @@
       "value": "978-1-5362-1063-7"
     }
   ],
-  "aboutText": "Một trong những cuốn sách tranh được yêu thích nhất thế giới, bán hơn 50 triệu bản và dịch ra hơn 50 thứ tiếng. Câu nói \"I love you right up to the moon and back\" trong sách đã trở thành câu nói quen thuộc của nhiều gia đình.",
-  "hook": "Thỏ Nâu con muốn cho Thỏ Nâu bố biết mình yêu bố nhiều thế nào. Con dang tay, nhảy thật cao... nhưng lần nào bố cũng yêu con nhiều hơn một chút!",
-  "story": "\"'This much,' said Little Nutbrown Hare, stretching out his arms as wide as they could go.\" Big Nutbrown Hare có cánh tay dài hơn: \"But I love you this much.\" Thỏ con với tay cao nhất có thể, \"I love you as high as I can reach\", rồi nhảy lên: \"I love you as high as I can hop!\" Cuối cùng, sắp ngủ, thỏ con nói \"I love you right up to the moon\", và bố thì thầm: \"I love you right up to the moon... and back.\"",
+  "aboutText": "Chủ đề: love between Little Nutbrown Hare and Big Nutbrown Hare. Cách đọc gợi ý: Chỉ tranh, gọi tên đồ vật/nhân vật, đọc câu ngắn và chờ bé phản hồi.",
+  "hook": "Little Nutbrown Hare and Big Nutbrown Hare take turns showing how much they love each other through playful comparisons: hopping high, reaching far, and stretching wide. The story ends with the memorable idea of loving someone to the moon and back.",
+  "story": "Little Nutbrown Hare and Big Nutbrown Hare take turns showing how much they love each other through playful comparisons: hopping high, reaching far, and stretching wide. The story ends with the memorable idea of loving someone to the moon and back.",
   "gives": [
-    "Cuốn sách kinh điển về tình yêu thương giữa bố mẹ và con.",
-    "Mẫu câu so sánh đơn giản: as high as, as wide as.",
-    "Tranh màu nước dịu dàng của Anita Jeram.",
-    "Bé học các động từ chỉ cử động: stretch, reach, hop."
+    "Làm quen với từ vựng tiếng Anh gắn với chủ đề trong sách.",
+    "Luyện nghe, chỉ tranh, bắt chước từ/câu ngắn và tương tác cùng người lớn."
   ],
   "keywords": [
     {
-      "word": "love",
-      "ipa": "/lʌv/",
-      "vi": "yêu"
-    },
-    {
       "word": "hare",
       "ipa": "/her/",
-      "vi": "con thỏ rừng"
+      "vi": "thỏ rừng"
     },
     {
-      "word": "guess",
-      "ipa": "/ɡes/",
-      "vi": "đoán"
+      "word": "little",
+      "ipa": "/ˈlɪt̬.əl/",
+      "vi": "nhỏ bé"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to, lớn"
+    },
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "yêu thương"
+    },
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    },
+    {
+      "word": "back",
+      "ipa": "/bæk/",
+      "vi": "trở lại"
     },
     {
       "word": "high",
       "ipa": "/haɪ/",
       "vi": "cao"
-    },
-    {
-      "word": "wide",
-      "ipa": "/waɪd/",
-      "vi": "rộng"
     },
     {
       "word": "hop",
@@ -99,47 +107,149 @@
       "vi": "với tới"
     },
     {
-      "word": "moon",
-      "ipa": "/muːn/",
-      "vi": "mặt trăng"
+      "word": "arm",
+      "ipa": "/ɑːrm/",
+      "vi": "cánh tay"
+    },
+    {
+      "word": "stretch",
+      "ipa": "/stretʃ/",
+      "vi": "vươn ra"
+    },
+    {
+      "word": "wide",
+      "ipa": "/waɪd/",
+      "vi": "rộng"
+    },
+    {
+      "word": "long",
+      "ipa": "/lɔːŋ/",
+      "vi": "dài"
+    },
+    {
+      "word": "up",
+      "ipa": "/ʌp/",
+      "vi": "lên"
+    },
+    {
+      "word": "down",
+      "ipa": "/daʊn/",
+      "vi": "xuống"
+    },
+    {
+      "word": "bounce",
+      "ipa": "/baʊns/",
+      "vi": "nhảy bật lên"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cây"
+    },
+    {
+      "word": "grass",
+      "ipa": "/ɡræs/",
+      "vi": "cỏ"
+    },
+    {
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "vi": "nghĩ"
+    },
+    {
+      "word": "much",
+      "ipa": "/mʌtʃ/",
+      "vi": "nhiều"
     }
   ],
-  "sound": "\"Guess\" đọc /ɡes/, chữ u câm, âm /ɡ/ không bật hơi, /e/ ngắn. Không đọc thành \"gu-ét\".",
+  "sound": "Mẹ chọn 1–2 từ trong bảng, đọc chậm từng âm tiết rồi đọc tự nhiên cả từ. Nhấn rõ âm đầu và âm cuối; mời bé nghe và bắt chước, không cần ép bé lặp lại.",
   "questions": [
     {
-      "en": "How much do you love me?",
-      "ipa": "/haʊ mʌtʃ duː juː lʌv miː/",
-      "vi": "Con yêu mẹ nhiều thế nào?"
+      "en": "Who is this?",
+      "ipa": "/huː ɪz ðɪs/",
+      "vi": "Đây là ai?"
     },
     {
-      "en": "Can you hop like a hare?",
-      "ipa": "/kæn juː hɑːp laɪk ə her/",
-      "vi": "Con nhảy được như thỏ không?"
+      "en": "Is this the little hare?",
+      "ipa": "/ɪz ðɪs ðə ˈlɪt̬.əl her/",
+      "vi": "Đây có phải thỏ nhỏ không?"
     },
     {
-      "en": "How high can you reach?",
-      "ipa": "/haʊ haɪ kæn juː riːtʃ/",
-      "vi": "Con với tới cao đến đâu?"
+      "en": "Where is the big hare?",
+      "ipa": "/wer ɪz ðə bɪɡ her/",
+      "vi": "Thỏ lớn ở đâu?"
+    },
+    {
+      "en": "What is the little hare doing?",
+      "ipa": "/wʌt ɪz ðə ˈlɪt̬.əl her ˈduː.ɪŋ/",
+      "vi": "Thỏ nhỏ đang làm gì?"
+    },
+    {
+      "en": "Can you hop like a bunny?",
+      "ipa": "/kæn juː hɑːp laɪk ə ˈbʌn.i/",
+      "vi": "Con nhảy như thỏ được không?"
+    },
+    {
+      "en": "Can you reach up high?",
+      "ipa": "/kæn juː riːtʃ ʌp haɪ/",
+      "vi": "Con với lên cao được không?"
+    },
+    {
+      "en": "Can you stretch your arms?",
+      "ipa": "/kæn juː stretʃ jʊr ɑːrmz/",
+      "vi": "Con dang tay ra được không?"
+    },
+    {
+      "en": "How high can you jump?",
+      "ipa": "/haʊ haɪ kæn juː dʒʌmp/",
+      "vi": "Con nhảy cao được bao nhiêu?"
     },
     {
       "en": "Where is the moon?",
       "ipa": "/wer ɪz ðə muːn/",
       "vi": "Mặt trăng ở đâu?"
+    },
+    {
+      "en": "Do you love Mommy?",
+      "ipa": "/duː juː lʌv ˈmɑː.mi/",
+      "vi": "Con có yêu mẹ không?"
+    },
+    {
+      "en": "How much do you love Mommy?",
+      "ipa": "/haʊ mʌtʃ duː juː lʌv ˈmɑː.mi/",
+      "vi": "Con yêu mẹ nhiều thế nào?"
+    },
+    {
+      "en": "Can you give me a big hug?",
+      "ipa": "/kæn juː ɡɪv miː ə bɪɡ hʌɡ/",
+      "vi": "Con ôm mẹ thật chặt được không?"
     }
   ],
   "byAge": [
     {
-      "age": "0–2 tuổi",
-      "how": "Mẹ dang tay, với cao, nhảy theo từng câu và ôm bé khi đọc đến \"I love you\"."
+      "age": "0–1 tuổi",
+      "how": "Người lớn đọc chậm, chỉ tranh, gọi tên 1–2 hình mỗi trang; chú ý tương tác bằng ánh mắt và giọng nói."
     },
     {
-      "age": "3–5 tuổi",
-      "how": "Con nói theo mẫu \"I love you as high as...\" và tự nghĩ câu so sánh mới."
+      "age": "1–2 tuổi",
+      "how": "Khuyến khích bé chỉ, chọn, bắt chước âm thanh/động tác và nói từ đơn."
+    },
+    {
+      "age": "2–3 tuổi",
+      "how": "Mở rộng thành cụm từ ngắn, câu hỏi lựa chọn và trò chơi theo chủ đề."
+    },
+    {
+      "age": "3 tuổi trở lên",
+      "how": "Khuyến khích bé kể lại bằng từ/câu đơn giản và tham gia hoạt động phân loại, đóng vai hoặc sắp xếp trình tự."
     }
   ],
   "activities": [
-    "Thi dang tay, với cao, nhảy xa với con và nói \"This much!\".",
-    "Trước khi ngủ, nói với nhau \"I love you to the moon and back\".",
-    "Vẽ mặt trăng và hai chú thỏ, dán lên tường phòng ngủ."
+    "Little Bunny Hops: Mẹ và bé cùng nhảy như hai chú thỏ.",
+    "Stretch Your Arms: Dang rộng vòng tay để diễn tả tình yêu.",
+    "Up to the Moon: Chỉ lên trời và tưởng tượng vươn tới mặt trăng.",
+    "Big and Little: So sánh đồ vật to và nhỏ.",
+    "Bunny Story Acting: Đóng vai hai chú thỏ, diễn lại động tác trong truyện.",
+    "Bedtime Hug: Đọc truyện bằng giọng nhẹ nhàng và ôm bé trước giờ ngủ.",
+    "Mama Says: “Look!” /lʊk/ Nhìn kìa! · “Show me.” /ʃoʊ miː/ Chỉ/cho mẹ xem nào! · “Let’s do it together.” /lets duː ɪt təˈɡeð.ɚ/ Cùng làm nhé!"
   ]
 }
