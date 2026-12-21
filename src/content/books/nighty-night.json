@@ -45,14 +45,15 @@
       "value": "© 2009 Sesame Workshop"
     }
   ],
-  "aboutText": "Sesame Beginnings là dòng sách Sesame Workshop làm riêng cho em bé và ba mẹ, vẽ các nhân vật Sesame Street lúc còn nhỏ xíu. Bìa sau có mục Parenting Tips gợi ý ba mẹ đọc và vỗ về bé trước giờ ngủ.",
-  "hook": "Đến giờ đi ngủ rồi! Elmo ôm chú thỏ bông, Bert quấn chặt tấm chăn nhỏ. Mỗi bạn đều có một món đồ thân yêu giúp mình ngủ ngon.",
-  "story": "Mỗi trang là một bạn nhỏ Sesame Street chuẩn bị đi ngủ cùng món đồ yêu thích: \"Elmo has a bunny who helps him get to sleep. The bunny's soft and comfy, and never makes a peep.\" Rồi đến Bert: \"Bert snuggles with his blanky, oh so very tight. It keeps him safe and warm, all throughout the night.\" Câu văn có vần, đọc nhẹ nhàng như ru.",
+  "aboutText": "Nighty-Night thuộc dòng Sesame Beginnings, dòng sách Sesame Workshop làm riêng cho em bé và ba mẹ, vẽ các nhân vật Sesame Street khi còn bé xíu. Sách bồi cắt theo hình nhân vật, câu văn có vần nhẹ nhàng như lời ru. Bìa sau còn có mục gợi ý cho ba mẹ cách vỗ về, trò chuyện với bé trước giờ ngủ.",
+  "hook": "Cùng bé chuẩn bị cho giấc ngủ ngon với Nighty-Night! Các bạn nhỏ Sesame Street như Elmo, Bert và Zoe lần lượt ôm món đồ thân yêu của mình rồi chìm vào giấc ngủ, giúp bé thấy giờ đi ngủ thật ấm áp và bình yên.",
+  "story": "Mỗi trang là một bạn nhỏ quen thuộc đang chuẩn bị đi ngủ: Elmo ôm chú thỏ bông mềm mại, Bert quấn chặt tấm chăn nhỏ yêu thích. Món đồ ấy giúp các bạn thấy an toàn, ấm áp suốt đêm dài. Câu chuyện nhẹ nhàng giúp bé gắn giờ đi ngủ với cảm giác dễ chịu và quen thuộc.",
   "gives": [
-    "Một cuốn sách ru ngủ nhẹ nhàng, câu có vần dễ đọc to.",
-    "Sách bồi dày, cắt hình nhân vật, bé nhỏ tự cầm và lật được.",
-    "Từ vựng về giờ ngủ: blanket, bunny, soft, warm.",
-    "Gắn việc đọc sách vào thói quen trước khi ngủ."
+    "Bedtime routine: Giúp bé hình thành thói quen đọc sách trước giờ ngủ.",
+    "Rhyming text: Câu văn có vần, nhịp chậm, mẹ đọc như lời ru.",
+    "Comfort and security: Bé hiểu rằng món đồ thân yêu giúp mình thấy an toàn khi ngủ.",
+    "Bedtime vocabulary: Làm quen từ vựng về giấc ngủ như blanket, bunny, soft, warm.",
+    "Shaped board book: Sách bồi cắt hình nhân vật, bé nhỏ dễ cầm và tự lật."
   ],
   "keywords": [
     {
@@ -96,7 +97,7 @@
       "vi": "chặt"
     }
   ],
-  "sound": "\"Night\" đọc /naɪt/, nguyên âm đôi /aɪ/ như \"ai\", âm /t/ cuối chỉ chặn nhẹ. Đọc \"nighty-night\" thì nhấn vào âm đầu: /ˈnaɪ.t̬i naɪt/.",
+  "sound": "Tập trung vào nguyên âm đôi /aɪ/ trong “night” và “tight”: night /naɪt/, tight /taɪt/. Mẹ hướng dẫn bé mở miệng rộng ở âm “a” rồi khép dần về “i”, âm /t/ cuối chỉ chặn nhẹ, không bật hơi mạnh. Mẹ có thể đọc chậm rồi đọc lại tự nhiên trong câu: “Nighty-night, sleep tight!” /ˈnaɪ.t̬i naɪt, sliːp taɪt/ (Chúc con ngủ ngon, ngủ thật say nhé!)",
   "questions": [
     {
       "en": "Who has a bunny?",

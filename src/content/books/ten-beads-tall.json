@@ -48,14 +48,15 @@
       "value": "0-85953-242-9"
     }
   ],
-  "aboutText": "Sách của Child's Play giới thiệu khái niệm đo lường bằng cách chạm và nhìn: mỗi trang có các đồ vật, con vật để bé dùng chuỗi hạt đo xem dài, rộng, cao bao nhiêu hạt.",
-  "hook": "Cái ô rộng 10 hạt. Còn chú cú, cái trống, con rắn thì sao? Con cầm chuỗi hạt và tự đo mọi thứ trong sách nhé!",
-  "story": "Mỗi trang đặt một thử thách: \"The umbrella is 10 beads wide. How wide are George and his friends?\", \"The snake is 10 beads long. How long is everything on this page?\", \"Put the toys in the boxes. Find the right box for each toy.\" Bé kéo chuỗi hạt ra đặt cạnh từng hình để đếm.",
+  "aboutText": "Ten Beads Tall do Pam Adams minh họa, thuộc dòng sách hoạt động của nhà xuất bản Child's Play (Anh), nổi tiếng với các sách vừa đọc vừa chơi. Sách giới thiệu từ vựng và cách đo lường qua cả xúc giác lẫn thị giác. Lưu ý: sách có chi tiết nhỏ, dành cho bé từ 3 tuổi và cần người lớn trông.",
+  "hook": "Cùng bé khám phá cách đo chiều dài, chiều rộng, chiều cao với Ten Beads Tall! Sách đi kèm một sợi dây xâu 10 hạt gỗ màu, bé tự tay dùng chuỗi hạt để đo mọi thứ trong sách, biến bài học toán đầu đời thành trò chơi.",
+  "story": "Mỗi trang đôi là một thử thách đo lường. Bé đo xem các đồ vật rộng bao nhiêu hạt, con vật dài bao nhiêu hạt, rồi tìm chiếc hộp vừa với từng món đồ chơi. Bé kéo chuỗi hạt qua khe trong sách, đặt cạnh từng hình và đếm, tự tìm ra câu trả lời.",
   "gives": [
-    "Làm quen khái niệm đo lường: long, wide, tall.",
-    "Luyện đếm từ 1 đến 10 bằng tay.",
-    "Từ vựng về đồ vật và con vật quen thuộc.",
-    "Trò chơi tương tác, bé tự khám phá."
+    "Hands-on measuring: Bé tự dùng chuỗi hạt để đo, hiểu khái niệm dài, rộng, cao.",
+    "Counting 1–10: Luyện đếm từ 1 đến 10 qua từng lần đo.",
+    "Comparing sizes: Biết so sánh to hơn, nhỏ hơn, dài hơn, ngắn hơn.",
+    "Rich vocabulary: Hàng chục từ vựng về đồ vật và con vật quen thuộc.",
+    "Fine motor skills: Rèn sự khéo léo của ngón tay khi kéo dây và đặt hạt."
   ],
   "keywords": [
     {
@@ -99,7 +100,7 @@
       "vi": "con rắn"
     }
   ],
-  "sound": "\"Measure\" đọc /ˈmeʒ.ɚ/, âm /ʒ/ giống \"gi\" rung nhẹ, môi hơi tròn. Âm cuối /ɚ/ cong lưỡi kiểu Mỹ.",
+  "sound": "Tập trung vào âm /ʒ/ trong “measure” và “treasure”: measure /ˈmeʒ.ɚ/, treasure /ˈtreʒ.ɚ/. Mẹ hướng dẫn bé đặt lưỡi như khi nói âm /ʃ/ (suỵt) nhưng rung dây thanh, nghe gần giống “gi” kéo nhẹ. Âm cuối /ɚ/ cong lưỡi kiểu Mỹ. Mẹ đọc chậm rồi đọc lại trong câu: “Let's measure the snake!” /lets ˈmeʒ.ɚ ðə sneɪk/ (Mình cùng đo con rắn nào!)",
   "questions": [
     {
       "en": "How many beads long is the snake?",

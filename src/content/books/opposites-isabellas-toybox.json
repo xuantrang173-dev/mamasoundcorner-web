@@ -46,14 +46,15 @@
       "value": "978-0-340-91824-1"
     }
   ],
-  "aboutText": "Isabella's Toybox là bộ sách của họa sĩ Anh Emma Thomson về các món đồ chơi trong hộp đồ chơi của cô bé Isabella. Tranh màu pastel nhẹ nhàng, mỗi trang đôi là một cặp từ trái nghĩa.",
-  "hook": "Hươu cao cổ lúc thì ở trên, lúc thì ở dưới. Chú rùa lúc buồn, lúc vui vì có bánh cupcake. Cùng các bạn đồ chơi học từ trái nghĩa nhé!",
-  "story": "Mỗi trang đôi là một cặp từ trái nghĩa đi kèm tranh các bạn đồ chơi: Up và Down với chú hươu cao cổ, Sad và Happy với chú rùa đội bánh cupcake... Chỉ một hai chữ mỗi trang, rất hợp cho bé mới tập nói.",
+  "aboutText": "Isabella's Toybox là bộ sách của họa sĩ người Anh Emma Thomson, tác giả loạt sách Felicity Wishes nổi tiếng. Các nhân vật là những món đồ chơi trong hộp đồ chơi của cô bé Isabella. Tranh màu pastel nhẹ nhàng, mỗi trang chỉ một từ nên rất hợp với bé mới tập nói.",
+  "hook": "Cùng bé học từ trái nghĩa với các bạn đồ chơi trong Isabella's Toybox: Opposites! Mỗi trang đôi là một cặp từ đối lập như lên và xuống, buồn và vui, giúp bé hiểu và so sánh thế giới xung quanh.",
+  "story": "Những người bạn đồ chơi trong hộp đồ chơi của Isabella cùng nhau thể hiện các cặp từ trái nghĩa. Chú hươu cao cổ lúc ở trên, lúc ở dưới. Chú rùa lúc buồn bã, lúc lại vui vẻ khi có chiếc bánh cupcake trên lưng. Bé vừa xem tranh vừa nhận ra sự khác nhau giữa hai trang.",
   "gives": [
-    "Học từ trái nghĩa qua hình ảnh dễ hiểu.",
-    "Mỗi trang chỉ một từ, bé dễ nhắc lại.",
-    "Tranh pastel dịu mắt, nhân vật đồ chơi đáng yêu.",
-    "Bé học so sánh và mô tả cảm xúc."
+    "Learn opposites: Làm quen các cặp từ trái nghĩa qua hình ảnh dễ hiểu.",
+    "One word per page: Mỗi trang một từ, bé dễ nghe và nhắc lại.",
+    "Emotions: Nhận biết cảm xúc vui, buồn qua các nhân vật.",
+    "Gentle illustrations: Tranh pastel dịu mắt, nhân vật đồ chơi đáng yêu.",
+    "Sturdy board book: Sách bồi cứng, phù hợp với bé nhỏ."
   ],
   "keywords": [
     {
@@ -97,7 +98,7 @@
       "vi": "trái nghĩa"
     }
   ],
-  "sound": "\"Happy\" và \"sad\" đều có âm /æ/: mở miệng rộng, khóe môi kéo ngang. Đọc /ˈhæp.i/ và /sæd/, không đọc \"háp-pi\" kéo dài.",
+  "sound": "Tập trung vào âm /æ/ trong “happy” và “sad”: happy /ˈhæp.i/, sad /sæd/. Mẹ hướng dẫn bé mở miệng rộng, kéo khóe môi sang hai bên, âm nằm giữa “a” và “e”. Không đọc thành “háp-pi” hay “sét”. Mẹ đọc chậm rồi đọc lại trong câu: “The turtle is happy, not sad!” /ðə ˈtɝː.t̬əl ɪz ˈhæp.i, nɑːt sæd/ (Chú rùa đang vui, không buồn đâu!)",
   "questions": [
     {
       "en": "Is the giraffe up or down?",

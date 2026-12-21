@@ -52,14 +52,15 @@
       "value": "978-0-06-117478-0"
     }
   ],
-  "aboutText": "Laura Numeroff và Felicia Bond là cặp tác giả của bộ truyện \"If You Give...\" nổi tiếng ở Mỹ, kể theo kiểu chuỗi: việc này dẫn đến việc kia, vòng một vòng rồi quay về đầu.",
-  "hook": "Nếu con đưa chú chuột đến trường, chú sẽ xin luôn hộp cơm trưa. Có hộp cơm rồi chú lại cần cái bánh sandwich, rồi một cuốn sổ, rồi... một ngày học thật bận rộn!",
-  "story": "Cậu bé mang chú chuột đến trường. Chú cần đồ ăn vặt, cần sổ và bút chì, rồi \"He'll probably want to share your backpack, too.\" Ở trường, chú làm toán, tập đánh vần, \"he'll be ready for his lunch\", rồi \"On the way to the lunchroom, he'll see some building blocks\" và \"build a little mouse house\". Chuỗi việc cứ thế tiếp nối cho đến cuối ngày.",
+  "aboutText": "Cuốn sách thuộc bộ If You Give... nổi tiếng của Mỹ, do tác giả Laura Numeroff và họa sĩ Felicia Bond thực hiện, cùng bộ với If You Give a Mouse a Cookie. Bộ sách kể theo kiểu chuỗi nhân quả: việc này dẫn đến việc kia rồi quay về điểm đầu. Đây là bản sách bồi, thuận tiện cho bé nhỏ cầm.",
+  "hook": "Cùng bé trải qua một ngày học thật bận rộn với chú chuột tinh nghịch trong If You Take a Mouse to School! Chuyện gì sẽ xảy ra nếu con đưa chú chuột đến trường? Mỗi việc lại dẫn đến một việc khác, khiến bé luôn tò mò lật trang tiếp theo.",
+  "story": "Cậu bé đưa chú chuột đến trường. Chú cần mang theo hộp cơm, rồi cần vở và bút chì, rồi muốn chia ba lô với cậu bé. Ở trường, chú làm toán, tập đánh vần, làm thí nghiệm, ăn trưa và xây một ngôi nhà nhỏ bằng khối gỗ. Cả ngày cứ thế nối tiếp nhau cho đến giờ về, và chú chuột lại muốn mang hộp cơm theo lần nữa.",
   "gives": [
-    "Làm quen sinh hoạt ở trường: lunch, backpack, building blocks.",
-    "Rèn tư duy chuỗi nguyên nhân và kết quả.",
-    "Câu chuyện hài hước, dễ đoán trước nên bé thích đọc lại.",
-    "Mẫu câu \"If..., he'll...\" lặp lại dễ nhớ."
+    "School routines: Làm quen sinh hoạt ở trường để bé tự tin khi đi học.",
+    "Cause and effect: Rèn tư duy chuỗi nhân quả, đoán việc gì xảy ra tiếp theo.",
+    "Sequencing: Bé tập kể lại sự việc theo đúng thứ tự.",
+    "School vocabulary: Học từ vựng như backpack, lunch, notebook, blocks.",
+    "Award-winning series: Bộ sách thiếu nhi được yêu thích nhiều năm tại Mỹ."
   ],
   "keywords": [
     {
@@ -103,7 +104,7 @@
       "vi": "xây"
     }
   ],
-  "sound": "\"School\" đọc /skuːl/, âm /sk/ không bật hơi mạnh, /uː/ kéo dài, kết thúc bằng /l/ cong lưỡi. Đừng thêm âm \"ơ\" sau /s/.",
+  "sound": "Tập trung vào cụm âm /sk/ đầu từ trong “school” và “skip”: school /skuːl/, skip /skɪp/. Mẹ hướng dẫn bé đọc liền /s/ và /k/, không chèn âm “ơ” ở giữa, và /k/ sau /s/ không bật hơi mạnh. Âm /l/ cuối của “school” cong nhẹ đầu lưỡi. Mẹ đọc chậm rồi đọc lại trong câu: “Let's go to school!” /lets ɡoʊ tə skuːl/ (Mình cùng đi học nào!)",
   "questions": [
     {
       "en": "Where does the mouse go?",

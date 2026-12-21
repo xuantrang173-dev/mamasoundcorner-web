@@ -48,14 +48,15 @@
       "value": "978-0-7364-2312-0"
     }
   ],
-  "aboutText": "Little Golden Book là dòng sách thiếu nhi kinh điển của Mỹ với gáy vàng đặc trưng. Cuốn này chuyển thể từ phim hoạt hình Three Little Pigs của Disney năm 1933, có bài hát nổi tiếng \"Who's afraid of the big bad wolf?\".",
-  "hook": "Ba chú heo con đi xây nhà. Hai chú lười làm nhà rơm, nhà gỗ để còn đi chơi, còn chú út chăm chỉ xây nhà gạch. Rồi sói xám xuất hiện...",
-  "story": "\"Once upon a time there were three little pigs who went out into the big world to build their homes and seek their fortunes.\" Chú heo thứ nhất xây nhà rơm, chú thứ hai xây nhà cành cây, cả hai vừa nhảy múa vừa hát \"Who's afraid of the big bad wolf?\". Chú út chăm chỉ xây nhà bằng gạch. Sói thổi bay hai căn nhà đầu, hai anh chạy sang nhà em út và cả ba được an toàn.",
+  "aboutText": "Cuốn sách thuộc dòng Little Golden Book nổi tiếng của Mỹ với gáy vàng đặc trưng, chuyển thể từ phim hoạt hình ngắn Three Little Pigs năm 1933 của Walt Disney, bộ phim từng đoạt giải Oscar. Tranh minh họa theo phong cách Disney cổ điển, màu sắc tươi vui. Đây là cuốn sách nhiều thế hệ trẻ em Mỹ lớn lên cùng.",
+  "hook": "Cùng bé theo chân ba chú heo con đi xây nhà trong phiên bản Disney kinh điển của truyện Ba chú heo con! Câu chuyện vui nhộn, có bài hát quen thuộc giúp bé hiểu giá trị của sự chăm chỉ và cẩn thận.",
+  "story": "Ba chú heo con rời nhà để tự xây ngôi nhà của mình. Hai chú anh ham chơi nên xây vội nhà bằng rơm và cành cây rồi nhảy múa, ca hát. Chú út thì chăm chỉ xây nhà bằng gạch thật chắc chắn. Khi chó sói xuất hiện, hai ngôi nhà yếu ớt bị thổi bay, chỉ có nhà gạch đứng vững và che chở cho cả ba anh em.",
   "gives": [
-    "Truyện cổ tích quen thuộc, giúp con hiểu bài học chăm chỉ và cẩn thận.",
-    "Có câu lặp và bài hát vui để con hát theo.",
-    "Tranh Disney cổ điển màu nước rất đẹp.",
-    "Từ vựng về vật liệu xây nhà: straw, sticks, bricks."
+    "Classic fairy tale: Làm quen với truyện cổ tích kinh điển qua phiên bản Disney.",
+    "Life lesson: Bé hiểu chăm chỉ, cẩn thận sẽ mang lại kết quả tốt.",
+    "Sing-along: Bài hát “Who's afraid of the big bad wolf?” giúp bé vừa đọc vừa hát.",
+    "Building vocabulary: Học từ vựng về vật liệu như straw, sticks, bricks.",
+    "Collectible edition: Sách bìa cứng gáy vàng Little Golden Book, đẹp để sưu tầm."
   ],
   "keywords": [
     {
@@ -99,7 +100,7 @@
       "vi": "sợ"
     }
   ],
-  "sound": "\"Wolf\" đọc /wʊlf/, tròn môi cho âm /w/, nguyên âm /ʊ/ ngắn, rồi bật lưỡi /l/ trước khi ra /f/. Đừng đọc thành \"vôn\".",
+  "sound": "Tập trung vào âm /w/ đầu từ trong “wolf” và “who”: wolf /wʊlf/, who /huː/ (chữ w ở đây câm). Với /w/, mẹ hướng dẫn bé chu tròn môi như sắp thổi rồi mở ra, không đọc thành “v”. Mẹ có thể đọc chậm rồi đọc lại trong câu: “Who's afraid of the big bad wolf?” /huːz əˈfreɪd əv ðə bɪɡ bæd wʊlf/ (Ai sợ chó sói to xấu xa nào?)",
   "questions": [
     {
       "en": "How many pigs are there?",

@@ -52,14 +52,15 @@
       "value": "978-0-7232-9960-8"
     }
   ],
-  "aboutText": "Ladybird Learners là dòng sách bồi của Ladybird (Anh) cho bé mới tập nhận biết chữ, số, màu và con vật. Mỗi chữ cái đi kèm một hình to, rõ và một từ đơn giản.",
-  "hook": "Từ A đến Z, mỗi chữ cái là một người bạn: quả táo, chú chim, mèo con, chuột túi, cá voi... Con lật trang và gọi tên từng hình nhé!",
-  "story": "Sách đi lần lượt 26 chữ cái, mỗi trang có chữ hoa và chữ thường kèm một hình minh họa: Aa apple, Bb bird, Cc cat, Hh house, Ii igloo, Jj jelly, Kk kangaroo, Tt train, Uu umbrella, Vv van, Ww whale... Trang cuối gom tất cả hình để bé ôn lại.",
+  "aboutText": "Cuốn sách thuộc dòng Ladybird Learners của nhà xuất bản Ladybird (Anh), dành cho bé từ 18 tháng tuổi. Họa sĩ Martina Hogan vẽ các hình đơn giản, gần gũi để bé dễ nhận ra. Trang cuối tổng hợp cả bảng chữ cái giúp bé ôn lại và chơi trò tìm hình.",
+  "hook": "Cùng bé bước những bước đầu tiên vào thế giới chữ cái với My First ABC! Mỗi chữ cái từ A đến Z đi kèm một hình ảnh to, rõ, màu sắc tươi sáng giúp bé vừa nhận mặt chữ vừa học từ vựng đầu đời.",
+  "story": "Sách đi lần lượt từ A đến Z. Mỗi chữ cái có cả chữ hoa và chữ thường, kèm một hình minh họa quen thuộc như quả táo, chú chim, mèo con, ngôi nhà, chuột túi, đoàn tàu, chiếc ô hay cá voi. Bé vừa nhìn hình, vừa nghe mẹ đọc tên, dần dần nối âm đầu của từ với chữ cái.",
   "gives": [
-    "Làm quen 26 chữ cái với hình to, rõ, màu tươi.",
-    "Mỗi chữ cái gắn với một từ quen thuộc, dễ nhớ âm đầu.",
-    "Sách bồi dày, bé nhỏ tự lật được.",
-    "Trang tổng hợp cuối sách để chơi tìm hình."
+    "Alphabet A–Z: Làm quen đủ 26 chữ cái với chữ hoa và chữ thường.",
+    "Picture–word link: Mỗi chữ gắn với một hình và một từ, giúp bé nhớ âm đầu.",
+    "First words: Học từ vựng đầu đời về đồ vật, con vật, phương tiện.",
+    "Review page: Trang tổng hợp cuối sách để ôn tập và chơi tìm hình.",
+    "Sturdy board book: Sách bồi cứng, phù hợp với bé từ 18 tháng."
   ],
   "keywords": [
     {
@@ -103,7 +104,7 @@
       "vi": "cá voi"
     }
   ],
-  "sound": "\"Apple\" đọc /ˈæp.əl/, âm /æ/ mở miệng rộng, giữa \"a\" và \"e\". Nhấn mạnh âm đầu và nuốt nhẹ âm cuối /əl/.",
+  "sound": "Tập trung vào âm /æ/ trong “apple” và “cat”: apple /ˈæp.əl/, cat /kæt/. Mẹ hướng dẫn bé mở miệng rộng, kéo khóe môi sang hai bên, âm nằm giữa “a” và “e”. Không đọc thành “áp-pồ” hay “két”. Mẹ có thể đọc chậm rồi đọc lại trong câu: “A is for apple.” /eɪ ɪz fɔːr ˈæp.əl/ (A là quả táo.)",
   "questions": [
     {
       "en": "What letter is this?",

@@ -47,14 +47,15 @@
       "value": "978-988-76518-2-6"
     }
   ],
-  "aboutText": "Sách bồi có thanh trượt: bé kéo thanh màu để đổi màu cho cây cối và con vật trong rừng, vừa chơi vừa học tên màu. Bìa sau có bảng kỹ năng học tập cho ba mẹ theo dõi.",
-  "hook": "Cây lá màu gì? Bờm sư tử màu gì? Con kéo thanh trượt, màu sẽ hiện ra trong khung cửa sổ!",
-  "story": "Mỗi trang là một con vật trong rừng với một câu hỏi màu: \"Elephant nibbles on the leafy trees. What colour are the trees? They're green!\", \"Lion has a big fluffy mane. What colour is his mane? It's yellow!\", \"Leopard is sitting under a tree. She's yellow!\", \"The birds fly up high in the jungle. They're red!\"",
+  "aboutText": "Không chỉ là một cuốn sách học màu sắc thông thường, đây còn là một món đồ chơi tương tác giúp bé vừa đọc vừa khám phá. Sách thuộc bộ Clever Sliders của I am Bookworm, minh họa bởi Veronique Petit, cùng bộ với Farmyard Counting, Ocean Shapes và Forest Friends. Bìa sau có bảng kỹ năng học tập để ba mẹ theo dõi.",
+  "hook": "Cùng bé khám phá thế giới màu sắc trong khu rừng nhiệt đới với Jungle Colours! Điểm đặc biệt của cuốn sách là hệ thống thanh trượt thông minh (Clever Sliders). Bé có thể tự tay kéo các thanh trượt để khám phá màu sắc, quan sát hình ảnh thay đổi và tìm câu trả lời cho những câu hỏi trong sách.",
+  "story": "Mỗi trang là một con vật trong khu rừng nhiệt đới cùng một câu hỏi về màu sắc: lá cây màu gì, bờm sư tử màu gì, chú báo màu gì, đàn chim màu gì. Bé kéo thanh trượt để màu sắc hiện ra trong khung cửa sổ, tự tìm câu trả lời rồi nói to tên màu bằng tiếng Anh.",
   "gives": [
-    "Học 6 màu cơ bản qua thanh trượt bé tự kéo.",
-    "Rèn vận động tinh của ngón tay.",
-    "Mẫu câu hỏi và trả lời đơn giản về màu.",
-    "Hình vẽ dễ thương, nét to, dễ nhìn."
+    "Interactive sliders: Thanh trượt giúp bé chủ động khám phá màu sắc.",
+    "Learn colours: Làm quen với 5 màu cơ bản: Orange, Green, Yellow, Red, Pink.",
+    "Animal vocabulary: Học từ vựng thông qua các loài động vật như elephant, lion, leopard, birds.",
+    "Early learning skills: Phát triển khả năng quan sát, nhận biết màu sắc và phối hợp tay – mắt.",
+    "Sturdy board book: Sách bồi cứng, phù hợp với các bé nhỏ."
   ],
   "keywords": [
     {
@@ -98,7 +99,7 @@
       "vi": "bờm"
     }
   ],
-  "sound": "\"Yellow\" đọc /ˈjel.oʊ/, âm đầu /j/ như \"d\" nhẹ trong \"dê\" giọng Nam, cuối /oʊ/ trượt từ \"ô\" sang \"u\".",
+  "sound": "Tập trung vào âm /j/ đầu từ trong “yellow” và “yes”: yellow /ˈjel.oʊ/, yes /jes/. Mẹ hướng dẫn bé nâng mặt lưỡi gần vòm miệng rồi trượt nhanh sang nguyên âm, giống âm “d” nhẹ trong giọng miền Nam. Âm cuối /oʊ/ của “yellow” trượt từ “ô” sang “u”. Mẹ đọc chậm rồi đọc lại trong câu: “Yes, the lion is yellow!” /jes, ðə ˈlaɪ.ən ɪz ˈjel.oʊ/ (Đúng rồi, sư tử màu vàng!)",
   "questions": [
     {
       "en": "What colour is it?",
