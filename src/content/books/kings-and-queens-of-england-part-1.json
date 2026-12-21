@@ -1,0 +1,139 @@
+{
+  "title": "Kings & Queens of England: Part 1 (871 to 1485)",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau có dán nhãn giá cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0095",
+  "series": "Ladybird",
+  "images": [
+    "/img/library/ML-0095/1.webp",
+    "/img/library/ML-0095/2.webp",
+    "/img/library/ML-0095/3.webp",
+    "/img/library/ML-0095/4.webp"
+  ],
+  "ages": [
+    "9+"
+  ],
+  "kidLevels": [
+    "Flyers"
+  ],
+  "topics": [
+    "Lịch sử",
+    "Vương quốc Anh",
+    "Kiến thức"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Ladybird"
+    },
+    {
+      "label": "Nội dung",
+      "value": "Từ vua Alfred Đại đế đến vua Richard III"
+    },
+    {
+      "label": "Đặc biệt",
+      "value": "Có tờ gấp cây phả hệ hoàng gia"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, có bảng chú giải thuật ngữ cuối sách"
+    }
+  ],
+  "aboutText": "Sách kiến thức lịch sử của Ladybird giới thiệu các vị vua, nữ hoàng nước Anh qua từng giai đoạn, kèm tranh minh hoạ chi tiết. Cuối sách có glossary giải thích các từ khó.",
+  "hook": "Ai là vua Alfred Đại đế? Vì sao có những cuộc chiến giành ngai vàng? Kings & Queens of England đưa bé lớn đi qua hơn 600 năm lịch sử nước Anh với tranh minh hoạ sinh động và cây phả hệ gấp mở thú vị.",
+  "story": "Sách đi theo dòng thời gian từ năm 871 đến 1485: vua Alfred chống lại người Viking, người Norman chiếm nước Anh, các lâu đài và hiệp sĩ thời Trung cổ, đến cuộc chiến Hoa hồng. Mỗi vị vua có phần giới thiệu ngắn về cuộc đời và sự kiện nổi bật.",
+  "gives": [
+    "History knowledge: Hiểu các mốc lịch sử nước Anh thời Trung cổ.",
+    "Academic vocabulary: Học từ như king, castle, battle, crown.",
+    "Glossary skills: Bảng chú giải giúp bé tập tra từ khó.",
+    "Family tree: Tờ phả hệ gấp mở giúp bé hiểu quan hệ các đời vua.",
+    "Non-fiction reading: Luyện đọc sách kiến thức, phù hợp bé lớn."
+  ],
+  "keywords": [
+    {
+      "word": "king",
+      "ipa": "/kɪŋ/",
+      "vi": "nhà vua"
+    },
+    {
+      "word": "queen",
+      "ipa": "/kwiːn/",
+      "vi": "nữ hoàng"
+    },
+    {
+      "word": "crown",
+      "ipa": "/kraʊn/",
+      "vi": "vương miện"
+    },
+    {
+      "word": "castle",
+      "ipa": "/ˈkæs.əl/",
+      "vi": "lâu đài"
+    },
+    {
+      "word": "battle",
+      "ipa": "/ˈbæt̬.əl/",
+      "vi": "trận chiến"
+    },
+    {
+      "word": "Vikings",
+      "ipa": "/ˈvaɪ.kɪŋz/",
+      "vi": "người Viking"
+    },
+    {
+      "word": "throne",
+      "ipa": "/θroʊn/",
+      "vi": "ngai vàng"
+    },
+    {
+      "word": "history",
+      "ipa": "/ˈhɪs.tɚ.i/",
+      "vi": "lịch sử"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “throne” và “three”: throne /θroʊn/, three /θriː/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi nhẹ, không rung, không đọc thành “th” hay “s”. Mẹ đọc chậm rồi đọc lại trong câu: “The king sat on the throne.” /ðə kɪŋ sæt ɑːn ðə θroʊn/ (Nhà vua ngồi trên ngai vàng.)",
+  "questions": [
+    {
+      "en": "Who was Alfred the Great?",
+      "ipa": "/huː wʌz ˈæl.frɪd ðə ɡreɪt/",
+      "vi": "Alfred Đại đế là ai?"
+    },
+    {
+      "en": "Where did kings live?",
+      "ipa": "/wer dɪd kɪŋz lɪv/",
+      "vi": "Các vị vua sống ở đâu?"
+    },
+    {
+      "en": "What does a king wear?",
+      "ipa": "/wʌt dʌz ə kɪŋ wer/",
+      "vi": "Nhà vua đội gì?"
+    },
+    {
+      "en": "Who would you like to meet?",
+      "ipa": "/huː wʊd juː laɪk tuː miːt/",
+      "vi": "Con muốn gặp vị vua nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "8–9 tuổi",
+      "how": "Mẹ và con cùng xem tranh, đọc tên các vị vua và mốc năm."
+    },
+    {
+      "age": "10 tuổi trở lên",
+      "how": "Con tự đọc một chương và tra glossary khi gặp từ khó."
+    }
+  ],
+  "activities": [
+    "Mở tờ phả hệ và tìm vua Alfred cùng vua Richard III.",
+    "Làm vương miện giấy và đóng vai nhà vua giới thiệu bản thân.",
+    "Vẽ dòng thời gian đơn giản với 3 sự kiện con thích."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": "My Family and Me: Sharing a Meal",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0103",
+  "series": "My Family and Me",
+  "images": [
+    "/img/library/ML-0103/1.webp",
+    "/img/library/ML-0103/2.webp",
+    "/img/library/ML-0103/3.webp",
+    "/img/library/ML-0103/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Gia đình",
+    "Bữa ăn",
+    "Văn hoá"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Franklin Watts"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "My Family and Me"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, ảnh chụp thật, có câu hỏi \"Your turn\""
+    }
+  ],
+  "aboutText": "Sách kiến thức về đời sống gia đình với ảnh thật của nhiều gia đình khác nhau. Mỗi trang có câu hỏi “Your turn” để bé liên hệ với gia đình mình.",
+  "hook": "Gia đình con thường ăn cùng nhau lúc nào? Sharing a Meal giới thiệu bữa ăn của nhiều gia đình khác nhau: bữa tối ở nhà, picnic ngoài công viên, tiệc ngày lễ. Bé học từ vựng về món ăn và hiểu ý nghĩa của việc quây quần bên mâm cơm.",
+  "story": "Mỗi trang là một gia đình và một bữa ăn: nhà Hitesh ngồi quanh bàn ăn tối, gia đình Anil đi picnic ngày nắng, có nhà ăn mì bằng đũa, có nhà mừng lễ hội. Sách kết thúc bằng câu hỏi để bé kể về bữa ăn của gia đình mình.",
+  "gives": [
+    "Family values: Hiểu ý nghĩa của bữa ăn chung trong gia đình.",
+    "Food vocabulary: Học các từ meal, noodles, picnic, table.",
+    "Cultural diversity: Thấy được sự đa dạng văn hoá qua bữa ăn.",
+    "Real photos: Ảnh thật, gần gũi với cuộc sống hằng ngày.",
+    "Speaking practice: Câu hỏi \"Your turn\" khuyến khích bé nói."
+  ],
+  "keywords": [
+    {
+      "word": "meal",
+      "ipa": "/miːl/",
+      "vi": "bữa ăn"
+    },
+    {
+      "word": "share",
+      "ipa": "/ʃer/",
+      "vi": "chia sẻ"
+    },
+    {
+      "word": "family",
+      "ipa": "/ˈfæm.əl.i/",
+      "vi": "gia đình"
+    },
+    {
+      "word": "table",
+      "ipa": "/ˈteɪ.bəl/",
+      "vi": "cái bàn"
+    },
+    {
+      "word": "noodles",
+      "ipa": "/ˈnuː.dəlz/",
+      "vi": "mì"
+    },
+    {
+      "word": "picnic",
+      "ipa": "/ˈpɪk.nɪk/",
+      "vi": "dã ngoại"
+    },
+    {
+      "word": "evening",
+      "ipa": "/ˈiːv.nɪŋ/",
+      "vi": "buổi tối"
+    },
+    {
+      "word": "chopsticks",
+      "ipa": "/ˈtʃɑːp.stɪks/",
+      "vi": "đôi đũa"
+    }
+  ],
+  "sound": "Tập trung vào âm /iː/ trong “meal” và “eat”: meal /miːl/, eat /iːt/. Mẹ hướng dẫn bé kéo hai khoé miệng sang ngang như đang cười, đọc “i” dài. Âm /l/ cuối của “meal” cần chạm lưỡi lên lợi trên. Mẹ đọc chậm rồi đọc lại trong câu: “We eat a meal together.” /wiː iːt ə miːl təˈɡeð.ɚ/ (Cả nhà cùng ăn chung.)",
+  "questions": [
+    {
+      "en": "Who do you eat with?",
+      "ipa": "/huː duː juː iːt wɪð/",
+      "vi": "Con ăn cùng ai?"
+    },
+    {
+      "en": "What is your favorite meal?",
+      "ipa": "/wʌt ɪz jʊr ˈfeɪ.vɚ.ɪt miːl/",
+      "vi": "Bữa ăn con thích nhất là gì?"
+    },
+    {
+      "en": "Can you use chopsticks?",
+      "ipa": "/kæn juː juːz ˈtʃɑːp.stɪks/",
+      "vi": "Con dùng đũa được không?"
+    },
+    {
+      "en": "Where do they eat lunch?",
+      "ipa": "/wer duː ðeɪ iːt lʌntʃ/",
+      "vi": "Họ ăn trưa ở đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ ảnh, gọi tên món ăn và hỏi bé thích món nào."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con trả lời các câu \"Your turn\" bằng câu tiếng Anh ngắn."
+    }
+  ],
+  "activities": [
+    "Bữa tối nay bé giúp dọn bàn và gọi tên đồ dùng bằng tiếng Anh.",
+    "Vẽ bữa ăn của gia đình mình.",
+    "Chơi nhà hàng: bé làm bồi bàn hỏi \"What would you like?\"."
+  ]
+}

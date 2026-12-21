@@ -1,0 +1,140 @@
+{
+  "title": "Mr. Men Little Miss: All Different",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0092",
+  "series": "Mr. Men Little Miss: Discover You",
+  "images": [
+    "/img/library/ML-0092/1.webp",
+    "/img/library/ML-0092/2.webp",
+    "/img/library/ML-0092/3.webp",
+    "/img/library/ML-0092/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Sự khác biệt",
+    "Tình bạn",
+    "Tự tin"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Theo nhân vật của Roger Hargreaves"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Mr. Men Little Miss: Discover You"
+    },
+    {
+      "label": "Phát hành",
+      "value": "Sách nhỏ trong chương trình Happy Readers của McDonald's"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, có trang hoạt động vui ở cuối sách"
+    }
+  ],
+  "aboutText": "A book celebrating diversity: một cuốn sách tôn vinh sự khác biệt. Các nhân vật Mr. Men và Little Miss cho bé thấy mỗi người đều có điểm riêng đáng quý.",
+  "hook": "Little Miss Tiny ước mình cao hơn, nhưng Mr. Tickle lại thích đôi tay dài của mình! All Different giúp bé hiểu rằng ai cũng khác nhau, và chính sự khác biệt làm mỗi người trở nên đặc biệt.",
+  "story": "Little Miss Tiny buồn vì mình quá nhỏ bé. Trong công viên, cô gặp những người bạn Mr. Men và Little Miss, mỗi người một vẻ: Mr. Tickle có tay dài, Mr. Clever thích học hỏi, Little Miss Somersault thích nhào lộn. Tiny dần nhận ra mình cũng có những điểm đáng yêu riêng.",
+  "gives": [
+    "Diversity: Hiểu và tôn trọng sự khác biệt giữa mọi người.",
+    "Self-esteem: Giúp bé tự tin với những điểm riêng của mình.",
+    "Describing words: Học từ mô tả như tall, tiny, long, clever.",
+    "Activities inside: Có trang hoạt động vui ở cuối sách.",
+    "Beloved characters: Nhân vật Mr. Men và Little Miss quen thuộc."
+  ],
+  "keywords": [
+    {
+      "word": "different",
+      "ipa": "/ˈdɪf.ɚ.ənt/",
+      "vi": "khác biệt"
+    },
+    {
+      "word": "tiny",
+      "ipa": "/ˈtaɪ.ni/",
+      "vi": "nhỏ xíu"
+    },
+    {
+      "word": "tall",
+      "ipa": "/tɑːl/",
+      "vi": "cao"
+    },
+    {
+      "word": "long",
+      "ipa": "/lɑːŋ/",
+      "vi": "dài"
+    },
+    {
+      "word": "arms",
+      "ipa": "/ɑːrmz/",
+      "vi": "cánh tay"
+    },
+    {
+      "word": "clever",
+      "ipa": "/ˈklev.ɚ/",
+      "vi": "thông minh"
+    },
+    {
+      "word": "park",
+      "ipa": "/pɑːrk/",
+      "vi": "công viên"
+    },
+    {
+      "word": "unique",
+      "ipa": "/juːˈniːk/",
+      "vi": "độc nhất"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪ/ trong “tiny” và “like”: tiny /ˈtaɪ.ni/, like /laɪk/. Mẹ hướng dẫn bé mở miệng rộng như “a” rồi trượt nhanh lên “i”. Với “tiny”, nhấn mạnh vào âm đầu TAI. Mẹ đọc chậm rồi đọc lại trong câu: “I like being tiny.” /aɪ laɪk ˈbiː.ɪŋ ˈtaɪ.ni/ (Tớ thích mình nhỏ bé.)",
+  "questions": [
+    {
+      "en": "Who wants to be taller?",
+      "ipa": "/huː wɑːnts tuː biː ˈtɑː.lɚ/",
+      "vi": "Ai muốn cao hơn?"
+    },
+    {
+      "en": "What is special about Mr. Tickle?",
+      "ipa": "/wʌt ɪz ˈspeʃ.əl əˈbaʊt ˈmɪs.tɚ ˈtɪk.əl/",
+      "vi": "Mr. Tickle có gì đặc biệt?"
+    },
+    {
+      "en": "How are you different?",
+      "ipa": "/haʊ ɑːr juː ˈdɪf.ɚ.ənt/",
+      "vi": "Con khác các bạn ở điểm nào?"
+    },
+    {
+      "en": "What do you like about you?",
+      "ipa": "/wʌt duː juː laɪk əˈbaʊt juː/",
+      "vi": "Con thích điều gì ở bản thân?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh, nói tiny, tall, long và cho bé làm động tác."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và nói một câu \"I am special because…\"."
+    }
+  ],
+  "activities": [
+    "Đo chiều cao cả nhà và so sánh: \"I am taller than…\".",
+    "Làm thẻ \"I am…\" với ba điều con thích ở bản thân.",
+    "Làm các trang hoạt động ở cuối sách cùng mẹ."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Exploring Underground",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Trang cuối có đóng dấu của một trường học.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0122",
+  "series": "Oxford Reading Tree: Floppy's Phonics Non-fiction",
+  "images": [
+    "/img/library/ML-0122/1.webp",
+    "/img/library/ML-0122/2.webp",
+    "/img/library/ML-0122/3.webp",
+    "/img/library/ML-0122/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Khám phá",
+    "Dưới lòng đất",
+    "Ngữ âm"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Alison Milford"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Floppy's Phonics Non-fiction, Stage 5"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Book Band 5 Green, Letters and Sounds Phase 5"
+    }
+  ],
+  "aboutText": "Oxford Reading Tree là bộ sách luyện đọc phổ biến nhất ở các trường tiểu học Anh. Sách theo cấp độ (Book Band), có phần hướng dẫn phụ huynh, câu hỏi và hoạt động ở cuối sách. Bản Non-fiction dùng ảnh thật, có mục lục (index) và phần luyện âm trọng tâm ở bìa sau.",
+  "hook": "Dưới chân chúng ta có gì? Exploring Underground đưa bé khám phá thế giới bí ẩn dưới lòng đất: hang động, mỏ muối, đường ống, đường hầm tàu điện và cả những ngôi nhà trong hang. Ảnh thật hấp dẫn, kiến thức bất ngờ.",
+  "story": "Sách giới thiệu người thám hiểm chui qua khe hẹp vào hang động, thợ lặn khám phá hang dưới biển, thạch nhũ và măng đá, mỏ muối và khí đốt, đường ống nước và điện, tàu điện ngầm chạy trong đường hầm. Cuối sách có mục lục để bé tra cứu.",
+  "gives": [
+    "Phonics Phase 5: Luyện các âm a-e, e-e, i-e, o-e, u-e, ay, ou, oi, ew.",
+    "Earth science: Biết về hang động, mỏ và đường hầm dưới đất.",
+    "Index skills: Tập dùng mục lục để tìm thông tin.",
+    "Real photos: Ảnh thật về thám hiểm, rất cuốn hút.",
+    "Curiosity: Khơi gợi tinh thần khám phá thế giới."
+  ],
+  "keywords": [
+    {
+      "word": "underground",
+      "ipa": "/ˈʌn.dɚ.ɡraʊnd/",
+      "vi": "dưới lòng đất"
+    },
+    {
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "vi": "hang động"
+    },
+    {
+      "word": "explore",
+      "ipa": "/ɪkˈsplɔːr/",
+      "vi": "khám phá"
+    },
+    {
+      "word": "tunnel",
+      "ipa": "/ˈtʌn.əl/",
+      "vi": "đường hầm"
+    },
+    {
+      "word": "pipes",
+      "ipa": "/paɪps/",
+      "vi": "đường ống"
+    },
+    {
+      "word": "mine",
+      "ipa": "/maɪn/",
+      "vi": "hầm mỏ"
+    },
+    {
+      "word": "torch",
+      "ipa": "/tɔːrtʃ/",
+      "vi": "đèn pin"
+    },
+    {
+      "word": "diver",
+      "ipa": "/ˈdaɪ.vɚ/",
+      "vi": "thợ lặn"
+    }
+  ],
+  "sound": "Tập trung vào âm /aʊ/ trong “ground” và “out”: ground /ɡraʊnd/, out /aʊt/. Mẹ hướng dẫn bé mở miệng rộng như “a” rồi tròn môi trượt về “u”. Với “ground”, đọc liền /ɡr/ ở đầu và giữ âm /nd/ ở cuối. Mẹ đọc chậm rồi đọc lại trong câu: “Let's explore underground!” /lets ɪkˈsplɔːr ˈʌn.dɚ.ɡraʊnd/ (Cùng khám phá dưới lòng đất nào!)",
+  "questions": [
+    {
+      "en": "What is in a cave?",
+      "ipa": "/wʌt ɪz ɪn ə keɪv/",
+      "vi": "Trong hang động có gì?"
+    },
+    {
+      "en": "Why does the explorer need a torch?",
+      "ipa": "/waɪ dʌz ði ɪkˈsplɔːr.ɚ niːd ə tɔːrtʃ/",
+      "vi": "Vì sao người thám hiểm cần đèn pin?"
+    },
+    {
+      "en": "What travels in tunnels?",
+      "ipa": "/wʌt ˈtræv.əlz ɪn ˈtʌn.əlz/",
+      "vi": "Cái gì chạy trong đường hầm?"
+    },
+    {
+      "en": "Would you go into a cave?",
+      "ipa": "/wʊd juː ɡoʊ ˈɪn.tuː ə keɪv/",
+      "vi": "Con có dám vào hang không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "5–6 tuổi",
+      "how": "Mẹ đọc, bé chỉ ảnh hang động, thợ lặn, tàu điện."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Con tự đọc và dùng mục lục tìm trang về hang động."
+    }
+  ],
+  "activities": [
+    "Làm \"hang động\" bằng chăn và dùng đèn pin khám phá.",
+    "Chơi tra mục lục: mẹ hỏi chủ đề, con tìm trang.",
+    "Vẽ mặt cắt lòng đất với đường ống, đường hầm, hang động."
+  ]
+}

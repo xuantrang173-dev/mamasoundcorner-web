@@ -1,0 +1,139 @@
+{
+  "title": "Hey! You! Gordon Goat!",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0111",
+  "series": "Reading Champion",
+  "images": [
+    "/img/library/ML-0111/1.webp",
+    "/img/library/ML-0111/2.webp",
+    "/img/library/ML-0111/3.webp",
+    "/img/library/ML-0111/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers"
+  ],
+  "topics": [
+    "Động vật",
+    "Thành phố",
+    "Luyện đọc"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Ann Bryant"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "David Arumi"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Franklin Watts"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Reading Champion, Independent Reading Purple 8"
+    }
+  ],
+  "aboutText": "Reading Champion là bộ sách luyện đọc độc lập theo cấp độ dùng trong trường học ở Anh. Cấp Purple 8 có câu văn dài hơn, kèm câu hỏi đọc hiểu và hướng dẫn cho phụ huynh.",
+  "hook": "Chú dê Gordon lúc nào cũng đói. Nhưng một ngày, khi đang gặm cỏ, cánh đồng của Gordon bị máy xúc san phẳng để xây nhà! Hey! You! Gordon Goat! theo chân Gordon vào thành phố tìm một mái nhà mới.",
+  "story": "Gordon sống vui vẻ trên cánh đồng xanh cho đến khi những người thợ mang máy xúc đến xây nhà. Gordon lên đường vào thị trấn: vào sân chơi, ăn vặt từ thùng rác, chạy qua đường đông xe và bị mọi người quát “Hey! You!”. Cuối cùng Gordon cũng tìm được một nơi phù hợp để sống.",
+  "gives": [
+    "Independent reading: Cấp Purple 8, giúp bé tự đọc trôi chảy.",
+    "Environment: Gợi mở về việc con người và động vật chia sẻ không gian sống.",
+    "Town vocabulary: Học các từ playground, road, bins, notice.",
+    "Humour: Chú dê tham ăn với nhiều tình huống buồn cười.",
+    "Comprehension: Có câu hỏi đọc hiểu và hướng dẫn phụ huynh."
+  ],
+  "keywords": [
+    {
+      "word": "goat",
+      "ipa": "/ɡoʊt/",
+      "vi": "con dê"
+    },
+    {
+      "word": "hungry",
+      "ipa": "/ˈhʌŋ.ɡri/",
+      "vi": "đói bụng"
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "vi": "cánh đồng"
+    },
+    {
+      "word": "digger",
+      "ipa": "/ˈdɪɡ.ɚ/",
+      "vi": "máy xúc"
+    },
+    {
+      "word": "town",
+      "ipa": "/taʊn/",
+      "vi": "thị trấn"
+    },
+    {
+      "word": "playground",
+      "ipa": "/ˈpleɪ.ɡraʊnd/",
+      "vi": "sân chơi"
+    },
+    {
+      "word": "bins",
+      "ipa": "/bɪnz/",
+      "vi": "thùng rác"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "ngôi nhà"
+    }
+  ],
+  "sound": "Tập trung vào âm /aʊ/ trong “town” và “now”: town /taʊn/, now /naʊ/. Mẹ hướng dẫn bé mở miệng rộng như “a” rồi tròn môi trượt về “u”, giống “ao” nhưng tròn môi hơn ở cuối. Mẹ đọc chậm rồi đọc lại trong câu: “Gordon set off to town.” /ˈɡɔːr.dən set ɔːf tuː taʊn/ (Gordon lên đường vào thị trấn.)",
+  "questions": [
+    {
+      "en": "Why did Gordon leave the field?",
+      "ipa": "/waɪ dɪd ˈɡɔːr.dən liːv ðə fiːld/",
+      "vi": "Vì sao Gordon rời cánh đồng?"
+    },
+    {
+      "en": "What does Gordon like to eat?",
+      "ipa": "/wʌt dʌz ˈɡɔːr.dən laɪk tuː iːt/",
+      "vi": "Gordon thích ăn gì?"
+    },
+    {
+      "en": "Why do people shout \"Hey! You!\"?",
+      "ipa": "/waɪ duː ˈpiː.pəl ʃaʊt heɪ juː/",
+      "vi": "Vì sao mọi người hét \"Này!\"?"
+    },
+    {
+      "en": "Where should Gordon live?",
+      "ipa": "/wer ʃʊd ˈɡɔːr.dən lɪv/",
+      "vi": "Gordon nên sống ở đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ và con đọc xen kẽ, con đọc to lời \"Hey! You!\"."
+    },
+    {
+      "age": "8 tuổi trở lên",
+      "how": "Con tự đọc và trả lời câu hỏi cuối sách."
+    }
+  ],
+  "activities": [
+    "Vẽ bản đồ hành trình của Gordon từ cánh đồng vào thị trấn.",
+    "Thảo luận: động vật sống ở đâu khi người ta xây nhà?",
+    "Đóng vai Gordon tìm nhà mới, hỏi \"Can I live here?\"."
+  ]
+}

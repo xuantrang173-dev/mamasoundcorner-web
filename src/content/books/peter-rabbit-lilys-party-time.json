@@ -1,0 +1,132 @@
+{
+  "title": "Peter Rabbit: Lily's Party Time",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0106",
+  "series": "Peter Rabbit",
+  "images": [
+    "/img/library/ML-0106/1.webp",
+    "/img/library/ML-0106/2.webp",
+    "/img/library/ML-0106/3.webp",
+    "/img/library/ML-0106/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Bữa tiệc",
+    "Tình bạn",
+    "Phiêu lưu"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Puffin (Penguin)"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Peter Rabbit, dựa theo phim hoạt hình từ tác phẩm của Beatrix Potter"
+    }
+  ],
+  "aboutText": "Truyện tranh dựa theo phim hoạt hình Peter Rabbit, với hình ảnh đồ hoạ 3D sống động, có cả bản đồ khu rừng của Peter. Câu chuyện vui nhộn, nhiều hành động, hợp cho bé thích phiêu lưu.",
+  "hook": "Lily háo hức chờ bữa tiệc trong rừng, nhưng con cáo Mr. Tod bất ngờ xuất hiện! Lily's Party Time là cuộc phiêu lưu đầy tiếng cười của Lily, Peter và Benjamin để cứu bữa tiệc và bạn bè.",
+  "story": "Cả khu rừng chuẩn bị cho một bữa tiệc lớn và Lily mong chờ từng giây. Bỗng Mr. Tod đột nhập và gây náo loạn, một người bạn gặp nguy hiểm. Peter, Lily và Benjamin phải nhanh trí phối hợp để cứu bạn, và bữa tiệc vẫn diễn ra thật vui.",
+  "gives": [
+    "Adventure story: Truyện nhiều hành động, giữ bé hứng thú đến cuối.",
+    "Teamwork: Bài học về phối hợp và giúp đỡ bạn bè.",
+    "Party vocabulary: Học các từ party, balloon, cake, friends.",
+    "Map reading: Có bản đồ khu rừng để bé khám phá.",
+    "Classic characters: Nhân vật Peter Rabbit nổi tiếng thế giới."
+  ],
+  "keywords": [
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːr.t̬i/",
+      "vi": "bữa tiệc"
+    },
+    {
+      "word": "fox",
+      "ipa": "/fɑːks/",
+      "vi": "con cáo"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræb.ɪt/",
+      "vi": "con thỏ"
+    },
+    {
+      "word": "woods",
+      "ipa": "/wʊdz/",
+      "vi": "khu rừng"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "vi": "bản đồ"
+    },
+    {
+      "word": "save",
+      "ipa": "/seɪv/",
+      "vi": "cứu"
+    },
+    {
+      "word": "frog",
+      "ipa": "/frɑːɡ/",
+      "vi": "con ếch"
+    },
+    {
+      "word": "balloon",
+      "ipa": "/bəˈluːn/",
+      "vi": "bóng bay"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɑː/ trong “party” và “fox”: party /ˈpɑːr.t̬i/, fox /fɑːks/. Theo giọng Mỹ, mẹ hướng dẫn bé mở miệng rộng, hạ hàm, đọc “a” dài. Chữ t trong “party” đọc nhẹ như “đ”. Mẹ đọc chậm rồi đọc lại trong câu: “Let's have a party!” /lets hæv ə ˈpɑːr.t̬i/ (Mình mở tiệc thôi!)",
+  "questions": [
+    {
+      "en": "Who crashes the party?",
+      "ipa": "/huː ˈkræʃ.ɪz ðə ˈpɑːr.t̬i/",
+      "vi": "Ai phá bữa tiệc?"
+    },
+    {
+      "en": "Who is Lily?",
+      "ipa": "/huː ɪz ˈlɪl.i/",
+      "vi": "Lily là ai?"
+    },
+    {
+      "en": "How do they save their friend?",
+      "ipa": "/haʊ duː ðeɪ seɪv ðer frend/",
+      "vi": "Các bạn cứu bạn mình thế nào?"
+    },
+    {
+      "en": "What do you need for a party?",
+      "ipa": "/wʌt duː juː niːd fɔːr ə ˈpɑːr.t̬i/",
+      "vi": "Mở tiệc cần những gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh và gọi tên nhân vật: Peter, Lily, Benjamin, Mr. Tod."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và tìm đường trên bản đồ khu rừng."
+    }
+  ],
+  "activities": [
+    "Tổ chức tiệc nhỏ cho thú bông, bé gọi tên đồ trang trí.",
+    "Vẽ bản đồ khu vườn nhà mình như bản đồ của Peter.",
+    "Chơi \"cáo và thỏ\" đuổi bắt bằng tiếng Anh."
+  ]
+}

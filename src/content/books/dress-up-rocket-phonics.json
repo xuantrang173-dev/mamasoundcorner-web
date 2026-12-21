@@ -1,0 +1,137 @@
+{
+  "title": "Dress Up!",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước có dán nhãn giá cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0119",
+  "series": "Rising Stars: Rocket Phonics",
+  "images": [
+    "/img/library/ML-0119/1.webp",
+    "/img/library/ML-0119/2.webp",
+    "/img/library/ML-0119/3.webp",
+    "/img/library/ML-0119/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Ngữ âm",
+    "Hoá trang",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Debbie Hepplewhite"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Rising Stars"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Rocket Phonics, Red B (Reading Planet Level 2B, Phonics Phase 3)"
+    }
+  ],
+  "aboutText": "Rocket Phonics là chương trình ngữ âm của Rising Stars dùng ở trường tiểu học Anh. Cấp Red B luyện các âm Phase 3 như ai, oo, ar, ow, ng, với câu chuyện ngắn và tranh hiện đại.",
+  "hook": "Craig và Aiden chán quá nên lên gác mái chơi hoá trang. Trong chiếc rương cũ, hai anh em tìm thấy áo choàng, mũ và… chiếc nhẫn bị thất lạc của bà! Dress Up! là câu chuyện vui giúp bé luyện ngữ âm Phase 3.",
+  "story": "Một ngày chán chường, Craig và Aiden mở chiếc rương trên gác mái và bắt đầu hoá trang. Craig thấy một vật cộm trong túi áo khoác: đó là chiếc nhẫn bà đã làm mất từ lâu! Hai anh em mang nhẫn đến trả bà, và bà vui mừng gọi hai cháu là nhà vô địch.",
+  "gives": [
+    "Phonics Phase 3: Luyện các âm ai, oo, ar, ow, ng qua câu chuyện.",
+    "Decodable text: Câu đánh vần được, bé tự đọc dễ dàng.",
+    "Dress-up vocabulary: Học các từ coat, hat, ring, attic.",
+    "Family love: Câu chuyện ấm áp giữa hai anh em và bà.",
+    "Modern art: Tranh minh hoạ hiện đại, nhiều màu sắc."
+  ],
+  "keywords": [
+    {
+      "word": "dress up",
+      "ipa": "/dres ʌp/",
+      "vi": "hoá trang"
+    },
+    {
+      "word": "ring",
+      "ipa": "/rɪŋ/",
+      "vi": "chiếc nhẫn"
+    },
+    {
+      "word": "attic",
+      "ipa": "/ˈæt̬.ɪk/",
+      "vi": "gác mái"
+    },
+    {
+      "word": "coat",
+      "ipa": "/koʊt/",
+      "vi": "áo khoác"
+    },
+    {
+      "word": "pocket",
+      "ipa": "/ˈpɑː.kɪt/",
+      "vi": "túi áo"
+    },
+    {
+      "word": "lost",
+      "ipa": "/lɑːst/",
+      "vi": "bị mất"
+    },
+    {
+      "word": "Gran",
+      "ipa": "/ɡræn/",
+      "vi": "bà"
+    },
+    {
+      "word": "champion",
+      "ipa": "/ˈtʃæm.pi.ən/",
+      "vi": "nhà vô địch"
+    }
+  ],
+  "sound": "Tập trung vào âm /ŋ/ trong “ring” và “long”: ring /rɪŋ/, long /lɑːŋ/. Mẹ hướng dẫn bé nâng cuống lưỡi chạm vòm họng mềm, để hơi đi qua mũi như “ng”, không bật thêm “g” ở cuối. Mẹ đọc chậm rồi đọc lại trong câu: “Look, it is a ring!” /lʊk ɪt ɪz ə rɪŋ/ (Nhìn này, một chiếc nhẫn!)",
+  "questions": [
+    {
+      "en": "Where did they go?",
+      "ipa": "/wer dɪd ðeɪ ɡoʊ/",
+      "vi": "Hai anh em đã đi đâu?"
+    },
+    {
+      "en": "What did Craig find?",
+      "ipa": "/wʌt dɪd kreɪɡ faɪnd/",
+      "vi": "Craig tìm thấy gì?"
+    },
+    {
+      "en": "Whose ring is it?",
+      "ipa": "/huːz rɪŋ ɪz ɪt/",
+      "vi": "Chiếc nhẫn là của ai?"
+    },
+    {
+      "en": "What do you like to dress up as?",
+      "ipa": "/wʌt duː juː laɪk tuː dres ʌp æz/",
+      "vi": "Con thích hoá trang thành gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé tìm chiếc nhẫn trong tranh."
+    },
+    {
+      "age": "6 tuổi trở lên",
+      "how": "Con tự đọc và tìm các từ có âm ng, ar, oo."
+    }
+  ],
+  "activities": [
+    "Chơi hoá trang bằng quần áo cũ, giới thiệu \"I am a…\".",
+    "Giấu \"chiếc nhẫn\" trong túi áo cho bé đi tìm.",
+    "Viết các từ ring, king, sing, long lên thẻ cho bé đọc."
+  ]
+}

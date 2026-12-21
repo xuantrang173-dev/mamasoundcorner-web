@@ -1,0 +1,139 @@
+{
+  "title": "Beth's Talk",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0096",
+  "series": "Rigby Springboard: Friends",
+  "images": [
+    "/img/library/ML-0096/1.webp",
+    "/img/library/ML-0096/2.webp",
+    "/img/library/ML-0096/3.webp",
+    "/img/library/ML-0096/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers"
+  ],
+  "topics": [
+    "Trường học",
+    "Tình bạn",
+    "Văn hoá"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Linda Strachan"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Rigby"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Springboard, Friends Stage 4"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Truyện chương ngắn, tranh đen trắng"
+    }
+  ],
+  "aboutText": "Truyện chương ngắn dành cho bé đang chuyển từ sách tranh sang sách chữ. Chương ngắn, tranh xen kẽ, câu chuyện gần gũi về trường lớp và tình bạn.",
+  "hook": "Beth phải thuyết trình trước lớp nhưng không biết nói về chủ đề gì. Cô bạn Hope bảo Beth đừng lo, Hope biết chính xác phải làm gì! Beth's Talk là câu chuyện ấm áp về tình bạn và khám phá văn hoá Jamaica.",
+  "story": "Beth nhút nhát và lo lắng khi đến lượt mình thuyết trình. Hope, bạn thân của Beth, kể cho Beth nghe về Jamaica, quê hương của gia đình Hope: bản đồ, trang phục và món kẹo dừa. Beth chuẩn bị bài nói thật kỹ và nhận được những tràng pháo tay từ cả lớp.",
+  "gives": [
+    "First chapter book: Bước đệm từ sách tranh sang truyện chương.",
+    "Confidence: Giúp bé bớt sợ khi phải nói trước đám đông.",
+    "Friendship: Bài học về giúp đỡ và cổ vũ bạn bè.",
+    "Culture: Làm quen với văn hoá Jamaica qua món ăn, trang phục.",
+    "School vocabulary: Học các từ talk, class, map, teacher."
+  ],
+  "keywords": [
+    {
+      "word": "talk",
+      "ipa": "/tɑːk/",
+      "vi": "bài nói"
+    },
+    {
+      "word": "class",
+      "ipa": "/klæs/",
+      "vi": "lớp học"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "vi": "bản đồ"
+    },
+    {
+      "word": "clothes",
+      "ipa": "/kloʊðz/",
+      "vi": "quần áo"
+    },
+    {
+      "word": "coconut",
+      "ipa": "/ˈkoʊ.kə.nʌt/",
+      "vi": "quả dừa"
+    },
+    {
+      "word": "sugar",
+      "ipa": "/ˈʃʊɡ.ɚ/",
+      "vi": "đường"
+    },
+    {
+      "word": "shy",
+      "ipa": "/ʃaɪ/",
+      "vi": "nhút nhát"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɑː/ trong “talk” và “walk”: talk /tɑːk/, walk /wɑːk/. Theo giọng Mỹ, mẹ hướng dẫn bé mở miệng rộng, đọc “a” dài, chữ l không phát âm. Mẹ đọc chậm rồi đọc lại trong câu: “Beth has to give a talk.” /beθ hæz tuː ɡɪv ə tɑːk/ (Beth phải thuyết trình.)",
+  "questions": [
+    {
+      "en": "Why is Beth worried?",
+      "ipa": "/waɪ ɪz beθ ˈwɝː.id/",
+      "vi": "Vì sao Beth lo lắng?"
+    },
+    {
+      "en": "Who helps Beth?",
+      "ipa": "/huː helps beθ/",
+      "vi": "Ai giúp Beth?"
+    },
+    {
+      "en": "What is the talk about?",
+      "ipa": "/wʌt ɪz ðə tɑːk əˈbaʊt/",
+      "vi": "Bài nói về chủ đề gì?"
+    },
+    {
+      "en": "What would you talk about?",
+      "ipa": "/wʌt wʊd juː tɑːk əˈbaʊt/",
+      "vi": "Con sẽ thuyết trình về gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ và con đọc xen kẽ mỗi người một trang."
+    },
+    {
+      "age": "8–9 tuổi",
+      "how": "Con tự đọc một chương mỗi tối và tóm tắt lại."
+    }
+  ],
+  "activities": [
+    "Cho con chuẩn bị một bài nói 1 phút về món ăn yêu thích.",
+    "Tìm Jamaica và Việt Nam trên bản đồ.",
+    "Làm thẻ gợi ý bài nói như Beth trong truyện."
+  ]
+}

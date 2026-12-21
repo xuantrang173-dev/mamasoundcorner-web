@@ -1,0 +1,140 @@
+{
+  "title": "Bible Story Time: Jesus and the Prayer",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0093",
+  "series": "Bible Story Time",
+  "images": [
+    "/img/library/ML-0093/1.webp",
+    "/img/library/ML-0093/2.webp",
+    "/img/library/ML-0093/3.webp",
+    "/img/library/ML-0093/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Kinh Thánh",
+    "Lời cầu nguyện",
+    "Giá trị sống"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Sophie Piper"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Estelle Corke"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Lion Children's Books"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Bible Story Time"
+    }
+  ],
+  "aboutText": "Bộ Bible Story Time kể lại các câu chuyện Kinh Thánh bằng lời văn đơn giản và tranh tươi sáng, phù hợp cho trẻ nhỏ. Cuốn này xoay quanh lời dạy của Chúa Giêsu về cầu nguyện.",
+  "hook": "Jesus and the Prayer kể lại lúc Chúa Giêsu dạy mọi người cầu nguyện và chia sẻ những câu chuyện ý nghĩa. Lời văn nhẹ nhàng, tranh ấm áp, giúp bé làm quen với một câu chuyện Kinh Thánh quen thuộc.",
+  "story": "Nhiều người tìm đến nghe Chúa Giêsu giảng dạy. Người dạy họ cách cầu nguyện, nói chuyện với Thiên Chúa như với người cha yêu thương, và kể câu chuyện về hai người đàn ông xây nhà: một người xây trên đá, một người xây trên cát.",
+  "gives": [
+    "Bible stories: Làm quen với câu chuyện Kinh Thánh qua lời kể đơn giản.",
+    "Values: Bài học về lòng biết ơn, tha thứ và sống khôn ngoan.",
+    "Gentle language: Câu văn nhẹ nhàng, hợp đọc trước giờ ngủ.",
+    "Bright pictures: Tranh màu tươi sáng, nhân vật thân thiện.",
+    "Collect the series: Một cuốn trong bộ Bible Story Time có nhiều tựa."
+  ],
+  "keywords": [
+    {
+      "word": "pray",
+      "ipa": "/preɪ/",
+      "vi": "cầu nguyện"
+    },
+    {
+      "word": "listen",
+      "ipa": "/ˈlɪs.ən/",
+      "vi": "lắng nghe"
+    },
+    {
+      "word": "house",
+      "ipa": "/haʊs/",
+      "vi": "ngôi nhà"
+    },
+    {
+      "word": "rock",
+      "ipa": "/rɑːk/",
+      "vi": "đá"
+    },
+    {
+      "word": "sand",
+      "ipa": "/sænd/",
+      "vi": "cát"
+    },
+    {
+      "word": "build",
+      "ipa": "/bɪld/",
+      "vi": "xây"
+    },
+    {
+      "word": "bread",
+      "ipa": "/bred/",
+      "vi": "bánh mì"
+    },
+    {
+      "word": "forgive",
+      "ipa": "/fɚˈɡɪv/",
+      "vi": "tha thứ"
+    }
+  ],
+  "sound": "Tập trung vào âm /eɪ/ trong “pray” và “day”: pray /preɪ/, day /deɪ/. Mẹ hướng dẫn bé đọc “ê” rồi trượt nhẹ lên “i”. Với “pr”, môi mím bật hơi rồi uốn lưỡi cho âm /r/ ngay sau. Mẹ đọc chậm rồi đọc lại trong câu: “We pray every day.” /wiː preɪ ˈev.ri deɪ/ (Chúng ta cầu nguyện mỗi ngày.)",
+  "questions": [
+    {
+      "en": "Who is talking to the people?",
+      "ipa": "/huː ɪz ˈtɑː.kɪŋ tuː ðə ˈpiː.pəl/",
+      "vi": "Ai đang nói chuyện với mọi người?"
+    },
+    {
+      "en": "Which house is strong?",
+      "ipa": "/wɪtʃ haʊs ɪz strɑːŋ/",
+      "vi": "Ngôi nhà nào vững chắc?"
+    },
+    {
+      "en": "What do you say thank you for?",
+      "ipa": "/wʌt duː juː seɪ θæŋk juː fɔːr/",
+      "vi": "Con muốn cảm ơn điều gì?"
+    },
+    {
+      "en": "Is it good to listen?",
+      "ipa": "/ɪz ɪt ɡʊd tuː ˈlɪs.ən/",
+      "vi": "Lắng nghe có tốt không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm, chỉ tranh ngôi nhà trên đá và trên cát."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và kể lại câu chuyện hai ngôi nhà."
+    }
+  ],
+  "activities": [
+    "Xây hai \"ngôi nhà\" bằng khối gỗ trên gối mềm và trên bàn, xem nhà nào đứng vững.",
+    "Mỗi tối nói một câu \"Thank you for…\".",
+    "Vẽ ngôi nhà vững chắc của con."
+  ]
+}

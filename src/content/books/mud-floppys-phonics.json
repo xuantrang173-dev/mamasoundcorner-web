@@ -1,0 +1,140 @@
+{
+  "title": "Mud!",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0114",
+  "series": "Oxford Reading Tree: Floppy's Phonics Fiction",
+  "images": [
+    "/img/library/ML-0114/1.webp",
+    "/img/library/ML-0114/2.webp",
+    "/img/library/ML-0114/3.webp",
+    "/img/library/ML-0114/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Ngữ âm",
+    "Gia đình",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Floppy's Phonics Fiction, Stage 1+"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Book Band 1 Pink, Letters and Sounds Phase 2"
+    },
+    {
+      "label": "Tác giả bộ truyện",
+      "value": "Roderick Hunt, Alex Brychta"
+    }
+  ],
+  "aboutText": "Oxford Reading Tree là bộ sách luyện đọc phổ biến nhất ở các trường tiểu học Anh. Sách theo cấp độ (Book Band), có phần hướng dẫn phụ huynh, câu hỏi và hoạt động ở cuối sách. Cấp Pink band 1 dành cho bé mới bắt đầu, luyện các âm s, a, t, p, i, n, m, d, g, o, c, k, u, r, h, b, l.",
+  "hook": "Bùn ở khắp nơi! Trong Mud!, chú chó Floppy lăn lộn trong bùn, làm cả nhà Kipper dính bùn và phải tắm rửa. Câu chuyện vui nhộn với những từ ngắn giúp bé mới học ngữ âm tự đánh vần và đọc.",
+  "story": "Cả nhà đi dạo, Floppy chạy nhảy trong bùn rồi lao vào mọi người. Bùn dính lên chó, lên tấm thảm, lên bố và Kipper. Về nhà, Kipper phải vào bồn tắm, và ai cũng lấm lem đến buồn cười.",
+  "gives": [
+    "Phonics Phase 2: Luyện các âm cơ bản qua từ ngắn như mud, rug, tub, dog.",
+    "Decodable text: Mọi từ đều đánh vần được, bé tự đọc ngay.",
+    "Blending practice: Hướng dẫn ghép âm như l-u-ck, luck.",
+    "Humour: Floppy và bùn làm bé cười thích thú.",
+    "Parent notes: Có hướng dẫn và hoạt động sau khi đọc."
+  ],
+  "keywords": [
+    {
+      "word": "mud",
+      "ipa": "/mʌd/",
+      "vi": "bùn"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    },
+    {
+      "word": "rug",
+      "ipa": "/rʌɡ/",
+      "vi": "tấm thảm"
+    },
+    {
+      "word": "tub",
+      "ipa": "/tʌb/",
+      "vi": "bồn tắm"
+    },
+    {
+      "word": "on",
+      "ipa": "/ɑːn/",
+      "vi": "trên"
+    },
+    {
+      "word": "in",
+      "ipa": "/ɪn/",
+      "vi": "trong"
+    },
+    {
+      "word": "luck",
+      "ipa": "/lʌk/",
+      "vi": "may mắn"
+    },
+    {
+      "word": "put",
+      "ipa": "/pʊt/",
+      "vi": "đặt"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʌ/ trong “mud” và “tub”: mud /mʌd/, tub /tʌb/. Mẹ hướng dẫn bé mở miệng vừa phải, lưỡi thả lỏng, đọc ngắn như “ơ” bật nhanh. Âm cuối /d/, /b/ cần bật nhẹ để không đọc thành “mơ”. Mẹ đọc chậm rồi đọc lại trong câu: “Mud on the dog!” /mʌd ɑːn ðə dɑːɡ/ (Chó dính bùn rồi!)",
+  "questions": [
+    {
+      "en": "Where is the mud?",
+      "ipa": "/wer ɪz ðə mʌd/",
+      "vi": "Bùn ở đâu?"
+    },
+    {
+      "en": "Who is in the tub?",
+      "ipa": "/huː ɪz ɪn ðə tʌb/",
+      "vi": "Ai đang trong bồn tắm?"
+    },
+    {
+      "en": "Can you sound out m-u-d?",
+      "ipa": "/kæn juː saʊnd aʊt em juː diː/",
+      "vi": "Con ghép âm m-u-d được không?"
+    },
+    {
+      "en": "Do you like mud?",
+      "ipa": "/duː juː laɪk mʌd/",
+      "vi": "Con có thích nghịch bùn không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ chữ, cùng bé ghép âm từng từ ngắn."
+    },
+    {
+      "age": "6 tuổi trở lên",
+      "how": "Con tự đọc cả cuốn và làm hoạt động cuối sách."
+    }
+  ],
+  "activities": [
+    "Viết các từ mud, tub, rug, dog lên thẻ để bé ghép âm.",
+    "Chơi đất nặn \"mud\" và kể lại chuyện Floppy.",
+    "Chơi \"đổi chữ\": mud → bud → bug."
+  ]
+}

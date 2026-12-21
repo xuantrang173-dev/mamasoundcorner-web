@@ -1,0 +1,140 @@
+{
+  "title": "The Scrap Rocket",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước có dán nhãn giá cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0116",
+  "series": "Oxford Reading Tree: Songbirds Phonics",
+  "images": [
+    "/img/library/ML-0116/1.webp",
+    "/img/library/ML-0116/2.webp",
+    "/img/library/ML-0116/3.webp",
+    "/img/library/ML-0116/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Ngữ âm",
+    "Sáng tạo",
+    "Tên lửa"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Julia Donaldson"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Jonathan Allen"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Songbirds Phonics, Stage 3"
+    }
+  ],
+  "aboutText": "Songbirds là bộ sách ngữ âm do Julia Donaldson (tác giả The Gruffalo) viết cho Oxford Reading Tree. Stage 3 luyện các từ có cụm phụ âm ở đầu và cuối từ, kèm hướng dẫn và hoạt động cho phụ huynh.",
+  "hook": "Clink clink! Bang bang! Chú thỏ Ron gom đồ phế liệu để chế tạo một tên lửa thật sự! The Scrap Rocket của Julia Donaldson vừa vui nhộn vừa giúp bé luyện những từ có cụm phụ âm như clink, crank, twist.",
+  "story": "Ron thu nhặt đủ thứ đồ bỏ đi: thùng thiếc, bánh xe, ống tuýp. Ron đập, vặn, quay để lắp thành một chiếc tên lửa. Liệu tên lửa phế liệu của Ron có bay lên được không? Hãy cùng bé đọc để tìm ra câu trả lời bất ngờ.",
+  "gives": [
+    "Consonant clusters: Luyện cụm phụ âm qua clink, bang, crank, twist, prod.",
+    "Sound words: Nhiều từ tượng thanh làm bé thích đọc to.",
+    "Creativity: Khơi gợi ý tưởng tái chế đồ cũ thành đồ chơi.",
+    "Famous author: Viết bởi Julia Donaldson, tác giả The Gruffalo.",
+    "Parent notes: Hướng dẫn và hoạt động sau khi đọc."
+  ],
+  "keywords": [
+    {
+      "word": "rocket",
+      "ipa": "/ˈrɑː.kɪt/",
+      "vi": "tên lửa"
+    },
+    {
+      "word": "scrap",
+      "ipa": "/skræp/",
+      "vi": "phế liệu"
+    },
+    {
+      "word": "clink",
+      "ipa": "/klɪŋk/",
+      "vi": "leng keng"
+    },
+    {
+      "word": "bang",
+      "ipa": "/bæŋ/",
+      "vi": "rầm"
+    },
+    {
+      "word": "crank",
+      "ipa": "/kræŋk/",
+      "vi": "quay tay"
+    },
+    {
+      "word": "twist",
+      "ipa": "/twɪst/",
+      "vi": "vặn"
+    },
+    {
+      "word": "tin",
+      "ipa": "/tɪn/",
+      "vi": "hộp thiếc"
+    },
+    {
+      "word": "lift off",
+      "ipa": "/lɪft ɔːf/",
+      "vi": "cất cánh"
+    }
+  ],
+  "sound": "Tập trung vào cụm phụ âm /kr/ và /tw/ trong “crank” và “twist”: crank /kræŋk/, twist /twɪst/. Mẹ hướng dẫn bé đọc liền hai phụ âm, không chèn nguyên âm vào giữa (không đọc “cơ-rank”). Mẹ đọc chậm rồi đọc lại trong câu: “Crank, crank! Twist, twist!” /kræŋk kræŋk twɪst twɪst/ (Quay quay! Vặn vặn!)",
+  "questions": [
+    {
+      "en": "What is Ron making?",
+      "ipa": "/wʌt ɪz rɑːn ˈmeɪ.kɪŋ/",
+      "vi": "Ron đang làm gì?"
+    },
+    {
+      "en": "What sound does a hammer make?",
+      "ipa": "/wʌt saʊnd dʌz ə ˈhæm.ɚ meɪk/",
+      "vi": "Cái búa kêu thế nào?"
+    },
+    {
+      "en": "Will the rocket lift off?",
+      "ipa": "/wɪl ðə ˈrɑː.kɪt lɪft ɔːf/",
+      "vi": "Tên lửa có cất cánh không?"
+    },
+    {
+      "en": "What would you make from scrap?",
+      "ipa": "/wʌt wʊd juː meɪk frʌm skræp/",
+      "vi": "Con sẽ làm gì từ đồ cũ?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, bé làm tiếng động clink, bang, crank theo."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và gạch chân các cụm phụ âm."
+    }
+  ],
+  "activities": [
+    "Làm tên lửa từ hộp giấy, lõi giấy cũ.",
+    "Đếm ngược \"Ten, nine… lift off!\" và phóng tên lửa.",
+    "Viết thẻ cụm phụ âm cl, cr, tw, pr cho bé ghép từ."
+  ]
+}

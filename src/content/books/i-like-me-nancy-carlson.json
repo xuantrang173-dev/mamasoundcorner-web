@@ -1,0 +1,137 @@
+{
+  "title": "I Like Me!",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0113",
+  "series": "",
+  "images": [
+    "/img/library/ML-0113/1.webp",
+    "/img/library/ML-0113/2.webp",
+    "/img/library/ML-0113/3.webp",
+    "/img/library/ML-0113/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Tự tin",
+    "Yêu bản thân",
+    "Cảm xúc"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Nancy Carlson"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Puffin Books"
+    },
+    {
+      "label": "Ghi chú",
+      "value": "Sách tranh kinh điển về lòng tự trọng"
+    }
+  ],
+  "aboutText": "Một cuốn sách tranh nổi tiếng về việc yêu thương bản thân, câu văn ngắn, tranh vui tươi. Được nhiều thầy cô mầm non dùng để dạy trẻ về sự tự tin.",
+  "hook": "Cô heo nhỏ có một người bạn tuyệt vời nhất, đó chính là… bản thân mình! I Like Me! dạy bé biết yêu thương chính mình, chăm sóc bản thân và luôn cố gắng lại khi mắc lỗi.",
+  "story": "Cô heo kể những điều mình thích ở bản thân: vẽ tranh đẹp, đạp xe nhanh, đọc sách hay. Cô tự chăm sóc mình bằng cách giữ sạch sẽ, ăn đồ ăn tốt. Khi buồn hay mắc lỗi, cô tự an ủi và thử lại. Dù đi đâu, làm gì, cô vẫn luôn là chính mình.",
+  "gives": [
+    "Self-esteem: Giúp bé tự tin và yêu thương bản thân.",
+    "Healthy habits: Gợi ý thói quen tốt như giữ vệ sinh, ăn uống lành mạnh.",
+    "Resilience: Dạy bé không bỏ cuộc khi mắc lỗi.",
+    "Simple text: Câu ngắn, mẫu câu \"I like…\" dễ nhớ.",
+    "Classic picture book: Tác phẩm được yêu thích nhiều thập kỷ."
+  ],
+  "keywords": [
+    {
+      "word": "like",
+      "ipa": "/laɪk/",
+      "vi": "thích"
+    },
+    {
+      "word": "me",
+      "ipa": "/miː/",
+      "vi": "bản thân mình"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "người bạn"
+    },
+    {
+      "word": "draw",
+      "ipa": "/drɑː/",
+      "vi": "vẽ"
+    },
+    {
+      "word": "ride",
+      "ipa": "/raɪd/",
+      "vi": "đạp xe"
+    },
+    {
+      "word": "clean",
+      "ipa": "/kliːn/",
+      "vi": "sạch sẽ"
+    },
+    {
+      "word": "good food",
+      "ipa": "/ɡʊd fuːd/",
+      "vi": "đồ ăn tốt"
+    },
+    {
+      "word": "try",
+      "ipa": "/traɪ/",
+      "vi": "thử"
+    }
+  ],
+  "sound": "Tập trung vào âm /l/ đầu từ trong “like” và “look”: like /laɪk/, look /lʊk/. Mẹ hướng dẫn bé chạm đầu lưỡi lên lợi sau răng trên rồi thả ra, không đọc thành “n”. Mẹ đọc chậm rồi đọc lại trong câu: “I like me!” /aɪ laɪk miː/ (Tớ thích chính mình!)",
+  "questions": [
+    {
+      "en": "What does the pig like to do?",
+      "ipa": "/wʌt dʌz ðə pɪɡ laɪk tuː duː/",
+      "vi": "Cô heo thích làm gì?"
+    },
+    {
+      "en": "What do you like about you?",
+      "ipa": "/wʌt duː juː laɪk əˈbaʊt juː/",
+      "vi": "Con thích điều gì ở bản thân?"
+    },
+    {
+      "en": "What do you do when you make a mistake?",
+      "ipa": "/wʌt duː juː duː wen juː meɪk ə mɪˈsteɪk/",
+      "vi": "Khi mắc lỗi con làm gì?"
+    },
+    {
+      "en": "How do you take care of yourself?",
+      "ipa": "/haʊ duː juː teɪk ker əv jʊrˈself/",
+      "vi": "Con chăm sóc bản thân thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé nói \"I like me!\" thật to ở mỗi trang."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và viết ba câu \"I like…\" về bản thân."
+    }
+  ],
+  "activities": [
+    "Soi gương và nói một điều con thích ở mình.",
+    "Làm \"cuốn sách về tớ\" với tranh vẽ và câu \"I can…\".",
+    "Mỗi tối kể một việc con đã cố gắng làm trong ngày."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Izzy! Wizzy!",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0108",
+  "series": "Maverick Early Readers",
+  "images": [
+    "/img/library/ML-0108/1.webp",
+    "/img/library/ML-0108/2.webp",
+    "/img/library/ML-0108/3.webp",
+    "/img/library/ML-0108/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Phép thuật",
+    "Hài hước",
+    "Luyện đọc"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Elizabeth Dale"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Louise Forshaw"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Maverick Children's Books"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Maverick Early Readers, Book Band Yellow"
+    }
+  ],
+  "aboutText": "Sách luyện đọc theo cấp độ (Yellow band) cho bé mới tập đọc: câu ngắn, từ lặp lại, tranh vui nhộn, có câu hỏi và hoạt động cuối sách.",
+  "hook": "Izzy là cô phù thuỷ nhỏ với cây đũa thần, nhưng phép thuật của Izzy không bao giờ diễn ra như dự định! Izzy! Wizzy! là câu chuyện vui nhộn với những điều ước bị đặt nhầm chỗ, khiến bé cười khúc khích và muốn đọc lại.",
+  "story": "Izzy rất muốn có một chú chó nên vẫy đũa đọc “Izzy! Wizzy!”, nhưng phép thuật lại tạo ra thứ khác. Izzy thử ước một chiếc thuyền, và mọi thứ lại rối tung lên. Mỗi lần phép thuật sai là một tình huống bất ngờ, cho đến khi Izzy có được điều mình mong muốn.",
+  "gives": [
+    "Levelled reader: Cấp độ Yellow, hợp cho bé mới tự đọc.",
+    "Repetition: Câu thần chú lặp lại giúp bé đọc theo tự tin.",
+    "Humour: Tình huống bất ngờ làm bé thích thú.",
+    "Wish sentences: Luyện mẫu câu \"I wish for a…\".",
+    "Comprehension: Có câu hỏi đọc hiểu ở cuối sách."
+  ],
+  "keywords": [
+    {
+      "word": "wish",
+      "ipa": "/wɪʃ/",
+      "vi": "điều ước"
+    },
+    {
+      "word": "magic",
+      "ipa": "/ˈmædʒ.ɪk/",
+      "vi": "phép thuật"
+    },
+    {
+      "word": "wand",
+      "ipa": "/wɑːnd/",
+      "vi": "đũa thần"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    },
+    {
+      "word": "boat",
+      "ipa": "/boʊt/",
+      "vi": "con thuyền"
+    },
+    {
+      "word": "spell",
+      "ipa": "/spel/",
+      "vi": "câu thần chú"
+    },
+    {
+      "word": "plan",
+      "ipa": "/plæn/",
+      "vi": "kế hoạch"
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "vi": "cái mũ"
+    }
+  ],
+  "sound": "Tập trung vào âm /z/ trong “Izzy” và “Wizzy”: Izzy /ˈɪz.i/, Wizzy /ˈwɪz.i/. Mẹ hướng dẫn bé đặt lưỡi như khi đọc “s” nhưng rung cổ họng, nghe như tiếng ong vo ve “zzz”, không đọc thành “d”. Mẹ đọc chậm rồi đọc lại trong câu: “Izzy! Wizzy! I wish for a dog.” /ˈɪz.i ˈwɪz.i aɪ wɪʃ fɔːr ə dɑːɡ/ (Izzy Wizzy! Tớ ước có một chú chó.)",
+  "questions": [
+    {
+      "en": "What does Izzy wish for?",
+      "ipa": "/wʌt dʌz ˈɪz.i wɪʃ fɔːr/",
+      "vi": "Izzy ước điều gì?"
+    },
+    {
+      "en": "Did the spell work?",
+      "ipa": "/dɪd ðə spel wɝːk/",
+      "vi": "Câu thần chú có hiệu nghiệm không?"
+    },
+    {
+      "en": "What is in Izzy's hand?",
+      "ipa": "/wʌt ɪz ɪn ˈɪz.iz hænd/",
+      "vi": "Izzy cầm gì trong tay?"
+    },
+    {
+      "en": "What would you wish for?",
+      "ipa": "/wʌt wʊd juː wɪʃ fɔːr/",
+      "vi": "Con sẽ ước điều gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, bé hô \"Izzy! Wizzy!\" và vẫy đũa mỗi khi có phép thuật."
+    },
+    {
+      "age": "6–7 tuổi",
+      "how": "Con tự đọc và trả lời câu hỏi ở cuối sách."
+    }
+  ],
+  "activities": [
+    "Làm đũa thần bằng que và giấy, chơi đọc thần chú \"I wish for…\".",
+    "Vẽ điều ước của con và điều \"phép thuật sai\" biến ra.",
+    "Chơi đoán: mẹ ước một con vật, bé đoán bằng câu hỏi \"Is it big?\"."
+  ]
+}

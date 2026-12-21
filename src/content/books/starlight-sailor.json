@@ -1,0 +1,136 @@
+{
+  "title": "Starlight Sailor",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0102",
+  "series": "",
+  "images": [
+    "/img/library/ML-0102/1.webp",
+    "/img/library/ML-0102/2.webp",
+    "/img/library/ML-0102/3.webp",
+    "/img/library/ML-0102/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Biển",
+    "Giờ đi ngủ"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "James Mayhew"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Jackie Morris"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Barefoot Books"
+    }
+  ],
+  "aboutText": "Truyện thơ có vần của James Mayhew, tranh màu nước huyền ảo của Jackie Morris. Một cuốn sách đẹp, nhẹ nhàng, rất hợp đọc trước giờ ngủ.",
+  "hook": "Ước gì con có một chiếc thuyền nhỏ để đi xa thật xa! Trong Starlight Sailor, một bạn nhỏ giong thuyền giấy dưới ánh sao, gặp nàng tiên cá, cá voi và những con tàu cướp biển chìm sâu. Tranh vẽ lung linh như một giấc mơ.",
+  "story": "Một đứa trẻ ước có chiếc thuyền nhỏ để trôi đi dưới bầu trời sao. Trên chuyến hải trình tưởng tượng, bé tưởng mình là hiệp sĩ, nghe tiên cá hát, thấy cá heo nhảy, cá voi lướt qua, và khám phá những con tàu đắm dưới đáy biển, trước khi trở về giấc ngủ êm đềm.",
+  "gives": [
+    "Rhyming verse: Thơ có vần giúp bé cảm nhận nhịp điệu tiếng Anh.",
+    "Imagination: Khơi gợi trí tưởng tượng phong phú.",
+    "Sea vocabulary: Học các từ sea, mermaid, whale, ship.",
+    "Bedtime calm: Nhịp thơ êm dịu, rất hợp đọc trước khi ngủ.",
+    "Stunning art: Tranh màu nước tinh tế của Jackie Morris."
+  ],
+  "keywords": [
+    {
+      "word": "boat",
+      "ipa": "/boʊt/",
+      "vi": "con thuyền"
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "vi": "biển"
+    },
+    {
+      "word": "star",
+      "ipa": "/stɑːr/",
+      "vi": "ngôi sao"
+    },
+    {
+      "word": "mermaid",
+      "ipa": "/ˈmɝː.meɪd/",
+      "vi": "tiên cá"
+    },
+    {
+      "word": "whale",
+      "ipa": "/weɪl/",
+      "vi": "cá voi"
+    },
+    {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "vi": "con tàu"
+    },
+    {
+      "word": "float",
+      "ipa": "/floʊt/",
+      "vi": "trôi nổi"
+    },
+    {
+      "word": "deep",
+      "ipa": "/diːp/",
+      "vi": "sâu"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “boat” và “float”: boat /boʊt/, float /floʊt/. Mẹ hướng dẫn bé đọc “ô” rồi tròn môi trượt về “u”, âm /t/ cuối bật nhẹ, không nuốt mất. Mẹ đọc chậm rồi đọc lại trong câu: “I wish I had a little boat.” /aɪ wɪʃ aɪ hæd ə ˈlɪt̬.əl boʊt/ (Ước gì con có một chiếc thuyền nhỏ.)",
+  "questions": [
+    {
+      "en": "What is the boat made of?",
+      "ipa": "/wʌt ɪz ðə boʊt meɪd əv/",
+      "vi": "Con thuyền làm bằng gì?"
+    },
+    {
+      "en": "Who is singing in the sea?",
+      "ipa": "/huː ɪz ˈsɪŋ.ɪŋ ɪn ðə siː/",
+      "vi": "Ai đang hát dưới biển?"
+    },
+    {
+      "en": "Where would you sail?",
+      "ipa": "/wer wʊd juː seɪl/",
+      "vi": "Con muốn đi thuyền đến đâu?"
+    },
+    {
+      "en": "Can you see the stars?",
+      "ipa": "/kæn juː siː ðə stɑːrz/",
+      "vi": "Con thấy những ngôi sao không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm như ru, chỉ tranh tiên cá, cá voi, ngôi sao."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc theo các câu có vần và kể chuyến đi tưởng tượng của mình."
+    }
+  ],
+  "activities": [
+    "Gấp thuyền giấy và thả trong chậu nước.",
+    "Vẽ bầu trời sao và chiếc thuyền của con.",
+    "Chơi \"Where will we sail?\": mỗi người nói một nơi muốn đến."
+  ]
+}

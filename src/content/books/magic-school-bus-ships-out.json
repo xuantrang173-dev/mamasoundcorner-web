@@ -1,0 +1,136 @@
+{
+  "title": "The Magic School Bus Ships Out!",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau có dán nhãn của tổ chức tặng sách Read to Grow.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0087",
+  "series": "Magic School Bus Phonics Reading Program, Book 11",
+  "images": [
+    "/img/library/ML-0087/1.webp",
+    "/img/library/ML-0087/2.webp",
+    "/img/library/ML-0087/3.webp",
+    "/img/library/ML-0087/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Ngữ âm",
+    "Biển",
+    "Động vật có vỏ"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Magic School Bus Phonics Reading Program, Book 11"
+    },
+    {
+      "label": "Âm luyện tập",
+      "value": "Cụm âm sh"
+    }
+  ],
+  "aboutText": "Bộ Magic School Bus Phonics Reading Program của Scholastic dựa trên loạt truyện nổi tiếng của Joanna Cole và Bruce Degen. Mỗi cuốn mỏng, tập trung vào một âm, kết hợp đọc ngữ âm với kiến thức khoa học vui nhộn.",
+  "hook": "Cùng chiếc xe buýt thần kỳ ra bờ biển tìm hiểu các con vật có vỏ! Ships Out! giúp bé luyện cụm âm sh qua những từ như shell, shore, ship.",
+  "story": "Cả lớp đến bờ biển. Chiếc xe buýt biến thành một con vật biển để các bạn khám phá cua ẩn sĩ và những sinh vật sống trong vỏ. Arnold còn được trải nghiệm cảm giác vỏ của mình quá chật và phải thay vỏ mới.",
+  "gives": [
+    "sh sound: Luyện cụm âm sh qua shell, shore, ship, shed.",
+    "Ocean science: Biết vì sao cua ẩn sĩ phải thay vỏ khi lớn lên.",
+    "Decodable text: Câu ngắn, từ dễ đánh vần, hợp cho bé tự đọc.",
+    "Curiosity: Khơi gợi hứng thú khám phá thế giới biển.",
+    "Slim reader: Sách mỏng, nhẹ, bé dễ cầm và đọc xong trong một lần."
+  ],
+  "keywords": [
+    {
+      "word": "shell",
+      "ipa": "/ʃel/",
+      "vi": "vỏ"
+    },
+    {
+      "word": "shore",
+      "ipa": "/ʃɔːr/",
+      "vi": "bờ biển"
+    },
+    {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "vi": "con tàu"
+    },
+    {
+      "word": "crab",
+      "ipa": "/kræb/",
+      "vi": "con cua"
+    },
+    {
+      "word": "small",
+      "ipa": "/smɔːl/",
+      "vi": "nhỏ"
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "vi": "biển"
+    },
+    {
+      "word": "rock",
+      "ipa": "/rɑːk/",
+      "vi": "tảng đá"
+    },
+    {
+      "word": "shed",
+      "ipa": "/ʃed/",
+      "vi": "lột, bỏ"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʃ/ trong “shell” và “shore”: shell /ʃel/, shore /ʃɔːr/. Mẹ hướng dẫn bé chu môi ra trước, hai hàm răng gần nhau, thổi hơi đều như tiếng “suỵt”, không đọc thành “s”. Mẹ đọc chậm rồi đọc lại trong câu: “My shell is too small.” /maɪ ʃel ɪz tuː smɔːl/ (Vỏ của tớ chật quá rồi.)",
+  "questions": [
+    {
+      "en": "Where are they?",
+      "ipa": "/wer ɑːr ðeɪ/",
+      "vi": "Các bạn đang ở đâu?"
+    },
+    {
+      "en": "Why does the crab need a new shell?",
+      "ipa": "/waɪ dʌz ðə kræb niːd ə nuː ʃel/",
+      "vi": "Vì sao cua cần vỏ mới?"
+    },
+    {
+      "en": "Can you say \"shh\"?",
+      "ipa": "/kæn juː seɪ ʃ/",
+      "vi": "Con nói \"suỵt\" được không?"
+    },
+    {
+      "en": "What lives in a shell?",
+      "ipa": "/wʌt lɪvz ɪn ə ʃel/",
+      "vi": "Con gì sống trong vỏ?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, bé nói \"shh\" mỗi khi gặp từ có âm sh."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và kể lại vì sao cua ẩn sĩ đổi vỏ."
+    }
+  ],
+  "activities": [
+    "Sưu tầm vỏ ốc, vỏ sò và gọi tên bằng tiếng Anh.",
+    "Viết các từ có sh lên thẻ: ship, shop, fish, shell.",
+    "Đóng vai cua ẩn sĩ tìm \"vỏ\" mới là chiếc hộp giấy."
+  ]
+}

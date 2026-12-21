@@ -1,0 +1,133 @@
+{
+  "title": "Aladdin and the Wonderful Lamp",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Trang lót đầu có vài dòng chữ viết tay của chủ cũ.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0079",
+  "series": "",
+  "images": [
+    "/img/library/ML-0079/1.webp",
+    "/img/library/ML-0079/2.webp",
+    "/img/library/ML-0079/3.webp",
+    "/img/library/ML-0079/4.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Cổ tích",
+    "Phép thuật",
+    "Lòng dũng cảm"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Troll Associates"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng khổ lớn, tranh màu nước trên mọi trang"
+    }
+  ],
+  "aboutText": "Một phiên bản kể lại truyện cổ Nghìn lẻ một đêm quen thuộc, chữ vừa phải, tranh minh hoạ chi tiết và giàu màu sắc. Rất hợp để mẹ đọc cho bé nghe theo từng đoạn hoặc để bé lớn tự đọc.",
+  "hook": "Cùng bé bước vào thế giới phép thuật của Aladdin! Một cậu bé nghèo, một cây đèn cũ và một vị thần đèn có thể biến mọi điều ước thành sự thật. Câu chuyện vừa ly kỳ vừa dạy bé về lòng tốt và sự khôn ngoan.",
+  "story": "Aladdin là cậu bé nghèo ham chơi. Một ngày, kẻ phù thuỷ giả làm chú của Aladdin dụ cậu xuống hang sâu lấy cây đèn thần. Nhờ chiếc nhẫn và cây đèn, Aladdin gặp các vị thần, trở nên giàu có và cưới công chúa. Khi phù thuỷ quay lại cướp đèn, Aladdin phải dùng trí thông minh để giành lại hạnh phúc.",
+  "gives": [
+    "Classic fairy tale: Làm quen với một truyện cổ kinh điển mà trẻ em khắp thế giới đều biết.",
+    "Story vocabulary: Học các từ như lamp, genie, wish, palace, princess.",
+    "Reading stamina: Đoạn văn dài vừa phải, giúp bé lớn luyện đọc liền mạch.",
+    "Values: Hiểu rằng lòng tốt và sự khôn ngoan quan trọng hơn của cải.",
+    "Beautiful illustrations: Tranh chi tiết giúp bé quan sát và kể lại câu chuyện."
+  ],
+  "keywords": [
+    {
+      "word": "lamp",
+      "ipa": "/læmp/",
+      "vi": "cây đèn"
+    },
+    {
+      "word": "genie",
+      "ipa": "/ˈdʒiː.ni/",
+      "vi": "thần đèn"
+    },
+    {
+      "word": "wish",
+      "ipa": "/wɪʃ/",
+      "vi": "điều ước"
+    },
+    {
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "vi": "hang động"
+    },
+    {
+      "word": "ring",
+      "ipa": "/rɪŋ/",
+      "vi": "chiếc nhẫn"
+    },
+    {
+      "word": "palace",
+      "ipa": "/ˈpæl.ɪs/",
+      "vi": "cung điện"
+    },
+    {
+      "word": "princess",
+      "ipa": "/ˈprɪn.ses/",
+      "vi": "công chúa"
+    },
+    {
+      "word": "magic",
+      "ipa": "/ˈmædʒ.ɪk/",
+      "vi": "phép thuật"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʃ/ trong “wish” và “shine”: wish /wɪʃ/, shine /ʃaɪn/. Mẹ hướng dẫn bé chu môi tròn ra trước, hai hàm răng gần nhau, đẩy hơi ra liên tục như tiếng “suỵt”, không đọc thành “s” hay “x”. Mẹ đọc chậm rồi đọc lại trong câu: “I wish I had a lamp.” /aɪ wɪʃ aɪ hæd ə læmp/ (Ước gì con có một cây đèn.)",
+  "questions": [
+    {
+      "en": "What did Aladdin find in the cave?",
+      "ipa": "/wʌt dɪd əˈlæd.ɪn faɪnd ɪn ðə keɪv/",
+      "vi": "Aladdin tìm thấy gì trong hang?"
+    },
+    {
+      "en": "Who lives in the lamp?",
+      "ipa": "/huː lɪvz ɪn ðə læmp/",
+      "vi": "Ai sống trong cây đèn?"
+    },
+    {
+      "en": "What would you wish for?",
+      "ipa": "/wʌt wʊd juː wɪʃ fɔːr/",
+      "vi": "Con sẽ ước điều gì?"
+    },
+    {
+      "en": "Was the magician kind?",
+      "ipa": "/wʌz ðə məˈdʒɪʃ.ən kaɪnd/",
+      "vi": "Lão phù thuỷ có tốt bụng không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "5–6 tuổi",
+      "how": "Mẹ kể tóm tắt từng trang bằng tiếng Việt, chỉ tranh và nhắc lại các từ lamp, genie, wish."
+    },
+    {
+      "age": "7–9 tuổi",
+      "how": "Con tự đọc từng đoạn ngắn, sau đó kể lại bằng 3–4 câu tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Chơi \"Ba điều ước\": mỗi người nói một câu \"I wish…\".",
+    "Vẽ cây đèn thần và vị thần đèn theo trí tưởng tượng của con.",
+    "Đóng vai Aladdin và thần đèn, dùng câu \"Your wish is my command!\"."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Big Blue Train",
+  "photos": [],
+  "price": 45000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0084",
+  "series": "",
+  "images": [
+    "/img/library/ML-0084/1.webp",
+    "/img/library/ML-0084/2.webp",
+    "/img/library/ML-0084/3.webp",
+    "/img/library/ML-0084/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Tàu hoả",
+    "Động vật",
+    "Vần điệu"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Julia Jarman"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Adrian Reynolds"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ lớn"
+    },
+    {
+      "label": "Liên quan",
+      "value": "Phần tiếp theo của cuốn Big Red Bath nổi tiếng"
+    }
+  ],
+  "aboutText": "Truyện tranh vần điệu vui nhộn của Julia Jarman và Adrian Reynolds. Câu văn có nhịp, lặp lại và nhiều tiếng động, đọc to lên rất cuốn, bé dễ thuộc và đọc theo.",
+  "hook": "Toot toot! Cùng Ben và Bella lên chuyến tàu màu xanh đi dự tiệc trong Big Blue Train! Mèo, báo, khỉ, gấu Bắc cực lần lượt xin lên tàu, con tàu càng lúc càng chật nhưng ai cũng được chào đón.",
+  "story": "Ben và Bella lái con tàu xanh băng qua rừng rậm, núi tuyết và đồng cỏ để đến một bữa tiệc. Ở mỗi chặng lại có một bạn thú chạy tới xin đi nhờ. Tàu chật cứng, mọi người phải ép sát vào nhau, và chuyến đi kết thúc bằng một bữa tiệc thật vui.",
+  "gives": [
+    "Rhyming text: Câu văn có vần giúp bé cảm nhận nhịp điệu tiếng Anh.",
+    "Animal words: Học tên các loài vật như leopard, chimpanzee, polar bear.",
+    "Sound effects: Nhiều từ tượng thanh để bé đọc theo thật vui.",
+    "Sharing and kindness: Bài học về sẵn lòng chia sẻ chỗ và chào đón bạn mới.",
+    "Big format: Khổ sách lớn, tranh rực rỡ, hợp đọc cho cả nhóm bé."
+  ],
+  "keywords": [
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "tàu hoả"
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːr.t̬i/",
+      "vi": "bữa tiệc"
+    },
+    {
+      "word": "squeeze",
+      "ipa": "/skwiːz/",
+      "vi": "ép, chen vào"
+    },
+    {
+      "word": "leopard",
+      "ipa": "/ˈlep.ɚd/",
+      "vi": "con báo"
+    },
+    {
+      "word": "chimpanzee",
+      "ipa": "/ˌtʃɪm.pænˈziː/",
+      "vi": "con tinh tinh"
+    },
+    {
+      "word": "aboard",
+      "ipa": "/əˈbɔːrd/",
+      "vi": "lên tàu"
+    },
+    {
+      "word": "whistle",
+      "ipa": "/ˈwɪs.əl/",
+      "vi": "tiếng còi"
+    },
+    {
+      "word": "room",
+      "ipa": "/ruːm/",
+      "vi": "chỗ trống"
+    }
+  ],
+  "sound": "Tập trung vào âm /eɪ/ trong “train” và “say”: train /treɪn/, say /seɪ/. Mẹ hướng dẫn bé bắt đầu từ âm “e” rồi trượt sang “i” nhẹ, không đọc thành “tren”. Với “tr”, đầu lưỡi chạm sau răng trên rồi bật ra nhanh. Mẹ đọc chậm rồi đọc lại trong câu: “Jump on the train!” /dʒʌmp ɑːn ðə treɪn/ (Nhảy lên tàu nào!)",
+  "questions": [
+    {
+      "en": "Who is driving the train?",
+      "ipa": "/huː ɪz ˈdraɪ.vɪŋ ðə treɪn/",
+      "vi": "Ai đang lái tàu?"
+    },
+    {
+      "en": "Is there room for one more?",
+      "ipa": "/ɪz ðer ruːm fɔːr wʌn mɔːr/",
+      "vi": "Còn chỗ cho thêm một bạn không?"
+    },
+    {
+      "en": "What color is the train?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə treɪn/",
+      "vi": "Con tàu màu gì?"
+    },
+    {
+      "en": "Where are they going?",
+      "ipa": "/wer ɑːr ðeɪ ˈɡoʊ.ɪŋ/",
+      "vi": "Họ đang đi đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc to có nhịp, bé làm tiếng còi tàu \"toot toot\" mỗi khi có bạn mới lên tàu."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc những câu lặp lại và kể tên các bạn thú theo thứ tự lên tàu."
+    }
+  ],
+  "activities": [
+    "Xếp ghế thành đoàn tàu, mỗi thú bông lên tàu thì cả nhà nói \"Jump on!\".",
+    "Đếm số bạn trên tàu sau mỗi trang.",
+    "Làm vé tàu giấy và chơi soát vé bằng tiếng Anh."
+  ]
+}

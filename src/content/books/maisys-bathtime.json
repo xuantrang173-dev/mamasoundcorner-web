@@ -1,0 +1,136 @@
+{
+  "title": "Maisy's Bathtime",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0105",
+  "series": "Maisy",
+  "images": [
+    "/img/library/ML-0105/1.webp",
+    "/img/library/ML-0105/2.webp",
+    "/img/library/ML-0105/3.webp",
+    "/img/library/ML-0105/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Giờ tắm",
+    "Thói quen",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Lucy Cousins"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Walker Books"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Maisy (cùng bộ: Maisy's Bedtime, Maisy's Bus, Maisy Dresses Up)"
+    }
+  ],
+  "aboutText": "Maisy là chú chuột nhỏ nổi tiếng của Lucy Cousins với tranh màu đậm, nét viền dày, rất hợp mắt trẻ nhỏ. Câu chuyện ngắn về thói quen hằng ngày giúp bé dễ liên hệ.",
+  "hook": "Đến giờ tắm rồi, nhưng bạn Tallulah lại muốn chơi! Maisy's Bathtime là câu chuyện dễ thương về chú chuột Maisy chuẩn bị đi tắm, giúp bé yêu thích giờ tắm và học từ vựng về thói quen hằng ngày.",
+  "story": "Tallulah đến rủ Maisy chơi tennis, nhưng đã đến giờ tắm của Maisy. Tallulah đi tìm Maisy khắp nơi, còn Maisy thì cởi đồ, chuẩn bị bồn tắm đầy bọt và chú vịt cao su. Tallulah có phải chờ lâu không, hay sẽ cùng tham gia?",
+  "gives": [
+    "Daily routines: Làm quen với giờ tắm và thói quen vệ sinh.",
+    "Simple sentences: Câu ngắn, đọc to dễ dàng.",
+    "Bold pictures: Tranh màu đậm, nét dày, rất hợp mắt bé nhỏ.",
+    "Bath vocabulary: Học các từ bath, bubbles, duck, towel.",
+    "Beloved character: Maisy là nhân vật quen thuộc của nhiều thế hệ."
+  ],
+  "keywords": [
+    {
+      "word": "bath",
+      "ipa": "/bæθ/",
+      "vi": "tắm bồn"
+    },
+    {
+      "word": "bubbles",
+      "ipa": "/ˈbʌb.əlz/",
+      "vi": "bong bóng"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "vi": "con vịt"
+    },
+    {
+      "word": "towel",
+      "ipa": "/ˈtaʊ.əl/",
+      "vi": "khăn tắm"
+    },
+    {
+      "word": "play",
+      "ipa": "/pleɪ/",
+      "vi": "chơi"
+    },
+    {
+      "word": "wash",
+      "ipa": "/wɑːʃ/",
+      "vi": "rửa, tắm"
+    },
+    {
+      "word": "tennis",
+      "ipa": "/ˈten.ɪs/",
+      "vi": "quần vợt"
+    },
+    {
+      "word": "soap",
+      "ipa": "/soʊp/",
+      "vi": "xà phòng"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “bath” và “bathtime”: bath /bæθ/, bathtime /ˈbæθ.taɪm/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi nhẹ, không rung, không đọc thành “t” hay “s”. Mẹ đọc chậm rồi đọc lại trong câu: “It's Maisy's bathtime.” /ɪts ˈmeɪ.ziz ˈbæθ.taɪm/ (Đến giờ Maisy tắm rồi.)",
+  "questions": [
+    {
+      "en": "Where is Maisy?",
+      "ipa": "/wer ɪz ˈmeɪ.zi/",
+      "vi": "Maisy đâu rồi?"
+    },
+    {
+      "en": "What does Tallulah want to play?",
+      "ipa": "/wʌt dʌz təˈluː.lə wɑːnt tuː pleɪ/",
+      "vi": "Tallulah muốn chơi gì?"
+    },
+    {
+      "en": "What is in the bath?",
+      "ipa": "/wʌt ɪz ɪn ðə bæθ/",
+      "vi": "Trong bồn tắm có gì?"
+    },
+    {
+      "en": "Do you like bathtime?",
+      "ipa": "/duː juː laɪk ˈbæθ.taɪm/",
+      "vi": "Con có thích giờ tắm không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ tranh vịt, bong bóng và nói từ đơn."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con kể các bước đi tắm của Maisy và của mình."
+    }
+  ],
+  "activities": [
+    "Mang chú vịt cao su vào giờ tắm và nói \"Quack quack, bathtime!\".",
+    "Thổi bong bóng xà phòng và đếm bằng tiếng Anh.",
+    "Chơi tắm cho búp bê và gọi tên từng bước."
+  ]
+}

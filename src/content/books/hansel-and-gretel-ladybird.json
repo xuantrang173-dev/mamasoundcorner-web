@@ -1,0 +1,135 @@
+{
+  "title": "Hansel and Gretel",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau có dán nhãn giá cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0094",
+  "series": "Classic Fairy Tales with Ladybird",
+  "images": [
+    "/img/library/ML-0094/1.webp",
+    "/img/library/ML-0094/2.webp",
+    "/img/library/ML-0094/3.webp",
+    "/img/library/ML-0094/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers"
+  ],
+  "topics": [
+    "Cổ tích",
+    "Anh em",
+    "Lòng dũng cảm"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Ladybird"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Classic Fairy Tales with Ladybird"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Book Band 8, dành cho bé tự đọc ở trường"
+    }
+  ],
+  "aboutText": "Phiên bản Ladybird dành cho trẻ đang luyện đọc, câu văn được điều chỉnh độ khó, có phần hướng dẫn cho phụ huynh và câu hỏi đọc hiểu.",
+  "hook": "Hai anh em Hansel và Gretel bị lạc trong rừng sâu và tìm thấy một ngôi nhà làm bằng bánh kẹo! Truyện cổ tích quen thuộc được kể lại theo cách dễ đọc, giúp bé luyện đọc và học về sự thông minh, dũng cảm.",
+  "story": "Gia đình nghèo, Hansel và Gretel bị bỏ lại trong rừng. Hansel thông minh rải sỏi để tìm đường về. Lần sau, hai anh em lạc đường và gặp ngôi nhà bánh kẹo của mụ phù thuỷ. Nhờ sự nhanh trí và dũng cảm, hai anh em thoát nạn và trở về nhà.",
+  "gives": [
+    "Classic fairy tale: Truyện cổ Grimm nổi tiếng thế giới.",
+    "Levelled reading: Câu văn theo cấp độ, giúp bé tự đọc tự tin.",
+    "Reading support: Có phần hướng dẫn phụ huynh và câu hỏi đọc hiểu.",
+    "Problem-solving: Bài học về sự nhanh trí và giúp đỡ nhau.",
+    "Rich vocabulary: Học các từ forest, pebbles, witch, plan."
+  ],
+  "keywords": [
+    {
+      "word": "forest",
+      "ipa": "/ˈfɔːr.ɪst/",
+      "vi": "khu rừng"
+    },
+    {
+      "word": "pebbles",
+      "ipa": "/ˈpeb.əlz/",
+      "vi": "sỏi"
+    },
+    {
+      "word": "witch",
+      "ipa": "/wɪtʃ/",
+      "vi": "mụ phù thuỷ"
+    },
+    {
+      "word": "sweets",
+      "ipa": "/swiːts/",
+      "vi": "bánh kẹo"
+    },
+    {
+      "word": "plan",
+      "ipa": "/plæn/",
+      "vi": "kế hoạch"
+    },
+    {
+      "word": "lost",
+      "ipa": "/lɑːst/",
+      "vi": "bị lạc"
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "vi": "dũng cảm"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "nhà"
+    }
+  ],
+  "sound": "Tập trung vào âm /tʃ/ trong “witch” và “each”: witch /wɪtʃ/, each /iːtʃ/. Mẹ hướng dẫn bé chạm đầu lưỡi sau răng trên, bật âm /t/ rồi chuyển ngay sang /ʃ/ với môi hơi chu, không đọc thành “ch” tiếng Việt nhẹ. Mẹ đọc chậm rồi đọc lại trong câu: “The witch has a house of sweets.” /ðə wɪtʃ hæz ə haʊs əv swiːts/ (Mụ phù thuỷ có ngôi nhà bằng kẹo.)",
+  "questions": [
+    {
+      "en": "Why did Hansel drop pebbles?",
+      "ipa": "/waɪ dɪd ˈhæn.səl drɑːp ˈpeb.əlz/",
+      "vi": "Vì sao Hansel rải sỏi?"
+    },
+    {
+      "en": "What is the house made of?",
+      "ipa": "/wʌt ɪz ðə haʊs meɪd əv/",
+      "vi": "Ngôi nhà làm bằng gì?"
+    },
+    {
+      "en": "Was Gretel brave?",
+      "ipa": "/wʌz ˈɡret.əl breɪv/",
+      "vi": "Gretel có dũng cảm không?"
+    },
+    {
+      "en": "What would you do if you were lost?",
+      "ipa": "/wʌt wʊd juː duː ɪf juː wɝː lɑːst/",
+      "vi": "Nếu bị lạc con sẽ làm gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "5–6 tuổi",
+      "how": "Mẹ đọc, bé chỉ tranh và nhắc lại từ forest, witch, sweets."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Con tự đọc theo từng trang và trả lời câu hỏi cuối sách."
+    }
+  ],
+  "activities": [
+    "Rải \"sỏi\" giấy thành đường đi trong nhà để bé tìm đường về.",
+    "Vẽ và trang trí ngôi nhà bánh kẹo mơ ước.",
+    "Nói chuyện với con về cách xử lý khi bị lạc."
+  ]
+}

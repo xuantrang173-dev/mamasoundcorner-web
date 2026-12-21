@@ -1,0 +1,141 @@
+{
+  "title": "Surprise Visitors",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0121",
+  "series": "Usborne Farmyard Tales",
+  "images": [
+    "/img/library/ML-0121/1.webp",
+    "/img/library/ML-0121/2.webp",
+    "/img/library/ML-0121/3.webp",
+    "/img/library/ML-0121/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Nông trại",
+    "Khinh khí cầu",
+    "Bất ngờ"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Heather Amery"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Stephen Cartwright"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Usborne"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Usborne Farmyard Tales"
+    }
+  ],
+  "aboutText": "Farmyard Tales là bộ truyện nông trại kinh điển của Usborne với nhân vật Poppy, Sam, Mrs. Boot và chú vịt vàng ẩn trên mỗi trang để bé đi tìm.",
+  "hook": "Một khinh khí cầu sặc sỡ hạ cánh ngay giữa cánh đồng của nông trại Apple Tree! Surprise Visitors là câu chuyện vui về những vị khách bất ngờ, và trên mỗi trang đều có một chú vịt vàng nhỏ đang chờ bé tìm ra.",
+  "story": "Poppy và Sam thấy một khinh khí cầu bay thấp dần rồi đáp xuống cánh đồng. Đàn bò hoảng hốt chạy, cả nhà chạy ra xem. Những người khách trên khinh khí cầu được mời ở lại, và trước khi bay đi, họ cho Poppy và Sam một món quà thật đặc biệt.",
+  "gives": [
+    "Find the duck: Tìm chú vịt vàng trên mỗi trang, rèn khả năng quan sát.",
+    "Farm vocabulary: Học các từ field, cows, balloon, gate.",
+    "Simple sentences: Câu ngắn, dễ đọc, hợp cho bé mới đọc.",
+    "Classic series: Bộ Farmyard Tales được yêu thích nhiều thế hệ.",
+    "Surprise story: Tình huống bất ngờ giữ bé hứng thú."
+  ],
+  "keywords": [
+    {
+      "word": "balloon",
+      "ipa": "/bəˈluːn/",
+      "vi": "khinh khí cầu"
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "vi": "cánh đồng"
+    },
+    {
+      "word": "cows",
+      "ipa": "/kaʊz/",
+      "vi": "đàn bò"
+    },
+    {
+      "word": "visitor",
+      "ipa": "/ˈvɪz.ɪ.t̬ɚ/",
+      "vi": "vị khách"
+    },
+    {
+      "word": "surprise",
+      "ipa": "/sɚˈpraɪz/",
+      "vi": "bất ngờ"
+    },
+    {
+      "word": "land",
+      "ipa": "/lænd/",
+      "vi": "hạ cánh"
+    },
+    {
+      "word": "fly",
+      "ipa": "/flaɪ/",
+      "vi": "bay"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "vi": "con vịt"
+    }
+  ],
+  "sound": "Tập trung vào âm /uː/ và trọng âm trong “balloon”: balloon /bəˈluːn/. Mẹ hướng dẫn bé đọc nhẹ âm đầu “bờ”, nhấn mạnh và kéo dài âm sau LUUN, môi tròn. Mẹ đọc chậm rồi đọc lại trong câu: “It's a hot air balloon!” /ɪts ə hɑːt er bəˈluːn/ (Đó là khinh khí cầu!)",
+  "questions": [
+    {
+      "en": "Where did the balloon land?",
+      "ipa": "/wer dɪd ðə bəˈluːn lænd/",
+      "vi": "Khinh khí cầu hạ cánh ở đâu?"
+    },
+    {
+      "en": "Can you find the duck?",
+      "ipa": "/kæn juː faɪnd ðə dʌk/",
+      "vi": "Con tìm thấy chú vịt không?"
+    },
+    {
+      "en": "Why did the cows run?",
+      "ipa": "/waɪ dɪd ðə kaʊz rʌn/",
+      "vi": "Vì sao đàn bò chạy?"
+    },
+    {
+      "en": "Would you like to fly in a balloon?",
+      "ipa": "/wʊd juː laɪk tuː flaɪ ɪn ə bəˈluːn/",
+      "vi": "Con có muốn bay trên khinh khí cầu không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé tìm chú vịt vàng ở mỗi trang."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và kể lại theo thứ tự các sự việc."
+    }
+  ],
+  "activities": [
+    "Thổi bóng bay và buộc giỏ giấy làm khinh khí cầu mini.",
+    "Chơi tìm vịt: giấu vịt đồ chơi quanh nhà.",
+    "Vẽ nông trại và khinh khí cầu hạ cánh."
+  ]
+}

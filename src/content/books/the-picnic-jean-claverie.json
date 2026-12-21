@@ -1,0 +1,136 @@
+{
+  "title": "The Picnic",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Mặt trong bìa có tên chủ cũ viết tay.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0083",
+  "series": "It's Great to Read!",
+  "images": [
+    "/img/library/ML-0083/1.webp",
+    "/img/library/ML-0083/2.webp",
+    "/img/library/ML-0083/3.webp",
+    "/img/library/ML-0083/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Gia đình",
+    "Dã ngoại",
+    "Thiên nhiên"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Jean Claverie"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Crown Publishers"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "It's Great to Read! (cùng bộ: The Party, Shopping, Working)"
+    }
+  ],
+  "aboutText": "Sách tranh bìa cứng với câu chữ đơn giản và tranh màu nước tinh tế của Jean Claverie, kể về một ngày dã ngoại qua góc nhìn hồn nhiên của cậu bé Andrew.",
+  "hook": "Cùng bé xách giỏ đi dã ngoại với The Picnic! Andrew háo hức theo gia đình ra bờ sông: trèo cây, câu cá, ăn trưa trên cỏ và có bao chuyện buồn cười xảy ra. Một cuốn sách nhẹ nhàng giúp bé học từ vựng về thiên nhiên và gia đình.",
+  "story": "Andrew cùng mẹ chuẩn bị giỏ đồ ăn rồi cả nhà lên đường đi dã ngoại. Đến bờ sông, mọi người tản ra mỗi người một việc: người câu cá, người trèo cây, Andrew chạy nhảy và quan sát thế giới xung quanh, cho đến khi cả nhà quây quần ăn trưa.",
+  "gives": [
+    "Outdoor vocabulary: Học các từ về dã ngoại như picnic, basket, tree, river.",
+    "Family time: Gợi ý những hoạt động ngoài trời cùng gia đình.",
+    "Simple sentences: Câu ngắn, dễ đọc, hợp cho bé bắt đầu đọc.",
+    "Child's view: Câu chuyện kể theo góc nhìn trẻ thơ, gần gũi với bé.",
+    "Watercolour art: Tranh màu nước mềm mại, nhiều chi tiết để quan sát."
+  ],
+  "keywords": [
+    {
+      "word": "picnic",
+      "ipa": "/ˈpɪk.nɪk/",
+      "vi": "buổi dã ngoại"
+    },
+    {
+      "word": "basket",
+      "ipa": "/ˈbæs.kɪt/",
+      "vi": "cái giỏ"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪv.ɚ/",
+      "vi": "dòng sông"
+    },
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "câu cá"
+    },
+    {
+      "word": "grass",
+      "ipa": "/ɡræs/",
+      "vi": "bãi cỏ"
+    },
+    {
+      "word": "lunch",
+      "ipa": "/lʌntʃ/",
+      "vi": "bữa trưa"
+    },
+    {
+      "word": "jungle",
+      "ipa": "/ˈdʒʌŋ.ɡəl/",
+      "vi": "rừng rậm"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɪ/ trong “picnic” và “fish”: picnic /ˈpɪk.nɪk/, fish /fɪʃ/. Mẹ hướng dẫn bé đọc âm “i” ngắn, miệng thả lỏng, không kéo dài thành “ii”. Mẹ đọc chậm rồi đọc lại trong câu: “Let's have a picnic!” /lets hæv ə ˈpɪk.nɪk/ (Mình đi dã ngoại nhé!)",
+  "questions": [
+    {
+      "en": "What is in the basket?",
+      "ipa": "/wʌt ɪz ɪn ðə ˈbæs.kɪt/",
+      "vi": "Trong giỏ có gì?"
+    },
+    {
+      "en": "Who is in the tree?",
+      "ipa": "/huː ɪz ɪn ðə triː/",
+      "vi": "Ai đang ở trên cây?"
+    },
+    {
+      "en": "What do you eat on a picnic?",
+      "ipa": "/wʌt duː juː iːt ɑːn ə ˈpɪk.nɪk/",
+      "vi": "Đi dã ngoại con ăn gì?"
+    },
+    {
+      "en": "Is Dad fishing?",
+      "ipa": "/ɪz dæd ˈfɪʃ.ɪŋ/",
+      "vi": "Bố đang câu cá phải không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh, gọi tên đồ vật và hỏi bé \"Where is…?\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc câu ngắn và kể lại chuyến dã ngoại của chính mình."
+    }
+  ],
+  "activities": [
+    "Tổ chức một buổi picnic nhỏ trong nhà, bé gọi tên từng món ăn.",
+    "Cùng con soạn giỏ picnic: \"Put the apple in the basket.\"",
+    "Vẽ tranh chuyến dã ngoại mơ ước của con."
+  ]
+}

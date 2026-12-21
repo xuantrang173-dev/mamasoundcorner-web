@@ -1,0 +1,139 @@
+{
+  "title": "Visit Paris!",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0100",
+  "series": "Oxford Reading Tree: Floppy's Phonics Non-fiction",
+  "images": [
+    "/img/library/ML-0100/1.webp",
+    "/img/library/ML-0100/2.webp",
+    "/img/library/ML-0100/3.webp",
+    "/img/library/ML-0100/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers"
+  ],
+  "topics": [
+    "Du lịch",
+    "Thành phố",
+    "Ngữ âm"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Claire Llewellyn"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Oxford Reading Tree: Floppy's Phonics Non-fiction"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Book Band 6 Orange, Letters and Sounds Phase 5"
+    }
+  ],
+  "aboutText": "Sách kiến thức luyện ngữ âm của Oxford Reading Tree, dùng phổ biến ở trường tiểu học Anh. Có bản đồ, mục lục, ảnh thật, và phần hướng dẫn phụ huynh cuối sách.",
+  "hook": "Paris có phải nơi tuyệt vời để du lịch không? Cùng một gia đình khám phá Paris trong Visit Paris!: tháp Eiffel, tàu điện ngầm Metro, dòng sông và công viên, vừa luyện ngữ âm vừa học kỹ năng đọc sách kiến thức.",
+  "story": "Một gia đình lên kế hoạch đi Paris. Sách giới thiệu cách đi lại bằng Metro và xe buýt, những địa điểm nổi tiếng như tháp Eiffel, khách sạn, công viên lớn và dòng sông, kèm bản đồ và mục lục để bé tự tra cứu.",
+  "gives": [
+    "Phonics practice: Luyện các âm air, al, ew, ie, oa theo Phase 5.",
+    "Non-fiction skills: Học dùng bản đồ, mục lục và chú thích.",
+    "Travel vocabulary: Học các từ hotel, river, station, tower.",
+    "Real photos: Ảnh thật về Paris giúp bé hiểu thế giới.",
+    "Parent notes: Hướng dẫn cho phụ huynh ở cuối sách."
+  ],
+  "keywords": [
+    {
+      "word": "tower",
+      "ipa": "/ˈtaʊ.ɚ/",
+      "vi": "toà tháp"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪv.ɚ/",
+      "vi": "dòng sông"
+    },
+    {
+      "word": "hotel",
+      "ipa": "/hoʊˈtel/",
+      "vi": "khách sạn"
+    },
+    {
+      "word": "station",
+      "ipa": "/ˈsteɪ.ʃən/",
+      "vi": "nhà ga"
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪk.ɪt/",
+      "vi": "vé"
+    },
+    {
+      "word": "bus",
+      "ipa": "/bʌs/",
+      "vi": "xe buýt"
+    },
+    {
+      "word": "stairs",
+      "ipa": "/sterz/",
+      "vi": "cầu thang"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "vi": "bản đồ"
+    }
+  ],
+  "sound": "Tập trung vào âm /er/ trong “stairs” và “air”: stairs /sterz/, air /er/. Mẹ hướng dẫn bé đọc “e” rồi uốn đầu lưỡi lên cho âm /r/ kiểu Mỹ, không đọc thành “e-a”. Mẹ đọc chậm rồi đọc lại trong câu: “Go down the stairs to the Metro.” /ɡoʊ daʊn ðə sterz tuː ðə ˈmet.roʊ/ (Đi xuống cầu thang để tới tàu điện ngầm.)",
+  "questions": [
+    {
+      "en": "How do you get around Paris?",
+      "ipa": "/haʊ duː juː ɡet əˈraʊnd ˈper.ɪs/",
+      "vi": "Đi lại ở Paris bằng gì?"
+    },
+    {
+      "en": "Can you find the Eiffel Tower on the map?",
+      "ipa": "/kæn juː faɪnd ði ˈaɪ.fəl ˈtaʊ.ɚ ɑːn ðə mæp/",
+      "vi": "Con tìm tháp Eiffel trên bản đồ được không?"
+    },
+    {
+      "en": "Where would you go first?",
+      "ipa": "/wer wʊd juː ɡoʊ fɝːst/",
+      "vi": "Con sẽ đi đâu đầu tiên?"
+    },
+    {
+      "en": "Do you need a ticket?",
+      "ipa": "/duː juː niːd ə ˈtɪk.ɪt/",
+      "vi": "Có cần mua vé không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc, con tìm địa điểm trên bản đồ trong sách."
+    },
+    {
+      "age": "8 tuổi trở lên",
+      "how": "Con tự đọc và dùng mục lục để tìm trang theo chủ đề."
+    }
+  ],
+  "activities": [
+    "Vẽ bản đồ khu phố nhà mình và đánh dấu các địa điểm.",
+    "Lên kế hoạch \"chuyến du lịch Paris\" với vé giấy tự làm.",
+    "Dùng mục lục: mẹ hỏi một chủ đề, con tìm số trang."
+  ]
+}

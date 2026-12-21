@@ -1,0 +1,140 @@
+{
+  "title": "Whoops!",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0120",
+  "series": "Rigby Rocket",
+  "images": [
+    "/img/library/ML-0120/1.webp",
+    "/img/library/ML-0120/2.webp",
+    "/img/library/ML-0120/3.webp",
+    "/img/library/ML-0120/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Gia đình",
+    "Đồ chơi",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Anne Adeney"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Bernice Lum"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Rigby"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Rigby Rocket, Green Level"
+    }
+  ],
+  "aboutText": "Rigby Rocket là bộ sách luyện đọc theo cấp độ cho trường tiểu học. Green Level dành cho bé đã đọc được câu ngắn, có câu hỏi đọc hiểu ở cuối sách.",
+  "hook": "Mike mê chơi bi, nhưng bi lăn khắp nơi khiến mọi người trượt chân “Whoops!”. Bố mẹ có cho Mike chơi tiếp không, và Mike sẽ chơi bi ở đâu đây? Một câu chuyện vui nhộn với tiếng “Whoops!” lặp lại.",
+  "story": "Chủ nhật, Mike chơi bi trong bếp và bố trượt chân. Thứ hai, Mike chơi ở chỗ khác và lại có người vấp ngã. Ngày nào bi cũng làm ai đó kêu “Whoops!”. Cuối cùng cô giáo thưởng cho Mike một túi bi mới, và Mike tìm được chỗ chơi thật an toàn.",
+  "gives": [
+    "Repetition: Tiếng \"Whoops!\" lặp lại giúp bé thích đọc theo.",
+    "Days of the week: Câu chuyện đi qua các ngày trong tuần.",
+    "Responsibility: Bài học về chơi đúng chỗ, an toàn cho mọi người.",
+    "Comprehension: Có câu hỏi đọc hiểu ở cuối sách.",
+    "Fun illustrations: Tranh ngộ nghĩnh, nhiều cảm xúc."
+  ],
+  "keywords": [
+    {
+      "word": "marbles",
+      "ipa": "/ˈmɑːr.bəlz/",
+      "vi": "viên bi"
+    },
+    {
+      "word": "whoops",
+      "ipa": "/wʊps/",
+      "vi": "ối!"
+    },
+    {
+      "word": "kitchen",
+      "ipa": "/ˈkɪtʃ.ən/",
+      "vi": "nhà bếp"
+    },
+    {
+      "word": "slip",
+      "ipa": "/slɪp/",
+      "vi": "trượt chân"
+    },
+    {
+      "word": "Sunday",
+      "ipa": "/ˈsʌn.deɪ/",
+      "vi": "chủ nhật"
+    },
+    {
+      "word": "prize",
+      "ipa": "/praɪz/",
+      "vi": "phần thưởng"
+    },
+    {
+      "word": "bag",
+      "ipa": "/bæɡ/",
+      "vi": "cái túi"
+    },
+    {
+      "word": "place",
+      "ipa": "/pleɪs/",
+      "vi": "chỗ"
+    }
+  ],
+  "sound": "Tập trung vào âm /w/ trong “whoops” và “where”: whoops /wʊps/, where /wer/. Mẹ hướng dẫn bé chu tròn môi như sắp thổi rồi mở nhanh ra, không đọc thành “u” hay “v”. Mẹ đọc chậm rồi đọc lại trong câu: “Whoops! Where are the marbles?” /wʊps wer ɑːr ðə ˈmɑːr.bəlz/ (Ối! Bi đâu rồi?)",
+  "questions": [
+    {
+      "en": "What does Mike like to play?",
+      "ipa": "/wʌt dʌz maɪk laɪk tuː pleɪ/",
+      "vi": "Mike thích chơi gì?"
+    },
+    {
+      "en": "Who slipped on the marbles?",
+      "ipa": "/huː slɪpt ɑːn ðə ˈmɑːr.bəlz/",
+      "vi": "Ai trượt chân vì bi?"
+    },
+    {
+      "en": "Where is a good place to play?",
+      "ipa": "/wer ɪz ə ɡʊd pleɪs tuː pleɪ/",
+      "vi": "Chơi ở đâu là tốt?"
+    },
+    {
+      "en": "What day is it today?",
+      "ipa": "/wʌt deɪ ɪz ɪt təˈdeɪ/",
+      "vi": "Hôm nay là thứ mấy?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, bé hô \"Whoops!\" mỗi khi có người trượt."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và trả lời câu hỏi ở cuối sách."
+    }
+  ],
+  "activities": [
+    "Chơi bi trên khay để bi không lăn lung tung.",
+    "Học thứ trong tuần theo diễn biến câu chuyện.",
+    "Cùng con chọn \"chỗ chơi an toàn\" trong nhà."
+  ]
+}

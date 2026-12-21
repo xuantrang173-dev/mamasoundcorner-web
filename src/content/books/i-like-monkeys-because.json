@@ -1,0 +1,140 @@
+{
+  "title": "I Like Monkeys Because...",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0110",
+  "series": "Read and Discover",
+  "images": [
+    "/img/library/ML-0110/1.webp",
+    "/img/library/ML-0110/2.webp",
+    "/img/library/ML-0110/3.webp",
+    "/img/library/ML-0110/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Động vật",
+    "Khỉ",
+    "Khoa học"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Peter Hansard"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Patricia Casey"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Walker Books"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Read and Discover, phát triển cùng Centre for Literacy in Primary Education"
+    }
+  ],
+  "aboutText": "Read and Discover là bộ sách kiến thức của Walker Books, kết hợp lời kể gần gũi với thông tin khoa học. Có trang giới thiệu các loài khỉ trong sách để bé tra cứu.",
+  "hook": "Vì sao con thích khỉ? Vì khỉ biết đu cành, tắm cho nhau, nói chuyện bằng nét mặt và có đôi bàn tay giống hệt chúng ta! I Like Monkeys Because… đưa bé làm quen với nhiều loài khỉ thú vị qua tranh vẽ sinh động.",
+  "story": "Một bạn nhỏ kể những lý do mình thích khỉ: bàn tay khỉ giống bàn tay người với móng tay bé xíu, khỉ nhảy và đu cành, tắm và chải lông cho nhau, trò chuyện bằng cách nhướn mày, chớp mắt. Cuối sách là trang giới thiệu các loài khỉ như khỉ đột, khỉ sóc, khỉ Diana.",
+  "gives": [
+    "Animal science: Học về các loài khỉ và tập tính của chúng.",
+    "Describing words: Học các từ leap, swing, bathe, play.",
+    "Non-fiction reading: Làm quen với sách kiến thức và trang tra cứu.",
+    "Observation: Tranh chi tiết giúp bé quan sát và so sánh.",
+    "Love for nature: Khơi gợi tình yêu với động vật hoang dã."
+  ],
+  "keywords": [
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋ.ki/",
+      "vi": "con khỉ"
+    },
+    {
+      "word": "hand",
+      "ipa": "/hænd/",
+      "vi": "bàn tay"
+    },
+    {
+      "word": "swing",
+      "ipa": "/swɪŋ/",
+      "vi": "đu"
+    },
+    {
+      "word": "leap",
+      "ipa": "/liːp/",
+      "vi": "nhảy vọt"
+    },
+    {
+      "word": "tail",
+      "ipa": "/teɪl/",
+      "vi": "cái đuôi"
+    },
+    {
+      "word": "gorilla",
+      "ipa": "/ɡəˈrɪl.ə/",
+      "vi": "khỉ đột"
+    },
+    {
+      "word": "eyebrows",
+      "ipa": "/ˈaɪ.braʊz/",
+      "vi": "lông mày"
+    },
+    {
+      "word": "fingernails",
+      "ipa": "/ˈfɪŋ.ɡɚ.neɪlz/",
+      "vi": "móng tay"
+    }
+  ],
+  "sound": "Tập trung vào âm /ŋ/ trong “swing” và “monkey”: swing /swɪŋ/, monkey /ˈmʌŋ.ki/. Mẹ hướng dẫn bé nâng cuống lưỡi chạm vòm họng mềm, để hơi thoát ra qua mũi như âm “ng” tiếng Việt, không bật thêm “g” ở cuối. Mẹ đọc chậm rồi đọc lại trong câu: “Monkeys swing in the trees.” /ˈmʌŋ.kiz swɪŋ ɪn ðə triːz/ (Khỉ đu trên cây.)",
+  "questions": [
+    {
+      "en": "Why do you like monkeys?",
+      "ipa": "/waɪ duː juː laɪk ˈmʌŋ.kiz/",
+      "vi": "Vì sao con thích khỉ?"
+    },
+    {
+      "en": "Can a monkey swing?",
+      "ipa": "/kæn ə ˈmʌŋ.ki swɪŋ/",
+      "vi": "Khỉ có đu cành được không?"
+    },
+    {
+      "en": "Is a monkey's hand like yours?",
+      "ipa": "/ɪz ə ˈmʌŋ.kiz hænd laɪk jʊrz/",
+      "vi": "Tay khỉ có giống tay con không?"
+    },
+    {
+      "en": "Which monkey is the biggest?",
+      "ipa": "/wɪtʃ ˈmʌŋ.ki ɪz ðə ˈbɪɡ.ɪst/",
+      "vi": "Con khỉ nào to nhất?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh, bé bắt chước khỉ nhảy, đu, gãi đầu."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc trang giới thiệu các loài khỉ và chọn loài mình thích."
+    }
+  ],
+  "activities": [
+    "So sánh bàn tay con với tranh bàn tay khỉ trong sách.",
+    "Chơi \"Monkey says\": làm theo động tác khỉ bằng tiếng Anh.",
+    "Hoàn thành câu \"I like monkeys because…\" bằng một lý do của con."
+  ]
+}

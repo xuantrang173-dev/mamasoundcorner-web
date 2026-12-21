@@ -1,0 +1,136 @@
+{
+  "title": "The Magic School Bus Gets So Cold!",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau có dán nhãn của tổ chức tặng sách Read to Grow.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0089",
+  "series": "Magic School Bus Phonics Reading Program, Book 9",
+  "images": [
+    "/img/library/ML-0089/1.webp",
+    "/img/library/ML-0089/2.webp",
+    "/img/library/ML-0089/3.webp",
+    "/img/library/ML-0089/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Ngữ âm",
+    "Bắc Cực",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Magic School Bus Phonics Reading Program, Book 9"
+    },
+    {
+      "label": "Âm luyện tập",
+      "value": "Nguyên âm dài o (long o)"
+    }
+  ],
+  "aboutText": "Bộ Magic School Bus Phonics Reading Program của Scholastic dựa trên loạt truyện nổi tiếng của Joanna Cole và Bruce Degen. Mỗi cuốn mỏng, tập trung vào một âm, kết hợp đọc ngữ âm với kiến thức khoa học vui nhộn.",
+  "hook": "Brrr! Cùng cô Frizzle bay tới Bắc Cực trong Gets So Cold! Bé sẽ gặp gấu Bắc cực, hải mã, thỏ tuyết và luyện âm o dài qua những từ như cold, snow, nose.",
+  "story": "Chiếc xe buýt biến thành máy bay đưa cả lớp đến Bắc Cực. Trời lạnh đến nỗi Tim thấy mũi mình lạnh cóng. Các bạn bị lạc trong tuyết, Wanda nhìn thấy thỏ tuyết và cả lớp lần theo dấu chân để tìm đường, gặp nhiều con vật sống ở vùng băng giá.",
+  "gives": [
+    "Long o phonics: Luyện âm o dài qua cold, snow, nose, go.",
+    "Arctic animals: Biết về gấu Bắc cực, hải mã, thỏ tuyết.",
+    "Science facts: Tìm hiểu cách động vật sống sót nơi lạnh giá.",
+    "Decodable text: Câu ngắn, từ dễ đánh vần, hợp cho bé tự đọc.",
+    "Slim reader: Sách mỏng, nhẹ, bé dễ cầm và đọc xong trong một lần."
+  ],
+  "keywords": [
+    {
+      "word": "cold",
+      "ipa": "/koʊld/",
+      "vi": "lạnh"
+    },
+    {
+      "word": "snow",
+      "ipa": "/snoʊ/",
+      "vi": "tuyết"
+    },
+    {
+      "word": "nose",
+      "ipa": "/noʊz/",
+      "vi": "cái mũi"
+    },
+    {
+      "word": "hare",
+      "ipa": "/her/",
+      "vi": "thỏ rừng"
+    },
+    {
+      "word": "lost",
+      "ipa": "/lɔːst/",
+      "vi": "bị lạc"
+    },
+    {
+      "word": "polar bear",
+      "ipa": "/ˈpoʊ.lɚ ber/",
+      "vi": "gấu Bắc cực"
+    },
+    {
+      "word": "walrus",
+      "ipa": "/ˈwɔːl.rəs/",
+      "vi": "hải mã"
+    },
+    {
+      "word": "plane",
+      "ipa": "/pleɪn/",
+      "vi": "máy bay"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “cold” và “snow”: cold /koʊld/, snow /snoʊ/. Mẹ hướng dẫn bé bắt đầu bằng “ô” rồi tròn môi trượt nhẹ về “u”, không đọc thành “ô” ngắn. Mẹ đọc chậm rồi đọc lại trong câu: “My nose is so cold!” /maɪ noʊz ɪz soʊ koʊld/ (Mũi con lạnh quá!)",
+  "questions": [
+    {
+      "en": "Is it cold or hot?",
+      "ipa": "/ɪz ɪt koʊld ɔːr hɑːt/",
+      "vi": "Trời lạnh hay nóng?"
+    },
+    {
+      "en": "What animals live in the snow?",
+      "ipa": "/wʌt ˈæn.ɪ.məlz lɪv ɪn ðə snoʊ/",
+      "vi": "Những con vật nào sống trong tuyết?"
+    },
+    {
+      "en": "Where is the snow hare?",
+      "ipa": "/wer ɪz ðə snoʊ her/",
+      "vi": "Thỏ tuyết ở đâu?"
+    },
+    {
+      "en": "How do you keep warm?",
+      "ipa": "/haʊ duː juː kiːp wɔːrm/",
+      "vi": "Con giữ ấm thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, bé run run nói \"So cold!\" và chỉ các con vật."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và kể ba con vật sống ở Bắc Cực."
+    }
+  ],
+  "activities": [
+    "Cho bé chạm vào đá lạnh và nói \"cold\", chạm cốc ấm và nói \"warm\".",
+    "Viết các từ go, no, so, snow, cold lên thẻ cho bé đọc.",
+    "Đi theo \"dấu chân\" giấy trên sàn như các bạn lạc trong tuyết."
+  ]
+}

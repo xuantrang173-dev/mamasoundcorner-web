@@ -1,0 +1,139 @@
+{
+  "title": "Six in a Bed",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0118",
+  "series": "Oxford Reading Tree: Biff, Chip and Kipper Stories",
+  "images": [
+    "/img/library/ML-0118/1.webp",
+    "/img/library/ML-0118/2.webp",
+    "/img/library/ML-0118/3.webp",
+    "/img/library/ML-0118/4.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Gia đình",
+    "Đếm số",
+    "Luyện đọc"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Roderick Hunt"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Alex Brychta"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Biff, Chip and Kipper Stories, Stage 1 First Words, Book Band 1 Pink"
+    }
+  ],
+  "aboutText": "Oxford Reading Tree là bộ sách luyện đọc phổ biến nhất ở các trường tiểu học Anh. Sách theo cấp độ (Book Band), có phần hướng dẫn phụ huynh, câu hỏi và hoạt động ở cuối sách. Stage 1 First Words dành cho bé mới bắt đầu đọc, mỗi trang chỉ vài từ.",
+  "hook": "Cả nhà cùng chui lên một chiếc giường: Biff, Mum, Kipper, Dad, Chip và cả chú chó Floppy! Six in a Bed là cuốn sách đầu tiên tuyệt vời cho bé mới tập đọc, chỉ vài từ mỗi trang mà vui ơi là vui.",
+  "story": "Buổi sáng, từng thành viên trong nhà lần lượt leo lên giường của bố mẹ để đọc sách cùng nhau. Giường càng lúc càng chật, đến khi Floppy nhảy lên thì… Câu chuyện kết thúc bằng một tình huống buồn cười.",
+  "gives": [
+    "First words: Mỗi trang chỉ vài từ, bé tự đọc được ngay.",
+    "Counting: Đếm số người trên giường từ một đến sáu.",
+    "Family names: Học các từ Mum, Dad và tên các nhân vật.",
+    "Picture clues: Tranh gợi ý giúp bé đoán và đọc từ.",
+    "Parent notes: Có hướng dẫn hỏi đáp sau khi đọc."
+  ],
+  "keywords": [
+    {
+      "word": "six",
+      "ipa": "/sɪks/",
+      "vi": "số sáu"
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "vi": "cái giường"
+    },
+    {
+      "word": "Mum",
+      "ipa": "/mʌm/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "Dad",
+      "ipa": "/dæd/",
+      "vi": "bố"
+    },
+    {
+      "word": "and",
+      "ipa": "/ænd/",
+      "vi": "và"
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɑːɡ/",
+      "vi": "con chó"
+    },
+    {
+      "word": "book",
+      "ipa": "/bʊk/",
+      "vi": "quyển sách"
+    },
+    {
+      "word": "everyone",
+      "ipa": "/ˈev.ri.wʌn/",
+      "vi": "mọi người"
+    }
+  ],
+  "sound": "Tập trung vào âm /ks/ trong “six” và “box”: six /sɪks/, box /bɑːks/. Mẹ hướng dẫn bé đọc âm “i” ngắn rồi bật /k/ và thổi nhẹ /s/ liền nhau ở cuối, không bỏ âm cuối thành “sích”. Mẹ đọc chậm rồi đọc lại trong câu: “Six in a bed!” /sɪks ɪn ə bed/ (Sáu người trên một giường!)",
+  "questions": [
+    {
+      "en": "How many are in the bed?",
+      "ipa": "/haʊ ˈmen.i ɑːr ɪn ðə bed/",
+      "vi": "Có bao nhiêu người trên giường?"
+    },
+    {
+      "en": "Who got in first?",
+      "ipa": "/huː ɡɑːt ɪn fɝːst/",
+      "vi": "Ai lên giường đầu tiên?"
+    },
+    {
+      "en": "What happened at the end?",
+      "ipa": "/wʌt ˈhæp.ənd æt ði end/",
+      "vi": "Cuối cùng chuyện gì xảy ra?"
+    },
+    {
+      "en": "Who is in your family?",
+      "ipa": "/huː ɪz ɪn jʊr ˈfæm.əl.i/",
+      "vi": "Nhà con gồm những ai?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–4 tuổi",
+      "how": "Mẹ chỉ chữ, bé đọc tên nhân vật và đếm."
+    },
+    {
+      "age": "5–6 tuổi",
+      "how": "Con tự đọc cả cuốn và kể tên các thành viên gia đình mình."
+    }
+  ],
+  "activities": [
+    "Xếp thú bông lên giường và đếm one, two… six.",
+    "Đọc sách cùng cả nhà trên giường như trong truyện.",
+    "Vẽ gia đình con và viết tên từng người."
+  ]
+}

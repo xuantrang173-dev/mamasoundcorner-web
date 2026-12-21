@@ -1,0 +1,137 @@
+{
+  "title": "LEGO Friends: Welcome to Heartlake City",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước có dán nhãn giá cũ.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0099",
+  "series": "DK Readers Level 4",
+  "images": [
+    "/img/library/ML-0099/1.webp",
+    "/img/library/ML-0099/2.webp",
+    "/img/library/ML-0099/3.webp",
+    "/img/library/ML-0099/4.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "LEGO",
+    "Tình bạn",
+    "Thành phố"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Helen Murray"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "DK"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "DK Readers Level 4: Proficient Readers"
+    }
+  ],
+  "aboutText": "DK Readers là bộ sách luyện đọc theo cấp độ, kết hợp ảnh LEGO chụp thật với chú thích và ô thông tin. Level 4 dành cho bé đã đọc khá, câu dài hơn và từ vựng phong phú.",
+  "hook": "Chào mừng đến Heartlake City! Cùng năm cô bạn Stephanie, Mia, Emma, Andrea và Olivia khám phá thành phố LEGO Friends, từ quán kem, hồ bơi đến tiệm thời trang. Một cuốn sách luyện đọc đầy màu sắc cho các fan LEGO.",
+  "story": "Năm cô bạn thân giới thiệu cuộc sống ở Heartlake City: Andrea làm thêm ở quán kem, Emma thích thời trang và thiết kế, Olivia thích khoa học, Mia yêu động vật, còn Stephanie thích tổ chức các sự kiện. Mỗi trang có ảnh LEGO và các ô thông tin nhỏ.",
+  "gives": [
+    "Levelled reading: Cấp độ 4 của DK Readers, giúp bé đọc trôi chảy hơn.",
+    "Fact boxes: Các ô thông tin luyện kỹ năng đọc chú thích.",
+    "Friendship: Câu chuyện về năm cô bạn mỗi người một sở thích.",
+    "Rich vocabulary: Học các từ về nghề nghiệp, sở thích, thành phố.",
+    "LEGO photos: Ảnh LEGO thật, hấp dẫn với bé yêu LEGO."
+  ],
+  "keywords": [
+    {
+      "word": "city",
+      "ipa": "/ˈsɪt̬.i/",
+      "vi": "thành phố"
+    },
+    {
+      "word": "friends",
+      "ipa": "/frendz/",
+      "vi": "bạn bè"
+    },
+    {
+      "word": "ice cream",
+      "ipa": "/ˈaɪs kriːm/",
+      "vi": "kem"
+    },
+    {
+      "word": "pool",
+      "ipa": "/puːl/",
+      "vi": "hồ bơi"
+    },
+    {
+      "word": "fashion",
+      "ipa": "/ˈfæʃ.ən/",
+      "vi": "thời trang"
+    },
+    {
+      "word": "job",
+      "ipa": "/dʒɑːb/",
+      "vi": "công việc"
+    },
+    {
+      "word": "hobby",
+      "ipa": "/ˈhɑː.bi/",
+      "vi": "sở thích"
+    },
+    {
+      "word": "concert",
+      "ipa": "/ˈkɑːn.sɚt/",
+      "vi": "buổi hoà nhạc"
+    }
+  ],
+  "sound": "Tập trung vào âm /t̬/ (t bật nhẹ thành “đ” giữa hai nguyên âm theo giọng Mỹ) trong “city” và “party”: city /ˈsɪt̬.i/, party /ˈpɑːr.t̬i/. Mẹ hướng dẫn bé chạm nhanh đầu lưỡi sau răng trên, đọc nhẹ như “đ”. Mẹ đọc chậm rồi đọc lại trong câu: “Welcome to the city!” /ˈwel.kəm tuː ðə ˈsɪt̬.i/ (Chào mừng đến thành phố!)",
+  "questions": [
+    {
+      "en": "Who works at the ice cream shop?",
+      "ipa": "/huː wɝːks æt ði ˈaɪs kriːm ʃɑːp/",
+      "vi": "Ai làm ở quán kem?"
+    },
+    {
+      "en": "What does Emma like?",
+      "ipa": "/wʌt dʌz ˈem.ə laɪk/",
+      "vi": "Emma thích gì?"
+    },
+    {
+      "en": "Which friend is like you?",
+      "ipa": "/wɪtʃ frend ɪz laɪk juː/",
+      "vi": "Bạn nào giống con?"
+    },
+    {
+      "en": "What is your hobby?",
+      "ipa": "/wʌt ɪz jʊr ˈhɑː.bi/",
+      "vi": "Sở thích của con là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ đọc phần chính, con đọc các ô chú thích ngắn."
+    },
+    {
+      "age": "8 tuổi trở lên",
+      "how": "Con tự đọc và giới thiệu một nhân vật bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Xây một góc Heartlake City bằng LEGO và giới thiệu từng nơi.",
+    "Viết thẻ nhân vật: tên, sở thích, công việc.",
+    "Làm \"quán kem\" và chơi gọi món bằng tiếng Anh."
+  ]
+}

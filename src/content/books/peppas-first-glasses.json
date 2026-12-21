@@ -1,0 +1,132 @@
+{
+  "title": "Peppa's First Glasses",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách đã qua sử dụng, bìa cũ, có nếp gấp và trầy ở mép, các trang bên trong vẫn đầy đủ và đọc tốt.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0104",
+  "series": "Peppa Pig",
+  "images": [
+    "/img/library/ML-0104/1.webp",
+    "/img/library/ML-0104/2.webp",
+    "/img/library/ML-0104/3.webp",
+    "/img/library/ML-0104/4.webp"
+  ],
+  "ages": [
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Sức khoẻ",
+    "Đi khám mắt",
+    "Nhân vật hoạt hình"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Ladybird"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Peppa Pig"
+    }
+  ],
+  "aboutText": "Truyện Peppa Pig dựa theo phim hoạt hình nổi tiếng, giúp bé chuẩn bị tâm lý cho lần đầu đi khám mắt và đeo kính một cách nhẹ nhàng, vui vẻ.",
+  "hook": "Peppa không nhìn rõ chữ, và bạn Pedro bảo Peppa cần đeo kính! Peppa's First Glasses là câu chuyện vui về lần đầu đi khám mắt, giúp bé hiểu đeo kính là điều bình thường và thật dễ thương.",
+  "story": "Peppa và George chơi với bạn Pedro Pony. Pedro đeo kính và thử mắt cho Peppa bằng bảng chữ. Peppa nheo mắt mà vẫn không đọc được. Bố của Pedro là bác sĩ mắt, kiểm tra cho Peppa và Peppa được chọn một cặp kính thật xinh.",
+  "gives": [
+    "Health awareness: Giúp bé hiểu việc khám mắt và đeo kính.",
+    "Less worry: Chuẩn bị tâm lý cho bé trước lần đầu đi khám.",
+    "Everyday words: Học các từ glasses, eyes, letters, see.",
+    "Favourite characters: Peppa và các bạn quen thuộc với bé.",
+    "Easy read: Câu ngắn, tranh to, hợp cho bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "glasses",
+      "ipa": "/ˈɡlæs.ɪz/",
+      "vi": "mắt kính"
+    },
+    {
+      "word": "eyes",
+      "ipa": "/aɪz/",
+      "vi": "đôi mắt"
+    },
+    {
+      "word": "see",
+      "ipa": "/siː/",
+      "vi": "nhìn"
+    },
+    {
+      "word": "letters",
+      "ipa": "/ˈlet̬.ɚz/",
+      "vi": "chữ cái"
+    },
+    {
+      "word": "close",
+      "ipa": "/kloʊz/",
+      "vi": "nhắm"
+    },
+    {
+      "word": "test",
+      "ipa": "/test/",
+      "vi": "kiểm tra"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "snort",
+      "ipa": "/snɔːrt/",
+      "vi": "khịt mũi"
+    }
+  ],
+  "sound": "Tập trung vào âm /æ/ trong “glasses”: glasses /ˈɡlæs.ɪz/, và so sánh với “class” /klæs/. Mẹ hướng dẫn bé mở miệng rộng, kéo khoé miệng sang ngang, đọc giữa “a” và “e”. Âm /ɪz/ cuối đọc nhẹ như “iz”. Mẹ đọc chậm rồi đọc lại trong câu: “Peppa needs glasses.” /ˈpep.ə niːdz ˈɡlæs.ɪz/ (Peppa cần đeo kính.)",
+  "questions": [
+    {
+      "en": "Who wears glasses?",
+      "ipa": "/huː werz ˈɡlæs.ɪz/",
+      "vi": "Ai đeo kính?"
+    },
+    {
+      "en": "Can Peppa see the letters?",
+      "ipa": "/kæn ˈpep.ə siː ðə ˈlet̬.ɚz/",
+      "vi": "Peppa có nhìn rõ chữ không?"
+    },
+    {
+      "en": "Can you close one eye?",
+      "ipa": "/kæn juː kloʊz wʌn aɪ/",
+      "vi": "Con nhắm một mắt được không?"
+    },
+    {
+      "en": "What color are Peppa's glasses?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɑːr ˈpep.əz ˈɡlæs.ɪz/",
+      "vi": "Kính của Peppa màu gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–4 tuổi",
+      "how": "Mẹ chỉ tranh và nói eyes, glasses; bé nhắm từng mắt."
+    },
+    {
+      "age": "5–6 tuổi",
+      "how": "Con đọc các chữ lớn trên bảng thử mắt trong sách."
+    }
+  ],
+  "activities": [
+    "Làm bảng chữ cái thử mắt và chơi làm bác sĩ mắt.",
+    "Làm kính giấy trang trí theo ý bé.",
+    "Kêu \"snort snort\" như Peppa mỗi khi lật trang."
+  ]
+}

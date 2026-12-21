@@ -1,0 +1,140 @@
+{
+  "title": "On Safari",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0115",
+  "series": "Oxford Reading Tree: Floppy's Phonics Non-fiction",
+  "images": [
+    "/img/library/ML-0115/1.webp",
+    "/img/library/ML-0115/2.webp",
+    "/img/library/ML-0115/3.webp",
+    "/img/library/ML-0115/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Động vật hoang dã",
+    "Ngữ âm",
+    "Kiến thức"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Alison Milford"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Floppy's Phonics Non-fiction, Stage 5"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Book Band 5 Green, Letters and Sounds Phase 5"
+    }
+  ],
+  "aboutText": "Oxford Reading Tree là bộ sách luyện đọc phổ biến nhất ở các trường tiểu học Anh. Sách theo cấp độ (Book Band), có phần hướng dẫn phụ huynh, câu hỏi và hoạt động ở cuối sách. Bản Non-fiction dùng ảnh thật, có trang quiz, mục lục và phần luyện âm trọng tâm.",
+  "hook": "Cùng đi safari ở châu Phi, Bắc Cực, rừng Amazon và nước Úc! On Safari giới thiệu những loài động vật tuyệt vời qua ảnh thật: sư tử, voi, khỉ nhện, kangaroo, gấu Bắc cực. Bé vừa luyện ngữ âm vừa học kiến thức.",
+  "story": "Sách đưa bé qua từng vùng đất: đàn sư tử ở châu Phi, voi với chiếc vòi dài, khỉ nhện dùng đuôi đu cành ở Amazon, động vật Bắc Cực có bàn chân to để đi trên tuyết, kangaroo nhảy ở Úc. Cuối sách có trang quiz để bé ôn lại.",
+  "gives": [
+    "Phonics Phase 5: Luyện các âm ay, ou, ie, ea, oy, ir, ue, aw, wh, ph, ew, oe, au.",
+    "Wild animals: Học về động vật ở nhiều châu lục.",
+    "Non-fiction skills: Có quiz, mục lục, chú thích ảnh.",
+    "Real photos: Ảnh thật sống động về thế giới hoang dã.",
+    "Parent notes: Hướng dẫn hỗ trợ bé đọc ở cuối sách."
+  ],
+  "keywords": [
+    {
+      "word": "safari",
+      "ipa": "/səˈfɑːr.i/",
+      "vi": "chuyến đi xem thú"
+    },
+    {
+      "word": "lion",
+      "ipa": "/ˈlaɪ.ən/",
+      "vi": "sư tử"
+    },
+    {
+      "word": "pride",
+      "ipa": "/praɪd/",
+      "vi": "đàn sư tử"
+    },
+    {
+      "word": "cub",
+      "ipa": "/kʌb/",
+      "vi": "sư tử con"
+    },
+    {
+      "word": "trunk",
+      "ipa": "/trʌŋk/",
+      "vi": "vòi voi"
+    },
+    {
+      "word": "tallest",
+      "ipa": "/ˈtɑː.lɪst/",
+      "vi": "cao nhất"
+    },
+    {
+      "word": "kangaroo",
+      "ipa": "/ˌkæŋ.ɡəˈruː/",
+      "vi": "chuột túi"
+    },
+    {
+      "word": "Arctic",
+      "ipa": "/ˈɑːrk.tɪk/",
+      "vi": "Bắc Cực"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪ/ trong “lion” và “find”: lion /ˈlaɪ.ən/, find /faɪnd/. Mẹ hướng dẫn bé mở miệng rộng như “a” rồi trượt lên “i”. Với “lion”, hai âm tiết rõ ràng LAI-ần, không đọc dính thành “lion”. Mẹ đọc chậm rồi đọc lại trong câu: “A baby lion is called a cub.” /ə ˈbeɪ.bi ˈlaɪ.ən ɪz kɑːld ə kʌb/ (Sư tử con được gọi là cub.)",
+  "questions": [
+    {
+      "en": "What is a baby lion called?",
+      "ipa": "/wʌt ɪz ə ˈbeɪ.bi ˈlaɪ.ən kɑːld/",
+      "vi": "Sư tử con gọi là gì?"
+    },
+    {
+      "en": "What does an elephant use its trunk for?",
+      "ipa": "/wʌt dʌz ən ˈel.ə.fənt juːz ɪts trʌŋk fɔːr/",
+      "vi": "Voi dùng vòi để làm gì?"
+    },
+    {
+      "en": "How do kangaroos get around?",
+      "ipa": "/haʊ duː ˌkæŋ.ɡəˈruːz ɡet əˈraʊnd/",
+      "vi": "Kangaroo di chuyển thế nào?"
+    },
+    {
+      "en": "Which animal would you like to see?",
+      "ipa": "/wɪtʃ ˈæn.ɪ.məl wʊd juː laɪk tuː siː/",
+      "vi": "Con muốn xem con vật nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "5–6 tuổi",
+      "how": "Mẹ đọc, bé chỉ ảnh và gọi tên con vật."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Con tự đọc và làm trang quiz ở cuối sách."
+    }
+  ],
+  "activities": [
+    "Làm \"ống nhòm\" bằng lõi giấy và chơi đi safari quanh nhà.",
+    "Ghép tên con vật với châu lục nơi chúng sống.",
+    "Làm trang quiz trong sách cùng mẹ."
+  ]
+}

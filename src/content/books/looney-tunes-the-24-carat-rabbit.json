@@ -1,0 +1,135 @@
+{
+  "title": "Looney Tunes: The 24 Carat Rabbit",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0090",
+  "series": "Looney Tunes",
+  "images": [
+    "/img/library/ML-0090/1.webp",
+    "/img/library/ML-0090/2.webp",
+    "/img/library/ML-0090/3.webp",
+    "/img/library/ML-0090/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Hài hước",
+    "Nhân vật hoạt hình"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Bugs Bunny, Yosemite Sam"
+    },
+    {
+      "label": "Phát hành",
+      "value": "Sách nhỏ trong chương trình Happy Readers của McDonald's, in cùng Scholastic"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, khổ nhỏ"
+    }
+  ],
+  "aboutText": "Một truyện ngắn có tranh màu rực rỡ với hai nhân vật Looney Tunes quen thuộc. Câu chuyện hài hước, lời thoại sinh động, hợp cho bé đã đọc được câu dài hơn.",
+  "hook": "Yosemite Sam đi tìm vàng và nghe đồn Bugs Bunny là “máy dò vàng” giỏi nhất vùng! The 24 Carat Rabbit là cuộc rượt đuổi hài hước giữa chú thỏ lém lỉnh và gã cao bồi nóng nảy.",
+  "story": "Yosemite Sam muốn giàu to nhờ đào vàng. Nghe nói Bugs Bunny có thể tìm ra vàng, Sam tìm mọi cách bắt Bugs giúp mình. Bugs có đồng ý giúp không, và chú thỏ có lấy lại được những củ cà rốt yêu thích của mình?",
+  "gives": [
+    "Fun dialogue: Lời thoại hài hước giúp bé thích đọc thành tiếng.",
+    "Story vocabulary: Học các từ gold, shout, jackpot, carrot.",
+    "Reading confidence: Truyện ngắn, tranh lớn, bé đọc xong trong một lần ngồi.",
+    "Favourite characters: Nhân vật hoạt hình quen thuộc làm bé hứng thú.",
+    "Expression reading: Bé tập đọc diễn cảm theo giọng từng nhân vật."
+  ],
+  "keywords": [
+    {
+      "word": "gold",
+      "ipa": "/ɡoʊld/",
+      "vi": "vàng"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræb.ɪt/",
+      "vi": "con thỏ"
+    },
+    {
+      "word": "carrot",
+      "ipa": "/ˈker.ət/",
+      "vi": "cà rốt"
+    },
+    {
+      "word": "shout",
+      "ipa": "/ʃaʊt/",
+      "vi": "hét lên"
+    },
+    {
+      "word": "pan",
+      "ipa": "/pæn/",
+      "vi": "cái chảo đãi vàng"
+    },
+    {
+      "word": "rich",
+      "ipa": "/rɪtʃ/",
+      "vi": "giàu có"
+    },
+    {
+      "word": "dig",
+      "ipa": "/dɪɡ/",
+      "vi": "đào"
+    },
+    {
+      "word": "jackpot",
+      "ipa": "/ˈdʒæk.pɑːt/",
+      "vi": "trúng lớn"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “gold” và “old”: gold /ɡoʊld/, old /oʊld/. Mẹ hướng dẫn bé đọc “ô” rồi tròn môi trượt về “u”, cuối từ chạm lưỡi để ra âm /ld/, không bỏ âm cuối. Mẹ đọc chậm rồi đọc lại trong câu: “I found some gold!” /aɪ faʊnd sʌm ɡoʊld/ (Tớ tìm thấy vàng rồi!)",
+  "questions": [
+    {
+      "en": "What is Sam looking for?",
+      "ipa": "/wʌt ɪz sæm ˈlʊk.ɪŋ fɔːr/",
+      "vi": "Sam đang tìm gì?"
+    },
+    {
+      "en": "What does Bugs like to eat?",
+      "ipa": "/wʌt dʌz bʌɡz laɪk tuː iːt/",
+      "vi": "Bugs thích ăn gì?"
+    },
+    {
+      "en": "Is Sam angry?",
+      "ipa": "/ɪz sæm ˈæŋ.ɡri/",
+      "vi": "Sam có giận không?"
+    },
+    {
+      "en": "Would you help Sam?",
+      "ipa": "/wʊd juː help sæm/",
+      "vi": "Con có giúp Sam không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "5–6 tuổi",
+      "how": "Mẹ đọc, bé nhại giọng Sam hét \"Jackpot!\"."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Con tự đọc và đóng vai Bugs hoặc Sam."
+    }
+  ],
+  "activities": [
+    "Giấu \"vàng\" (giấy vàng) quanh nhà cho bé đi tìm.",
+    "Đóng vai Bugs và Sam, đọc lời thoại thật diễn cảm.",
+    "Vẽ chú thỏ Bugs với củ cà rốt."
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "title": "Bramble and Maggie: Horse Meets Girl",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0098",
+  "series": "Candlewick Sparks",
+  "images": [
+    "/img/library/ML-0098/1.webp",
+    "/img/library/ML-0098/2.webp",
+    "/img/library/ML-0098/3.webp",
+    "/img/library/ML-0098/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers"
+  ],
+  "topics": [
+    "Ngựa",
+    "Tình bạn",
+    "Truyện chương"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Jessie Haas"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Alison Friend"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Candlewick Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Candlewick Sparks, dành cho bé mới tự đọc"
+    }
+  ],
+  "aboutText": "Truyện chương ngắn cho bé mới đọc độc lập: chương ngắn, chữ to, tranh màu xen kẽ. Bộ Bramble and Maggie được yêu thích vì nhân vật ngựa có cá tính rất dễ thương.",
+  "hook": "Bramble là chú ngựa chán ngấy việc chạy vòng tròn chở người học cưỡi. Maggie là cô bé yêu ngựa và mơ có một chú ngựa riêng. Khi hai bạn gặp nhau, liệu đây có phải là một cặp hoàn hảo?",
+  "story": "Bramble ngày nào cũng phải chở học viên chạy vòng quanh sân, chẳng có gì vui. Bramble muốn có một người của riêng mình, nhưng Bramble rất kén chọn. Maggie đi cùng bố mẹ tìm mua ngựa. Khi Maggie gặp Bramble, trái tim cô bé đã chọn, và Bramble cũng thế.",
+  "gives": [
+    "Early chapter book: Chương ngắn, chữ to, giúp bé tự đọc trọn một cuốn.",
+    "Friendship: Câu chuyện về tình bạn giữa người và động vật.",
+    "Horse vocabulary: Học các từ horse, saddle, riding lesson.",
+    "Feelings: Hiểu cảm xúc của nhân vật qua lời kể.",
+    "Award-winning series: Bộ Candlewick Sparks được nhiều thầy cô khuyên đọc."
+  ],
+  "keywords": [
+    {
+      "word": "horse",
+      "ipa": "/hɔːrs/",
+      "vi": "con ngựa"
+    },
+    {
+      "word": "ride",
+      "ipa": "/raɪd/",
+      "vi": "cưỡi"
+    },
+    {
+      "word": "lesson",
+      "ipa": "/ˈles.ən/",
+      "vi": "bài học"
+    },
+    {
+      "word": "saddle",
+      "ipa": "/ˈsæd.əl/",
+      "vi": "yên ngựa"
+    },
+    {
+      "word": "picky",
+      "ipa": "/ˈpɪk.i/",
+      "vi": "kén chọn"
+    },
+    {
+      "word": "barn",
+      "ipa": "/bɑːrn/",
+      "vi": "chuồng"
+    },
+    {
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "vi": "biển báo"
+    },
+    {
+      "word": "backyard",
+      "ipa": "/ˌbækˈjɑːrd/",
+      "vi": "sân sau"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɔːr/ trong “horse” và “for”: horse /hɔːrs/, for /fɔːr/. Mẹ hướng dẫn bé tròn môi đọc “o” rồi uốn đầu lưỡi lên cho âm /r/ kiểu Mỹ, không đọc thành “hót”. Mẹ đọc chậm rồi đọc lại trong câu: “Is this horse for sale?” /ɪz ðɪs hɔːrs fɔːr seɪl/ (Chú ngựa này có bán không?)",
+  "questions": [
+    {
+      "en": "Why is Bramble bored?",
+      "ipa": "/waɪ ɪz ˈbræm.bəl bɔːrd/",
+      "vi": "Vì sao Bramble chán?"
+    },
+    {
+      "en": "What does Maggie want?",
+      "ipa": "/wʌt dʌz ˈmæɡ.i wɑːnt/",
+      "vi": "Maggie muốn gì?"
+    },
+    {
+      "en": "Is Bramble picky?",
+      "ipa": "/ɪz ˈbræm.bəl ˈpɪk.i/",
+      "vi": "Bramble có kén chọn không?"
+    },
+    {
+      "en": "Would you like a horse?",
+      "ipa": "/wʊd juː laɪk ə hɔːrs/",
+      "vi": "Con có muốn nuôi ngựa không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–7 tuổi",
+      "how": "Mẹ và con đọc xen kẽ từng trang."
+    },
+    {
+      "age": "8 tuổi trở lên",
+      "how": "Con tự đọc mỗi tối một chương và kể lại."
+    }
+  ],
+  "activities": [
+    "Vẽ tấm biển \"Horse for Sale\" như trong truyện.",
+    "Đóng vai Maggie chọn ngựa, hỏi \"Is this horse kind?\".",
+    "Tìm hiểu các bộ phận của con ngựa bằng tiếng Anh."
+  ]
+}

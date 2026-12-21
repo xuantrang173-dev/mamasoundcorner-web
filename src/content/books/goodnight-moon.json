@@ -1,0 +1,140 @@
+{
+  "title": "Goodnight Moon",
+  "photos": [],
+  "price": 45000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0085",
+  "series": "",
+  "images": [
+    "/img/library/ML-0085/1.webp",
+    "/img/library/ML-0085/2.webp",
+    "/img/library/ML-0085/3.webp",
+    "/img/library/ML-0085/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Giờ đi ngủ",
+    "Vần điệu",
+    "Đồ vật trong nhà"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Margaret Wise Brown"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Clement Hurd"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng"
+    },
+    {
+      "label": "Ghi chú",
+      "value": "Sách tranh kinh điển, xuất bản lần đầu năm 1947"
+    }
+  ],
+  "aboutText": "Goodnight Moon là một trong những cuốn sách đọc trước giờ ngủ được yêu thích nhất ở Mỹ. Câu văn ngắn, có vần, lặp lại nhẹ nhàng như lời ru, giúp bé thư giãn và dễ đi vào giấc ngủ.",
+  "hook": "Chúc ngủ ngon nhé mặt trăng! Goodnight Moon là cuốn sách ru ngủ kinh điển: chú thỏ nhỏ nằm trên giường, lần lượt chúc ngủ ngon mọi thứ trong căn phòng xanh lớn, từ mặt trăng, quả bóng đỏ đến đôi găng tay và chú mèo con.",
+  "story": "Trong căn phòng xanh lớn có điện thoại, quả bóng đỏ, bức tranh con bò nhảy qua mặt trăng, ba chú gấu ngồi trên ghế, hai chú mèo con và một bà thỏ già nói khẽ “hush”. Thỏ nhỏ lần lượt chúc ngủ ngon từng thứ, căn phòng tối dần, và cuối cùng là “Goodnight noises everywhere”.",
+  "gives": [
+    "Bedtime routine: Giúp bé có thói quen đọc sách nhẹ nhàng trước khi ngủ.",
+    "Rhyme and rhythm: Câu có vần, lặp lại \"Goodnight…\", bé nghe vài lần là thuộc.",
+    "Home vocabulary: Học tên đồ vật trong phòng như room, clock, socks, mittens.",
+    "Observation: Mỗi trang phòng tối dần, bé tìm chú chuột nhỏ ẩn trong tranh.",
+    "Timeless classic: Cuốn sách kinh điển nhiều thế hệ trẻ em yêu thích."
+  ],
+  "keywords": [
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    },
+    {
+      "word": "room",
+      "ipa": "/ruːm/",
+      "vi": "căn phòng"
+    },
+    {
+      "word": "balloon",
+      "ipa": "/bəˈluːn/",
+      "vi": "quả bóng bay"
+    },
+    {
+      "word": "kittens",
+      "ipa": "/ˈkɪt.ənz/",
+      "vi": "mèo con"
+    },
+    {
+      "word": "mittens",
+      "ipa": "/ˈmɪt.ənz/",
+      "vi": "găng tay"
+    },
+    {
+      "word": "clock",
+      "ipa": "/klɑːk/",
+      "vi": "đồng hồ"
+    },
+    {
+      "word": "bears",
+      "ipa": "/berz/",
+      "vi": "những chú gấu"
+    },
+    {
+      "word": "hush",
+      "ipa": "/hʌʃ/",
+      "vi": "suỵt"
+    }
+  ],
+  "sound": "Tập trung vào âm /uː/ trong “moon” và “room”: moon /muːn/, room /ruːm/. Mẹ hướng dẫn bé chu tròn môi về phía trước và kéo dài âm “u”, giữ môi tròn đến hết âm. Âm cuối /n/ và /m/ cần ngậm lại rõ ràng. Mẹ đọc chậm rồi đọc lại trong câu: “Goodnight moon.” /ɡʊdˈnaɪt muːn/ (Chúc mặt trăng ngủ ngon.)",
+  "questions": [
+    {
+      "en": "Can you find the mouse?",
+      "ipa": "/kæn juː faɪnd ðə maʊs/",
+      "vi": "Con tìm thấy chú chuột không?"
+    },
+    {
+      "en": "What color is the balloon?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə bəˈluːn/",
+      "vi": "Quả bóng màu gì?"
+    },
+    {
+      "en": "Who says hush?",
+      "ipa": "/huː sez hʌʃ/",
+      "vi": "Ai nói \"suỵt\"?"
+    },
+    {
+      "en": "What do you say goodnight to?",
+      "ipa": "/wʌt duː juː seɪ ɡʊdˈnaɪt tuː/",
+      "vi": "Con muốn chúc ngủ ngon cái gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc chậm, nhỏ nhẹ như lời ru, chỉ vào từng đồ vật."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con tìm chú chuột ở mỗi trang và tự nói \"Goodnight…\" với đồ vật trong phòng mình."
+    }
+  ],
+  "activities": [
+    "Trước khi ngủ, bé đi quanh phòng chúc ngủ ngon từng món đồ.",
+    "Chơi tìm chú chuột nhỏ ở mỗi trang.",
+    "Vẽ căn phòng của con và đặt tên từng đồ vật bằng tiếng Anh."
+  ]
+}

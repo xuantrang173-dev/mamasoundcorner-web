@@ -1,0 +1,136 @@
+{
+  "title": "Big Bill's Beltie Bairns",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0097",
+  "series": "",
+  "images": [
+    "/img/library/ML-0097/1.webp",
+    "/img/library/ML-0097/2.webp",
+    "/img/library/ML-0097/3.webp",
+    "/img/library/ML-0097/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Nông trại",
+    "Động vật",
+    "Mùa xuân"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Jayne Baldwin"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Shalla Gray"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm khổ ngang, tranh màu nước"
+    }
+  ],
+  "aboutText": "Một cuốn sách tranh Scotland với tranh màu nước đồng quê đẹp mắt, kể về giống bò Belted Galloway có dải trắng quanh bụng, đặc trưng của vùng đồi Galloway.",
+  "hook": "Cùng bé vượt qua những ngọn đồi để gặp chú bò đực Big Bill và đàn bê con “Beltie”! Mùa xuân đến cùng nhiều điều bất ngờ cho hai chú bê Bertie và Bunty trong lần đầu ra đồng.",
+  "story": "Ở một nông trại trên vùng đồi Galloway, chú bò Big Bill có bộ lông đen với dải trắng quanh bụng. Mùa xuân, những chú bê con lần đầu được ra cánh đồng. Chúng gặp máy cày, những con vật lạ và học cách khám phá thế giới bên ngoài chuồng.",
+  "gives": [
+    "Farm life: Tìm hiểu cuộc sống ở nông trại và giống bò đặc biệt.",
+    "Animal vocabulary: Học các từ bull, calf, field, tractor.",
+    "Seasons: Làm quen với mùa xuân và sự thay đổi của thiên nhiên.",
+    "Watercolour art: Tranh màu nước đồng quê giàu chi tiết.",
+    "Curiosity: Khơi gợi sự tò mò về động vật và vùng đất mới."
+  ],
+  "keywords": [
+    {
+      "word": "bull",
+      "ipa": "/bʊl/",
+      "vi": "bò đực"
+    },
+    {
+      "word": "calf",
+      "ipa": "/kæf/",
+      "vi": "bê con"
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "vi": "cánh đồng"
+    },
+    {
+      "word": "hill",
+      "ipa": "/hɪl/",
+      "vi": "ngọn đồi"
+    },
+    {
+      "word": "spring",
+      "ipa": "/sprɪŋ/",
+      "vi": "mùa xuân"
+    },
+    {
+      "word": "farmer",
+      "ipa": "/ˈfɑːr.mɚ/",
+      "vi": "nông dân"
+    },
+    {
+      "word": "tractor",
+      "ipa": "/ˈtræk.tɚ/",
+      "vi": "máy cày"
+    },
+    {
+      "word": "belt",
+      "ipa": "/belt/",
+      "vi": "dải, thắt lưng"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʊ/ trong “bull” và “look”: bull /bʊl/, look /lʊk/. Mẹ hướng dẫn bé tròn môi nhẹ, đọc “u” ngắn và thả lỏng, không kéo dài thành “uu”. Âm /l/ cuối cần chạm lưỡi lên lợi trên. Mẹ đọc chậm rồi đọc lại trong câu: “Look at the big bull!” /lʊk æt ðə bɪɡ bʊl/ (Nhìn chú bò đực to kìa!)",
+  "questions": [
+    {
+      "en": "What color is the cow?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə kaʊ/",
+      "vi": "Con bò màu gì?"
+    },
+    {
+      "en": "Where do the calves go?",
+      "ipa": "/wer duː ðə kævz ɡoʊ/",
+      "vi": "Đàn bê đi đâu?"
+    },
+    {
+      "en": "Is the tractor big?",
+      "ipa": "/ɪz ðə ˈtræk.tɚ bɪɡ/",
+      "vi": "Máy cày có to không?"
+    },
+    {
+      "en": "What season is it?",
+      "ipa": "/wʌt ˈsiː.zən ɪz ɪt/",
+      "vi": "Đang là mùa gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh, gọi tên con vật và cùng bé kêu \"moo\"."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con kể lại chuyến ra đồng của đàn bê."
+    }
+  ],
+  "activities": [
+    "Vẽ chú bò đen có dải trắng ở bụng.",
+    "Chơi đếm bò trong tranh: \"How many cows?\".",
+    "Nói về các mùa trong năm và mùa con thích nhất."
+  ]
+}

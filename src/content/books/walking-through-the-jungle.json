@@ -1,0 +1,136 @@
+{
+  "title": "Walking Through the Jungle",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0107",
+  "series": "Reading Together",
+  "images": [
+    "/img/library/ML-0107/1.webp",
+    "/img/library/ML-0107/2.webp",
+    "/img/library/ML-0107/3.webp",
+    "/img/library/ML-0107/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Rừng rậm",
+    "Động vật",
+    "Vần điệu"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Julie Lacome"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Walker Books"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Reading Together, phát triển cùng Centre for Literacy in Primary Education"
+    }
+  ],
+  "aboutText": "Một bài vè vui nhộn với câu lặp lại và tranh cắt dán màu sắc rực rỡ. Bộ Reading Together được thiết kế để phụ huynh và bé cùng đọc, có ghi chú hướng dẫn ở bìa sau.",
+  "hook": "Walking through the jungle, what do you see? Cùng bé bước vào khu rừng rực rỡ, gặp chú rắn đang tìm bữa trà, chú khỉ đu cành, sư tử và nhiều bạn thú khác. Câu vè lặp lại giúp bé thuộc nhanh và đọc theo mẹ.",
+  "story": "Một bạn nhỏ đi qua khu rừng rậm. Ở mỗi trang, câu hỏi “What do you see?” lặp lại, và bé phát hiện một con vật đang làm một việc ngộ nghĩnh: chú rắn tìm bữa trà, chú khỉ tìm bữa trà, rồi đến lượt những con vật khác, cho đến khi bạn nhỏ về nhà.",
+  "gives": [
+    "Repetitive rhyme: Câu vè lặp lại giúp bé thuộc nhanh và tự đọc theo.",
+    "Animal vocabulary: Học tên con vật như snake, monkey, lion, crocodile.",
+    "Reading together: Thiết kế để mẹ và bé cùng đọc.",
+    "Prediction: Bé đoán trước con vật tiếp theo, tập tư duy.",
+    "Bold collage art: Tranh cắt dán rực rỡ, rất bắt mắt."
+  ],
+  "keywords": [
+    {
+      "word": "jungle",
+      "ipa": "/ˈdʒʌŋ.ɡəl/",
+      "vi": "rừng rậm"
+    },
+    {
+      "word": "walk",
+      "ipa": "/wɑːk/",
+      "vi": "đi bộ"
+    },
+    {
+      "word": "see",
+      "ipa": "/siː/",
+      "vi": "nhìn thấy"
+    },
+    {
+      "word": "snake",
+      "ipa": "/sneɪk/",
+      "vi": "con rắn"
+    },
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋ.ki/",
+      "vi": "con khỉ"
+    },
+    {
+      "word": "look",
+      "ipa": "/lʊk/",
+      "vi": "tìm kiếm"
+    },
+    {
+      "word": "tea",
+      "ipa": "/tiː/",
+      "vi": "bữa trà"
+    },
+    {
+      "word": "over there",
+      "ipa": "/ˈoʊ.vɚ ðer/",
+      "vi": "ở đằng kia"
+    }
+  ],
+  "sound": "Tập trung vào âm /dʒ/ trong “jungle” và “jump”: jungle /ˈdʒʌŋ.ɡəl/, jump /dʒʌmp/. Mẹ hướng dẫn bé chạm đầu lưỡi sau răng trên, bật âm /d/ rồi chuyển ngay sang âm rung nhẹ, môi hơi chu, không đọc thành “giờ”. Mẹ đọc chậm rồi đọc lại trong câu: “Walking through the jungle.” /ˈwɑː.kɪŋ θruː ðə ˈdʒʌŋ.ɡəl/ (Đi xuyên qua rừng rậm.)",
+  "questions": [
+    {
+      "en": "What do you see?",
+      "ipa": "/wʌt duː juː siː/",
+      "vi": "Con thấy gì?"
+    },
+    {
+      "en": "What is the snake looking for?",
+      "ipa": "/wʌt ɪz ðə sneɪk ˈlʊk.ɪŋ fɔːr/",
+      "vi": "Chú rắn đang tìm gì?"
+    },
+    {
+      "en": "Can you walk like a monkey?",
+      "ipa": "/kæn juː wɑːk laɪk ə ˈmʌŋ.ki/",
+      "vi": "Con đi như khỉ được không?"
+    },
+    {
+      "en": "Which animal is next?",
+      "ipa": "/wɪtʃ ˈæn.ɪ.məl ɪz nekst/",
+      "vi": "Con vật tiếp theo là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ hát câu vè, bé chỉ vào con vật."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con đọc theo câu lặp lại và đoán con vật trước khi lật trang."
+    }
+  ],
+  "activities": [
+    "Đi quanh nhà hát \"Walking through the jungle\" và bắt chước con vật.",
+    "Làm tranh cắt dán con vật bằng giấy màu.",
+    "Giấu thú bông quanh nhà, bé tìm và nói \"I see a…\"."
+  ]
+}

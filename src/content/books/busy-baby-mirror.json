@@ -1,0 +1,135 @@
+{
+  "title": "Mirror: Make Funny Faces and Play Along",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0080",
+  "series": "Busy Baby",
+  "images": [
+    "/img/library/ML-0080/1.webp",
+    "/img/library/ML-0080/2.webp",
+    "/img/library/ML-0080/3.webp",
+    "/img/library/ML-0080/4.webp"
+  ],
+  "ages": [
+    "0–2"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Cảm xúc",
+    "Động vật",
+    "Gương soi"
+  ],
+  "about": [
+    {
+      "label": "Minh hoạ",
+      "value": "Ian Dutton"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Busy Baby"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng có gương soi thật xuyên qua các trang"
+    }
+  ],
+  "aboutText": "Sách bồi cứng dành cho bé nhỏ, có ô gương soi xuyên suốt cuốn sách. Mỗi trang là một bạn thú thể hiện một cảm xúc để bé bắt chước và nhìn khuôn mặt mình trong gương.",
+  "hook": "Cùng bé soi gương và làm mặt xấu thật vui với Mirror! Các bạn hà mã, khỉ con, chim nhỏ lần lượt vui, buồn, ngạc nhiên, hôn gió, và bé sẽ bắt chước theo ngay trong chiếc gương nhỏ.",
+  "story": "Mỗi trang giới thiệu một bạn thú với một cảm xúc: hà mã đang vui, khỉ con thơm gió, các bạn khác buồn, ngạc nhiên hay tinh nghịch. Câu chữ rất ngắn, mời bé nhìn vào gương và làm cùng khuôn mặt đó.",
+  "gives": [
+    "Interactive mirror: Gương soi giúp bé nhận ra khuôn mặt mình và tập biểu cảm.",
+    "Feelings words: Làm quen với các từ happy, sad, surprised, silly.",
+    "Facial recognition: Phát triển khả năng nhận diện khuôn mặt từ rất sớm.",
+    "Bonding time: Mẹ và bé cùng làm mặt, cùng cười, gắn kết hơn.",
+    "Sturdy board book: Sách bồi cứng, góc chắc chắn, bé nhỏ cầm lật dễ dàng."
+  ],
+  "keywords": [
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui"
+    },
+    {
+      "word": "sad",
+      "ipa": "/sæd/",
+      "vi": "buồn"
+    },
+    {
+      "word": "silly",
+      "ipa": "/ˈsɪl.i/",
+      "vi": "ngộ nghĩnh"
+    },
+    {
+      "word": "surprised",
+      "ipa": "/sɚˈpraɪzd/",
+      "vi": "ngạc nhiên"
+    },
+    {
+      "word": "kiss",
+      "ipa": "/kɪs/",
+      "vi": "nụ hôn"
+    },
+    {
+      "word": "face",
+      "ipa": "/feɪs/",
+      "vi": "khuôn mặt"
+    },
+    {
+      "word": "mirror",
+      "ipa": "/ˈmɪr.ɚ/",
+      "vi": "gương"
+    },
+    {
+      "word": "monkey",
+      "ipa": "/ˈmʌŋ.ki/",
+      "vi": "con khỉ"
+    }
+  ],
+  "sound": "Tập trung vào âm /æ/ trong “happy” và “sad”: happy /ˈhæp.i/, sad /sæd/. Mẹ hướng dẫn bé mở miệng rộng, kéo hai khoé miệng sang ngang, lưỡi hạ thấp, đọc giữa “a” và “e”, không đọc thành “a” tròn. Mẹ đọc chậm rồi đọc lại trong câu: “I am happy!” /aɪ æm ˈhæp.i/ (Con đang vui!)",
+  "questions": [
+    {
+      "en": "Who is in the mirror?",
+      "ipa": "/huː ɪz ɪn ðə ˈmɪr.ɚ/",
+      "vi": "Ai ở trong gương thế?"
+    },
+    {
+      "en": "Can you make a happy face?",
+      "ipa": "/kæn juː meɪk ə ˈhæp.i feɪs/",
+      "vi": "Con làm mặt vui được không?"
+    },
+    {
+      "en": "Is the hippo sad?",
+      "ipa": "/ɪz ðə ˈhɪp.oʊ sæd/",
+      "vi": "Bạn hà mã có buồn không?"
+    },
+    {
+      "en": "Can you blow a kiss?",
+      "ipa": "/kæn juː bloʊ ə kɪs/",
+      "vi": "Con thơm gió được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–1 tuổi",
+      "how": "Mẹ cho bé nhìn gương, gọi tên bé và nói happy, kiss kèm nét mặt."
+    },
+    {
+      "age": "1–2 tuổi",
+      "how": "Bé bắt chước khuôn mặt của bạn thú, mẹ nói tên cảm xúc bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Chơi \"Copy me\": mẹ làm mặt, bé bắt chước trước gương.",
+    "Mẹ thơm gió và nói \"Mwah!\", bé đáp lại.",
+    "Chụp ảnh các khuôn mặt vui, buồn của bé để cùng xem lại."
+  ]
+}

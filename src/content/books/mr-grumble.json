@@ -1,0 +1,136 @@
+{
+  "title": "Mr. Grumble",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0091",
+  "series": "Mr. Men",
+  "images": [
+    "/img/library/ML-0091/1.webp",
+    "/img/library/ML-0091/2.webp",
+    "/img/library/ML-0091/3.webp",
+    "/img/library/ML-0091/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Cảm xúc",
+    "Hài hước",
+    "Thói quen tốt"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Roger Hargreaves"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Egmont"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Mr. Men"
+    }
+  ],
+  "aboutText": "Mr. Men là bộ truyện kinh điển của Anh, mỗi cuốn là một nhân vật với một tính cách riêng. Truyện ngắn, tranh đơn giản ngộ nghĩnh, giúp bé nhận ra tính cách và cảm xúc.",
+  "hook": "Mr. Grumble lúc nào cũng càu nhàu, chẳng có gì làm ông vui! Cho đến khi một phù thuỷ quyết định giúp ông bỏ tật xấu bằng một phép thuật rất buồn cười. Câu chuyện vui giúp bé hiểu rằng thái độ vui vẻ khiến mọi người dễ chịu hơn.",
+  "story": "Mr. Grumble càu nhàu từ sáng đến tối: chuông báo thức kêu cũng càu nhàu, trời đẹp cũng càu nhàu. Một phù thuỷ gặp ông và biến ông thành con heo mỗi khi ông càu nhàu. Sau vài lần như vậy, Mr. Grumble học được cách bớt cáu kỉnh.",
+  "gives": [
+    "Feelings: Nhận biết cảm xúc khó chịu và cách thay đổi thái độ.",
+    "Character traits: Làm quen với từ chỉ tính cách như grumpy, cheerful.",
+    "Humour: Tình tiết bất ngờ, buồn cười khiến bé muốn đọc lại.",
+    "Classic series: Một nhân vật trong bộ Mr. Men nổi tiếng thế giới.",
+    "Small format: Sách nhỏ vừa tay bé, dễ mang theo."
+  ],
+  "keywords": [
+    {
+      "word": "grumble",
+      "ipa": "/ˈɡrʌm.bəl/",
+      "vi": "càu nhàu"
+    },
+    {
+      "word": "grumpy",
+      "ipa": "/ˈɡrʌm.pi/",
+      "vi": "cáu kỉnh"
+    },
+    {
+      "word": "wizard",
+      "ipa": "/ˈwɪz.ɚd/",
+      "vi": "phù thuỷ"
+    },
+    {
+      "word": "magic",
+      "ipa": "/ˈmædʒ.ɪk/",
+      "vi": "phép thuật"
+    },
+    {
+      "word": "pig",
+      "ipa": "/pɪɡ/",
+      "vi": "con heo"
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "vi": "cái giường"
+    },
+    {
+      "word": "clock",
+      "ipa": "/klɑːk/",
+      "vi": "đồng hồ"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui vẻ"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʌ/ trong “grumble” và “much”: grumble /ˈɡrʌm.bəl/, much /mʌtʃ/. Mẹ hướng dẫn bé mở miệng vừa phải, lưỡi thả lỏng ở giữa, đọc ngắn giống “ơ” bật nhanh, không đọc thành “u”. Mẹ đọc chậm rồi đọc lại trong câu: “Don't grumble so much!” /doʊnt ˈɡrʌm.bəl soʊ mʌtʃ/ (Đừng càu nhàu nhiều thế!)",
+  "questions": [
+    {
+      "en": "Why is Mr. Grumble grumpy?",
+      "ipa": "/waɪ ɪz ˈmɪs.tɚ ˈɡrʌm.bəl ˈɡrʌm.pi/",
+      "vi": "Vì sao Mr. Grumble cáu kỉnh?"
+    },
+    {
+      "en": "What did the wizard do?",
+      "ipa": "/wʌt dɪd ðə ˈwɪz.ɚd duː/",
+      "vi": "Phù thuỷ đã làm gì?"
+    },
+    {
+      "en": "Do you grumble?",
+      "ipa": "/duː juː ˈɡrʌm.bəl/",
+      "vi": "Con có hay càu nhàu không?"
+    },
+    {
+      "en": "What makes you happy?",
+      "ipa": "/wʌt meɪks juː ˈhæp.i/",
+      "vi": "Điều gì làm con vui?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé làm mặt cáu kỉnh và kêu \"oink\" mỗi khi Mr. Grumble bị biến thành heo."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và kể một lần mình đã đổi từ bực bội sang vui vẻ."
+    }
+  ],
+  "activities": [
+    "Chơi \"Grumpy or Happy?\": mẹ kể tình huống, bé làm mặt tương ứng.",
+    "Vẽ một nhân vật Mr. Men mới theo tính cách của con.",
+    "Lập \"bảng nụ cười\": mỗi ngày không càu nhàu được một sticker."
+  ]
+}

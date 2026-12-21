@@ -1,0 +1,137 @@
+{
+  "title": "Such a Fuss",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0117",
+  "series": "Read with Oxford: Biff, Chip and Kipper",
+  "images": [
+    "/img/library/ML-0117/1.webp",
+    "/img/library/ML-0117/2.webp",
+    "/img/library/ML-0117/3.webp",
+    "/img/library/ML-0117/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Ngữ âm",
+    "Động vật",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Oxford University Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Read with Oxford, Stage 2: Biff, Chip and Kipper Phonics"
+    },
+    {
+      "label": "Tác giả bộ truyện",
+      "value": "Roderick Hunt, Alex Brychta"
+    }
+  ],
+  "aboutText": "Read with Oxford là phiên bản dành cho gia đình của bộ Oxford Reading Tree, có mẹo đọc cho phụ huynh ở đầu sách và hoạt động ở cuối. Stage 2 dành cho bé đã bắt đầu ghép âm đọc câu ngắn.",
+  "hook": "Biff và Chip giúp chăm đàn gà, nhưng có một cô gà tên Viv nhất định không chịu vào chuồng! Such a Fuss là câu chuyện vui giúp bé luyện đọc những từ ngắn và câu đơn giản.",
+  "story": "Biff và Chip phụ trách đưa đàn gà về chuồng đi ngủ. Các cô gà lần lượt vào chuồng, chỉ có Viv chạy lung tung, gây náo loạn khắp sân. Mọi người đuổi theo Viv, và cuối cùng Viv cũng chịu vào, sau khi làm ầm ĩ một trận.",
+  "gives": [
+    "Phonics Stage 2: Luyện ghép âm các từ ngắn như hen, bed, fuss, not.",
+    "Reading tips: Có mẹo đọc cho phụ huynh ở đầu sách.",
+    "Familiar characters: Biff, Chip và Kipper quen thuộc với trẻ em Anh.",
+    "Farm animals: Học các từ hen, egg, coop.",
+    "Activities: Hoạt động tìm chữ và kể lại chuyện ở cuối sách."
+  ],
+  "keywords": [
+    {
+      "word": "hen",
+      "ipa": "/hen/",
+      "vi": "gà mái"
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "vi": "giường, chỗ ngủ"
+    },
+    {
+      "word": "fuss",
+      "ipa": "/fʌs/",
+      "vi": "làm ầm ĩ"
+    },
+    {
+      "word": "shush",
+      "ipa": "/ʃʊʃ/",
+      "vi": "suỵt"
+    },
+    {
+      "word": "run",
+      "ipa": "/rʌn/",
+      "vi": "chạy"
+    },
+    {
+      "word": "egg",
+      "ipa": "/eɡ/",
+      "vi": "quả trứng"
+    },
+    {
+      "word": "put",
+      "ipa": "/pʊt/",
+      "vi": "đưa vào"
+    },
+    {
+      "word": "in",
+      "ipa": "/ɪn/",
+      "vi": "vào trong"
+    }
+  ],
+  "sound": "Tập trung vào âm /e/ trong “hen” và “bed”: hen /hen/, bed /bed/. Mẹ hướng dẫn bé mở miệng vừa phải, khoé miệng hơi kéo ngang, đọc “e” ngắn và gọn. Âm cuối /n/, /d/ phải rõ. Mẹ đọc chậm rồi đọc lại trong câu: “Chip put the hens to bed.” /tʃɪp pʊt ðə henz tuː bed/ (Chip đưa đàn gà đi ngủ.)",
+  "questions": [
+    {
+      "en": "Who did not go in?",
+      "ipa": "/huː dɪd nɑːt ɡoʊ ɪn/",
+      "vi": "Ai không chịu vào chuồng?"
+    },
+    {
+      "en": "How many hens can you see?",
+      "ipa": "/haʊ ˈmen.i henz kæn juː siː/",
+      "vi": "Con thấy mấy con gà?"
+    },
+    {
+      "en": "Why is it such a fuss?",
+      "ipa": "/waɪ ɪz ɪt sʌtʃ ə fʌs/",
+      "vi": "Vì sao lại ầm ĩ thế?"
+    },
+    {
+      "en": "What sound does a hen make?",
+      "ipa": "/wʌt saʊnd dʌz ə hen meɪk/",
+      "vi": "Gà kêu thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé đếm gà và kêu \"cluck cluck\"."
+    },
+    {
+      "age": "6 tuổi trở lên",
+      "how": "Con tự ghép âm đọc từng câu và làm hoạt động cuối sách."
+    }
+  ],
+  "activities": [
+    "Chơi đưa \"gà\" (thú bông) về chuồng hộp giấy, nói \"In you go!\".",
+    "Viết các từ hen, pen, ten, den để bé đọc vần -en.",
+    "Kể lại câu chuyện bằng 3 câu ngắn tiếng Anh."
+  ]
+}

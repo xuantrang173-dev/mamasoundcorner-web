@@ -1,0 +1,141 @@
+{
+  "title": "Come to the Farm",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "nhu-moi",
+  "conditionNote": "Sách gần như mới, bìa và các trang sạch đẹp.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0081",
+  "series": "The Decodables: Search for Sounds",
+  "images": [
+    "/img/library/ML-0081/1.webp",
+    "/img/library/ML-0081/2.webp",
+    "/img/library/ML-0081/3.webp",
+    "/img/library/ML-0081/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Nông trại",
+    "Ngữ âm",
+    "Tìm và đếm"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Kathleen Corrigan"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Norwood House Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "The Decodables: Search for Sounds, Book 3"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh hai trang lớn"
+    }
+  ],
+  "aboutText": "Bộ The Decodables: Search for Sounds giúp bé luyện nhận biết âm qua tranh. Mỗi trang đôi là một cảnh lớn để bé tìm những đồ vật bắt đầu bằng âm đang học, rất hợp cho giai đoạn bắt đầu học ngữ âm.",
+  "hook": "Cùng bé ghé thăm nông trại và săn âm với Come to the Farm! Mỗi trang là một bức tranh nông trại nhộn nhịp đầy dê, bò, ngựa, xe buýt và các bạn nhỏ, để bé vừa tìm đồ vật vừa luyện nghe âm đầu của từ.",
+  "story": "Các bạn nhỏ đi tham quan nông trại: đi qua ruộng ngô, chuồng dê, bãi cỏ có bò và ngựa. Ở mỗi trang, bé được mời tìm những thứ có cùng âm đầu, rồi đọc lại tên của chúng.",
+  "gives": [
+    "Phonemic awareness: Luyện nghe và nhận biết âm đầu của từ.",
+    "Farm vocabulary: Học tên con vật và đồ vật trong nông trại.",
+    "Search and find: Tìm đồ vật trong tranh giúp bé tập trung và quan sát.",
+    "Early decoding: Bước đệm để bé tự đánh vần những từ đơn giản.",
+    "Like-new hardcover: Bìa cứng gần như mới, bền và đẹp."
+  ],
+  "keywords": [
+    {
+      "word": "farm",
+      "ipa": "/fɑːrm/",
+      "vi": "nông trại"
+    },
+    {
+      "word": "goat",
+      "ipa": "/ɡoʊt/",
+      "vi": "con dê"
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "vi": "con bò"
+    },
+    {
+      "word": "horse",
+      "ipa": "/hɔːrs/",
+      "vi": "con ngựa"
+    },
+    {
+      "word": "fence",
+      "ipa": "/fens/",
+      "vi": "hàng rào"
+    },
+    {
+      "word": "corn",
+      "ipa": "/kɔːrn/",
+      "vi": "ngô"
+    },
+    {
+      "word": "bus",
+      "ipa": "/bʌs/",
+      "vi": "xe buýt"
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "vi": "cánh đồng"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɡ/ trong “goat” và “gate”: goat /ɡoʊt/, gate /ɡeɪt/. Mẹ hướng dẫn bé nâng cuống lưỡi chạm vòm họng mềm rồi bật ra, có rung cổ họng, không đọc thành “c” không rung. Mẹ đọc chậm rồi đọc lại trong câu: “The goat is at the gate.” /ðə ɡoʊt ɪz æt ðə ɡeɪt/ (Con dê đứng ở cổng.)",
+  "questions": [
+    {
+      "en": "Can you find a goat?",
+      "ipa": "/kæn juː faɪnd ə ɡoʊt/",
+      "vi": "Con tìm thấy con dê không?"
+    },
+    {
+      "en": "How many cows can you see?",
+      "ipa": "/haʊ ˈmen.i kaʊz kæn juː siː/",
+      "vi": "Con thấy mấy con bò?"
+    },
+    {
+      "en": "What sound does a goat make?",
+      "ipa": "/wʌt saʊnd dʌz ə ɡoʊt meɪk/",
+      "vi": "Con dê kêu thế nào?"
+    },
+    {
+      "en": "What starts with g?",
+      "ipa": "/wʌt stɑːrts wɪð dʒiː/",
+      "vi": "Cái gì bắt đầu bằng âm g?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ tranh và đọc tên con vật, bé tìm và chỉ theo."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự tìm đồ vật theo âm và đọc to tên chúng."
+    }
+  ],
+  "activities": [
+    "Chơi \"I spy with my little eye something that starts with g\".",
+    "Làm thẻ tranh con vật nông trại và phân loại theo âm đầu.",
+    "Bắt chước tiếng kêu của dê, bò, ngựa rồi đoán tên con vật."
+  ]
+}

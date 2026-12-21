@@ -1,0 +1,136 @@
+{
+  "title": "The Magic School Bus Drops the Trash",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau có dán nhãn của tổ chức tặng sách Read to Grow.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0088",
+  "series": "Magic School Bus Phonics Reading Program, Book 4",
+  "images": [
+    "/img/library/ML-0088/1.webp",
+    "/img/library/ML-0088/2.webp",
+    "/img/library/ML-0088/3.webp",
+    "/img/library/ML-0088/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Ngữ âm",
+    "Tái chế",
+    "Bảo vệ môi trường"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Magic School Bus Phonics Reading Program, Book 4"
+    },
+    {
+      "label": "Âm luyện tập",
+      "value": "Nguyên âm ngắn o (short o)"
+    }
+  ],
+  "aboutText": "Bộ Magic School Bus Phonics Reading Program của Scholastic dựa trên loạt truyện nổi tiếng của Joanna Cole và Bruce Degen. Mỗi cuốn mỏng, tập trung vào một âm, kết hợp đọc ngữ âm với kiến thức khoa học vui nhộn.",
+  "hook": "Rác đi đâu sau khi bỏ vào thùng? Cùng chiếc xe buýt thần kỳ theo chân rác đến nhà máy tái chế trong Drops the Trash, vừa luyện âm o ngắn vừa học cách bảo vệ môi trường.",
+  "story": "Cả lớp lên xe buýt đến nhà máy tái chế. Các bạn thấy rác được phân loại, giấy được ép thành khối lớn để làm giấy mới. Wanda nghĩ đó chỉ là rác, nhưng D.A. giải thích rằng chúng sẽ được tái chế.",
+  "gives": [
+    "Short o phonics: Luyện âm o ngắn qua lot, top, stop, not.",
+    "Recycling: Hiểu rác được phân loại và tái chế như thế nào.",
+    "Eco habits: Gợi ý bé tập bỏ rác đúng chỗ, phân loại giấy, nhựa.",
+    "Decodable text: Câu ngắn, từ dễ đánh vần, hợp cho bé tự đọc.",
+    "Slim reader: Sách mỏng, nhẹ, bé dễ cầm và đọc xong trong một lần."
+  ],
+  "keywords": [
+    {
+      "word": "trash",
+      "ipa": "/træʃ/",
+      "vi": "rác"
+    },
+    {
+      "word": "recycle",
+      "ipa": "/riːˈsaɪ.kəl/",
+      "vi": "tái chế"
+    },
+    {
+      "word": "paper",
+      "ipa": "/ˈpeɪ.pɚ/",
+      "vi": "giấy"
+    },
+    {
+      "word": "lot",
+      "ipa": "/lɑːt/",
+      "vi": "nhiều"
+    },
+    {
+      "word": "top",
+      "ipa": "/tɑːp/",
+      "vi": "trên đỉnh"
+    },
+    {
+      "word": "stop",
+      "ipa": "/stɑːp/",
+      "vi": "điểm dừng"
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "vi": "xe tải"
+    },
+    {
+      "word": "box",
+      "ipa": "/bɑːks/",
+      "vi": "cái hộp"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɑː/ trong “lot” và “top”: lot /lɑːt/, top /tɑːp/. Theo giọng Mỹ, mẹ hướng dẫn bé mở miệng rộng, hạ hàm, đọc gần như “a” dài, không tròn môi như “o” tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “That is a lot of trash!” /ðæt ɪz ə lɑːt əv træʃ/ (Nhiều rác quá!)",
+  "questions": [
+    {
+      "en": "Where does the trash go?",
+      "ipa": "/wer dʌz ðə træʃ ɡoʊ/",
+      "vi": "Rác đi đâu?"
+    },
+    {
+      "en": "Is it trash or recycling?",
+      "ipa": "/ɪz ɪt træʃ ɔːr riːˈsaɪ.klɪŋ/",
+      "vi": "Đây là rác hay đồ tái chế?"
+    },
+    {
+      "en": "What is the next stop?",
+      "ipa": "/wʌt ɪz ðə nekst stɑːp/",
+      "vi": "Điểm dừng tiếp theo là gì?"
+    },
+    {
+      "en": "Can we recycle paper?",
+      "ipa": "/kæn wiː riːˈsaɪ.kəl ˈpeɪ.pɚ/",
+      "vi": "Mình tái chế giấy được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, bé tìm từ có âm o ngắn và chỉ vào tranh rác, xe tải."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và cùng mẹ phân loại rác trong nhà."
+    }
+  ],
+  "activities": [
+    "Đặt hai thùng giấy và nhựa, bé phân loại đồ và nói \"paper\", \"plastic\".",
+    "Làm đồ chơi từ hộp giấy cũ.",
+    "Viết các từ lot, top, stop, hot lên thẻ cho bé đọc."
+  ]
+}

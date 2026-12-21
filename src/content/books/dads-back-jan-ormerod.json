@@ -1,0 +1,136 @@
+{
+  "title": "Dad's Back",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0082",
+  "series": "Dad and Me",
+  "images": [
+    "/img/library/ML-0082/1.webp",
+    "/img/library/ML-0082/2.webp",
+    "/img/library/ML-0082/3.webp",
+    "/img/library/ML-0082/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Gia đình",
+    "Bố và con",
+    "Đời sống hằng ngày"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Jan Ormerod"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Walker Books"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Dad and Me (cùng bộ: Messy Baby, Reading, Sleeping)"
+    }
+  ],
+  "aboutText": "Một cuốn sách tranh nhỏ, ít chữ, kể khoảnh khắc ngọt ngào khi bố đi làm về và chơi cùng em bé. Tranh của Jan Ormerod đơn giản, ấm áp, được nhiều phụ huynh và nhà phê bình khen ngợi.",
+  "hook": "Bố về rồi! Dad's Back là câu chuyện dễ thương về em bé hớn hở đón bố đi làm về, nghịch khăn, găng tay, ô của bố và cùng bố chơi đùa. Cuốn sách nhỏ giúp bé học từ vựng quen thuộc và cảm nhận tình yêu của bố.",
+  "story": "Bố đi làm về, em bé lần lượt khám phá những món đồ bố mang theo: chiếc khăn quàng, đôi găng tay, cây ô, túi táo. Con mèo cũng tò mò sà vào. Cuối cùng em bé được bố ôm và chơi đùa thật vui.",
+  "gives": [
+    "Everyday words: Học các từ đồ dùng hằng ngày như scarf, gloves, umbrella.",
+    "Family bonding: Gợi ý những trò chơi đơn giản giữa bố và con.",
+    "Simple text: Mỗi trang chỉ vài chữ, hợp cho bé mới làm quen tiếng Anh.",
+    "Observation: Tranh nhiều chi tiết nhỏ để bé tìm và gọi tên.",
+    "Award-winning author: Tác phẩm của Jan Ormerod, tác giả sách tranh nổi tiếng."
+  ],
+  "keywords": [
+    {
+      "word": "dad",
+      "ipa": "/dæd/",
+      "vi": "bố"
+    },
+    {
+      "word": "back",
+      "ipa": "/bæk/",
+      "vi": "trở về"
+    },
+    {
+      "word": "scarf",
+      "ipa": "/skɑːrf/",
+      "vi": "khăn quàng"
+    },
+    {
+      "word": "gloves",
+      "ipa": "/ɡlʌvz/",
+      "vi": "găng tay"
+    },
+    {
+      "word": "umbrella",
+      "ipa": "/ʌmˈbrel.ə/",
+      "vi": "cái ô"
+    },
+    {
+      "word": "apples",
+      "ipa": "/ˈæp.əlz/",
+      "vi": "quả táo"
+    },
+    {
+      "word": "bag",
+      "ipa": "/bæɡ/",
+      "vi": "cái túi"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "vi": "con mèo"
+    }
+  ],
+  "sound": "Tập trung vào âm /æ/ trong “dad” và “back”: dad /dæd/, back /bæk/. Mẹ hướng dẫn bé mở miệng rộng, kéo khoé miệng sang hai bên, đọc ngắn và dứt khoát. Chú ý âm cuối /d/ và /k/ phải bật nhẹ, không nuốt mất. Mẹ đọc chậm rồi đọc lại trong câu: “Dad is back!” /dæd ɪz bæk/ (Bố về rồi!)",
+  "questions": [
+    {
+      "en": "Who is back?",
+      "ipa": "/huː ɪz bæk/",
+      "vi": "Ai về rồi?"
+    },
+    {
+      "en": "Where is the cat?",
+      "ipa": "/wer ɪz ðə kæt/",
+      "vi": "Con mèo đâu rồi?"
+    },
+    {
+      "en": "What is in the bag?",
+      "ipa": "/wʌt ɪz ɪn ðə bæɡ/",
+      "vi": "Trong túi có gì?"
+    },
+    {
+      "en": "Can you put on the scarf?",
+      "ipa": "/kæn juː pʊt ɑːn ðə skɑːrf/",
+      "vi": "Con quàng khăn được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "1–2 tuổi",
+      "how": "Mẹ chỉ đồ vật và nói từ đơn: dad, scarf, cat."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Con kể lại bố đã mang về những gì bằng câu \"Dad has a…\"."
+    }
+  ],
+  "activities": [
+    "Chơi đón bố: khi bố về, bé nói \"Dad's back!\" và ôm bố.",
+    "Đặt khăn, găng, ô vào giỏ, bé lấy ra và gọi tên từng món.",
+    "Chơi trốn tìm với khăn quàng như em bé trong sách."
+  ]
+}

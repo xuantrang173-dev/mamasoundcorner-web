@@ -1,0 +1,136 @@
+{
+  "title": "Hearing",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0101",
+  "series": "Sparklers: Senses",
+  "images": [
+    "/img/library/ML-0101/1.webp",
+    "/img/library/ML-0101/2.webp",
+    "/img/library/ML-0101/3.webp",
+    "/img/library/ML-0101/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Giác quan",
+    "Âm thanh",
+    "Khoa học"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Katie Dicker"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Sparklers: Senses"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, ảnh chụp thật, có câu hỏi gợi mở trên mỗi trang"
+    }
+  ],
+  "aboutText": "Bộ Sparklers giúp trẻ nhỏ khám phá thế giới qua ảnh thật và câu hỏi mở. Cuốn Hearing tập trung vào thính giác: tai hoạt động thế nào, âm thanh to nhỏ, và cách động vật lắng nghe.",
+  "hook": "Con nghe thấy gì? Hearing mời bé lắng nghe thế giới quanh mình: tiếng sư tử gầm, tiếng chim hót, tiếng nhạc cụ và cả những âm thanh cá heo dùng để trò chuyện. Ảnh thật sống động cùng câu hỏi gợi mở giúp bé vừa học vừa khám phá.",
+  "story": "Sách đi qua từng chủ đề: đôi tai của chúng ta, âm thanh to và nhỏ, âm thanh của thiên nhiên, tai của động vật như thỏ nghe ngóng nguy hiểm, cá heo nghe âm thanh rất cao. Mỗi trang có câu hỏi “Your turn” để bé suy nghĩ và trả lời.",
+  "gives": [
+    "Five senses: Hiểu thính giác, một trong năm giác quan.",
+    "Sound words: Học các từ loud, quiet, roar, listen.",
+    "Real photos: Ảnh động vật và trẻ em thật, gần gũi với bé.",
+    "Thinking questions: Câu hỏi gợi mở giúp bé tư duy và nói nhiều hơn.",
+    "Science start: Bước đầu làm quen với sách khoa học."
+  ],
+  "keywords": [
+    {
+      "word": "hear",
+      "ipa": "/hɪr/",
+      "vi": "nghe"
+    },
+    {
+      "word": "ears",
+      "ipa": "/ɪrz/",
+      "vi": "đôi tai"
+    },
+    {
+      "word": "listen",
+      "ipa": "/ˈlɪs.ən/",
+      "vi": "lắng nghe"
+    },
+    {
+      "word": "loud",
+      "ipa": "/laʊd/",
+      "vi": "to"
+    },
+    {
+      "word": "quiet",
+      "ipa": "/ˈkwaɪ.ət/",
+      "vi": "yên lặng"
+    },
+    {
+      "word": "roar",
+      "ipa": "/rɔːr/",
+      "vi": "tiếng gầm"
+    },
+    {
+      "word": "danger",
+      "ipa": "/ˈdeɪn.dʒɚ/",
+      "vi": "nguy hiểm"
+    },
+    {
+      "word": "dolphin",
+      "ipa": "/ˈdɑːl.fɪn/",
+      "vi": "cá heo"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɪr/ trong “hear” và “ears”: hear /hɪr/, ears /ɪrz/. Mẹ hướng dẫn bé đọc “i” ngắn rồi uốn đầu lưỡi lên cho âm /r/ kiểu Mỹ, không đọc thành “hia”. Mẹ đọc chậm rồi đọc lại trong câu: “I can hear with my ears.” /aɪ kæn hɪr wɪð maɪ ɪrz/ (Con nghe bằng đôi tai.)",
+  "questions": [
+    {
+      "en": "What can you hear?",
+      "ipa": "/wʌt kæn juː hɪr/",
+      "vi": "Con nghe thấy gì?"
+    },
+    {
+      "en": "Which sound is the loudest?",
+      "ipa": "/wɪtʃ saʊnd ɪz ðə ˈlaʊ.dɪst/",
+      "vi": "Âm thanh nào to nhất?"
+    },
+    {
+      "en": "Why do rabbits have big ears?",
+      "ipa": "/waɪ duː ˈræb.ɪts hæv bɪɡ ɪrz/",
+      "vi": "Vì sao thỏ có tai to?"
+    },
+    {
+      "en": "Can you be very quiet?",
+      "ipa": "/kæn juː biː ˈver.i ˈkwaɪ.ət/",
+      "vi": "Con giữ im lặng được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ bắt chước tiếng con vật, bé đoán và chỉ tranh."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và trả lời các câu \"Your turn\" trong sách."
+    }
+  ],
+  "activities": [
+    "Nhắm mắt nghe và đoán âm thanh trong nhà.",
+    "Làm \"điện thoại\" bằng hai cốc giấy và sợi dây.",
+    "Phân loại âm thanh to và nhỏ: \"loud or quiet?\"."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Funny Fish",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0112",
+  "series": "Collins Big Cat",
+  "images": [
+    "/img/library/ML-0112/1.webp",
+    "/img/library/ML-0112/2.webp",
+    "/img/library/ML-0112/3.webp",
+    "/img/library/ML-0112/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Biển",
+    "Con cá",
+    "Luyện đọc"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Michaela Morgan"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Jon Stuart"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Collins"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Collins Big Cat, Blue Band 4"
+    }
+  ],
+  "aboutText": "Collins Big Cat là bộ sách luyện đọc theo cấp độ nổi tiếng ở Anh. Blue Band 4 dành cho bé mới tập đọc: câu ngắn, mẫu câu lặp lại, tranh 3D sinh động.",
+  "hook": "Ba chú cá vui nhộn đang bơi dưới biển, mỗi bạn đều khoe mình đẹp nhất. Rồi một chú cá to xuất hiện… Funny Fish là câu chuyện ngắn có kết thúc bất ngờ, giúp bé luyện đọc với mẫu câu lặp lại.",
+  "story": "Chú cá đầu tiên khoe “Tớ sáng và vui nhộn”, chú thứ hai khoe màu đỏ rực, chú thứ ba nói “Không ai đẹp bằng tớ”. Đúng lúc đó, một con cá lớn bơi tới, và chuyện gì sẽ xảy ra với ba chú cá khoe khoang?",
+  "gives": [
+    "Early reading: Cấp Blue Band 4, câu ngắn cho bé mới tự đọc.",
+    "Repeated patterns: Mẫu câu lặp lại giúp bé đọc tự tin.",
+    "Colours and adjectives: Học các từ bright, funny, red, best.",
+    "Surprise ending: Kết thúc bất ngờ, bé thích đọc lại.",
+    "Humility: Bài học nhẹ nhàng về việc không nên khoe khoang."
+  ],
+  "keywords": [
+    {
+      "word": "fish",
+      "ipa": "/fɪʃ/",
+      "vi": "con cá"
+    },
+    {
+      "word": "funny",
+      "ipa": "/ˈfʌn.i/",
+      "vi": "vui nhộn"
+    },
+    {
+      "word": "bright",
+      "ipa": "/braɪt/",
+      "vi": "sáng"
+    },
+    {
+      "word": "red",
+      "ipa": "/red/",
+      "vi": "màu đỏ"
+    },
+    {
+      "word": "best",
+      "ipa": "/best/",
+      "vi": "giỏi nhất"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to lớn"
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "vi": "biển"
+    },
+    {
+      "word": "swim",
+      "ipa": "/swɪm/",
+      "vi": "bơi"
+    }
+  ],
+  "sound": "Tập trung vào âm /f/ trong “fish” và “funny”: fish /fɪʃ/, funny /ˈfʌn.i/. Mẹ hướng dẫn bé đặt răng trên chạm nhẹ môi dưới rồi thổi hơi, không đọc thành “ph” bật môi hay “p”. Mẹ đọc chậm rồi đọc lại trong câu: “I am a funny fish.” /aɪ æm ə ˈfʌn.i fɪʃ/ (Tớ là chú cá vui nhộn.)",
+  "questions": [
+    {
+      "en": "How many fish are there?",
+      "ipa": "/haʊ ˈmen.i fɪʃ ɑːr ðer/",
+      "vi": "Có mấy chú cá?"
+    },
+    {
+      "en": "Which fish is red?",
+      "ipa": "/wɪtʃ fɪʃ ɪz red/",
+      "vi": "Chú cá nào màu đỏ?"
+    },
+    {
+      "en": "What happened at the end?",
+      "ipa": "/wʌt ˈhæp.ənd æt ði end/",
+      "vi": "Cuối cùng chuyện gì xảy ra?"
+    },
+    {
+      "en": "Can you swim like a fish?",
+      "ipa": "/kæn juː swɪm laɪk ə fɪʃ/",
+      "vi": "Con bơi như cá được không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé chỉ và đếm cá, gọi tên màu sắc."
+    },
+    {
+      "age": "6–7 tuổi",
+      "how": "Con tự đọc cả cuốn, chú ý mẫu câu \"I am…\"."
+    }
+  ],
+  "activities": [
+    "Vẽ và tô màu ba chú cá, mỗi chú nói một câu \"I am…\".",
+    "Chơi câu cá giấy có ghi từ vựng.",
+    "Bắt chước động tác bơi và nói \"Swim, swim!\"."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "The Wish Cat",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0109",
+  "series": "Ready for Reading, Level 2",
+  "images": [
+    "/img/library/ML-0109/1.webp",
+    "/img/library/ML-0109/2.webp",
+    "/img/library/ML-0109/3.webp",
+    "/img/library/ML-0109/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Thú cưng",
+    "Điều ước",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Ragnhild Scamell"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Gaby Hansen"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Little Tiger Press"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Ready for Reading, Level 2: For developing readers"
+    }
+  ],
+  "aboutText": "Ready for Reading Level 2 dành cho bé đang phát triển kỹ năng đọc: câu dài hơn, từ vựng đơn giản, tranh to đẹp, có hoạt động hỗ trợ ở cuối sách.",
+  "hook": "Holly ước có một chú mèo con dễ thương hơn bất cứ điều gì. Nhưng khi ước vào ngôi sao băng, Holly lại nhận được… một chú mèo hoang lôi thôi! The Wish Cat là câu chuyện ấm áp về tình bạn không như mong đợi.",
+  "story": "Một đêm Holly thấy sao băng và thì thầm ước có một chú mèo con. Sáng hôm sau, xuất hiện một chú mèo to, bù xù tên Tom, tự nhận mình là “mèo của điều ước”. Holly thất vọng, nhưng Tom ở lại, và dần dần Holly nhận ra Tom là người bạn tuyệt vời nhất.",
+  "gives": [
+    "Developing reader: Cấp độ 2 giúp bé tập đọc câu dài hơn.",
+    "Friendship: Bài học về tình bạn và chấp nhận điều không hoàn hảo.",
+    "Pet vocabulary: Học các từ kitten, cat, scruffy, wish.",
+    "Feelings: Hiểu cảm xúc thất vọng và yêu thương của nhân vật.",
+    "Activities: Có hoạt động hỗ trợ việc học ở cuối sách."
+  ],
+  "keywords": [
+    {
+      "word": "wish",
+      "ipa": "/wɪʃ/",
+      "vi": "điều ước"
+    },
+    {
+      "word": "kitten",
+      "ipa": "/ˈkɪt.ən/",
+      "vi": "mèo con"
+    },
+    {
+      "word": "star",
+      "ipa": "/stɑːr/",
+      "vi": "ngôi sao"
+    },
+    {
+      "word": "scruffy",
+      "ipa": "/ˈskrʌf.i/",
+      "vi": "lôi thôi, bù xù"
+    },
+    {
+      "word": "night",
+      "ipa": "/naɪt/",
+      "vi": "ban đêm"
+    },
+    {
+      "word": "whisper",
+      "ipa": "/ˈwɪs.pɚ/",
+      "vi": "thì thầm"
+    },
+    {
+      "word": "sandwich",
+      "ipa": "/ˈsæn.wɪtʃ/",
+      "vi": "bánh mì kẹp"
+    },
+    {
+      "word": "lunchtime",
+      "ipa": "/ˈlʌntʃ.taɪm/",
+      "vi": "giờ ăn trưa"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɪ/ trong “wish” và “kitten”: wish /wɪʃ/, kitten /ˈkɪt.ən/. Mẹ hướng dẫn bé đọc “i” ngắn, miệng thả lỏng. Trong “kitten”, âm /t/ giữa từ bật gọn rồi chuyển ngay sang /ən/. Mẹ đọc chậm rồi đọc lại trong câu: “I wish I had a kitten.” /aɪ wɪʃ aɪ hæd ə ˈkɪt.ən/ (Ước gì tớ có một chú mèo con.)",
+  "questions": [
+    {
+      "en": "What did Holly wish for?",
+      "ipa": "/wʌt dɪd ˈhɑː.li wɪʃ fɔːr/",
+      "vi": "Holly ước gì?"
+    },
+    {
+      "en": "What did she get?",
+      "ipa": "/wʌt dɪd ʃiː ɡet/",
+      "vi": "Holly nhận được gì?"
+    },
+    {
+      "en": "Is Tom a good friend?",
+      "ipa": "/ɪz tɑːm ə ɡʊd frend/",
+      "vi": "Tom có phải bạn tốt không?"
+    },
+    {
+      "en": "Have you seen a shooting star?",
+      "ipa": "/hæv juː siːn ə ˈʃuː.t̬ɪŋ stɑːr/",
+      "vi": "Con đã thấy sao băng chưa?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "4–5 tuổi",
+      "how": "Mẹ đọc, bé chỉ tranh mèo và nói kitten, cat."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc và kể lại vì sao Holly thay đổi suy nghĩ về Tom."
+    }
+  ],
+  "activities": [
+    "Làm ngôi sao giấy và cả nhà nói điều ước \"I wish…\".",
+    "Vẽ chú mèo Tom theo trí tưởng tượng của con.",
+    "Làm các hoạt động ở cuối sách cùng mẹ."
+  ]
+}
