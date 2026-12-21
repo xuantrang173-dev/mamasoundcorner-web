@@ -31,7 +31,11 @@
     "Gia đình",
     "Giờ đi ngủ"
   ],
-  "needs": [],
+  "needs": [
+    "Con mới làm quen",
+    "Cảm xúc, kỹ năng sống",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả",

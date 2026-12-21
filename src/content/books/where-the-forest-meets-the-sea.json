@@ -30,6 +30,9 @@
     "Rừng mưa",
     "Bảo vệ môi trường"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

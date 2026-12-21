@@ -29,6 +29,9 @@
     "Hài hước",
     "Luyện đọc"
   ],
+  "needs": [
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Tác giả",

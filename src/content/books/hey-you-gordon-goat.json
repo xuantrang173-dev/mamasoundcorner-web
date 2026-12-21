@@ -28,6 +28,9 @@
     "Thành phố",
     "Luyện đọc"
   ],
+  "needs": [
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Tác giả",

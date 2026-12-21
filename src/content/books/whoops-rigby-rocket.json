@@ -29,6 +29,9 @@
     "Đồ chơi",
     "Hài hước"
   ],
+  "needs": [
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Tác giả",

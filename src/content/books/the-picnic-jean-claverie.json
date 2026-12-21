@@ -29,6 +29,9 @@
     "Dã ngoại",
     "Thiên nhiên"
   ],
+  "needs": [
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

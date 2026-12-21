@@ -30,6 +30,11 @@
     "Tình bạn",
     "Sách tương tác"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Minh họa",

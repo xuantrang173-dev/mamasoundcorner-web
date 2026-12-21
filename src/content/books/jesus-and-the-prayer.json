@@ -29,6 +29,9 @@
     "Lời cầu nguyện",
     "Giá trị sống"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả",

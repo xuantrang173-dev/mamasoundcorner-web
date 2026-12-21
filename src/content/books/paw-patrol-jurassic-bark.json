@@ -30,6 +30,11 @@
     "Chó cứu hộ",
     "Phiêu lưu"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Con mới làm quen",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Thương hiệu",

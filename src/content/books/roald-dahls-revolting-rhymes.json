@@ -28,6 +28,10 @@
     "Thơ",
     "Cổ tích hài hước"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả",

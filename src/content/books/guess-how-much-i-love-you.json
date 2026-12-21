@@ -33,7 +33,11 @@
     "Gia đình",
     "Động vật"
   ],
-  "needs": [],
+  "needs": [
+    "Con mới làm quen",
+    "Cảm xúc, kỹ năng sống",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Chủ đề",

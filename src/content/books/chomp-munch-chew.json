@@ -30,6 +30,10 @@
     "Khoa học",
     "Ăn uống"
   ],
+  "needs": [
+    "Con tập tự đọc",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Tác giả",

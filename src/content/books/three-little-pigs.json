@@ -30,6 +30,10 @@
     "Disney",
     "Động vật"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Bộ sách",

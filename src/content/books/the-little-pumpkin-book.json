@@ -32,7 +32,10 @@
     "Halloween",
     "Khu vườn"
   ],
-  "needs": [],
+  "needs": [
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Tác giả",

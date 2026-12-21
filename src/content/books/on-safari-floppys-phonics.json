@@ -29,6 +29,11 @@
     "Ngữ âm",
     "Kiến thức"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con tập tự đọc",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Tác giả",

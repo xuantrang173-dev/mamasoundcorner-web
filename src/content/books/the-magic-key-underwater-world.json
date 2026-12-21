@@ -30,6 +30,9 @@
     "Đại dương",
     "Phép thuật"
   ],
+  "needs": [
+    "Con tập tự đọc"
+  ],
   "about": [
     {
       "label": "Nhân vật",

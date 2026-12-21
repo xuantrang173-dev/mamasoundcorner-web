@@ -29,6 +29,10 @@
     "Tình bạn",
     "Phiêu lưu"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Cảm xúc, kỹ năng sống"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

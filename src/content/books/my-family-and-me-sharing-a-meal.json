@@ -29,6 +29,9 @@
     "Bữa ăn",
     "Văn hoá"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

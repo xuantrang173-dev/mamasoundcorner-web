@@ -30,6 +30,10 @@
     "Kỹ năng tiền tiểu học",
     "Tư duy"
   ],
+  "needs": [
+    "Con tập tự đọc",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Tác giả",

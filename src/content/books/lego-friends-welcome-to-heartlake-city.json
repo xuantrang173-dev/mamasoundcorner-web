@@ -30,6 +30,11 @@
     "Tình bạn",
     "Thành phố"
   ],
+  "needs": [
+    "Con tập tự đọc",
+    "Nhân vật con mê",
+    "Cảm xúc, kỹ năng sống"
+  ],
   "about": [
     {
       "label": "Tác giả",

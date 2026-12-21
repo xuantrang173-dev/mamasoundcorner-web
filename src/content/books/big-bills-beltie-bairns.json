@@ -29,6 +29,9 @@
     "Động vật",
     "Mùa xuân"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả",

@@ -29,6 +29,9 @@
     "Động vật",
     "Vần điệu"
   ],
+  "needs": [
+    "Phát âm, vần điệu"
+  ],
   "about": [
     {
       "label": "Tác giả",

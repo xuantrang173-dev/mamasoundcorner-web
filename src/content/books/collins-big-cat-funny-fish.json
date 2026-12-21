@@ -30,6 +30,10 @@
     "Con cá",
     "Luyện đọc"
   ],
+  "needs": [
+    "Con tập tự đọc",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Tác giả",

@@ -27,6 +27,11 @@
     "Sở thú",
     "Động vật"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Con mới làm quen",
+    "Làm quà tặng"
+  ],
   "about": [
     {
       "label": "Thương hiệu",

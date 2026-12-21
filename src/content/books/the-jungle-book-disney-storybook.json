@@ -30,6 +30,10 @@
     "Động vật",
     "Tình bạn"
   ],
+  "needs": [
+    "Nhân vật con mê",
+    "Cảm xúc, kỹ năng sống"
+  ],
   "about": [
     {
       "label": "Thương hiệu",

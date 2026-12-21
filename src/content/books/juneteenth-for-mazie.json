@@ -30,6 +30,9 @@
     "Gia đình",
     "Lễ hội"
   ],
+  "needs": [
+    "Đọc trước giờ ngủ"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

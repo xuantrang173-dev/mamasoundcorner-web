@@ -30,6 +30,11 @@
     "Đồ chơi",
     "Tìm hình"
   ],
+  "needs": [
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

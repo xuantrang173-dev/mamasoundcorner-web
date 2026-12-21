@@ -28,6 +28,11 @@
     "Nhận biết",
     "Đoán hình"
   ],
+  "needs": [
+    "Vừa đọc vừa chơi",
+    "Con mới làm quen",
+    "Học từ vựng"
+  ],
   "about": [
     {
       "label": "Tác giả, minh hoạ",

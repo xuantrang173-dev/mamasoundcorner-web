@@ -30,6 +30,11 @@
     "Động vật",
     "Gia đình"
   ],
+  "needs": [
+    "Phát âm, vần điệu",
+    "Con tập tự đọc",
+    "Con mới làm quen"
+  ],
   "about": [
     {
       "label": "Nhà xuất bản",

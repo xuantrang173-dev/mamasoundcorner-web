@@ -28,6 +28,9 @@
     "Hài hước",
     "Nhân vật hoạt hình"
   ],
+  "needs": [
+    "Nhân vật con mê"
+  ],
   "about": [
     {
       "label": "Nhân vật",
