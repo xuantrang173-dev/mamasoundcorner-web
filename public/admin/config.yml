@@ -70,7 +70,7 @@ collections:
         label: "Loại sách"
         widget: select
         required: false
-        options: ["Bìa mềm", "Bìa cứng", "Board book", "Sách tương tác", "Early reader", "Chapter book"]
+        options: ["Bìa mềm", "Bìa cứng", "Bồi cứng", "Sách tương tác", "Early reader", "Chapter book"]
       - { name: pages, label: "Số trang", widget: number, value_type: int, required: false }
       - { name: note, label: "Ghi chú cho Claude", widget: text, required: false, hint: "Tác giả, nguồn sách, điều Trang muốn nhấn mạnh... có gì ghi nấy." }
       - name: status

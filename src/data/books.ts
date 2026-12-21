@@ -17,7 +17,7 @@ export const BUDGETS: [string, number, number][] = [['Dưới 100k', 0, 99000], 
 /** Bỏ dấu, viết thường: mẹ gõ "khung long" hay "khủng long" đều ra. */
 export const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
 export const AGES = ['0–2', '3–5', '6–8', '9+'] as const;
-export const BOOK_TYPES = ['Bìa mềm', 'Bìa cứng', 'Board book', 'Sách tương tác', 'Early reader', 'Chapter book'] as const;
+export const BOOK_TYPES = ['Bìa mềm', 'Bìa cứng', 'Bồi cứng', 'Sách tương tác', 'Early reader', 'Chapter book'] as const;
 export const KID_LEVELS = ['Làm quen', 'Starters', 'Movers', 'Flyers', 'B1', 'B2'] as const;
 /** Cách web hiện level của con: tên dễ hiểu cho mẹ, tên Cambridge để bên cạnh cho mẹ nào quen.
  *  [tên ngắn trên nút lọc, tên đầy đủ, tên Cambridge, các giá trị Level trong /admin thuộc nhóm này] */
