@@ -1,0 +1,141 @@
+{
+  "title": "A Little Vikes Football Story",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0195",
+  "series": "",
+  "images": [
+    "/img/library/ML-0195/1.webp",
+    "/img/library/ML-0195/2.webp",
+    "/img/library/ML-0195/3.webp",
+    "/img/library/ML-0195/4.webp",
+    "/img/library/ML-0195/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Thể thao",
+    "Bóng bầu dục",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Richard Torrey"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Kane Miller (EDC Publishing), 2012"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-61067-156-9"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh màu"
+    }
+  ],
+  "aboutText": "Truyện tranh về bóng bầu dục Mỹ, có linh vật Viktor của đội Minnesota Vikings. Các bạn nhỏ học cách chơi, cố gắng và vui vẻ cùng đồng đội. Mở đầu sách là câu nói của huyền thoại Mike Singletary: điều tuyệt nhất của trận đấu là được chơi.",
+  "hook": "Các “Little Vikes” sẵn sàng ra sân! Nhưng chơi bóng bầu dục không dễ chút nào. Liệu các bạn nhỏ có ghi được điểm không?",
+  "story": "Một nhóm bạn nhỏ trong đồng phục tím của đội Vikings cùng nhau tập bóng bầu dục. Có bạn chạy nhanh, có bạn hay đánh rơi bóng, có bạn còn ngại. Với sự cổ vũ của linh vật Viktor và tinh thần đồng đội, các bạn nhận ra niềm vui lớn nhất là được ra sân chơi cùng nhau.",
+  "gives": [
+    "Sports words: Từ vựng về thể thao và bóng bầu dục.",
+    "Teamwork: Bài học tinh thần đồng đội.",
+    "Trying hard: Cố gắng quan trọng hơn thắng thua.",
+    "Simple text: Câu ngắn, dễ đọc.",
+    "American culture: Làm quen môn thể thao phổ biến ở Mỹ."
+  ],
+  "keywords": [
+    {
+      "word": "football",
+      "ipa": "/ˈfʊt.bɑːl/",
+      "vi": "bóng bầu dục"
+    },
+    {
+      "word": "team",
+      "ipa": "/tiːm/",
+      "vi": "đội"
+    },
+    {
+      "word": "run",
+      "ipa": "/rʌn/",
+      "vi": "chạy"
+    },
+    {
+      "word": "throw",
+      "ipa": "/θroʊ/",
+      "vi": "ném"
+    },
+    {
+      "word": "catch",
+      "ipa": "/kætʃ/",
+      "vi": "bắt"
+    },
+    {
+      "word": "play",
+      "ipa": "/pleɪ/",
+      "vi": "chơi"
+    },
+    {
+      "word": "win",
+      "ipa": "/wɪn/",
+      "vi": "thắng"
+    },
+    {
+      "word": "cheer",
+      "ipa": "/tʃɪr/",
+      "vi": "cổ vũ"
+    }
+  ],
+  "sound": "Tập trung vào âm /tʃ/ trong “catch” và “cheer”: catch /kætʃ/, cheer /tʃɪr/. Mẹ hướng dẫn bé chu môi, đặt lưỡi chạm lợi trên rồi bật ra kèm hơi, giống “ch” nhưng mạnh hơn. Mẹ đọc chậm rồi đọc lại trong câu: “Catch the ball!” /kætʃ ðə bɑːl/ (Bắt bóng đi!)",
+  "questions": [
+    {
+      "en": "What color are the uniforms?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɑːr ðə ˈjuː.nə.fɔːrmz/",
+      "vi": "Đồng phục màu gì?"
+    },
+    {
+      "en": "Who is Viktor?",
+      "ipa": "/huː ɪz ˈvɪk.tɚ/",
+      "vi": "Viktor là ai?"
+    },
+    {
+      "en": "Can you catch a ball?",
+      "ipa": "/kæn juː kætʃ ə bɑːl/",
+      "vi": "Con bắt bóng được không?"
+    },
+    {
+      "en": "What is the best part of a game?",
+      "ipa": "/wʌt ɪz ðə best pɑːrt ʌv ə ɡeɪm/",
+      "vi": "Điều tuyệt nhất của trận đấu là gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé làm động tác chạy, ném, bắt theo từ trong truyện."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc to và so sánh bóng bầu dục với bóng đá."
+    }
+  ],
+  "activities": [
+    "Ra sân chơi ném bắt bóng, nói “throw” và “catch”.",
+    "Làm cờ cổ vũ màu tím vàng.",
+    "Chơi đội nhóm cùng bạn, ai cũng được một lượt."
+  ]
+}

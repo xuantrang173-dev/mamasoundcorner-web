@@ -1,0 +1,142 @@
+{
+  "title": "Dragons Love Tacos 2: The Sequel",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0194",
+  "series": "Dragons Love Tacos",
+  "images": [
+    "/img/library/ML-0194/1.webp",
+    "/img/library/ML-0194/2.webp",
+    "/img/library/ML-0194/3.webp",
+    "/img/library/ML-0194/4.webp",
+    "/img/library/ML-0194/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Rồng",
+    "Hài hước",
+    "Đồ ăn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Adam Rubin"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Daniel Salmieri"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Dial Books for Young Readers, 2017"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh màu nước hài hước"
+    }
+  ],
+  "aboutText": "Phần tiếp theo của cuốn bán chạy Dragons Love Tacos. Lần này thế giới hết sạch bánh taco, và một cậu bé phải dùng cỗ máy thời gian để cứu bữa tiệc của bầy rồng. Giọng kể dí dỏm, tranh của Daniel Salmieri vui nhộn, trẻ rất thích.",
+  "hook": "Rồng mê taco nhất trên đời. Nhưng giờ thì... không còn chiếc taco nào nữa! Bầy rồng sẽ làm gì đây?",
+  "story": "Taco trên khắp thế giới bỗng biến mất vì người ta đã ăn hết những chiếc cuối cùng. Bầy rồng buồn bã, chẳng biết lấy gì ăn. Cậu bé và chú chó tìm đến một cỗ máy thời gian, quay về quá khứ để lấy taco. Nhưng du hành thời gian lại gây ra những rắc rối hài hước không ai ngờ.",
+  "gives": [
+    "Bestselling series: Phần tiếp của bộ truyện rất được yêu thích.",
+    "Humor: Giọng kể trực tiếp với người đọc, vui nhộn.",
+    "Time travel: Làm quen khái niệm quá khứ, tương lai.",
+    "Food words: Từ vựng về món ăn.",
+    "Read-aloud: Rất hợp đọc to cho cả nhà."
+  ],
+  "keywords": [
+    {
+      "word": "dragon",
+      "ipa": "/ˈdræɡ.ən/",
+      "vi": "con rồng"
+    },
+    {
+      "word": "taco",
+      "ipa": "/ˈtɑː.koʊ/",
+      "vi": "bánh taco"
+    },
+    {
+      "word": "time machine",
+      "ipa": "/taɪm məˈʃiːn/",
+      "vi": "cỗ máy thời gian"
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːr.t̬i/",
+      "vi": "bữa tiệc"
+    },
+    {
+      "word": "spicy",
+      "ipa": "/ˈspaɪ.si/",
+      "vi": "cay"
+    },
+    {
+      "word": "salsa",
+      "ipa": "/ˈsɑːl.sə/",
+      "vi": "nước sốt salsa"
+    },
+    {
+      "word": "past",
+      "ipa": "/pæst/",
+      "vi": "quá khứ"
+    },
+    {
+      "word": "hungry",
+      "ipa": "/ˈhʌŋ.ɡri/",
+      "vi": "đói"
+    }
+  ],
+  "sound": "Tập trung vào cụm âm /dr/ trong “dragon”: dragon /ˈdræɡ.ən/. Mẹ hướng dẫn bé chạm đầu lưỡi vào lợi trên để bật “d”, rồi cong lưỡi về sau ngay sang “r”, không chen âm “ơ”. Mẹ đọc chậm rồi đọc lại trong câu: “Dragons love tacos.” /ˈdræɡ.ənz lʌv ˈtɑː.koʊz/ (Rồng mê taco.)",
+  "questions": [
+    {
+      "en": "What do dragons love?",
+      "ipa": "/wʌt duː ˈdræɡ.ənz lʌv/",
+      "vi": "Rồng thích gì?"
+    },
+    {
+      "en": "What happened to the tacos?",
+      "ipa": "/wʌt ˈhæp.ənd tuː ðə ˈtɑː.koʊz/",
+      "vi": "Bánh taco đã bị sao?"
+    },
+    {
+      "en": "How did the boy get more tacos?",
+      "ipa": "/haʊ dɪd ðə bɔɪ ɡet mɔːr ˈtɑː.koʊz/",
+      "vi": "Cậu bé lấy thêm taco bằng cách nào?"
+    },
+    {
+      "en": "Do dragons like spicy salsa?",
+      "ipa": "/duː ˈdræɡ.ənz laɪk ˈspaɪ.si ˈsɑːl.sə/",
+      "vi": "Rồng có thích sốt cay không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé gầm như rồng mỗi khi thấy chữ “dragon”."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc to và đoán xem cỗ máy thời gian sẽ gây ra rắc rối gì."
+    }
+  ],
+  "activities": [
+    "Cùng làm bánh taco hoặc bánh cuốn kiểu taco ở nhà.",
+    "Vẽ cỗ máy thời gian của riêng mình.",
+    "Kể: nếu quay về quá khứ, con muốn đến ngày nào?"
+  ]
+}

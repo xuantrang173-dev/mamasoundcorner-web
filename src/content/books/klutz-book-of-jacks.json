@@ -1,0 +1,142 @@
+{
+  "title": "The Klutz Book of Jacks",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Sách gáy lò xo. Bìa sau còn nhãn giá cửa hàng cũ. Bộ đồ chơi kèm theo (jacks, bóng) không có trong ảnh.",
+  "type": "Bìa mềm",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0196",
+  "series": "Klutz",
+  "images": [
+    "/img/library/ML-0196/1.webp",
+    "/img/library/ML-0196/2.webp",
+    "/img/library/ML-0196/3.webp",
+    "/img/library/ML-0196/4.webp",
+    "/img/library/ML-0196/5.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Trò chơi dân gian",
+    "Vận động",
+    "Hướng dẫn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Nhóm biên tập Klutz Press"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Klutz Press, Palo Alto"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-932592-21-X"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa mềm, gáy lò xo, tranh minh hoạ hướng dẫn"
+    }
+  ],
+  "aboutText": "Sách hướng dẫn chơi jacks (trò nhặt quân và tung bóng, giống trò chơi chuyền của Việt Nam) của Klutz, nhà xuất bản nổi tiếng với sách kèm đồ chơi. Sách giải thích luật chơi cơ bản và hàng loạt biến thể vui như Flipping, Plainsies, Seisnialp, tranh minh hoạ rõ ràng từng bước.",
+  "hook": "Con có biết chơi “Seisnialp” không? Đó là “Plainsies” đọc ngược, và người thắng lại là người... thua!",
+  "story": "Sách mở đầu với lịch sử trò chơi jacks và cách cầm bóng, rải quân. Tiếp theo là các bài từ dễ đến khó: nhặt từng quân, nhặt hai quân, lật quân trên mu bàn tay, và các luật chơi biến thể dí dỏm. Mỗi trang có tranh minh hoạ động tác giúp bé tự học.",
+  "gives": [
+    "Instructions: Đọc hiểu văn bản hướng dẫn bằng tiếng Anh.",
+    "Hand skills: Rèn sự khéo léo và phối hợp tay mắt.",
+    "Play together: Trò chơi nhóm không cần màn hình.",
+    "Counting: Đếm quân khi nhặt one, two, three.",
+    "Fun rules: Nhiều biến thể chơi lạ và hài hước."
+  ],
+  "keywords": [
+    {
+      "word": "jacks",
+      "ipa": "/dʒæks/",
+      "vi": "quân jacks"
+    },
+    {
+      "word": "ball",
+      "ipa": "/bɑːl/",
+      "vi": "quả bóng"
+    },
+    {
+      "word": "bounce",
+      "ipa": "/baʊns/",
+      "vi": "nảy"
+    },
+    {
+      "word": "pick up",
+      "ipa": "/pɪk ʌp/",
+      "vi": "nhặt lên"
+    },
+    {
+      "word": "toss",
+      "ipa": "/tɑːs/",
+      "vi": "tung"
+    },
+    {
+      "word": "flip",
+      "ipa": "/flɪp/",
+      "vi": "lật"
+    },
+    {
+      "word": "rules",
+      "ipa": "/ruːlz/",
+      "vi": "luật chơi"
+    },
+    {
+      "word": "turn",
+      "ipa": "/tɝːn/",
+      "vi": "lượt"
+    }
+  ],
+  "sound": "Tập trung vào âm /dʒ/ trong “jacks”: jacks /dʒæks/. Mẹ hướng dẫn bé chu môi, đầu lưỡi chạm lợi trên rồi bật ra có rung cổ họng, giống “gi” nhưng mạnh hơn. Mẹ đọc chậm rồi đọc lại trong câu: “Toss the ball and pick up the jacks.” /tɑːs ðə bɑːl ænd pɪk ʌp ðə dʒæks/ (Tung bóng rồi nhặt các quân lên.)",
+  "questions": [
+    {
+      "en": "How do you play jacks?",
+      "ipa": "/haʊ duː juː pleɪ dʒæks/",
+      "vi": "Chơi jacks thế nào?"
+    },
+    {
+      "en": "How many jacks can you pick up?",
+      "ipa": "/haʊ ˈmen.i dʒæks kæn juː pɪk ʌp/",
+      "vi": "Con nhặt được mấy quân?"
+    },
+    {
+      "en": "What is Seisnialp?",
+      "ipa": "/wʌt ɪz ˈseɪs.ni.ælp/",
+      "vi": "Seisnialp là gì?"
+    },
+    {
+      "en": "Whose turn is it?",
+      "ipa": "/huːz tɝːn ɪz ɪt/",
+      "vi": "Đến lượt ai?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–8 tuổi",
+      "how": "Mẹ đọc hướng dẫn, con làm theo từng bước bằng sỏi hoặc hạt."
+    },
+    {
+      "age": "9+ tuổi",
+      "how": "Con tự đọc và dạy lại luật chơi cho bạn bằng tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Chơi jacks bằng sỏi nhỏ và quả bóng tennis.",
+    "So sánh jacks với trò chơi chuyền của ông bà.",
+    "Tự nghĩ ra một luật chơi mới và đặt tên tiếng Anh."
+  ]
+}

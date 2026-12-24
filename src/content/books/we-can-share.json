@@ -1,0 +1,145 @@
+{
+  "title": "We Can Share!",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Mép trên bìa sau có vệt bạc màu hồng nhạt, các góc hơi sờn.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0188",
+  "series": "A Little Angels Board Book",
+  "images": [
+    "/img/library/ML-0188/1.webp",
+    "/img/library/ML-0188/2.webp",
+    "/img/library/ML-0188/3.webp",
+    "/img/library/ML-0188/4.webp",
+    "/img/library/ML-0188/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Chia sẻ",
+    "Tình bạn",
+    "Kỹ năng sống"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Nancy Parent"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Ron Cohee, Brent Ford"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Paradise Press, 1999"
+    },
+    {
+      "label": "ISBN",
+      "value": "1-57657-392-3"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt khuôn theo hình nhân vật"
+    }
+  ],
+  "aboutText": "Sách bồi cứng nhỏ xinh trong bộ Little Angels, cắt khuôn theo hình hai thiên thần nhỏ. Câu chuyện ngắn dạy bé bài học chia sẻ qua một bữa trưa với bạn bè. Cùng bộ có Because I Like You, I Have Feelings Too! và I Like Me Too!",
+  "hook": "Audrey mời các bạn thiên thần đến ăn trưa, nhưng chỉ có một chiếc bánh. Làm sao để ai cũng có phần nhỉ?",
+  "story": "Audrey mời các bạn thiên thần đến chơi và ăn trưa. Khi bánh được mang ra, các bạn nhận ra chỉ có đúng một chiếc. Audrey nghĩ một lúc rồi cắt chiếc bánh thành bốn miếng vuông bằng nhau, và cả nhóm vui vẻ reo lên: “We can share!”",
+  "gives": [
+    "Sharing: Bài học chia sẻ đơn giản, gần gũi với bé.",
+    "Friendship: Bé thấy niềm vui khi chơi cùng bạn.",
+    "Counting: Đếm bốn miếng bánh, bốn người bạn.",
+    "Short text: Câu ngắn, dễ đọc theo.",
+    "Shaped book: Sách cắt khuôn, bé thích cầm."
+  ],
+  "keywords": [
+    {
+      "word": "share",
+      "ipa": "/ʃer/",
+      "vi": "chia sẻ"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "vi": "bánh"
+    },
+    {
+      "word": "lunch",
+      "ipa": "/lʌntʃ/",
+      "vi": "bữa trưa"
+    },
+    {
+      "word": "angel",
+      "ipa": "/ˈeɪn.dʒəl/",
+      "vi": "thiên thần"
+    },
+    {
+      "word": "four",
+      "ipa": "/fɔːr/",
+      "vi": "bốn"
+    },
+    {
+      "word": "piece",
+      "ipa": "/piːs/",
+      "vi": "miếng"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʃ/ trong “share”: share /ʃer/. Mẹ hướng dẫn bé chu môi tròn ra phía trước, đặt đầu lưỡi gần vòm miệng và thổi hơi như khi nói “suỵt”. Mẹ đọc chậm rồi đọc lại trong câu: “We can share the cake.” /wiː kæn ʃer ðə keɪk/ (Chúng mình có thể chia bánh.)",
+  "questions": [
+    {
+      "en": "How many cakes are there?",
+      "ipa": "/haʊ ˈmen.i keɪks ɑːr ðer/",
+      "vi": "Có bao nhiêu chiếc bánh?"
+    },
+    {
+      "en": "What did Audrey do with the cake?",
+      "ipa": "/wʌt dɪd ˈɔː.dri duː wɪð ðə keɪk/",
+      "vi": "Audrey đã làm gì với chiếc bánh?"
+    },
+    {
+      "en": "How many pieces did she cut?",
+      "ipa": "/haʊ ˈmen.i ˈpiː.sɪz dɪd ʃiː kʌt/",
+      "vi": "Bạn ấy cắt mấy miếng?"
+    },
+    {
+      "en": "What do you share with your friends?",
+      "ipa": "/wʌt duː juː ʃer wɪð jʊr frendz/",
+      "vi": "Con chia sẻ gì với bạn?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ chiếc bánh và các bạn thiên thần, đếm “one, two, three, four”."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé kể lại chuyện và nói “We can share!” khi chia đồ chơi với anh chị em."
+    }
+  ],
+  "activities": [
+    "Cắt một chiếc bánh hoặc quả táo thành bốn phần và chia cho cả nhà.",
+    "Chơi đồ hàng, bé mời khách và chia đồ ăn.",
+    "Vẽ một thiên thần nhỏ và đặt tên cho bạn ấy."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "title": "Rupert and the Cloudmobile",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0191",
+  "series": "Rupert Shaped Board Books",
+  "images": [
+    "/img/library/ML-0191/1.webp",
+    "/img/library/ML-0191/2.webp",
+    "/img/library/ML-0191/3.webp",
+    "/img/library/ML-0191/4.webp",
+    "/img/library/ML-0191/5.webp",
+    "/img/library/ML-0191/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Bầu trời",
+    "Chim chóc"
+  ],
+  "about": [
+    {
+      "label": "Nhân vật",
+      "value": "Gấu Rupert (Mary Tourtel sáng tạo)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Express Newspapers / Brainwaves, 1991"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-85079-225-8"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng cắt khuôn hình đám mây, lời có vần"
+    }
+  ],
+  "aboutText": "Sách bồi cứng cắt khuôn hình đám mây về chú gấu Rupert, nhân vật truyện tranh nổi tiếng của Anh từ năm 1920. Câu chuyện kể bằng những câu thơ vần đôi, tranh màu đẹp với bầu trời và làng Nutwood quen thuộc.",
+  "hook": "Rupert đạp chiếc xe đạp có cánh bay vút lên trời. Nhưng một cơn bão ập tới và Rupert lao thẳng vào một đám mây!",
+  "story": "Rupert cưỡi chiếc xe đạp có cánh bay trên làng Nutwood. Bão nổi lên và chú đâm vào một đám mây. Hoá ra đó không phải mây thật: bên trong là người bạn cũ, ngài Giáo sư, đang lái chiếc Cloudmobile. Giáo sư đưa Rupert tới Vương quốc Chim để uống trà, và nhà vua mời chú ở lại dự tiệc.",
+  "gives": [
+    "Classic character: Làm quen gấu Rupert, nhân vật kinh điển của Anh.",
+    "Rhyming couplets: Thơ vần đôi êm tai.",
+    "Weather words: Từ về thời tiết như storm, cloud, wind.",
+    "Imagination: Chuyến bay kỳ diệu kích thích trí tưởng tượng.",
+    "Shaped book: Sách hình đám mây độc đáo."
+  ],
+  "keywords": [
+    {
+      "word": "cloud",
+      "ipa": "/klaʊd/",
+      "vi": "đám mây"
+    },
+    {
+      "word": "storm",
+      "ipa": "/stɔːrm/",
+      "vi": "cơn bão"
+    },
+    {
+      "word": "sky",
+      "ipa": "/skaɪ/",
+      "vi": "bầu trời"
+    },
+    {
+      "word": "fly",
+      "ipa": "/flaɪ/",
+      "vi": "bay"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɝːd/",
+      "vi": "con chim"
+    },
+    {
+      "word": "king",
+      "ipa": "/kɪŋ/",
+      "vi": "nhà vua"
+    },
+    {
+      "word": "feast",
+      "ipa": "/fiːst/",
+      "vi": "bữa tiệc"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    }
+  ],
+  "sound": "Tập trung vào âm /aʊ/ trong “cloud”: cloud /klaʊd/. Mẹ hướng dẫn bé mở miệng ở “a” rồi tròn môi dần sang “u”, giống “ao” trong tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “Rupert flew into a cloud.” /ˈruː.pɚt fluː ˈɪn.tuː ə klaʊd/ (Rupert bay vào một đám mây.)",
+  "questions": [
+    {
+      "en": "What is Rupert riding?",
+      "ipa": "/wʌt ɪz ˈruː.pɚt ˈraɪ.dɪŋ/",
+      "vi": "Rupert đang cưỡi gì?"
+    },
+    {
+      "en": "What happened in the storm?",
+      "ipa": "/wʌt ˈhæp.ənd ɪn ðə stɔːrm/",
+      "vi": "Chuyện gì xảy ra trong cơn bão?"
+    },
+    {
+      "en": "Who was inside the cloud?",
+      "ipa": "/huː wʌz ɪnˈsaɪd ðə klaʊd/",
+      "vi": "Ai ở trong đám mây?"
+    },
+    {
+      "en": "Where would you fly?",
+      "ipa": "/wer wʊd juː flaɪ/",
+      "vi": "Con muốn bay đi đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc thơ, bé chỉ đám mây, con chim và xe đạp có cánh."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc các câu vần và tìm những cặp từ vần với nhau."
+    }
+  ],
+  "activities": [
+    "Ngắm mây và đoán hình thù mỗi đám mây.",
+    "Vẽ chiếc xe bay của riêng mình.",
+    "Tổ chức tiệc trà nhỏ cho thú bông như Vương quốc Chim."
+  ]
+}

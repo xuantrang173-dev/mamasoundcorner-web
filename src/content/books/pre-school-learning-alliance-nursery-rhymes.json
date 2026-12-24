@@ -1,0 +1,141 @@
+{
+  "title": "The Pre-school Learning Alliance Book of Nursery Rhymes",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Trang lót có vài đốm ố vàng, một trang có vết nước nhẹ ở mép.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0200",
+  "series": "",
+  "images": [
+    "/img/library/ML-0200/1.webp",
+    "/img/library/ML-0200/2.webp",
+    "/img/library/ML-0200/3.webp",
+    "/img/library/ML-0200/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Đồng dao",
+    "Âm nhạc",
+    "Vần điệu"
+  ],
+  "about": [
+    {
+      "label": "Minh hoạ",
+      "value": "Barry Smith"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Puffin Books (Penguin), 1997"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-670-87194-X"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tuyển tập đồng dao có tranh màu"
+    }
+  ],
+  "aboutText": "Tuyển tập đồng dao và bài hát truyền thống của Anh, phát hành cùng tổ chức giáo dục mầm non Pre-school Learning Alliance. Có những bài quen thuộc như Hey Diddle Diddle, Incy Wincy Spider, Hickory Dickory Dock. Tranh của Barry Smith tươi sáng, viền trang trang trí công phu.",
+  "hook": "Con mèo chơi đàn, con bò nhảy qua mặt trăng, chú chuột chạy lên đồng hồ! Cùng hát những bài đồng dao bé nào cũng mê.",
+  "story": "Sách tập hợp nhiều bài đồng dao truyền thống, mỗi trang một hai bài kèm tranh minh hoạ. Có bài về con vật (Hickory Dickory Dock), bài về thời tiết (Blow, Wind, Blow), bài vận động tay (Incy Wincy Spider) và những câu vần vui như A Chubby Little Snowman.",
+  "gives": [
+    "Classic rhymes: Những bài đồng dao tiếng Anh kinh điển.",
+    "Rhythm and rhyme: Rèn cảm nhận nhịp điệu và âm vần.",
+    "Sing-along: Có thể hát cùng nhạc trên mạng.",
+    "Finger play: Nhiều bài kèm động tác tay.",
+    "Bright art: Tranh viền trang đẹp, nhiều chi tiết."
+  ],
+  "keywords": [
+    {
+      "word": "spider",
+      "ipa": "/ˈspaɪ.dɚ/",
+      "vi": "con nhện"
+    },
+    {
+      "word": "rain",
+      "ipa": "/reɪn/",
+      "vi": "mưa"
+    },
+    {
+      "word": "sun",
+      "ipa": "/sʌn/",
+      "vi": "mặt trời"
+    },
+    {
+      "word": "clock",
+      "ipa": "/klɑːk/",
+      "vi": "đồng hồ"
+    },
+    {
+      "word": "mouse",
+      "ipa": "/maʊs/",
+      "vi": "con chuột"
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "vi": "con bò"
+    },
+    {
+      "word": "snowman",
+      "ipa": "/ˈsnoʊ.mæn/",
+      "vi": "người tuyết"
+    },
+    {
+      "word": "wind",
+      "ipa": "/wɪnd/",
+      "vi": "gió"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɑː/ trong “clock” và “dock”: clock /klɑːk/, dock /dɑːk/. Mẹ hướng dẫn bé mở miệng rộng, lưỡi hạ thấp, đọc “a” ngắn gọn rồi bật “k” ở cuống lưỡi. Mẹ đọc chậm rồi đọc lại trong câu: “Hickory, dickory, dock, the mouse ran up the clock.” /ˈhɪk.ɚ.i ˈdɪk.ɚ.i dɑːk ðə maʊs ræn ʌp ðə klɑːk/ (Híc-cơ-ri đíc-cơ-ri đóc, chú chuột chạy lên đồng hồ.)",
+  "questions": [
+    {
+      "en": "Who jumped over the moon?",
+      "ipa": "/huː dʒʌmpt ˈoʊ.vɚ ðə muːn/",
+      "vi": "Ai nhảy qua mặt trăng?"
+    },
+    {
+      "en": "Where did the mouse run?",
+      "ipa": "/wer dɪd ðə maʊs rʌn/",
+      "vi": "Chú chuột chạy đi đâu?"
+    },
+    {
+      "en": "What washed the spider out?",
+      "ipa": "/wʌt wɑːʃt ðə ˈspaɪ.dɚ aʊt/",
+      "vi": "Cái gì cuốn trôi con nhện?"
+    },
+    {
+      "en": "Who ate the snowman's nose?",
+      "ipa": "/huː eɪt ðə ˈsnoʊ.mænz noʊz/",
+      "vi": "Ai ăn mũi người tuyết?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ hát chậm, làm động tác tay con nhện bò lên và mưa rơi xuống."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé thuộc vài bài, tự hát và làm động tác theo."
+    }
+  ],
+  "activities": [
+    "Hát Incy Wincy Spider kèm động tác ngón tay.",
+    "Làm đồng hồ giấy và cho chuột đồ chơi “chạy lên”.",
+    "Tìm bài hát trên mạng và hát cùng tranh trong sách."
+  ]
+}

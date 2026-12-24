@@ -1,0 +1,145 @@
+{
+  "title": "Night-Night Buffalo",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0186",
+  "series": "Night-Night",
+  "images": [
+    "/img/library/ML-0186/1.webp",
+    "/img/library/ML-0186/2.webp",
+    "/img/library/ML-0186/3.webp",
+    "/img/library/ML-0186/4.webp",
+    "/img/library/ML-0186/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Giờ đi ngủ",
+    "Thành phố",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Katherine Sully"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Helen Poole"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Hometown World (Sourcebooks Kids), 2017"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4926-5492-6"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, câu vần ngắn"
+    }
+  ],
+  "aboutText": "Sách bồi cứng trong bộ Night-Night của Hometown World, mỗi cuốn là lời chúc ngủ ngon dành cho một thành phố. Cuốn này đưa bé dạo quanh thành phố Buffalo (New York) lúc chiều tối, chào tạm biệt từng địa điểm quen thuộc trước khi đi ngủ. Câu văn có vần, nhịp êm, rất hợp đọc trước giờ ngủ.",
+  "hook": "Mặt trời lặn xuống, đèn thành phố bật lên. Đã đến lúc nói “chúc ngủ ngon” với cả thành phố Buffalo!",
+  "story": "Hai bạn nhỏ cùng mặt trăng bay qua thành phố lúc trời tối dần: qua công viên, khu phố, sân vận động, cửa hàng và bờ hồ. Ở mỗi nơi, mọi người và các con vật lần lượt chuẩn bị đi ngủ. Cuối cùng cả thành phố yên tĩnh, và lời chúc vang lên: “Sweet dreams to everyone!”",
+  "gives": [
+    "Bedtime routine: Lời chúc ngủ ngon lặp lại giúp bé thư giãn trước giờ ngủ.",
+    "Rhyming text: Câu có vần, nhịp đều, dễ thuộc.",
+    "City words: Làm quen từ chỉ địa điểm trong thành phố.",
+    "Family words: moms, dads, daughters, sons.",
+    "Sturdy pages: Trang bồi cứng cho bé nhỏ tự lật."
+  ],
+  "keywords": [
+    {
+      "word": "night",
+      "ipa": "/naɪt/",
+      "vi": "ban đêm"
+    },
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    },
+    {
+      "word": "city",
+      "ipa": "/ˈsɪt̬.i/",
+      "vi": "thành phố"
+    },
+    {
+      "word": "quiet",
+      "ipa": "/ˈkwaɪ.ət/",
+      "vi": "yên tĩnh"
+    },
+    {
+      "word": "calm",
+      "ipa": "/kɑːm/",
+      "vi": "êm đềm"
+    },
+    {
+      "word": "dream",
+      "ipa": "/driːm/",
+      "vi": "giấc mơ"
+    },
+    {
+      "word": "star",
+      "ipa": "/stɑːr/",
+      "vi": "ngôi sao"
+    },
+    {
+      "word": "sleep",
+      "ipa": "/sliːp/",
+      "vi": "ngủ"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪ/ trong “night” và “quiet”: night /naɪt/, quiet /ˈkwaɪ.ət/. Mẹ hướng dẫn bé mở miệng rộng ở “a” rồi trượt nhanh lên “i”, giống “ai” trong tiếng Việt nhưng kéo dài hơn. Mẹ đọc chậm rồi đọc lại trong câu: “Good night, city. The world is quiet.” /ɡʊd naɪt ˈsɪt̬.i ðə wɝːld ɪz ˈkwaɪ.ət/ (Chúc ngủ ngon thành phố. Thế giới thật yên tĩnh.)",
+  "questions": [
+    {
+      "en": "Who is flying with the moon?",
+      "ipa": "/huː ɪz ˈflaɪ.ɪŋ wɪð ðə muːn/",
+      "vi": "Ai đang bay cùng mặt trăng?"
+    },
+    {
+      "en": "What can you see in the city?",
+      "ipa": "/wʌt kæn juː siː ɪn ðə ˈsɪt̬.i/",
+      "vi": "Con thấy gì trong thành phố?"
+    },
+    {
+      "en": "Is the city noisy or quiet at night?",
+      "ipa": "/ɪz ðə ˈsɪt̬.i ˈnɔɪ.zi ɔːr ˈkwaɪ.ət æt naɪt/",
+      "vi": "Ban đêm thành phố ồn ào hay yên tĩnh?"
+    },
+    {
+      "en": "Who do you say good night to?",
+      "ipa": "/huː duː juː seɪ ɡʊd naɪt tuː/",
+      "vi": "Con chúc ngủ ngon ai?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ mặt trăng, ngôi sao, ngôi nhà và nói “good night” với từng thứ."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé tự chúc ngủ ngon từng nơi trong tranh, rồi kể tên nơi mình thích nhất."
+    }
+  ],
+  "activities": [
+    "Trước khi ngủ, bé nói “good night” với từng món đồ trong phòng.",
+    "Vẽ bầu trời đêm với mặt trăng và các ngôi sao.",
+    "Tìm trên bản đồ thành phố Buffalo ở nước Mỹ."
+  ]
+}

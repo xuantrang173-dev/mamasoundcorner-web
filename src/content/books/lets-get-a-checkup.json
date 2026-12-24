@@ -1,0 +1,145 @@
+{
+  "title": "Let's Get a Checkup!",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Mép bìa hơi sờn.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0189",
+  "series": "",
+  "images": [
+    "/img/library/ML-0189/1.webp",
+    "/img/library/ML-0189/2.webp",
+    "/img/library/ML-0189/3.webp",
+    "/img/library/ML-0189/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Đi khám bác sĩ",
+    "Động vật",
+    "Can đảm"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Alan Katz"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Pascal Lemaitre"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Little Simon (Simon & Schuster), 2010"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4169-8992-9"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, lời có vần"
+    }
+  ],
+  "aboutText": "Sách bồi cứng vui nhộn giúp bé bớt sợ khi đi khám bác sĩ. Trong phòng chờ của bác sĩ Green, các con vật lần lượt tìm cách trốn đến lượt khám. Lời văn có vần, chơi chữ dí dỏm, tranh hài hước.",
+  "hook": "“Đến lượt ai rồi nhỉ?” cô y tá hỏi. Thế là cả phòng chờ nháo nhào: vịt cúi rạp, gấu chẳng chịu nổi, ai cũng muốn trốn!",
+  "story": "Phòng chờ của bác sĩ Green đông kín các con vật, nhưng chẳng ai muốn vào khám. Mỗi lần cô y tá hỏi “Whose turn is it?”, con thì trốn, con thì kiếm cớ. Cuối cùng chú chó lạp xưởng Rocky dũng cảm bước vào trước, và mọi người thấy khám bệnh chẳng có gì đáng sợ.",
+  "gives": [
+    "Doctor visit: Chuẩn bị tâm lý cho bé trước khi đi khám.",
+    "Rhyming fun: Câu vần và chơi chữ vui tai.",
+    "Animal names: Tên nhiều con vật quen thuộc.",
+    "Bravery: Bài học dũng cảm từ chú chó Rocky.",
+    "Taking turns: Bé hiểu chuyện xếp hàng chờ đến lượt."
+  ],
+  "keywords": [
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɑːk.tɚ/",
+      "vi": "bác sĩ"
+    },
+    {
+      "word": "nurse",
+      "ipa": "/nɝːs/",
+      "vi": "y tá"
+    },
+    {
+      "word": "checkup",
+      "ipa": "/ˈtʃek.ʌp/",
+      "vi": "khám sức khoẻ"
+    },
+    {
+      "word": "turn",
+      "ipa": "/tɝːn/",
+      "vi": "lượt"
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "vi": "dũng cảm"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "vi": "con vịt"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "vi": "sợ"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɝː/ trong “turn” và “nurse”: turn /tɝːn/, nurse /nɝːs/. Mẹ hướng dẫn bé cong nhẹ lưỡi lên, không chạm vòm miệng, rồi kéo dài âm “ơ” có chữ r. Mẹ đọc chậm rồi đọc lại trong câu: “Whose turn is it?” /huːz tɝːn ɪz ɪt/ (Đến lượt ai rồi?)",
+  "questions": [
+    {
+      "en": "Who is the doctor?",
+      "ipa": "/huː ɪz ðə ˈdɑːk.tɚ/",
+      "vi": "Bác sĩ là ai?"
+    },
+    {
+      "en": "Why are the animals hiding?",
+      "ipa": "/waɪ ɑːr ði ˈæn.ɪ.məlz ˈhaɪ.dɪŋ/",
+      "vi": "Vì sao các con vật trốn?"
+    },
+    {
+      "en": "Who was brave?",
+      "ipa": "/huː wʌz breɪv/",
+      "vi": "Ai đã dũng cảm?"
+    },
+    {
+      "en": "Are you brave at the doctor's?",
+      "ipa": "/ɑːr juː breɪv æt ðə ˈdɑːk.tɚz/",
+      "vi": "Con có dũng cảm khi đi khám không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ từng con vật và gọi tên, bắt chước tiếng kêu."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé đóng vai cô y tá, hỏi “Whose turn is it?” và gọi từng con vật vào khám."
+    }
+  ],
+  "activities": [
+    "Chơi đóng vai bác sĩ với ống nghe đồ chơi và thú bông.",
+    "Đọc sách trước buổi khám thật để bé bớt lo.",
+    "Làm “giấy khen dũng cảm” cho bé sau khi đi khám."
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Where the Wild Moms Are",
+  "photos": [],
+  "price": 45000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Trang lót có lời tặng viết tay.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0198",
+  "series": "",
+  "images": [
+    "/img/library/ML-0198/1.webp",
+    "/img/library/ML-0198/2.webp",
+    "/img/library/ML-0198/3.webp",
+    "/img/library/ML-0198/4.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Mẹ",
+    "Hài hước",
+    "Quà tặng"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Katie Blackburn"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Sholto Walker"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Faber & Faber, 2016 (Mỹ), 2015 (Anh)"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-571-32949-6"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, khổ ngang, tranh màu"
+    }
+  ],
+  "aboutText": "Cuốn sách hài nhại lại truyện kinh điển Where the Wild Things Are, dành tặng những người mẹ cần được nghỉ ngơi. Đã bán hơn 100.000 bản. Chủ yếu là sách vui cho người lớn và làm quà tặng mẹ, có vài chi tiết tiệc tùng (chai rượu) nên bố mẹ cân nhắc khi đọc cùng bé nhỏ.",
+  "hook": "Hôm ấy mẹ không thèm thay đồ, mẹ đình công! Bố gọi mẹ là “Wild Thing”, còn mẹ nói: “Tự nấu bữa tối đi!” rồi dậm chân lên lầu...",
+  "story": "Một bà mẹ mệt mỏi ngủ gật trong bồn tắm và trôi đến hòn đảo của những bà mẹ hoang dã. Họ phong mẹ làm Nữ hoàng, cùng nhảy múa, lắc đầu, lắc hông và dậm chân. Nhưng giữa cuộc vui, mẹ bỗng thấy mệt và nhớ những người mẹ thương nhất. Như có phép màu, mẹ biết mình đang được cần đến và quay về nhà.",
+  "gives": [
+    "Gift for moms: Món quà dí dỏm tặng mẹ.",
+    "Parody: Nhại truyện kinh điển Where the Wild Things Are.",
+    "Family love: Kết thúc ấm áp, mẹ luôn trở về.",
+    "Rich vocabulary: Từ miêu tả sinh động như magnificent, wiggle.",
+    "Award-winning art: Tranh của Sholto Walker."
+  ],
+  "keywords": [
+    {
+      "word": "mom",
+      "ipa": "/mɑːm/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "wild",
+      "ipa": "/waɪld/",
+      "vi": "hoang dã"
+    },
+    {
+      "word": "island",
+      "ipa": "/ˈaɪ.lənd/",
+      "vi": "hòn đảo"
+    },
+    {
+      "word": "queen",
+      "ipa": "/kwiːn/",
+      "vi": "nữ hoàng"
+    },
+    {
+      "word": "dance",
+      "ipa": "/dæns/",
+      "vi": "nhảy múa"
+    },
+    {
+      "word": "tired",
+      "ipa": "/taɪɚd/",
+      "vi": "mệt"
+    },
+    {
+      "word": "bath",
+      "ipa": "/bæθ/",
+      "vi": "bồn tắm"
+    },
+    {
+      "word": "magnificent",
+      "ipa": "/mæɡˈnɪf.ə.sənt/",
+      "vi": "lộng lẫy"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪ/ trong “wild” và “island”: wild /waɪld/, island /ˈaɪ.lənd/. Mẹ hướng dẫn bé mở miệng rộng ở “a” rồi trượt lên “i”; chú ý chữ “s” trong island là âm câm. Mẹ đọc chậm rồi đọc lại trong câu: “The wild moms live on an island.” /ðə waɪld mɑːmz lɪv ɑːn ən ˈaɪ.lənd/ (Những bà mẹ hoang dã sống trên một hòn đảo.)",
+  "questions": [
+    {
+      "en": "Why did Mom go on strike?",
+      "ipa": "/waɪ dɪd mɑːm ɡoʊ ɑːn straɪk/",
+      "vi": "Vì sao mẹ đình công?"
+    },
+    {
+      "en": "Where did Mom go?",
+      "ipa": "/wer dɪd mɑːm ɡoʊ/",
+      "vi": "Mẹ đã đi đâu?"
+    },
+    {
+      "en": "Why did Mom come home?",
+      "ipa": "/waɪ dɪd mɑːm kʌm hoʊm/",
+      "vi": "Vì sao mẹ trở về?"
+    },
+    {
+      "en": "How can we help Mom rest?",
+      "ipa": "/haʊ kæn wiː help mɑːm rest/",
+      "vi": "Mình có thể giúp mẹ nghỉ ngơi thế nào?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–8 tuổi",
+      "how": "Đọc cùng bố, con kể xem mẹ làm những việc gì mỗi ngày."
+    },
+    {
+      "age": "9+ tuổi",
+      "how": "Con so sánh với truyện Where the Wild Things Are và tìm điểm giống nhau."
+    }
+  ],
+  "activities": [
+    "Cả nhà chọn một ngày cho mẹ nghỉ, bố và con lo việc nhà.",
+    "Làm vương miện tặng “Nữ hoàng của nhà mình”.",
+    "Nhảy múa cùng mẹ theo một bài hát vui."
+  ]
+}

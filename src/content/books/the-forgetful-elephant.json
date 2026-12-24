@@ -1,0 +1,147 @@
+{
+  "title": "The Forgetful Elephant",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước có nhãn giá viết tay, mép bìa và bìa sau hơi sờn.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0193",
+  "series": "The Conscious Bedtime Story Club",
+  "images": [
+    "/img/library/ML-0193/1.webp",
+    "/img/library/ML-0193/2.webp",
+    "/img/library/ML-0193/3.webp",
+    "/img/library/ML-0193/4.webp",
+    "/img/library/ML-0193/5.webp",
+    "/img/library/ML-0193/6.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Cảm xúc",
+    "Chánh niệm",
+    "Giờ đi ngủ"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Andrew Newman"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Liesl Bell"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Conscious Stories LLC, 2016"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-943750-03-0"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, lời có vần, kèm bài thở thư giãn"
+    }
+  ],
+  "aboutText": "Truyện tranh trong bộ The Conscious Bedtime Story Club, giúp trẻ tìm lại niềm vui bên trong khi buồn hay quên điều tốt đẹp ở mình. Sách có bài thở “Snuggle Breathing” trước khi đọc, lời vần nhẹ nhàng, tranh màu ấm, rất hợp giờ đi ngủ.",
+  "hook": "Cô voi Ellie cứ hay quên, quên cả việc mình là ai và niềm vui của mình ở đâu. Làm sao để Ellie nhớ lại nhỉ?",
+  "story": "Ellie là cô voi nhỏ có trí nhớ không tốt, mỗi lần quên điều gì lại thấy buồn và lạc lõng. Qua những cuộc gặp trong rừng, Ellie dần nhận ra niềm hạnh phúc không nằm ở đâu xa mà ở ngay trong tim mình. Điệp khúc “I simply don't remember…” vang lên rồi được thay bằng sự bình yên.",
+  "gives": [
+    "Mindfulness: Bài thở thư giãn cho cả mẹ và bé.",
+    "Emotions: Giúp bé gọi tên cảm xúc buồn và vui.",
+    "Rhyming text: Lời vần nhẹ nhàng, có điệp khúc.",
+    "Self-worth: Thông điệp hạnh phúc ở bên trong.",
+    "Bedtime: Hợp làm truyện đọc trước giờ ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "elephant",
+      "ipa": "/ˈel.ə.fənt/",
+      "vi": "con voi"
+    },
+    {
+      "word": "remember",
+      "ipa": "/rɪˈmem.bɚ/",
+      "vi": "nhớ"
+    },
+    {
+      "word": "forget",
+      "ipa": "/fɚˈɡet/",
+      "vi": "quên"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "hạnh phúc"
+    },
+    {
+      "word": "heart",
+      "ipa": "/hɑːrt/",
+      "vi": "trái tim"
+    },
+    {
+      "word": "breathe",
+      "ipa": "/briːð/",
+      "vi": "thở"
+    },
+    {
+      "word": "calm",
+      "ipa": "/kɑːm/",
+      "vi": "bình tĩnh"
+    },
+    {
+      "word": "inside",
+      "ipa": "/ɪnˈsaɪd/",
+      "vi": "bên trong"
+    }
+  ],
+  "sound": "Tập trung vào âm /ð/ trong “breathe”: breathe /briːð/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai răng và cho cổ họng rung nhẹ, khác với /θ/ không rung. Mẹ đọc chậm rồi đọc lại trong câu: “Breathe in, breathe out.” /briːð ɪn briːð aʊt/ (Hít vào, thở ra.)",
+  "questions": [
+    {
+      "en": "Who is Ellie?",
+      "ipa": "/huː ɪz ˈel.i/",
+      "vi": "Ellie là ai?"
+    },
+    {
+      "en": "Why is Ellie sad?",
+      "ipa": "/waɪ ɪz ˈel.i sæd/",
+      "vi": "Vì sao Ellie buồn?"
+    },
+    {
+      "en": "Where is happiness?",
+      "ipa": "/wer ɪz ˈhæp.i.nəs/",
+      "vi": "Hạnh phúc ở đâu?"
+    },
+    {
+      "en": "What makes you happy?",
+      "ipa": "/wʌt meɪks juː ˈhæp.i/",
+      "vi": "Điều gì làm con vui?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ và bé cùng tập thở chậm theo sách trước khi đọc."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc điệp khúc và kể một lần mình buồn rồi vui trở lại."
+    }
+  ],
+  "activities": [
+    "Tập thở “ôm gấu”: ôm thú bông, hít vào thở ra chậm năm lần.",
+    "Đếm sao trước khi ngủ như phần Star Counter trong sách.",
+    "Vẽ trái tim và viết vào một điều làm con vui."
+  ]
+}

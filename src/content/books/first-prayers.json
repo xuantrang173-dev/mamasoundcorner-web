@@ -1,0 +1,145 @@
+{
+  "title": "First Prayers",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa sau có một vết trầy nhỏ ở góc trên.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0197",
+  "series": "",
+  "images": [
+    "/img/library/ML-0197/1.webp",
+    "/img/library/ML-0197/2.webp",
+    "/img/library/ML-0197/3.webp",
+    "/img/library/ML-0197/4.webp",
+    "/img/library/ML-0197/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Lời cầu nguyện",
+    "Cuộc sống hằng ngày",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Helen Gompertz"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Vic Mitchell"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Judson Press, 1983 (© Scripture Union 1980)"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-8170-1013-0"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh màu"
+    }
+  ],
+  "aboutText": "Tuyển tập hơn bốn mươi lời cầu nguyện ngắn cho trẻ dưới 5 tuổi, chia theo chủ đề: về bản thân, gia đình, ngôi nhà, thú cưng và khi ra ngoài. Lời văn giản dị, nói về những điều rất đời thường như giờ đi ngủ, ngày mưa, con phố, thang máy, giúp trẻ tập nói lời cảm ơn và bày tỏ cảm xúc.",
+  "hook": "“Cảm ơn vì giờ đi ngủ, vì chăn ấm và gấu bông...” Những lời cảm ơn nhỏ xinh cho từng điều bình dị mỗi ngày.",
+  "story": "Sách gồm năm phần: Prayers about me, about my family, about my home, about my pets, và for when I'm out and about. Mỗi trang là một lời cầu nguyện ngắn kèm tranh minh hoạ, như cảm ơn vì ánh đèn ngủ, mong mọi người vui lại khi trời u ám, hay cảm ơn những bác lao công giữ đường phố sạch sẽ.",
+  "gives": [
+    "Gratitude: Bé tập nói lời cảm ơn cho điều nhỏ bé.",
+    "Feelings: Gọi tên cảm xúc vui, buồn, sợ.",
+    "Everyday words: Từ vựng về nhà, phố, gia đình.",
+    "Short texts: Đoạn ngắn, hợp đọc mỗi tối.",
+    "Classic illustrations: Tranh màu cổ điển thập niên 80."
+  ],
+  "keywords": [
+    {
+      "word": "thank you",
+      "ipa": "/ˈθæŋk juː/",
+      "vi": "cảm ơn"
+    },
+    {
+      "word": "bedtime",
+      "ipa": "/ˈbed.taɪm/",
+      "vi": "giờ đi ngủ"
+    },
+    {
+      "word": "family",
+      "ipa": "/ˈfæm.əl.i/",
+      "vi": "gia đình"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "nhà"
+    },
+    {
+      "word": "pet",
+      "ipa": "/pet/",
+      "vi": "thú cưng"
+    },
+    {
+      "word": "street",
+      "ipa": "/striːt/",
+      "vi": "con phố"
+    },
+    {
+      "word": "sad",
+      "ipa": "/sæd/",
+      "vi": "buồn"
+    },
+    {
+      "word": "happy",
+      "ipa": "/ˈhæp.i/",
+      "vi": "vui"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “thank”: thank /θæŋk/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai răng rồi thổi hơi ra, không nói thành “t” hay “th” tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “Thank you for bedtime.” /θæŋk juː fɔːr ˈbed.taɪm/ (Cảm ơn vì giờ đi ngủ.)",
+  "questions": [
+    {
+      "en": "What are you thankful for?",
+      "ipa": "/wʌt ɑːr juː ˈθæŋk.fəl fɔːr/",
+      "vi": "Con biết ơn điều gì?"
+    },
+    {
+      "en": "How do you feel on rainy days?",
+      "ipa": "/haʊ duː juː fiːl ɑːn ˈreɪ.ni deɪz/",
+      "vi": "Ngày mưa con thấy thế nào?"
+    },
+    {
+      "en": "Who keeps the street clean?",
+      "ipa": "/huː kiːps ðə striːt kliːn/",
+      "vi": "Ai giữ đường phố sạch?"
+    },
+    {
+      "en": "What do you like about your home?",
+      "ipa": "/wʌt duː juː laɪk əˈbaʊt jʊr hoʊm/",
+      "vi": "Con thích gì ở ngôi nhà mình?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mỗi tối mẹ đọc một trang, bé nói “thank you” cho một điều trong ngày."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc to và viết một câu cảm ơn của riêng mình."
+    }
+  ],
+  "activities": [
+    "Làm “lọ biết ơn”: mỗi ngày bỏ vào một mẩu giấy ghi điều mình biết ơn.",
+    "Vẽ con phố nhà mình và những người làm việc ở đó.",
+    "Viết thiệp cảm ơn bác bảo vệ hoặc cô lao công."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Happy Birthday, Moon",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Gáy sách được dán băng keo trong gia cố, bìa sau có nhãn dán, trang lót có chữ viết tay.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0192",
+  "series": "Moonbear",
+  "images": [
+    "/img/library/ML-0192/1.webp",
+    "/img/library/ML-0192/2.webp",
+    "/img/library/ML-0192/3.webp",
+    "/img/library/ML-0192/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Mặt trăng",
+    "Quà tặng",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Frank Asch"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Simon & Schuster, bản Weekly Reader Children's Book Club"
+    },
+    {
+      "label": "Xuất bản lần đầu",
+      "value": "1982"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh màu đơn giản"
+    }
+  ],
+  "aboutText": "Truyện tranh kinh điển của Frank Asch về chú gấu Moonbear, một trong những cuốn được yêu thích nhất về mặt trăng. Câu chuyện ngắn, nhẹ nhàng và dí dỏm, khéo léo giới thiệu hiện tượng tiếng vọng qua góc nhìn ngây thơ của chú gấu.",
+  "hook": "Chú gấu muốn tặng quà sinh nhật cho mặt trăng. Nhưng mặt trăng thích gì nhỉ? Chú quyết định đi hỏi thẳng mặt trăng!",
+  "story": "Gấu chèo thuyền qua sông và leo núi để đến gần mặt trăng hơn. Khi chú hỏi, tiếng vọng trả lời đúng y câu chú nói, và gấu tưởng mặt trăng đang đáp lời. Gấu mua một chiếc mũ và treo lên cây, mặt trăng “đội thử” thật vừa vặn. Chiếc mũ bị gió thổi bay mất, nhưng gấu và mặt trăng vẫn nói với nhau: “Không sao, mình vẫn thương bạn!”",
+  "gives": [
+    "Classic picture book: Truyện kinh điển của Frank Asch.",
+    "Echo concept: Bé khám phá hiện tượng tiếng vọng.",
+    "Gift giving: Bài học về tấm lòng khi tặng quà.",
+    "Repetition: Câu lặp lại giúp bé dễ nhớ.",
+    "Gentle ending: Kết thúc ấm áp, hợp đọc trước giờ ngủ."
+  ],
+  "keywords": [
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    },
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɝːθ.deɪ/",
+      "vi": "sinh nhật"
+    },
+    {
+      "word": "present",
+      "ipa": "/ˈprez.ənt/",
+      "vi": "món quà"
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "vi": "cái mũ"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪv.ɚ/",
+      "vi": "dòng sông"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    },
+    {
+      "word": "love",
+      "ipa": "/lʌv/",
+      "vi": "thương yêu"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “birthday”: birthday /ˈbɝːθ.deɪ/. Mẹ hướng dẫn bé đặt đầu lưỡi nhẹ giữa hai hàm răng và thổi hơi ra, không rung cổ họng. Mẹ đọc chậm rồi đọc lại trong câu: “Happy birthday, Moon!” /ˈhæp.i ˈbɝːθ.deɪ muːn/ (Chúc mừng sinh nhật, Mặt Trăng!)",
+  "questions": [
+    {
+      "en": "What does Bear want to give the moon?",
+      "ipa": "/wʌt dʌz ber wɑːnt tuː ɡɪv ðə muːn/",
+      "vi": "Gấu muốn tặng mặt trăng gì?"
+    },
+    {
+      "en": "Who answers Bear?",
+      "ipa": "/huː ˈæn.sɚz ber/",
+      "vi": "Ai trả lời gấu?"
+    },
+    {
+      "en": "Where did Bear put the hat?",
+      "ipa": "/wer dɪd ber pʊt ðə hæt/",
+      "vi": "Gấu treo mũ ở đâu?"
+    },
+    {
+      "en": "What present would you give the moon?",
+      "ipa": "/wʌt ˈprez.ənt wʊd juː ɡɪv ðə muːn/",
+      "vi": "Con sẽ tặng mặt trăng món quà gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc câu của gấu, bé nhại lại như tiếng vọng."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con giải thích tiếng vọng là gì và tìm chỗ trong nhà có tiếng vọng."
+    }
+  ],
+  "activities": [
+    "Thử nói to trong phòng trống hoặc cầu thang để nghe tiếng vọng.",
+    "Làm một chiếc mũ giấy tặng mặt trăng.",
+    "Ngắm trăng tối nay và chúc trăng ngủ ngon."
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Nate the Great on the Owl Express",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0199",
+  "series": "Nate the Great",
+  "images": [
+    "/img/library/ML-0199/1.webp",
+    "/img/library/ML-0199/2.webp",
+    "/img/library/ML-0199/3.webp",
+    "/img/library/ML-0199/4.webp"
+  ],
+  "ages": [
+    "6–8",
+    "9+"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Trinh thám",
+    "Tàu hoả",
+    "Động vật"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Marjorie Weinman Sharmat, Mitchell Sharmat"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Martha Weston (theo phong cách Marc Simont)"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Delacorte Press (Random House), 2003"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-385-73078-0"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, sách đọc chương ngắn có tranh"
+    }
+  ],
+  "aboutText": "Một tập trong bộ truyện thám tử nhí kinh điển Nate the Great, rất được dùng ở Mỹ cho trẻ bắt đầu tự đọc. Câu ngắn, giọng kể ngôi thứ nhất dí dỏm, tình tiết vừa sức giúp bé luyện suy luận.",
+  "hook": "Lên tàu nào! Thám tử Nate và chú chó Sludge nhận nhiệm vụ làm vệ sĩ cho chú cú Hoot. Nhưng giữa chuyến tàu, Hoot biến mất!",
+  "story": "Olivia Sharp, chị họ của Nate, lo có người trên tàu muốn bắt chú cú Hoot của mình nên nhờ Nate trông giúp. Nate và Sludge lên chuyến tàu Owl Express cùng chiếc lồng. Sludge canh lồng còn Nate đi tìm manh mối, rồi Hoot bỗng biến mất. Nate phải hỏi từng nghi phạm và tìm khắp nơi trước khi tàu đến ga cuối.",
+  "gives": [
+    "Early reader: Sách chương ngắn cho bé tập tự đọc.",
+    "Logical thinking: Rèn kỹ năng suy luận, tìm manh mối.",
+    "Classic series: Bộ truyện thám tử nhí nổi tiếng.",
+    "Short sentences: Câu ngắn, từ vựng vừa sức.",
+    "Humor: Giọng kể của Nate rất duyên."
+  ],
+  "keywords": [
+    {
+      "word": "detective",
+      "ipa": "/dɪˈtek.tɪv/",
+      "vi": "thám tử"
+    },
+    {
+      "word": "case",
+      "ipa": "/keɪs/",
+      "vi": "vụ án"
+    },
+    {
+      "word": "clue",
+      "ipa": "/kluː/",
+      "vi": "manh mối"
+    },
+    {
+      "word": "owl",
+      "ipa": "/aʊl/",
+      "vi": "con cú"
+    },
+    {
+      "word": "cage",
+      "ipa": "/keɪdʒ/",
+      "vi": "cái lồng"
+    },
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "tàu hoả"
+    },
+    {
+      "word": "suspect",
+      "ipa": "/ˈsʌs.pekt/",
+      "vi": "nghi phạm"
+    },
+    {
+      "word": "disappear",
+      "ipa": "/ˌdɪs.əˈpɪr/",
+      "vi": "biến mất"
+    }
+  ],
+  "sound": "Tập trung vào âm /aʊ/ trong “owl”: owl /aʊl/. Mẹ hướng dẫn bé mở miệng ở “a” rồi tròn môi sang “u”, cuối cùng đầu lưỡi chạm lợi trên cho âm “l”. Mẹ đọc chậm rồi đọc lại trong câu: “Where is the owl?” /wer ɪz ði aʊl/ (Con cú đâu rồi?)",
+  "questions": [
+    {
+      "en": "Who is Hoot?",
+      "ipa": "/huː ɪz huːt/",
+      "vi": "Hoot là ai?"
+    },
+    {
+      "en": "Who is Sludge?",
+      "ipa": "/huː ɪz slʌdʒ/",
+      "vi": "Sludge là ai?"
+    },
+    {
+      "en": "What happened to Hoot?",
+      "ipa": "/wʌt ˈhæp.ənd tuː huːt/",
+      "vi": "Chuyện gì xảy ra với Hoot?"
+    },
+    {
+      "en": "What clues did Nate find?",
+      "ipa": "/wʌt kluːz dɪd neɪt faɪnd/",
+      "vi": "Nate tìm thấy manh mối gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6–8 tuổi",
+      "how": "Mẹ và con đọc luân phiên mỗi người một trang, dừng lại đoán thủ phạm."
+    },
+    {
+      "age": "9+ tuổi",
+      "how": "Con tự đọc và ghi lại các manh mối vào sổ như Nate."
+    }
+  ],
+  "activities": [
+    "Chơi trò thám tử: giấu một món đồ và để lại manh mối bằng tiếng Anh.",
+    "Viết một mẩu tin nhắn cho mẹ như Nate: Dear Mother, ...",
+    "Ăn bánh kếp, món Nate thích nhất, rồi kể lại vụ án."
+  ]
+}

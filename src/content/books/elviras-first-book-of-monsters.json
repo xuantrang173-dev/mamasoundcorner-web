@@ -1,0 +1,146 @@
+{
+  "title": "Elvira's First Book of Monsters",
+  "photos": [],
+  "price": 40000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Mép dưới bìa trước có một vết trầy nhỏ.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0187",
+  "series": "",
+  "images": [
+    "/img/library/ML-0187/1.webp",
+    "/img/library/ML-0187/2.webp",
+    "/img/library/ML-0187/3.webp",
+    "/img/library/ML-0187/4.webp",
+    "/img/library/ML-0187/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Quái vật",
+    "Halloween",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Elvira"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Pintachan"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Running Press Kids (Hachette), 2025"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-7624-8919-0"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, tranh màu nổi bật"
+    }
+  ],
+  "aboutText": "Sách bồi cứng do Elvira, “nữ hoàng bóng đêm” nổi tiếng của truyền hình Mỹ, dẫn dắt bé làm quen với các quái vật kinh điển. Tranh của Pintachan dễ thương, màu sắc rực rỡ, không đáng sợ, rất hợp mùa Halloween cho bé nhỏ.",
+  "hook": "“Hello, darling!” Elvira mở cửa lâu đài và giới thiệu với bé những người bạn kỳ lạ nhất: ma cà rồng, người sói, xác ướp và nhiều nữa!",
+  "story": "Elvira đưa bé đi một vòng gặp các quái vật nổi tiếng. Ma cà rồng sống ở Transylvania, người sói hú dưới trăng tròn, những hồn ma bay lơ lửng, xác ướp quấn băng và các nhân vật rùng rợn khác. Mỗi trang giới thiệu một quái vật với vài nét đặc trưng, kể theo giọng vui nhộn và dí dỏm của Elvira.",
+  "gives": [
+    "Monster vocabulary: Tên các quái vật quen thuộc bằng tiếng Anh.",
+    "Halloween fun: Sách hợp đọc dịp lễ hội hoá trang.",
+    "Not scary: Tranh tròn trịa, dễ thương, bé nhỏ không sợ.",
+    "Describing words: Tính từ miêu tả như spooky, furry, scary.",
+    "Sturdy pages: Trang bồi cứng bền chắc."
+  ],
+  "keywords": [
+    {
+      "word": "monster",
+      "ipa": "/ˈmɑːn.stɚ/",
+      "vi": "quái vật"
+    },
+    {
+      "word": "vampire",
+      "ipa": "/ˈvæm.paɪɚ/",
+      "vi": "ma cà rồng"
+    },
+    {
+      "word": "werewolf",
+      "ipa": "/ˈwer.wʊlf/",
+      "vi": "người sói"
+    },
+    {
+      "word": "ghost",
+      "ipa": "/ɡoʊst/",
+      "vi": "con ma"
+    },
+    {
+      "word": "mummy",
+      "ipa": "/ˈmʌm.i/",
+      "vi": "xác ướp"
+    },
+    {
+      "word": "zombie",
+      "ipa": "/ˈzɑːm.bi/",
+      "vi": "thây ma"
+    },
+    {
+      "word": "full moon",
+      "ipa": "/fʊl muːn/",
+      "vi": "trăng tròn"
+    },
+    {
+      "word": "spooky",
+      "ipa": "/ˈspuː.ki/",
+      "vi": "rùng rợn"
+    }
+  ],
+  "sound": "Tập trung vào âm /v/ trong “vampire”: vampire /ˈvæm.paɪɚ/. Mẹ hướng dẫn bé đặt răng trên chạm nhẹ môi dưới rồi thổi hơi cho rung, khác với “b” (hai môi chạm nhau). Mẹ đọc chậm rồi đọc lại trong câu: “The vampire lives in Transylvania.” /ðə ˈvæm.paɪɚ lɪvz ɪn ˌtræn.sɪlˈveɪ.ni.ə/ (Ma cà rồng sống ở Transylvania.)",
+  "questions": [
+    {
+      "en": "Where does the vampire live?",
+      "ipa": "/wer dʌz ðə ˈvæm.paɪɚ lɪv/",
+      "vi": "Ma cà rồng sống ở đâu?"
+    },
+    {
+      "en": "When does the werewolf howl?",
+      "ipa": "/wen dʌz ðə ˈwer.wʊlf haʊl/",
+      "vi": "Người sói hú khi nào?"
+    },
+    {
+      "en": "Which monster do you like best?",
+      "ipa": "/wɪtʃ ˈmɑːn.stɚ duː juː laɪk best/",
+      "vi": "Con thích quái vật nào nhất?"
+    },
+    {
+      "en": "Are these monsters scary or funny?",
+      "ipa": "/ɑːr ðiːz ˈmɑːn.stɚz ˈsker.i ɔːr ˈfʌn.i/",
+      "vi": "Các quái vật này đáng sợ hay buồn cười?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc tên quái vật, bé chỉ vào tranh và bắt chước tiếng kêu của chúng."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc to và miêu tả mỗi quái vật bằng một tính từ tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Hoá trang thành quái vật mình thích và giới thiệu bằng tiếng Anh: I am a ...",
+    "Làm xác ướp bằng giấy vệ sinh quấn quanh búp bê.",
+    "Chơi đoán quái vật: mẹ tả, bé đoán tên."
+  ]
+}

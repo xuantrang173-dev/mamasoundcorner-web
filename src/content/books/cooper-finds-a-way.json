@@ -1,0 +1,136 @@
+{
+  "title": "Cooper Finds a Way: A Book About Opposites",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Sách dùng được với bút đọc LeapFrog (không kèm bút), vẫn đọc như sách thường.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0190",
+  "series": "LeapFrog",
+  "images": [
+    "/img/library/ML-0190/1.webp",
+    "/img/library/ML-0190/2.webp",
+    "/img/library/ML-0190/3.webp",
+    "/img/library/ML-0190/4.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Từ trái nghĩa",
+    "Động vật nông trại",
+    "Giải quyết vấn đề"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "LeapFrog Enterprises, 2018"
+    },
+    {
+      "label": "Lứa tuổi in trên sách",
+      "value": "2–5 tuổi"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, dùng được với bút đọc LeapFrog"
+    }
+  ],
+  "aboutText": "Sách bồi cứng của LeapFrog giới thiệu các cặp từ trái nghĩa qua chuyến phiêu lưu của chú cún Cooper trong nhà kho. Sách được thiết kế để dùng với bút đọc của LeapFrog, nhưng câu ngắn, tranh rõ nên vẫn rất hợp để mẹ đọc cùng bé như sách thường.",
+  "hook": "Chú cún Cooper leo lên gác xép nhà kho chơi, nhưng chiếc thang bỗng đổ! Làm sao Cooper xuống được đây?",
+  "story": "Cooper khám phá nhà kho và gặp những thứ cao và thấp, to và nhỏ, đầy và rỗng. Khi chú leo lên gác xép, chiếc thang đổ xuống. Cooper không bỏ cuộc, chú đào trong đống rơm và tìm ra cách xuống an toàn.",
+  "gives": [
+    "Opposites: Học các cặp từ trái nghĩa tall/short, big/small, full/empty.",
+    "Problem solving: Cooper kiên trì tìm cách thoát khó.",
+    "Farm setting: Làm quen nhà kho và con vật nông trại.",
+    "Short text: Câu ngắn, dễ đọc theo.",
+    "Sturdy pages: Trang bồi cứng cho bé nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "tall",
+      "ipa": "/tɑːl/",
+      "vi": "cao"
+    },
+    {
+      "word": "short",
+      "ipa": "/ʃɔːrt/",
+      "vi": "thấp"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to"
+    },
+    {
+      "word": "small",
+      "ipa": "/smɑːl/",
+      "vi": "nhỏ"
+    },
+    {
+      "word": "full",
+      "ipa": "/fʊl/",
+      "vi": "đầy"
+    },
+    {
+      "word": "empty",
+      "ipa": "/ˈemp.ti/",
+      "vi": "rỗng"
+    },
+    {
+      "word": "barn",
+      "ipa": "/bɑːrn/",
+      "vi": "nhà kho"
+    },
+    {
+      "word": "ladder",
+      "ipa": "/ˈlæd.ɚ/",
+      "vi": "cái thang"
+    }
+  ],
+  "sound": "Tập trung vào âm /ɑː/ trong “tall” và “small”: tall /tɑːl/, small /smɑːl/. Mẹ hướng dẫn bé mở miệng rộng, hạ hàm xuống và kéo dài âm “a”, kết thúc bằng “l” với đầu lưỡi chạm lợi trên. Mẹ đọc chậm rồi đọc lại trong câu: “The horse is tall. The puppy is small.” /ðə hɔːrs ɪz tɑːl ðə ˈpʌp.i ɪz smɑːl/ (Con ngựa cao. Chú cún nhỏ.)",
+  "questions": [
+    {
+      "en": "What is tall in the barn?",
+      "ipa": "/wʌt ɪz tɑːl ɪn ðə bɑːrn/",
+      "vi": "Cái gì cao trong nhà kho?"
+    },
+    {
+      "en": "What fell down?",
+      "ipa": "/wʌt fel daʊn/",
+      "vi": "Cái gì bị đổ?"
+    },
+    {
+      "en": "How did Cooper get down?",
+      "ipa": "/haʊ dɪd ˈkuː.pɚ ɡet daʊn/",
+      "vi": "Cooper xuống bằng cách nào?"
+    },
+    {
+      "en": "Is the bucket full or empty?",
+      "ipa": "/ɪz ðə ˈbʌk.ɪt fʊl ɔːr ˈemp.ti/",
+      "vi": "Cái xô đầy hay rỗng?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ tranh và nói từng cặp “big, small”, làm động tác tay to nhỏ."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé tìm trong nhà các đồ vật to/nhỏ, đầy/rỗng và nói tiếng Anh."
+    }
+  ],
+  "activities": [
+    "Chơi cốc nước đầy và rỗng, bé nói “full” hoặc “empty”.",
+    "Xếp đồ chơi từ thấp đến cao.",
+    "Làm tổ rơm bằng giấy vụn để giấu đồ chơi nhỏ."
+  ]
+}
