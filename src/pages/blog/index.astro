@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { listedPosts } from '../../data/blog';
+const [first, ...rest] = await listedPosts();
+---
+<Base title="Blog" description="Chuyện đọc sách tiếng Anh cùng con, chuyện làm mẹ và những cuốn sách hay tụi mình lựa trong Kho sách.">
+<section class="band"><div class="wrap">
+  <h1>Blog</h1>
+  <p class="lead" style="margin:0">Chuyện đọc sách cùng con, chuyện làm mẹ, và mấy cuốn sách tụi mình thích.</p>
+  {first && <div class="top1"><PostCard p={first} big /></div>}
+  <div class="list">{rest.map((p) => <PostCard p={p} />)}</div>
+</div></section>
+</Base>
+<style>
+  .top1{margin:26px 0 40px}
+  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:34px 26px}
+  @media(max-width:760px){.top1{margin:20px 0 30px}}
+</style>

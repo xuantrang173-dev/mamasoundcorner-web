@@ -56,4 +56,19 @@ const combos = defineCollection({
   }),
 });
 
-export const collections = { books, combos };
+// Blog: mỗi file Markdown là một bài. Trang viết và sửa qua /admin.
+const blog = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    category: z.string(),
+    author: z.preprocess((v) => v || undefined, z.string().default('Mama Sound Corner')),
+    excerpt: z.string(),
+    cover: s,
+    books: z.array(z.string()).nullish(),
+    status: z.enum(['nhap', 'dang', 'an']).default('nhap'),
+  }),
+});
+
+export const collections = { books, combos, blog };

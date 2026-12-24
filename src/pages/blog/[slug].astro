@@ -1,0 +1,65 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import PostCover from '../../components/PostCover.astro';
+import { pagedPosts, ngay } from '../../data/blog';
+import { STOCK } from '../../data/books';
+import { vnd } from '../../data/site';
+export const getStaticPaths = async () => {
+  const all = await pagedPosts();
+  return all.map((p) => ({ params: { slug: p.id }, props: { p, more: all.filter((x) => x.id !== p.id && x.data.status === 'dang').slice(0, 3) } }));
+};
+const { p, more } = Astro.props;
+const d = p.data;
+const { Content } = await render(p);
+const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.excerpt, datePublished: d.date.toISOString(), author: { '@type': d.author === 'Mama Sound Corner' ? 'Organization' : 'Person', name: d.author }, image: p.bia.map((x) => new URL(x, Astro.site).href) };
+---
+<Base noindex={d.status !== 'dang'} title={d.title} description={d.excerpt} image={p.bia[0]}>
+<article class="band"><div class="art">
+  <a class="back" href="/blog">← Blog</a>
+  {d.status !== 'dang' && <p class="note">Bản nháp, chưa hiện trong mục Blog. Vào /admin đổi Trạng thái sang Đăng khi bài đã ổn.</p>}
+  <h1>{d.title}</h1>
+  <p class="by">{d.author} · {ngay(d.date)}</p>
+  <PostCover imgs={p.bia} eager />
+  <div class="txt"><Content /></div>
+  {p.sach.length > 0 && <section class="bks">
+    <h2>Sách trong bài</h2>
+    <p class="mute">Sách cũ nên mỗi cuốn thường chỉ có một bản.</p>
+    <div class="bg">{p.sach.map((b) => (
+      <a href={`/library/${b.slug}`}>
+        <img src={b.images[0]} alt="" loading="lazy" width="1200" height="1500" />
+        <b>{b.title}</b>
+        <span>{b.stock === 'con' ? (b.combo ? 'Bán trong Mama Picks' : b.price ? vnd(b.price) : 'Còn') : STOCK[b.stock]}</span>
+      </a>
+    ))}</div>
+  </section>}
+</div></article>
+{more.length > 0 && <section class="band more"><div class="wrap">
+  <h2>Đọc thêm</h2>
+  <div class="list">{more.map((x) => <PostCard p={x} />)}</div>
+</div></section>}
+<script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
+</Base>
+<style>
+  .art{max-width:720px;margin:0 auto}
+  .back{display:inline-block;padding:6px 0;margin-bottom:10px;text-decoration:none;color:var(--rose);font-weight:600;font-size:15px}
+  .note{background:#f3e2b5;border-radius:10px;padding:10px 14px}
+  .art h1{font-size:clamp(30px,4.4vw,44px)}
+  .by{color:var(--mute);font-size:15px;margin:0 0 20px}
+  .txt{font-size:18px;line-height:1.75;margin-top:28px}
+  .txt :global(p){margin:0 0 1.1em}
+  .txt :global(h2){font-size:26px;margin:1.6em 0 .5em}
+  .txt :global(img){width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
+  .txt :global(a){color:var(--rose)}
+  .bks{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+  .bks h2{margin-bottom:4px}.bks>p{margin:0 0 16px}
+  .bg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .bg a{display:flex;flex-direction:column;gap:2px;text-decoration:none;font-size:15px;line-height:1.35}
+  .bg img{border-radius:10px;margin-bottom:6px}
+  .bg a:hover b{text-decoration:underline}
+  .bg span{color:var(--mute);font-size:14px}
+  .more{background:var(--card);border-top:1px solid var(--line)}
+  .list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:18px}
+  @media(max-width:760px){.txt{font-size:17px}.bg{grid-template-columns:repeat(2,minmax(0,1fr))}.list{grid-template-columns:minmax(0,1fr)}}
+</style>

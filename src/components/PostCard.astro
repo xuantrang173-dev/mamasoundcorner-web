@@ -1,0 +1,22 @@
+---
+import PostCover from './PostCover.astro';
+import type { Post } from '../data/blog';
+interface Props { p: Post; big?: boolean }
+const { p, big } = Astro.props;
+---
+<a class:list={['po', big && 'big']} href={`/blog/${p.id}`}>
+  <PostCover imgs={p.bia} eager={big} />
+  <span class="tx"><span class="ct">{p.data.category}</span><b>{p.data.title}</b><span class="ex">{p.data.excerpt}</span></span>
+</a>
+<style>
+  .po{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit}
+  .tx{display:flex;flex-direction:column;gap:4px}
+  .ct{font-size:14px;font-weight:600;color:var(--rose)}
+  .po b{font:600 21px/1.25 Lora,Georgia,serif;text-wrap:balance}
+  .po:hover b{text-decoration:underline;text-decoration-color:var(--rose);text-underline-offset:4px}
+  .ex{color:var(--mute);font-size:15px}
+  .big{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+  .big b{font-size:clamp(26px,3.4vw,38px);line-height:1.15}
+  .big .tx{gap:8px}.big .ex{font-size:17px}
+  @media(max-width:760px){.big{display:flex;gap:12px;align-items:stretch}.big b{font-size:25px}.big .ex{font-size:15px}}
+</style>
