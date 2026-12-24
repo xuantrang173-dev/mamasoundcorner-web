@@ -28,8 +28,13 @@ const FAMOUS: [string, number][] = [
 ];
 const covers = FAMOUS.flatMap(([slug, w]) => {
   const b = books.find((x) => x.slug === slug && x.stock === 'con');
-  return b ? [{ slug, w, title: b.title }] : [];
+  return b ? [{ slug, w, title: b.title, href: `/library/${slug}` as string | undefined }] : [];
 }).slice(0, 6);
+// Hai cuốn Trang chọn để minh hoạ, không có trong kho nên không có link.
+covers.splice(2, 0, { slug: 'the-very-hungry-caterpillar', w: 563, title: 'The Very Hungry Caterpillar', href: undefined });
+covers.splice(6, 0, { slug: 'llama-llama-nighty-night', w: 397, title: 'Llama Llama Nighty-Night', href: undefined });
+const half = Math.ceil(covers.length / 2);
+const rows = [covers.slice(0, half), covers.slice(half)];
 ---
 <Base title="Kho sách ngoại văn" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
 <section class="band hero"><div class="wrap lib-hero">
@@ -40,9 +45,14 @@ const covers = FAMOUS.flatMap(([slug, w]) => {
   <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ Mama chọn sách</button></div>
   <p class="mute small" style="margin:14px 0 0">Sách mới lên kệ vào 20h tối thứ 6 hằng tuần.</p>
   </div>
-  {covers.length > 0 && <div class="lib-covers">
-    {covers.map((c) => <a href={`/library/${c.slug}`} style={`--r:${c.w / 400}`}><img src={`/img/library/banner/${c.slug}.webp`} width={c.w} height="400" alt={`Bìa sách ${c.title}`} /></a>)}
-  </div>}
+  <div class="lib-covers">
+    {rows.map((row) => <div class="lib-row">
+      {row.map((c) => {
+        const Tag = c.href ? 'a' : 'span';
+        return <Tag class="lib-cov" href={c.href} style={`--r:${c.w / 400}`}><img src={`/img/library/banner/${c.slug}.webp`} width={c.w} height="400" alt={`Bìa sách ${c.title}`} /></Tag>;
+      })}
+    </div>)}
+  </div>
 </div></section>
 
 <MamaPick books={pickable} />
@@ -54,16 +64,18 @@ const covers = FAMOUS.flatMap(([slug, w]) => {
 </div></section>
 </Base>
 <style>
-  .lib-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
-  .lib-covers{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 20px}
-  .lib-covers a{height:min(11.6vw,176px);aspect-ratio:var(--r);border-radius:3px 6px 6px 3px;overflow:hidden;box-shadow:0 12px 20px -10px rgba(58,36,48,.55),0 2px 5px rgba(58,36,48,.2);transform:rotate(-2deg);transition:transform .2s}
-  .lib-covers a:nth-child(even){transform:rotate(1.5deg)}
-  .lib-covers a:nth-child(3n){transform:rotate(2.5deg)}
-  .lib-covers a:hover,.lib-covers a:focus-visible{transform:translateY(-4px)}
-  .lib-covers img{width:100%;height:100%;object-fit:cover}
+  .lib-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);align-items:center}
+  /* Mỗi hàng tự giãn cho vừa bề ngang, các bìa trong một hàng cao bằng nhau */
+  .lib-covers{display:grid;gap:18px}
+  .lib-row{display:flex;gap:16px}
+  .lib-cov{display:block;flex:var(--r) 1 0;aspect-ratio:var(--r);border-radius:3px 6px 6px 3px;overflow:hidden;box-shadow:0 12px 20px -10px rgba(58,36,48,.55),0 2px 5px rgba(58,36,48,.2);transform:rotate(-1.5deg);transition:transform .2s}
+  .lib-cov:nth-child(even){transform:rotate(1.5deg)}
+  a.lib-cov:hover,a.lib-cov:focus-visible{transform:translateY(-4px)}
+  .lib-cov img{width:100%;height:100%;object-fit:cover}
   @media(max-width:860px){
     .lib-hero{grid-template-columns:minmax(0,1fr)}
-    .lib-covers{gap:12px;max-width:560px;margin:0 auto}
-    .lib-covers a{height:clamp(78px,23vw,150px)}
+    .lib-covers{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:100%;max-width:560px;margin:0 auto}
+    .lib-row{display:contents}
+    .lib-cov{flex:none;height:clamp(78px,23vw,140px)}
   }
 </style>
