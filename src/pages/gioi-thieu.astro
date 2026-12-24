@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { ogPage } from '../data/og';
 import { listedBooks } from '../data/books';
 import { SITE, messenger } from '../data/site';
 // Ảnh thật của Trang (hoặc hai mẹ con). Có ảnh thì điền đường dẫn vào đây, web tự thay hình bìa truyện.
@@ -11,7 +12,7 @@ const gocs: [string, string, string, string][] = [
   ['/library', 'Kho sách ngoại văn', `Hơn ${soSach} tựa sách cũ đang còn trên kệ, cuốn nào cũng có ảnh chụp thật.`, '/img/home/kho-sach.webp'],
 ];
 ---
-<Base title="Giới thiệu" description="Mama Sound Corner là góc của một người mẹ đọc sách tiếng Anh cùng con. Gặp Trang, mẹ của Fin, và xem tụi mình làm gì ở đây." image="/img/home/tai-lieu.webp">
+<Base title="Giới thiệu" description="Mama Sound Corner là góc của một người mẹ đọc sách tiếng Anh cùng con. Gặp Trang, mẹ của Fin, và xem tụi mình làm gì ở đây." image={ogPage('gioi-thieu')}>
 <section class="band hero"><div class="wrap split">
   <div>
     <h1>Chào mẹ, mình là Trang</h1>

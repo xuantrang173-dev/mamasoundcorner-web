@@ -2,7 +2,9 @@
 import '../styles/global.css';
 import { SITE, messenger } from '../data/site';
 interface Props { title: string; description: string; image?: string; noindex?: boolean }
-const { title, description, image, noindex } = Astro.props;
+// Trang nào không truyền image thì dùng ảnh trang chủ khi dán link lên Facebook, Zalo.
+const { title, description, image = '/img/og/trang-chu.jpg', noindex } = Astro.props;
+const ogImage = new URL(image, Astro.site).href;
 // Tạm ẩn link app mẫu câu ở footer. Đổi thành true để hiện lại.
 const SHOW_APP_LINK = false;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
@@ -33,7 +35,11 @@ const cur = (h: string) => (path === h || path.startsWith(h + '/') ? 'page' : un
 <meta property="og:title" content={full}>
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
-{image && <meta property="og:image" content={new URL(image, Astro.site).href}>}
+<meta property="og:site_name" content={SITE.name}>
+<meta property="og:image" content={ogImage}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="vi_VN">
 <meta name="theme-color" content="#ecd3cf">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
