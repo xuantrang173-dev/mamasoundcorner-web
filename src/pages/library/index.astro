@@ -46,10 +46,10 @@ const rows = [covers.slice(0, half), covers.slice(half)];
   <p class="mute small" style="margin:14px 0 0">Sách mới lên kệ vào 20h tối thứ 6 hằng tuần.</p>
   </div>
   <div class="lib-covers">
-    {rows.map((row) => <div class="lib-row">
-      {row.map((c) => {
+    {rows.map((row, r) => <div class="lib-row">
+      {row.map((c, i) => {
         const Tag = c.href ? 'a' : 'span';
-        return <Tag class="lib-cov" href={c.href} style={`--r:${c.w / 400}`}><img src={`/img/library/banner/${c.slug}.webp`} width={c.w} height="400" alt={`Bìa sách ${c.title}`} /></Tag>;
+        return <Tag class="lib-cov" href={c.href} style={`--r:${c.w / 400};--i:${r * half + i}`}><img src={`/img/library/banner/${c.slug}.webp`} width={c.w} height="400" alt={`Bìa sách ${c.title}`} /></Tag>;
       })}
     </div>)}
   </div>
@@ -68,9 +68,20 @@ const rows = [covers.slice(0, half), covers.slice(half)];
   /* Mỗi hàng tự giãn cho vừa bề ngang, các bìa trong một hàng cao bằng nhau */
   .lib-covers{display:grid;gap:18px}
   .lib-row{display:flex;gap:16px}
-  .lib-cov{display:block;flex:var(--r) 1 0;aspect-ratio:var(--r);border-radius:3px 6px 6px 3px;overflow:hidden;box-shadow:0 12px 20px -10px rgba(58,36,48,.55),0 2px 5px rgba(58,36,48,.2);transform:rotate(-1.5deg);transition:transform .2s}
+  .lib-cov{display:block;flex:var(--r) 1 0;aspect-ratio:var(--r);border-radius:3px 6px 6px 3px;overflow:hidden;box-shadow:0 12px 20px -10px rgba(58,36,48,.55),0 2px 5px rgba(58,36,48,.2);position:relative;transform:rotate(-1.5deg);transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s,filter .35s}
   .lib-cov:nth-child(even){transform:rotate(1.5deg)}
-  a.lib-cov:hover,a.lib-cov:focus-visible{transform:translateY(-4px)}
+  /* Đưa chuột vào: cuốn đó bật to ra phía trước, các cuốn khác lùi nhẹ */
+  @media(hover:hover){
+    .lib-covers:has(.lib-cov:hover) .lib-cov:not(:hover){transform:scale(.95);filter:saturate(.75) opacity(.8)}
+    .lib-covers .lib-cov:hover{transform:translateY(-6px) scale(1.38);z-index:2;box-shadow:0 26px 36px -14px rgba(58,36,48,.6),0 4px 10px rgba(58,36,48,.25)}
+  }
+  a.lib-cov:focus-visible{transform:scale(1.2);z-index:2}
+  a.lib-cov:active{transform:scale(1.08);z-index:2}
+  /* Mở trang: các cuốn lần lượt nảy lên kệ */
+  @media(prefers-reduced-motion:no-preference){
+    .lib-cov{animation:lib-in .6s cubic-bezier(.34,1.4,.64,1) calc(var(--i)*80ms) backwards}
+  }
+  @keyframes lib-in{from{opacity:0;translate:0 36px;scale:.8}}
   .lib-cov img{width:100%;height:100%;object-fit:cover}
   @media(max-width:860px){
     .lib-hero{grid-template-columns:minmax(0,1fr)}
