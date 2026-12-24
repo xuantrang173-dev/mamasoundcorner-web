@@ -8,6 +8,7 @@ import { join } from 'node:path';
 import satori from 'satori';
 import sharp from 'sharp';
 import { pagedBooks } from './books';
+import { pagedPosts } from './blog';
 import dearMama from './dear-mama.json';
 
 const root = process.cwd();
@@ -30,18 +31,21 @@ const PAGES: Record<string, Card> = {
   'kho-sach': { bg: '#dbe7dc', title: 'Kho sách\nngoại văn', sub: 'Sách tuyển chọn, cuốn nào cũng\nkèm hướng dẫn mẹ đọc cùng con.', pics: [
     { src: '/img/library/banner/goodnight-moon.webp', w: 245, x: 0, y: 80, r: -3 }, { src: '/img/library/banner/guess-how-much-i-love-you.webp', w: 240, x: 262, y: 70, r: 3 },
     { src: '/img/library/banner/gorilla-anthony-browne.webp', w: 260, x: 10, y: 325, r: 2 }, { src: '/img/library/banner/if-you-take-a-mouse-to-school.webp', w: 200, x: 292, y: 315, r: -3 }] },
+  'gioi-thieu': { bg: '#ecd3cf', title: 'Chào mẹ,\nmình là Trang', sub: 'Góc của một người mẹ đọc sách\ntiếng Anh cùng con.', pics: pair('/img/bia/lf-the-shy-hog-pip.webp', '/img/bia/lf-benny-the-little-bunny-loves-mama.webp') },
+  blog: { bg: '#f6efe4', title: 'Blog', sub: 'Chuyện đọc sách cùng con,\nchuyện làm mẹ.', pics: pair('/img/bia/lf-kiki-the-penguin-learns-to-wait.webp', '/img/bia/lv-twinkle-twinkle-little-star.webp') },
 };
 
 /** Đường dẫn ảnh của một trang trong PAGES; trang chưa có ảnh riêng thì trả về undefined (dùng ảnh trang chủ). */
 export const ogPage = (key: string) => (PAGES[key] ? `/og/${key}.jpg` : undefined);
 export const ogBook = (slug: string) => `/og/sach/${slug}.jpg`;
+export const ogPost = (id: string) => `/og/blog/${id}.jpg`;
 /** Kèm ngày của lời nhắn mới nhất để mạng xã hội nhận ra ảnh đã đổi. */
 export const ogDearMama = `/og/dear-mama.jpg?v=${dearMama[0].date}`;
 
 /** Mọi ảnh cần tạo: đường dẫn trong /og/ (không có .jpg) và nội dung. */
 export async function ogCards(): Promise<Record<string, Card>> {
   const m = dearMama[0] as { date: string; title: string; outro?: string; youtube?: string };
-  const books = await pagedBooks();
+  const [books, posts] = await Promise.all([pagedBooks(), pagedPosts()]);
   return {
     ...PAGES,
     'dear-mama': {
@@ -49,6 +53,12 @@ export async function ogCards(): Promise<Record<string, Card>> {
       sub: 'Mỗi ngày một lời nhắn,\ncó IPA để mẹ đọc theo.', youtube: m.youtube,
     },
     ...Object.fromEntries(books.map((b) => [`sach/${b.slug}`, { bg: '#f8eee6', kicker: 'Kho sách ngoại văn', title: b.title, sub: 'Kèm từ khóa có IPA\nvà cách đọc cùng con.', book: b.images[0] }])),
+    ...Object.fromEntries(posts.map((p) => {
+      const img = p.bia[0];
+      // Ảnh trong Kho sách có nền kem nên trải kín nửa phải; ảnh khác thì đặt như một tấm bìa
+      const hinh = !img ? {} : img.startsWith('/img/library/') ? { book: img } : { pics: [{ src: img, w: 480, x: 15, y: 145, r: 3 }] };
+      return [`blog/${p.id}`, { bg: '#f6efe4', kicker: p.data.category, title: p.data.title, sub: p.data.author, ...hinh }];
+    })),
   };
 }
 

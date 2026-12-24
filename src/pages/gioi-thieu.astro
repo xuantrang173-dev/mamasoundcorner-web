@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import { ogPage } from '../data/og';
+import { listedBooks } from '../data/books';
+import { SITE, messenger } from '../data/site';
+// Ảnh thật của Trang (hoặc hai mẹ con). Có ảnh thì điền đường dẫn vào đây, web tự thay hình bìa truyện.
+const photo = '';
+const soSach = Math.floor(((await listedBooks()).filter((b) => b.stock === 'con').length - 1) / 10) * 10; // số tựa đang còn, làm tròn xuống
+const gocs: [string, string, string, string][] = [
+  ['/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa học phát âm', 'Phần của riêng mẹ. 44 âm trong 30 ngày, mỗi ngày một chút.', '/img/home/khoa-hoc.webp'],
+  ['/luyen-tap', 'Tài liệu thực hành', 'Truyện cảm xúc, truyện bài hát và worksheet tô màu để hai mẹ con làm chung.', '/img/home/tai-lieu.webp'],
+  ['/library', 'Kho sách ngoại văn', `Hơn ${soSach} tựa sách cũ đang còn trên kệ, cuốn nào cũng có ảnh chụp thật.`, '/img/home/kho-sach.webp'],
+];
+---
+<Base title="Giới thiệu" description="Mama Sound Corner là góc của một người mẹ đọc sách tiếng Anh cùng con. Gặp Trang, mẹ của Fin, và xem tụi mình làm gì ở đây." image={ogPage('gioi-thieu')}>
+<section class="band hero"><div class="wrap split">
+  <div>
+    <h1>Chào mẹ, mình là Trang</h1>
+    <p class="lead">Mình là mẹ của Fin, em bé 2 tuổi, và là người làm ra Mama Sound Corner.</p>
+    <p class="lead">Góc này dành cho những người mẹ muốn đọc sách tiếng Anh cùng con mà còn ngại giọng của mình.</p>
+  </div>
+  {photo
+    ? <img class="me" src={photo} alt="Trang, người làm ra Mama Sound Corner" width="960" height="720" />
+    : <div class="fan" aria-hidden="true"><img src="/img/bia/lv-twinkle-twinkle-little-star.webp" alt="" width="720" height="507" /><img src="/img/bia/lf-the-shy-hog-pip.webp" alt="" width="720" height="507" /><img src="/img/bia/lf-benny-the-little-bunny-loves-mama.webp" alt="" width="720" height="507" /></div>}
+</div></section>
+
+<section class="band"><div class="doc">
+  <h2>Mình từng nhát lắm</h2>
+  <p>Bà ngoại Fin bảo từ xưa tới nay chưa thấy ai nhút nhát như mẹ Trang. Hồi cấp 2 đứng lên phát biểu mình còn ấp úng, run rẩy. Vậy mà rồi cũng một mình sang Ý học 2 năm, giờ thì đi dạy, có hôm đứng nói trước cả hội trường.</p>
+  <p>Vẫn nhát nha. Chỉ là vừa nhát vừa làm thôi.</p>
+  <p>Nên mẹ nào nói với mình "chị ngại đọc tiếng Anh lắm, sợ sai", mình hiểu liền. Mẹ không cần hết ngại rồi mới đọc cho con. Tối nay mở một cuốn thiệt ít chữ, ngồi xuống cạnh con, đọc một trang. Vậy là bắt đầu rồi.</p>
+  <p><a href="/blog/nhut-nhat-hay-dung-cam">Chuyện hai mẹ con cùng nhát, mình kể ở đây</a></p>
+
+  <h2>Đây không phải lớp tiếng Anh</h2>
+  <p>Ở đây không ai đứng lớp, cũng không ai chấm điểm mẹ. Con dưới 6 tuổi thì mẹ là người đọc chính. Con lớn, tự đọc được rồi thì đổi vai: con đọc, mẹ nghe và chỉnh. Kiểu nào thì mẹ cũng ngồi cạnh con.</p>
+  <p>Vì mẹ là người đọc nên món nào tụi mình làm ra cũng có phiên âm IPA cho phần của mẹ, có gợi ý mẹ làm gì, nói câu gì với con, và ghi sẵn tuổi với trình độ để mẹ khỏi đoán.</p>
+</div></section>
+
+<section class="band mid"><div class="wrap">
+  <h2>Ở đây có gì cho hai mẹ con</h2>
+  <div class="gs">{gocs.map(([h, t, d, img]) => <a href={h}><img src={img} alt="" width="960" height="720" loading="lazy" /><b>{t}</b><span>{d}</span></a>)}</div>
+  <p class="dm">Ngoài ra mỗi ngày tụi mình có một <a href="/dear-mama">lời nhắn cho mẹ</a>, vừa nghe vừa tập đọc theo, và thỉnh thoảng viết <a href="/blog">blog</a>.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Hơn 300 ba mẹ đã ghé góc này</h2>
+  <div class="fbs">{['04', '02', '03', '01'].map((n) => <div class="fb"><img src={`/img/feedback/fb-${n}.webp`} alt="Tin nhắn cảm nhận của ba mẹ" loading="lazy" width="640" height="480" /></div>)}</div>
+</div></section>
+
+<section class="band hero"><div class="wrap end">
+  <div><h2 style="margin-bottom:6px">Mẹ chưa biết bắt đầu từ đâu?</h2><p class="lead" style="margin:0">Nhắn tụi mình, kể con mấy tuổi và mẹ đang vướng chỗ nào nha.</p></div>
+  <div class="row"><a class="btn p" href={messenger('Chào Mama Sound Corner, mình muốn hỏi nên bắt đầu từ đâu ạ.')}>Nhắn tụi mình</a><a class="btn" href="/bat-dau">Tự xem gợi ý</a></div>
+</div></section>
+</Base>
+<style>
+  .split .lead{max-width:34em}
+  .me{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+  .fan{position:relative;aspect-ratio:16/10;max-width:600px;width:100%;margin:0 auto}
+  .fan img{position:absolute;width:62%;border-radius:10px;border:4px solid #fff;box-shadow:0 14px 28px -12px rgba(58,36,48,.45)}
+  .fan img:nth-child(1){left:0;top:2%;transform:rotate(-6deg)}
+  .fan img:nth-child(2){right:0;top:10%;transform:rotate(5deg)}
+  .fan img:nth-child(3){left:19%;bottom:0;transform:rotate(-1deg)}
+  .doc{max-width:720px;margin:0 auto;font-size:18px;line-height:1.75}
+  .doc p{margin:0 0 1em}.doc a,.dm a{color:var(--rose);font-weight:600}
+  .doc h2+p{margin-top:.2em}.doc p+h2{margin-top:1.5em}
+  .mid{background:var(--card);border-block:1px solid var(--line)}
+  .gs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:18px}
+  .gs a{display:flex;flex-direction:column;gap:4px;text-decoration:none}
+  .gs img{border-radius:12px;margin-bottom:8px;width:100%}
+  .gs b{font:600 21px/1.25 Lora,Georgia,serif}.gs a:hover b{text-decoration:underline;text-underline-offset:4px}
+  .gs span{color:var(--mute)}
+  .dm{margin:26px 0 0;font-size:17px}
+  .end{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+  @media(max-width:760px){.doc{font-size:17px}.gs{grid-template-columns:minmax(0,1fr);gap:18px}.gs a{display:grid;grid-template-columns:38% minmax(0,1fr);column-gap:14px;align-content:center}.gs img{grid-row:1/3;margin:0}.gs b{align-self:end;font-size:18px}.gs span{font-size:14px}}
+</style>
