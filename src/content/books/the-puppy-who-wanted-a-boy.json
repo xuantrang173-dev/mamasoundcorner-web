@@ -1,0 +1,142 @@
+{
+  "title": "The Puppy Who Wanted a Boy",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0165",
+  "series": "Reading Rainbow Book",
+  "images": [
+    "/img/library/ML-0165/1.webp",
+    "/img/library/ML-0165/2.webp",
+    "/img/library/ML-0165/3.webp",
+    "/img/library/ML-0165/4.webp",
+    "/img/library/ML-0165/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Giáng sinh",
+    "Thú cưng",
+    "Gia đình"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Jane Thayer"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Lisa McCue"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "William Morrow & Company, bản của Weekly Reader Children's Book Club"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh màu nước ấm áp"
+    }
+  ],
+  "aboutText": "Truyện Giáng sinh kinh điển được chương trình Reading Rainbow giới thiệu. Ý tưởng đảo ngược thú vị: không phải cậu bé muốn có chó con, mà là chú chó con muốn có một cậu bé! Tranh màu nước của Lisa McCue mềm mại, chú chó Petey đáng yêu vô cùng.",
+  "hook": "Giáng sinh sắp đến, chú chó nhỏ Petey chỉ ước một điều: có một cậu bé của riêng mình. Mẹ bảo năm nay không còn cậu bé nào cả. Thế là Petey tự mình lên đường đi tìm…",
+  "story": "Petey nói với mẹ rằng điều duy nhất chú muốn cho Giáng sinh là một cậu bé. Mẹ gợi ý thỏ trắng, chim hoàng yến hay cá cảnh, nhưng Petey chỉ muốn một cậu bé. Chú lặn lội đi tìm khắp nơi, gặp nhiều cậu bé nhưng ai cũng đã có chó rồi. Đến khi mệt lả trong tuyết, Petey tìm đến một ngôi nhà có rất nhiều cậu bé, và điều ước Giáng sinh của chú trở thành sự thật theo cách không ngờ.",
+  "gives": [
+    "Heartwarming story: Câu chuyện ấm áp về mong ước được yêu thương.",
+    "Christmas spirit: Không khí Giáng sinh nhẹ nhàng, hợp đọc mùa lễ.",
+    "Pet vocabulary: Học từ puppy, rabbit, canary, guppies.",
+    "Perspective taking: Nhìn thế giới qua mắt chú chó giúp bé hiểu cảm xúc người khác.",
+    "Reading Rainbow pick: Sách được chương trình đọc nổi tiếng của Mỹ giới thiệu."
+  ],
+  "keywords": [
+    {
+      "word": "puppy",
+      "ipa": "/ˈpʌp.i/",
+      "vi": "chó con"
+    },
+    {
+      "word": "boy",
+      "ipa": "/bɔɪ/",
+      "vi": "cậu bé"
+    },
+    {
+      "word": "Christmas",
+      "ipa": "/ˈkrɪs.məs/",
+      "vi": "Giáng sinh"
+    },
+    {
+      "word": "want",
+      "ipa": "/wɑːnt/",
+      "vi": "muốn"
+    },
+    {
+      "word": "mother",
+      "ipa": "/ˈmʌð.ɚ/",
+      "vi": "mẹ"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræb.ɪt/",
+      "vi": "con thỏ"
+    },
+    {
+      "word": "snow",
+      "ipa": "/snoʊ/",
+      "vi": "tuyết"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "nhà"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʌ/ trong “puppy” và “mother”: puppy /ˈpʌp.i/, mother /ˈmʌð.ɚ/. Mẹ hướng dẫn bé mở miệng vừa phải, thả lỏng lưỡi và môi, phát âm ngắn gọn giống “ă” trong tiếng Việt. Mẹ đọc chậm rồi đọc lại trong câu: “The puppy wants a boy.” /ðə ˈpʌp.i wɑːnts ə bɔɪ/ (Chú chó con muốn có một cậu bé.)",
+  "questions": [
+    {
+      "en": "What does Petey want for Christmas?",
+      "ipa": "/wʌt dʌz ˈpiː.t̬i wɑːnt fɔːr ˈkrɪs.məs/",
+      "vi": "Petey muốn gì cho Giáng sinh?"
+    },
+    {
+      "en": "What pets does his mother offer?",
+      "ipa": "/wʌt pets dʌz hɪz ˈmʌð.ɚ ˈɑː.fɚ/",
+      "vi": "Mẹ gợi ý cho Petey những con vật nào?"
+    },
+    {
+      "en": "Is it snowing?",
+      "ipa": "/ɪz ɪt ˈsnoʊ.ɪŋ/",
+      "vi": "Trời có đang có tuyết không?"
+    },
+    {
+      "en": "What do you want for Christmas?",
+      "ipa": "/wʌt duː juː wɑːnt fɔːr ˈkrɪs.məs/",
+      "vi": "Con muốn gì cho Giáng sinh?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm, dừng ở tranh thú cưng để bé gọi tên: rabbit, bird, fish, puppy."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ, đoán xem Petey sẽ tìm thấy cậu bé ở đâu trước khi lật trang cuối."
+    }
+  ],
+  "activities": [
+    "Viết hoặc vẽ điều ước Giáng sinh của bé bằng câu \"I want…\"",
+    "Chơi đóng vai: mẹ làm Petey hỏi \"Do you want a puppy?\", bé trả lời \"Yes, please!\"",
+    "Làm một tấm thiệp Giáng sinh có hình chú chó con."
+  ]
+}

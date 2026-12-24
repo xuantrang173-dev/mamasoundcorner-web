@@ -1,0 +1,137 @@
+{
+  "title": "Winnie the Pooh's Picnic",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "nhu-moi",
+  "conditionNote": "Sách còn như mới, bìa sạch, các trang phẳng đẹp, nội dung đầy đủ.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0162",
+  "series": "A Disney Rhyming Reader",
+  "images": [
+    "/img/library/ML-0162/1.webp",
+    "/img/library/ML-0162/2.webp",
+    "/img/library/ML-0162/3.webp",
+    "/img/library/ML-0162/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Dã ngoại",
+    "Tình bạn",
+    "Vui chơi"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "A Disney Rhyming Reader"
+    },
+    {
+      "label": "Phụ đề",
+      "value": "Fun with Playtime Words"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, văn vần ngắn, tranh Disney màu nước"
+    }
+  ],
+  "aboutText": "Sách đọc văn vần trong bộ A Disney Rhyming Reader, tập trung vào các từ chỉ hoạt động vui chơi. Mỗi trang chỉ bốn câu ngắn có vần, tranh Pooh và các bạn trong rừng Trăm Mẫu dịu dàng, rất hợp để bé tập đọc những câu tiếng Anh đầu tiên.",
+  "hook": "Trời xanh, nắng đẹp, một ngày hoàn hảo cho chuyến dã ngoại! Pooh rủ Piglet xách giỏ ra công viên. Ở đó có xích đu, cầu trượt, khung leo… và cả những người bạn đang chờ cùng chơi.",
+  "story": "Một sáng mùa hè, Pooh và Piglet chuẩn bị giỏ đồ ăn để đi picnic. Trên đường đến công viên, các bạn gặp Kanga, Roo và những người bạn khác. Pooh thử leo khung leo, Roo đu xích đu thật cao, mọi người cùng chơi đùa vui vẻ trước khi ngồi xuống thưởng thức bữa trưa ngoài trời.",
+  "gives": [
+    "Playtime words: Học từ swing, slide, climb, run, jump.",
+    "Rhyming text: Câu có vần giúp bé nhớ nhanh và thích đọc to.",
+    "Early reading: Mỗi trang ít chữ, hợp cho bé bắt đầu tự đọc.",
+    "Friendship: Thấy niềm vui khi cùng bạn bè vui chơi ngoài trời.",
+    "Familiar characters: Pooh và các bạn khiến bé gắn bó với sách."
+  ],
+  "keywords": [
+    {
+      "word": "picnic",
+      "ipa": "/ˈpɪk.nɪk/",
+      "vi": "dã ngoại"
+    },
+    {
+      "word": "park",
+      "ipa": "/pɑːrk/",
+      "vi": "công viên"
+    },
+    {
+      "word": "swing",
+      "ipa": "/swɪŋ/",
+      "vi": "xích đu"
+    },
+    {
+      "word": "slide",
+      "ipa": "/slaɪd/",
+      "vi": "cầu trượt"
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "vi": "leo trèo"
+    },
+    {
+      "word": "basket",
+      "ipa": "/ˈbæs.kɪt/",
+      "vi": "cái giỏ"
+    },
+    {
+      "word": "sky",
+      "ipa": "/skaɪ/",
+      "vi": "bầu trời"
+    },
+    {
+      "word": "high",
+      "ipa": "/haɪ/",
+      "vi": "cao"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪ/ trong “high” và “sky”: high /haɪ/, sky /skaɪ/. Mẹ hướng dẫn bé mở miệng nói “a” rồi trượt nhanh sang “i”, miệng từ mở rộng khép dần lại, đọc liền một hơi. Mẹ đọc chậm rồi đọc lại trong câu: “Roo swings up high in the sky.” /ruː swɪŋz ʌp haɪ ɪn ðə skaɪ/ (Roo đu thật cao lên trời.)",
+  "questions": [
+    {
+      "en": "Where do Pooh and Piglet go?",
+      "ipa": "/wer duː puː ænd ˈpɪɡ.lət ɡoʊ/",
+      "vi": "Pooh và Piglet đi đâu?"
+    },
+    {
+      "en": "What is in the basket?",
+      "ipa": "/wʌt ɪz ɪn ðə ˈbæs.kɪt/",
+      "vi": "Trong giỏ có gì?"
+    },
+    {
+      "en": "Who goes on the swing?",
+      "ipa": "/huː ɡoʊz ɑːn ðə swɪŋ/",
+      "vi": "Ai chơi xích đu?"
+    },
+    {
+      "en": "What do you like to play in the park?",
+      "ipa": "/wʌt duː juː laɪk tuː pleɪ ɪn ðə pɑːrk/",
+      "vi": "Con thích chơi gì ở công viên?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc theo nhịp vần, chỉ tranh xích đu, cầu trượt và làm động tác cho bé bắt chước."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc từng trang bốn câu và tìm các cặp từ có vần (sky, high)."
+    }
+  ],
+  "activities": [
+    "Tổ chức picnic nhỏ ở nhà, bé xếp đồ vào giỏ và gọi tên: \"apple, bread, juice\".",
+    "Ra sân chơi, mỗi trò chơi bé nói một câu: \"I can swing!\", \"I can climb!\"",
+    "Chơi tìm vần: mẹ nói \"sky\", bé tìm từ có vần như \"high\", \"fly\"."
+  ]
+}

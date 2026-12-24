@@ -1,0 +1,146 @@
+{
+  "title": "A Party for Pooh",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Trang lót đầu có chữ viết tay tên chủ cũ và hai miếng dán hình.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0167",
+  "series": "Winnie-the-Pooh",
+  "images": [
+    "/img/library/ML-0167/1.webp",
+    "/img/library/ML-0167/2.webp",
+    "/img/library/ML-0167/3.webp",
+    "/img/library/ML-0167/4.webp",
+    "/img/library/ML-0167/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Tình bạn",
+    "Bữa tiệc",
+    "Quà tặng"
+  ],
+  "about": [
+    {
+      "label": "Dựa theo truyện của",
+      "value": "A. A. Milne"
+    },
+    {
+      "label": "Tranh theo phong cách",
+      "value": "E. H. Shepard"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Methuen Children's Books (Egmont), 2000"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-416-19778-7"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng khổ nhỏ, câu ngắn, tranh màu phẳng"
+    }
+  ],
+  "aboutText": "Sách khổ nhỏ kể lại một câu chuyện quen thuộc trong bộ Winnie-the-Pooh gốc của A. A. Milne, với tranh theo phong cách cổ điển của E. H. Shepard. Câu văn ngắn, rõ ràng, tranh màu tươi, rất hợp cho bé lần đầu làm quen với Pooh bản gốc.",
+  "hook": "Christopher Robin sắp tổ chức một bữa tiệc thật đặc biệt, và người được vinh danh chính là Pooh! Cả khu rừng Trăm Mẫu háo hức kéo đến. Liệu Pooh sẽ nhận được món quà gì?",
+  "story": "Christopher Robin nhờ Cú báo cho tất cả mọi người biết ngày mai sẽ có tiệc dành cho Pooh. Các bạn trong rừng Trăm Mẫu, từ Eeyore, Piglet đến Kanga và Roo, đều đến dự. Tại bữa tiệc, Christopher Robin tặng Pooh một hộp bút đặc biệt. Pooh ôm món quà, vui vẻ cùng Piglet đi về nhà, cảm thấy mình là chú gấu may mắn nhất.",
+  "gives": [
+    "Celebration: Hiểu niềm vui khi được bạn bè quý mến và chúc mừng.",
+    "Party vocabulary: Học từ party, present, friends, cake.",
+    "Short sentences: Câu ngắn, dễ đọc, hợp cho bé mới tập đọc.",
+    "Classic Pooh: Làm quen với Pooh bản gốc của A. A. Milne.",
+    "Gratitude: Cảm nhận niềm vui khi nhận quà và nói lời cảm ơn."
+  ],
+  "keywords": [
+    {
+      "word": "party",
+      "ipa": "/ˈpɑːr.t̬i/",
+      "vi": "bữa tiệc"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "present",
+      "ipa": "/ˈprez.ənt/",
+      "vi": "món quà"
+    },
+    {
+      "word": "friends",
+      "ipa": "/frendz/",
+      "vi": "những người bạn"
+    },
+    {
+      "word": "tomorrow",
+      "ipa": "/təˈmɑːr.oʊ/",
+      "vi": "ngày mai"
+    },
+    {
+      "word": "pencil",
+      "ipa": "/ˈpen.səl/",
+      "vi": "bút chì"
+    },
+    {
+      "word": "lucky",
+      "ipa": "/ˈlʌk.i/",
+      "vi": "may mắn"
+    },
+    {
+      "word": "excited",
+      "ipa": "/ɪkˈsaɪ.t̬ɪd/",
+      "vi": "háo hức"
+    }
+  ],
+  "sound": "Tập trung vào âm /t/ bật nhẹ thành âm giống “đ” trong “party” và “little”: party /ˈpɑːr.t̬i/, little /ˈlɪt̬.əl/. Trong tiếng Anh Mỹ, khi “t” nằm giữa hai nguyên âm, mẹ hướng dẫn bé chạm nhẹ đầu lưỡi lên lợi trên rồi bật thật nhanh, nghe gần giống “pa-đi”. Mẹ đọc chậm rồi đọc lại trong câu: “It's a party for Pooh!” /ɪts ə ˈpɑːr.t̬i fɔːr puː/ (Đây là bữa tiệc dành cho Pooh!)",
+  "questions": [
+    {
+      "en": "Who is the party for?",
+      "ipa": "/huː ɪz ðə ˈpɑːr.t̬i fɔːr/",
+      "vi": "Bữa tiệc dành cho ai?"
+    },
+    {
+      "en": "Who tells everyone about the party?",
+      "ipa": "/huː telz ˈev.ri.wʌn əˈbaʊt ðə ˈpɑːr.t̬i/",
+      "vi": "Ai báo cho mọi người về bữa tiệc?"
+    },
+    {
+      "en": "What present does Pooh get?",
+      "ipa": "/wʌt ˈprez.ənt dʌz puː ɡet/",
+      "vi": "Pooh nhận được món quà gì?"
+    },
+    {
+      "en": "Who would you invite to your party?",
+      "ipa": "/huː wʊd juː ɪnˈvaɪt tuː jɔːr ˈpɑːr.t̬i/",
+      "vi": "Con sẽ mời ai đến bữa tiệc của con?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm, chỉ từng nhân vật và để bé gọi tên: Pooh, Piglet, Eeyore, Owl."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc các câu ngắn, rồi kể lại bữa tiệc theo thứ tự đầu, giữa, cuối."
+    }
+  ],
+  "activities": [
+    "Tổ chức tiệc nhỏ cho thú bông, bé tập nói \"Welcome to the party!\"",
+    "Làm thiệp mời và viết \"Please come to my party!\"",
+    "Gói một món quà nhỏ tặng người thân và tập nói \"This is for you!\""
+  ]
+}

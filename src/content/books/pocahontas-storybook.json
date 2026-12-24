@@ -1,0 +1,138 @@
+{
+  "title": "Pocahontas Storybook",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0160",
+  "series": "",
+  "images": [
+    "/img/library/ML-0160/1.webp",
+    "/img/library/ML-0160/2.webp",
+    "/img/library/ML-0160/3.webp",
+    "/img/library/ML-0160/4.webp",
+    "/img/library/ML-0160/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Lịch sử",
+    "Lòng dũng cảm",
+    "Tình bạn"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Landoll's, Ashland, Ohio, 1995"
+    },
+    {
+      "label": "ISBN",
+      "value": "1-56987-265-1"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh màu toàn trang, mỗi trang tranh đi kèm một trang chữ"
+    }
+  ],
+  "aboutText": "Đây là bản kể của nhà Landoll's về câu chuyện có thật của cô gái người bản địa Pocahontas, không phải sách Disney. Chữ in to, mỗi trang một đoạn văn ngắn, tranh vẽ rực rỡ. Sách hợp để mẹ đọc kể chuyện hoặc để bé lớn tập đọc đoạn văn.",
+  "hook": "Pocahontas là cô con gái nhỏ được tù trưởng Powhatan yêu thương nhất. Khi những người lạ từ bên kia đại dương đến, cô bé đã dũng cảm đứng ra bảo vệ thuyền trưởng John Smith và mở đường cho hai bên sống hoà bình.",
+  "story": "Pocahontas lớn lên giữa rừng xanh, yêu thiên nhiên và tò mò về những người định cư mới đến. Khi thuyền trưởng John Smith bị bắt, cô bé chạy đến xin cha tha cho anh. Cảm động trước lòng tốt của con gái, tù trưởng Powhatan đồng ý. Về sau Pocahontas kết hôn với John Rolfe, theo chồng sang nước Anh, được gọi là \"Lady Rebecca\" và được mọi người quý mến.",
+  "gives": [
+    "Kindness and courage: Thấy một cô bé dám đứng ra bảo vệ người khác.",
+    "Nature vocabulary: Học từ river, forest, ship, village.",
+    "Story listening: Đoạn văn ngắn giúp bé quen nghe một câu chuyện dài hơn.",
+    "Different cultures: Làm quen với cuộc sống của người bản địa châu Mỹ.",
+    "Peace and friendship: Hiểu rằng hai bên khác biệt vẫn có thể sống hoà thuận."
+  ],
+  "keywords": [
+    {
+      "word": "father",
+      "ipa": "/ˈfɑː.ðɚ/",
+      "vi": "cha"
+    },
+    {
+      "word": "daughter",
+      "ipa": "/ˈdɑː.t̬ɚ/",
+      "vi": "con gái"
+    },
+    {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "vi": "con tàu"
+    },
+    {
+      "word": "forest",
+      "ipa": "/ˈfɔːr.ɪst/",
+      "vi": "khu rừng"
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "vi": "dũng cảm"
+    },
+    {
+      "word": "peace",
+      "ipa": "/piːs/",
+      "vi": "hoà bình"
+    },
+    {
+      "word": "village",
+      "ipa": "/ˈvɪl.ɪdʒ/",
+      "vi": "ngôi làng"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    }
+  ],
+  "sound": "Tập trung vào âm /ð/ trong “father” và “the”: father /ˈfɑː.ðɚ/, the /ðə/. Mẹ hướng dẫn bé đặt nhẹ đầu lưỡi giữa hai hàm răng rồi thổi hơi ra và rung cổ họng, không đọc thành “d” hay “z”. Mẹ đọc chậm rồi đọc lại trong câu: “She loves her father.” /ʃiː lʌvz hɝː ˈfɑː.ðɚ/ (Cô bé rất yêu cha mình.)",
+  "questions": [
+    {
+      "en": "Who is Pocahontas's father?",
+      "ipa": "/huː ɪz ˌpoʊ.kəˈhɑːn.təs ˈfɑː.ðɚ/",
+      "vi": "Cha của Pocahontas là ai?"
+    },
+    {
+      "en": "Who came on the big ships?",
+      "ipa": "/huː keɪm ɑːn ðə bɪɡ ʃɪps/",
+      "vi": "Ai đã đến trên những con tàu lớn?"
+    },
+    {
+      "en": "How did Pocahontas help John Smith?",
+      "ipa": "/haʊ dɪd ˌpoʊ.kəˈhɑːn.təs help dʒɑːn smɪθ/",
+      "vi": "Pocahontas đã giúp John Smith thế nào?"
+    },
+    {
+      "en": "Is Pocahontas brave?",
+      "ipa": "/ɪz ˌpoʊ.kəˈhɑːn.təs breɪv/",
+      "vi": "Pocahontas có dũng cảm không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể tóm tắt bằng lời mình theo từng tranh, nhấn các từ ship, forest, father."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ mỗi người một đoạn, sau đó kể lại câu chuyện theo thứ tự."
+    }
+  ],
+  "activities": [
+    "Vẽ con tàu lớn đến từ biển và ngôi làng trong rừng, ghi tên ship, village, forest.",
+    "Đóng vai: một người là Pocahontas, một người là tù trưởng, tập câu \"Please, father!\"",
+    "Hỏi bé \"How can we be kind to a new friend?\" và cùng nghĩ 3 cách bằng tiếng Anh."
+  ]
+}

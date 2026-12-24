@@ -1,0 +1,146 @@
+{
+  "title": "I Know an Old Lady Who Swallowed a Fly",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách đã qua sử dụng, các trang đầy đủ. Bìa trước có vết gấp, bìa sau có nếp nhăn, gáy và các góc sờn.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0168",
+  "series": "",
+  "images": [
+    "/img/library/ML-0168/1.webp",
+    "/img/library/ML-0168/2.webp",
+    "/img/library/ML-0168/3.webp",
+    "/img/library/ML-0168/4.webp",
+    "/img/library/ML-0168/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Đồng dao",
+    "Động vật",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Mary Ann Hoberman"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Nadine Bernard Westcott"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Scholastic, 2003"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-439-57330-0"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng khổ ngang, tranh màu vui nhộn"
+    }
+  ],
+  "aboutText": "Bài đồng dao dân gian nổi tiếng của Mỹ về bà cụ nuốt con ruồi, được Mary Ann Hoberman viết lại và Nadine Bernard Westcott minh hoạ. Tranh hài hước, nhất là phản ứng của chó và mèo nhà bà cụ. Kết của bản này nhẹ nhàng, vui vẻ và không đáng sợ.",
+  "hook": "Có một bà cụ lỡ nuốt phải một con ruồi! Để bắt con ruồi, bà nuốt luôn con nhện. Để bắt con nhện, bà lại nuốt con chim… Cứ thế, bụng bà ngày càng to ra. Không biết rồi bà sẽ ra sao đây?",
+  "story": "Bà cụ nuốt phải một con ruồi khi đang uống trà. Để bắt ruồi, bà nuốt con nhện cứ ngọ nguậy trong bụng. Rồi bà lần lượt nuốt chim, mèo, chó, dê, bò, mỗi con để bắt con trước đó. Mỗi trang lại đọc lại cả chuỗi con vật từ đầu. Trang cuối, bà nằm lăn ra cỏ với cái bụng căng tròn: \"She's full, of course!\" (Dĩ nhiên là bà no căng rồi!)",
+  "gives": [
+    "Cumulative rhyme: Câu lặp lại cộng dồn giúp bé đoán trước và đọc theo.",
+    "Animal vocabulary: Học tên fly, spider, bird, cat, dog, goat, cow.",
+    "Sing-along: Có thể hát theo giai điệu bài đồng dao quen thuộc.",
+    "Memory skills: Nhớ thứ tự các con vật giúp bé rèn trí nhớ.",
+    "Funny pictures: Tranh hài hước khiến bé cười và muốn đọc lại nhiều lần."
+  ],
+  "keywords": [
+    {
+      "word": "old lady",
+      "ipa": "/oʊld ˈleɪ.di/",
+      "vi": "bà cụ"
+    },
+    {
+      "word": "swallow",
+      "ipa": "/ˈswɑː.loʊ/",
+      "vi": "nuốt"
+    },
+    {
+      "word": "fly",
+      "ipa": "/flaɪ/",
+      "vi": "con ruồi"
+    },
+    {
+      "word": "spider",
+      "ipa": "/ˈspaɪ.dɚ/",
+      "vi": "con nhện"
+    },
+    {
+      "word": "bird",
+      "ipa": "/bɝːd/",
+      "vi": "con chim"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "vi": "con mèo"
+    },
+    {
+      "word": "goat",
+      "ipa": "/ɡoʊt/",
+      "vi": "con dê"
+    },
+    {
+      "word": "full",
+      "ipa": "/fʊl/",
+      "vi": "no căng"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “old” và “goat”: old /oʊld/, goat /ɡoʊt/. Mẹ hướng dẫn bé bắt đầu bằng âm “ô” rồi chu môi tròn dần lại thành “u”, đọc liền thành “âu” nhẹ, không đọc cụt thành “ô”. Mẹ đọc chậm rồi đọc lại trong câu: “I know an old lady.” /aɪ noʊ ən oʊld ˈleɪ.di/ (Tôi biết một bà cụ.)",
+  "questions": [
+    {
+      "en": "What did the old lady swallow first?",
+      "ipa": "/wʌt dɪd ði oʊld ˈleɪ.di ˈswɑː.loʊ fɝːst/",
+      "vi": "Đầu tiên bà cụ nuốt con gì?"
+    },
+    {
+      "en": "Why did she swallow the spider?",
+      "ipa": "/waɪ dɪd ʃiː ˈswɑː.loʊ ðə ˈspaɪ.dɚ/",
+      "vi": "Vì sao bà nuốt con nhện?"
+    },
+    {
+      "en": "What comes after the cat?",
+      "ipa": "/wʌt kʌmz ˈæf.tɚ ðə kæt/",
+      "vi": "Sau con mèo là con gì?"
+    },
+    {
+      "en": "Is she full at the end?",
+      "ipa": "/ɪz ʃiː fʊl æt ði end/",
+      "vi": "Cuối truyện bà có no căng không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ đọc hoặc hát chậm, chỉ từng con vật và giả tiếng kêu cho bé nghe."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé đọc theo phần lặp lại, đoán trước con vật tiếp theo trước khi mẹ lật trang."
+    }
+  ],
+  "activities": [
+    "Hát bài \"I Know an Old Lady Who Swallowed a Fly\" cùng bé và làm động tác cho từng con vật.",
+    "Cắt hình các con vật, bé lần lượt \"cho bà cụ ăn\" vào một chiếc túi giấy vẽ mặt bà.",
+    "Chơi nhớ thứ tự: mẹ nói 3 con vật, bé nhắc lại đúng thứ tự bằng tiếng Anh."
+  ]
+}

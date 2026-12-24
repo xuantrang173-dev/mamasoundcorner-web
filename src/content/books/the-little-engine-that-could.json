@@ -1,0 +1,146 @@
+{
+  "title": "The Little Engine That Could",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0164",
+  "series": "The Complete, Original Edition",
+  "images": [
+    "/img/library/ML-0164/1.webp",
+    "/img/library/ML-0164/2.webp",
+    "/img/library/ML-0164/3.webp",
+    "/img/library/ML-0164/4.webp",
+    "/img/library/ML-0164/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Tàu hoả",
+    "Kiên trì",
+    "Giúp đỡ"
+  ],
+  "about": [
+    {
+      "label": "Kể lại",
+      "value": "Watty Piper"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "George & Doris Hauman"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Platt & Munk (Grosset & Dunlap)"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-448-40520-2"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng khổ ngang, bản đầy đủ nguyên gốc, tranh cổ điển"
+    }
+  ],
+  "aboutText": "Bản đầy đủ nguyên gốc của một trong những sách thiếu nhi kinh điển nhất nước Mỹ, với tranh minh hoạ cổ điển của George và Doris Hauman. Cuốn này khác với bản bồi cứng ABC Time đang có trên web. Câu chuyện ngắn, có câu lặp lại nổi tiếng, rất hợp để mẹ đọc to.",
+  "hook": "Đoàn tàu chở đầy đồ chơi và quà ngon cho các bạn nhỏ bên kia núi bỗng hỏng máy. Những đầu máy to lớn đều lắc đầu từ chối giúp. Chỉ có một đầu máy xanh nhỏ bé dám thử: \"I think I can, I think I can!\"",
+  "story": "Một đoàn tàu nhỏ vui vẻ chở búp bê, đồ chơi, trái cây và sữa cho các bạn nhỏ ở bên kia núi thì bỗng dừng lại vì hỏng máy. Đồ chơi lần lượt nhờ các đầu máy đi ngang qua giúp đỡ, nhưng đầu máy sáng bóng, đầu máy to khoẻ và đầu máy già đều từ chối. Cuối cùng, đầu máy xanh nhỏ bé đồng ý thử. Vừa leo dốc vừa tự nhủ \"I think I can\", nó đã kéo được đoàn tàu qua núi.",
+  "gives": [
+    "Never give up: Bài học kinh điển về sự kiên trì và tin vào bản thân.",
+    "Helping others: Hiểu giá trị của việc sẵn lòng giúp người khác.",
+    "Repetitive phrase: Câu \"I think I can\" lặp lại giúp bé đọc theo dễ dàng.",
+    "Train vocabulary: Học từ train, engine, track, mountain, toys.",
+    "Classic picture book: Tranh cổ điển, sách được nhiều thế hệ trẻ em yêu thích."
+  ],
+  "keywords": [
+    {
+      "word": "train",
+      "ipa": "/treɪn/",
+      "vi": "đoàn tàu"
+    },
+    {
+      "word": "engine",
+      "ipa": "/ˈen.dʒɪn/",
+      "vi": "đầu máy"
+    },
+    {
+      "word": "mountain",
+      "ipa": "/ˈmaʊn.tən/",
+      "vi": "ngọn núi"
+    },
+    {
+      "word": "track",
+      "ipa": "/træk/",
+      "vi": "đường ray"
+    },
+    {
+      "word": "toys",
+      "ipa": "/tɔɪz/",
+      "vi": "đồ chơi"
+    },
+    {
+      "word": "little",
+      "ipa": "/ˈlɪt̬.əl/",
+      "vi": "nhỏ bé"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    },
+    {
+      "word": "think",
+      "ipa": "/θɪŋk/",
+      "vi": "nghĩ"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “think” và “thank”: think /θɪŋk/, thank /θæŋk/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi nhẹ ra, không rung cổ họng, tránh đọc thành “t” hay “s”. Mẹ đọc chậm rồi đọc lại câu nổi tiếng: “I think I can.” /aɪ θɪŋk aɪ kæn/ (Mình nghĩ là mình làm được.)",
+  "questions": [
+    {
+      "en": "What is on the train?",
+      "ipa": "/wʌt ɪz ɑːn ðə treɪn/",
+      "vi": "Trên tàu có những gì?"
+    },
+    {
+      "en": "Who helps the train?",
+      "ipa": "/huː helps ðə treɪn/",
+      "vi": "Ai giúp đoàn tàu?"
+    },
+    {
+      "en": "What does the little engine say?",
+      "ipa": "/wʌt dʌz ðə ˈlɪt̬.əl ˈen.dʒɪn seɪ/",
+      "vi": "Đầu máy nhỏ nói gì?"
+    },
+    {
+      "en": "What can you do if you try?",
+      "ipa": "/wʌt kæn juː duː ɪf juː traɪ/",
+      "vi": "Nếu cố gắng, con làm được điều gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc to, đến câu \"I think I can\" thì dừng để bé nói theo, nhanh dần như tiếng tàu chạy."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc cùng mẹ, rồi kể về một việc khó con đã cố gắng làm được."
+    }
+  ],
+  "activities": [
+    "Xếp ghế thành đoàn tàu, cả nhà vừa đi vừa hô \"I think I can, I think I can!\"",
+    "Vẽ đầu máy xanh nhỏ và viết câu \"I think I can\" bên dưới.",
+    "Mỗi tối kể một việc con đã cố gắng: \"Today I can…\""
+  ]
+}

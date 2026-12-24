@@ -1,0 +1,138 @@
+{
+  "title": "Wuzzles: Moosel's Special Gift",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0161",
+  "series": "Wuzzles Collector Series, Book #2",
+  "images": [
+    "/img/library/ML-0161/1.webp",
+    "/img/library/ML-0161/2.webp",
+    "/img/library/ML-0161/3.webp",
+    "/img/library/ML-0161/4.webp",
+    "/img/library/ML-0161/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Sinh nhật",
+    "Tình bạn",
+    "Quà tặng"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Wuzzles Collector Series, Book #2"
+    },
+    {
+      "label": "Nhân vật",
+      "value": "The Wuzzles của Disney (phim hoạt hình năm 1985)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng khổ lớn, tranh màu toàn trang, bìa lót in bản đồ đảo Wuz"
+    }
+  ],
+  "aboutText": "Sách truyện cổ điển thập niên 1980 về thế giới Wuzzles của Disney, nơi mỗi con vật là sự kết hợp của hai loài. Tranh vẽ tay màu tươi, bìa lót in bản đồ đảo Wuz rất chi tiết để bé tha hồ tìm kiếm. Đây là cuốn sách vừa để đọc vừa để sưu tầm.",
+  "hook": "Sinh nhật Eleroo sắp đến, và Moosel muốn tặng bạn một món quà thật đặc biệt. Nhưng Moosel không có đủ tiền! Liệu chú nai-chuột nhỏ bé có tìm được cách để có món quà ấy kịp ngày sinh nhật?",
+  "story": "Moosel, chú nai lai chuột nhút nhát, đi khắp các cửa hàng trên đảo Wuz để tìm quà sinh nhật cho Eleroo, nhưng món chú thích lại quá đắt. Không nản lòng, Moosel đi từ nhà này sang nhà khác, sửa đồ giúp các bạn để dành dụm tiền. Cuối cùng, nhờ chăm chỉ và tấm lòng chân thành, Moosel đã có món quà đặc biệt dành cho người bạn thân.",
+  "gives": [
+    "Hard work: Hiểu rằng muốn có điều mình mong thì cần chăm chỉ cố gắng.",
+    "Friendship: Cảm nhận niềm vui khi chuẩn bị quà cho bạn.",
+    "Birthday vocabulary: Học từ birthday, gift, cake, money, shop.",
+    "Detailed pictures: Bản đồ đảo Wuz giúp bé luyện quan sát và tìm đồ vật.",
+    "Creative thinking: Các con vật lai kỳ lạ khơi gợi trí tưởng tượng."
+  ],
+  "keywords": [
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "vi": "món quà"
+    },
+    {
+      "word": "birthday",
+      "ipa": "/ˈbɝːθ.deɪ/",
+      "vi": "sinh nhật"
+    },
+    {
+      "word": "money",
+      "ipa": "/ˈmʌn.i/",
+      "vi": "tiền"
+    },
+    {
+      "word": "shop",
+      "ipa": "/ʃɑːp/",
+      "vi": "cửa hàng"
+    },
+    {
+      "word": "work",
+      "ipa": "/wɝːk/",
+      "vi": "làm việc"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "vi": "bánh ngọt"
+    },
+    {
+      "word": "special",
+      "ipa": "/ˈspeʃ.əl/",
+      "vi": "đặc biệt"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “birthday” và “thank”: birthday /ˈbɝːθ.deɪ/, thank /θæŋk/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi nhẹ ra, không rung cổ họng, tránh đọc thành “t” hay “s”. Mẹ đọc chậm rồi đọc lại trong câu: “Happy birthday, Eleroo!” /ˈhæp.i ˈbɝːθ.deɪ ˈel.ə.ruː/ (Chúc mừng sinh nhật, Eleroo!)",
+  "questions": [
+    {
+      "en": "Whose birthday is it?",
+      "ipa": "/huːz ˈbɝːθ.deɪ ɪz ɪt/",
+      "vi": "Sinh nhật của ai vậy?"
+    },
+    {
+      "en": "What does Moosel want to buy?",
+      "ipa": "/wʌt dʌz ˈmuː.səl wɑːnt tuː baɪ/",
+      "vi": "Moosel muốn mua gì?"
+    },
+    {
+      "en": "How does Moosel get money?",
+      "ipa": "/haʊ dʌz ˈmuː.səl ɡet ˈmʌn.i/",
+      "vi": "Moosel kiếm tiền bằng cách nào?"
+    },
+    {
+      "en": "What gift would you give a friend?",
+      "ipa": "/wʌt ɡɪft wʊd juː ɡɪv ə frend/",
+      "vi": "Con sẽ tặng bạn món quà gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ kể ngắn theo tranh, chỉ từng con vật lai và hỏi \"Is it a moose or a mouse?\""
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc từng đoạn ngắn cùng mẹ rồi tìm các địa điểm trên bản đồ đảo Wuz."
+    }
+  ],
+  "activities": [
+    "Tự làm một tấm thiệp sinh nhật và viết \"Happy birthday!\" tặng người thân.",
+    "Chơi ghép con vật: mẹ nói hai con vật, bé nghĩ tên con vật lai (moose + mouse = Moosel).",
+    "Chơi bán hàng: bé làm chủ shop, tập hỏi \"How much is it?\""
+  ]
+}
