@@ -19,14 +19,30 @@ const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).m
   k: b.sku, s: b.slug, t: b.title, img: b.images[0], p: b.price!, age: b.ages, need: b.needs, lv: b.kidLevels,
   tp: b.topics.map(fold), tpd: b.topics.map((t) => t.toLowerCase()),
 }));
+// Bìa các cuốn nổi tiếng trên banner, đã cắt sẵn ở public/img/library/banner/<slug>.webp (cao 400px): [slug, rộng].
+// Hiện 6 cuốn đầu còn hàng; cuốn nào bán rồi thì cuốn dự bị phía sau tự lên thay.
+const FAMOUS: [string, number][] = [
+  ['goodnight-moon', 479], ['click-clack-moo-cows-that-type', 329], ['guess-how-much-i-love-you', 458],
+  ['if-you-take-a-mouse-to-school', 364], ['the-little-engine-that-could', 458], ['gorilla-anthony-browne', 498],
+  ['not-now-bernard', 309], ['peppa-is-kind', 411], ['magic-school-bus-gets-so-cold', 286],
+];
+const covers = FAMOUS.flatMap(([slug, w]) => {
+  const b = books.find((x) => x.slug === slug && x.stock === 'con');
+  return b ? [{ slug, w, title: b.title }] : [];
+}).slice(0, 6);
 ---
 <Base title="Kho sách ngoại văn" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
-<section class="band hero"><div class="wrap">
+<section class="band hero"><div class="wrap lib-hero">
+  <div>
   <span class="tag s">Mama's Library · sách ngoại văn tuyển chọn</span>
   <h1 style="margin-top:10px">Kho sách ngoại văn</h1>
   <p class="lead">Mỗi cuốn ở đây đều do Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Mẹ có thể tự tìm sách ở bên dưới, hoặc cho Mama biết tuổi và sở thích của con để Mama chọn giúp.</p>
   <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ Mama chọn sách</button></div>
   <p class="mute small" style="margin:14px 0 0">Sách mới lên kệ vào 20h tối thứ 6 hằng tuần.</p>
+  </div>
+  {covers.length > 0 && <div class="lib-covers">
+    {covers.map((c) => <a href={`/library/${c.slug}`} style={`--r:${c.w / 400}`}><img src={`/img/library/banner/${c.slug}.webp`} width={c.w} height="400" alt={`Bìa sách ${c.title}`} /></a>)}
+  </div>}
 </div></section>
 
 <MamaPick books={pickable} />
@@ -37,3 +53,17 @@ const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).m
   <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào phù hợp. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick" data-open-pick>nhờ Mama chọn giúp</a>.'} />
 </div></section>
 </Base>
+<style>
+  .lib-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+  .lib-covers{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 20px}
+  .lib-covers a{height:min(11.6vw,176px);aspect-ratio:var(--r);border-radius:3px 6px 6px 3px;overflow:hidden;box-shadow:0 12px 20px -10px rgba(58,36,48,.55),0 2px 5px rgba(58,36,48,.2);transform:rotate(-2deg);transition:transform .2s}
+  .lib-covers a:nth-child(even){transform:rotate(1.5deg)}
+  .lib-covers a:nth-child(3n){transform:rotate(2.5deg)}
+  .lib-covers a:hover,.lib-covers a:focus-visible{transform:translateY(-4px)}
+  .lib-covers img{width:100%;height:100%;object-fit:cover}
+  @media(max-width:860px){
+    .lib-hero{grid-template-columns:minmax(0,1fr)}
+    .lib-covers{gap:12px;max-width:560px;margin:0 auto}
+    .lib-covers a{height:clamp(78px,23vw,150px)}
+  }
+</style>
