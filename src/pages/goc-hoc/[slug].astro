@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { ogPage } from '../../data/og';
 import Cover from '../../components/Cover.astro';
 import OfferDetails from '../../components/OfferDetails.astro';
 import AddToCart from '../../components/AddToCart.astro';
@@ -11,7 +12,7 @@ const isOffer = p.slug === 'combo-dong-hanh-thang-12' && !!p.oldPrice;
 const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: p.short, brand: 'Mama Sound Corner', ...(p.images ? { image: p.images.map((x) => new URL(x, Astro.site).href) } : {}),
   ...(fromPrice(p) ? { offers: { '@type': 'Offer', price: fromPrice(p), priceCurrency: 'VND', availability: 'https://schema.org/InStock' } } : {}) };
 ---
-<Base title={p.title} description={`${p.short} ${p.fit}`}>
+<Base title={p.title} image={ogPage(p.slug)} description={`${p.short} ${p.fit}`}>
 <section class="band"><div class="wrap">
   <div class="crumb">{['little-feelings', 'little-voice', 'worksheet-84-trang'].includes(p.slug) ? <a href="/luyen-tap">← Tài liệu thực hành</a> : <a href="/">← Trang chủ</a>}</div>
   <div class="detail">

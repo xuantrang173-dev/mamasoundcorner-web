@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { ogDearMama } from '../data/og';
 import data from '../data/dear-mama.json';
 // Mỗi tập: video lời nhắn (youtube hoặc video), các câu EN/IPA/VI; sample = mã YouTube của video đọc mẫu (không bắt buộc).
 type Ep = { date: string; slug: string; title: string; outro?: string; youtube?: string; video?: string; poster?: string; sample?: string; lines: { en: string; ipa?: string; vi: string }[] };
@@ -9,7 +10,7 @@ const id = (e: Ep) => `${e.date}-${e.slug}`;
 const thumb = (e: Ep) => e.poster ?? (e.youtube ? `https://i.ytimg.com/vi/${e.youtube}/hqdefault.jpg` : '');
 const PAGE = 8;
 ---
-<Base title="Lời nhắn cho mẹ" description="Dear Mama là chuyên mục để mẹ luyện phát âm tiếng Anh mỗi ngày qua một lời nhắn ngắn, kèm phiên âm IPA và bản dịch, đồng thời nhận những thông điệp nhẹ nhàng cho hành trình làm mẹ.">
+<Base title="Lời nhắn cho mẹ" image={ogDearMama} description="Dear Mama là chuyên mục để mẹ luyện phát âm tiếng Anh mỗi ngày qua một lời nhắn ngắn, kèm phiên âm IPA và bản dịch, đồng thời nhận những thông điệp nhẹ nhàng cho hành trình làm mẹ.">
 <section class="band hero dm-hero"><div class="wrap">
   <span class="tag s">Dear Mama</span>
   <h1 style="margin-top:10px">Lời nhắn cho mẹ</h1>
