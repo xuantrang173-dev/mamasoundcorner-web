@@ -1,0 +1,145 @@
+{
+  "title": "Coconut's Week",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước còn nhãn giá của cửa hàng cũ và một vết trầy nhỏ, mép bìa hơi sờn.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0184",
+  "series": "Toddlers' First Stories",
+  "images": [
+    "/img/library/ML-0184/1.webp",
+    "/img/library/ML-0184/2.webp",
+    "/img/library/ML-0184/3.webp",
+    "/img/library/ML-0184/4.webp",
+    "/img/library/ML-0184/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Các ngày trong tuần",
+    "Mặt trăng",
+    "Tưởng tượng"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Sue Inman"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Brimax Books, 1997"
+    },
+    {
+      "label": "ISBN",
+      "value": "1-85854-524-2"
+    },
+    {
+      "label": "Lứa tuổi in trên sách",
+      "value": "1–3 tuổi"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, câu ngắn, tranh màu vui nhộn"
+    }
+  ],
+  "aboutText": "Sách bồi cứng trong bộ Toddlers' First Stories của Brimax, giúp bé nhỏ làm quen với các ngày trong tuần qua chuyến phiêu lưu lên mặt trăng của chú chuột Coconut. Mỗi trang một câu ngắn bắt đầu bằng tên một ngày, tranh to rõ, trang dày chắc tay.",
+  "hook": "Thứ Hai, chú chuột Coconut nhìn lên mặt trăng và tự hỏi: mặt trăng có phải làm bằng phô mai không nhỉ? Thế là Coconut quyết định tự tìm câu trả lời!",
+  "story": "Thứ Hai, Coconut ngắm trăng qua kính viễn vọng và thắc mắc mặt trăng có phải làm bằng phô mai. Thứ Ba, chú tự đóng một tên lửa từ thùng gỗ, chai lọ và cuộn len. Những ngày sau đó, Coconut bay vào không gian và đến thứ Năm thì đáp xuống mặt trăng. Cứ thế mỗi ngày một việc, cho đến hết tuần.",
+  "gives": [
+    "Days of the week: Học tên bảy ngày theo thứ tự qua câu chuyện.",
+    "Simple sentences: Mỗi trang một câu ngắn, dễ nhắc lại.",
+    "Imagination: Câu hỏi “mặt trăng làm bằng phô mai?” kích thích trí tò mò.",
+    "Early concepts: Làm quen khái niệm thời gian, trước và sau.",
+    "Sturdy pages: Trang bồi cứng an toàn cho bé nhỏ tự lật."
+  ],
+  "keywords": [
+    {
+      "word": "Monday",
+      "ipa": "/ˈmʌn.deɪ/",
+      "vi": "thứ Hai"
+    },
+    {
+      "word": "Tuesday",
+      "ipa": "/ˈtuːz.deɪ/",
+      "vi": "thứ Ba"
+    },
+    {
+      "word": "Thursday",
+      "ipa": "/ˈθɝːz.deɪ/",
+      "vi": "thứ Năm"
+    },
+    {
+      "word": "moon",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    },
+    {
+      "word": "cheese",
+      "ipa": "/tʃiːz/",
+      "vi": "phô mai"
+    },
+    {
+      "word": "rocket",
+      "ipa": "/ˈrɑː.kɪt/",
+      "vi": "tên lửa"
+    },
+    {
+      "word": "mouse",
+      "ipa": "/maʊs/",
+      "vi": "con chuột"
+    },
+    {
+      "word": "week",
+      "ipa": "/wiːk/",
+      "vi": "tuần"
+    }
+  ],
+  "sound": "Tập trung vào âm /uː/ trong “moon” và “Tuesday”: moon /muːn/, Tuesday /ˈtuːz.deɪ/. Mẹ hướng dẫn bé chu tròn môi như thổi sáo và kéo dài âm “u”. Mẹ đọc chậm rồi đọc lại trong câu: “On Thursday he landed on the moon.” /ɑːn ˈθɝːz.deɪ hiː ˈlæn.dɪd ɑːn ðə muːn/ (Thứ Năm, chú đáp xuống mặt trăng.)",
+  "questions": [
+    {
+      "en": "What did Coconut wonder about the moon?",
+      "ipa": "/wʌt dɪd ˈkoʊ.kə.nʌt ˈwʌn.dɚ əˈbaʊt ðə muːn/",
+      "vi": "Coconut thắc mắc gì về mặt trăng?"
+    },
+    {
+      "en": "What did he build on Tuesday?",
+      "ipa": "/wʌt dɪd hiː bɪld ɑːn ˈtuːz.deɪ/",
+      "vi": "Thứ Ba chú đã đóng gì?"
+    },
+    {
+      "en": "When did he land on the moon?",
+      "ipa": "/wen dɪd hiː lænd ɑːn ðə muːn/",
+      "vi": "Khi nào chú đáp xuống mặt trăng?"
+    },
+    {
+      "en": "What day is it today?",
+      "ipa": "/wʌt deɪ ɪz ɪt təˈdeɪ/",
+      "vi": "Hôm nay là thứ mấy?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ chú chuột, mặt trăng, tên lửa và gọi tên cho bé nghe."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé đọc theo tên các ngày, rồi kể mỗi ngày Coconut làm gì."
+    }
+  ],
+  "activities": [
+    "Làm tên lửa bằng lõi giấy và giấy màu như Coconut.",
+    "Treo lịch tuần, mỗi sáng bé nói tên ngày bằng tiếng Anh.",
+    "Ăn thử một miếng phô mai và bàn xem mặt trăng có giống phô mai không."
+  ]
+}
