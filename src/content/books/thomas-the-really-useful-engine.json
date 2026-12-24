@@ -1,0 +1,141 @@
+{
+  "title": "Thomas the Really Useful Engine",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Bìa trước còn dán nhãn khuyến mãi của cửa hàng cũ.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0169",
+  "series": "Thomas & Friends: My First Railway Library",
+  "images": [
+    "/img/library/ML-0169/1.webp",
+    "/img/library/ML-0169/2.webp",
+    "/img/library/ML-0169/3.webp",
+    "/img/library/ML-0169/4.webp",
+    "/img/library/ML-0169/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Tàu hoả",
+    "Tình bạn",
+    "Giờ đi ngủ"
+  ],
+  "about": [
+    {
+      "label": "Dựa trên",
+      "value": "The Railway Series của Rev. W. Awdry"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Egmont UK, in lần đầu 2014"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4052-7504-0"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, lời có vần, tranh màu tươi"
+    }
+  ],
+  "aboutText": "Cuốn sách bồi cứng đầu đời trong loạt My First Railway Library, giới thiệu chú tàu Thomas cùng các bạn trên đảo Sodor. Lời văn có vần, câu ngắn, trang dày chắc tay nên bé nhỏ tự lật được.",
+  "hook": "Thomas là chú tàu số 1 của đảo Sodor! Mỗi ngày Thomas kéo hai toa Annie và Clarabel chạy khắp tuyến đường nhánh. Nhưng hôm nay mấy toa hàng nghịch ngợm lại bày trò. Thomas có làm tròn việc không nhỉ?",
+  "story": "Thomas chăm chỉ chạy trên tuyến đường nhánh, đưa hành khách đi lại cùng Annie và Clarabel. Những toa hàng nghịch ngợm cố làm Thomas gặp rắc rối, nhưng chú vẫn bình tĩnh hoàn thành việc của mình. Cuối ngày, Thomas về nhà kho an toàn bên các bạn trong đội tàu hơi nước và chúc mọi người ngủ ngon.",
+  "gives": [
+    "Rhyming text: Lời có vần giúp bé cảm nhận nhịp điệu tiếng Anh.",
+    "Train words: Học từ engine, coach, track, station.",
+    "Being useful: Bé hiểu niềm vui khi làm tốt việc của mình.",
+    "Bedtime routine: Kết thúc bằng lời chúc ngủ ngon, hợp đọc trước giờ ngủ.",
+    "Sturdy pages: Trang bồi cứng an toàn cho bé nhỏ tự lật."
+  ],
+  "keywords": [
+    {
+      "word": "engine",
+      "ipa": "/ˈen.dʒɪn/",
+      "vi": "đầu tàu"
+    },
+    {
+      "word": "coach",
+      "ipa": "/koʊtʃ/",
+      "vi": "toa khách"
+    },
+    {
+      "word": "track",
+      "ipa": "/træk/",
+      "vi": "đường ray"
+    },
+    {
+      "word": "station",
+      "ipa": "/ˈsteɪ.ʃən/",
+      "vi": "nhà ga"
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "vi": "toa hàng"
+    },
+    {
+      "word": "useful",
+      "ipa": "/ˈjuːs.fəl/",
+      "vi": "có ích"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn"
+    },
+    {
+      "word": "goodnight",
+      "ipa": "/ɡʊdˈnaɪt/",
+      "vi": "chúc ngủ ngon"
+    }
+  ],
+  "sound": "Tập trung vào âm /tʃ/ trong “coach” và “choo”: coach /koʊtʃ/, choo /tʃuː/. Mẹ hướng dẫn bé chu môi ra phía trước, đầu lưỡi chạm lợi trên rồi bật hơi ra như tiếng tàu xì hơi. Mẹ đọc chậm rồi đọc lại trong câu: “Choo choo, here comes Thomas!” /tʃuː tʃuː hɪr kʌmz ˈtɑː.məs/ (Xình xịch, Thomas tới rồi!)",
+  "questions": [
+    {
+      "en": "What number is Thomas?",
+      "ipa": "/wʌt ˈnʌm.bɚ ɪz ˈtɑː.məs/",
+      "vi": "Thomas là tàu số mấy?"
+    },
+    {
+      "en": "What are Thomas's coaches called?",
+      "ipa": "/wʌt ɑːr ˈtɑː.mə.sɪz ˈkoʊ.tʃɪz kɑːld/",
+      "vi": "Hai toa của Thomas tên là gì?"
+    },
+    {
+      "en": "Who makes trouble for Thomas?",
+      "ipa": "/huː meɪks ˈtrʌb.əl fɔːr ˈtɑː.məs/",
+      "vi": "Ai gây rắc rối cho Thomas?"
+    },
+    {
+      "en": "Where does Thomas sleep?",
+      "ipa": "/wer dʌz ˈtɑː.məs sliːp/",
+      "vi": "Thomas ngủ ở đâu?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ tranh và làm tiếng tàu “choo choo”, cho bé tự lật trang bồi cứng."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé đếm toa tàu, gọi tên màu sắc và nhắc lại câu có vần cùng mẹ."
+    }
+  ],
+  "activities": [
+    "Xếp ghế thành đoàn tàu, cả nhà làm toa nối đuôi nhau kêu “choo choo”.",
+    "Vẽ đường ray trên giấy rồi cho tàu đồ chơi chạy theo.",
+    "Trước khi ngủ, bé chúc ngủ ngon từng món đồ chơi như Thomas: “Goodnight, Teddy!”"
+  ]
+}

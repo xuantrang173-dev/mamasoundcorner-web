@@ -1,0 +1,141 @@
+{
+  "title": "Saturday with Little Rabbit",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "nhu-moi",
+  "conditionNote": "Sách đã qua sử dụng nhưng còn như mới, các trang sạch đẹp, đầy đủ.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0178",
+  "series": "",
+  "images": [
+    "/img/library/ML-0178/1.webp",
+    "/img/library/ML-0178/2.webp",
+    "/img/library/ML-0178/3.webp",
+    "/img/library/ML-0178/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Tình bạn",
+    "Động vật",
+    "Cuối tuần"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Marjorie Dennis Murray"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Stephanie McFetridge Britt"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-02-767753-2"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, truyện chia chương ngắn, tranh màu"
+    }
+  ],
+  "aboutText": "Truyện chia chương ngắn về chú Thỏ Nhỏ và những người bạn trong rừng. Mỗi chương là một hoạt động trong ngày thứ Bảy, câu văn đơn giản, nhiều lời thoại, rất hợp cho bé đang chuyển sang tự đọc sách có chương.",
+  "hook": "Thứ Bảy rồi! Thỏ Nhỏ chạy tung tăng đi tìm bạn. Chuột Chũi đang đóng nhà chim, Gấu Mèo đang làm bánh. Một ngày cuối tuần bên bạn bè sẽ có những điều gì vui đây?",
+  "story": "Vào ngày thứ Bảy, Thỏ Nhỏ ghé thăm từng người bạn trong rừng. Bạn đang đóng nhà chim nên Thỏ phụ giúp một tay, rồi các bạn cùng chuẩn bị bánh dâu và tổ chức một buổi gặp gỡ vui vẻ. Mỗi chương là một việc nhỏ, nhưng tất cả cho thấy niềm vui khi được làm cùng bạn bè và giúp đỡ nhau.",
+  "gives": [
+    "Chapter book: Truyện chia chương ngắn, bước đệm cho bé tự đọc.",
+    "Friendship: Bài học về giúp đỡ và chia sẻ với bạn bè.",
+    "Days of the week: Gợi ý mẹ dạy bé tên các ngày trong tuần.",
+    "Dialogue practice: Nhiều lời thoại để mẹ con đọc phân vai.",
+    "Nature words: Từ vựng về rừng, cây cối, các con vật nhỏ."
+  ],
+  "keywords": [
+    {
+      "word": "Saturday",
+      "ipa": "/ˈsæt̬.ɚ.deɪ/",
+      "vi": "thứ Bảy"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræb.ɪt/",
+      "vi": "con thỏ"
+    },
+    {
+      "word": "birdhouse",
+      "ipa": "/ˈbɝːd.haʊs/",
+      "vi": "nhà chim"
+    },
+    {
+      "word": "friend",
+      "ipa": "/frend/",
+      "vi": "bạn bè"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    },
+    {
+      "word": "muffin",
+      "ipa": "/ˈmʌf.ɪn/",
+      "vi": "bánh nướng nhỏ"
+    },
+    {
+      "word": "strawberry",
+      "ipa": "/ˈstrɑː.ber.i/",
+      "vi": "quả dâu tây"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "vi": "cái cây"
+    }
+  ],
+  "sound": "Tập trung vào âm /æ/ trong “rabbit” và “Saturday”: rabbit /ˈræb.ɪt/, Saturday /ˈsæt̬.ɚ.deɪ/. Mẹ hướng dẫn bé mở miệng rộng, hạ hàm dưới và nói âm giữa “a” và “e”. Mẹ đọc chậm rồi đọc lại trong câu: “Little Rabbit is happy on Saturday.” /ˈlɪt̬.əl ˈræb.ɪt ɪz ˈhæp.i ɑːn ˈsæt̬.ɚ.deɪ/ (Thỏ Nhỏ vui vẻ vào ngày thứ Bảy.)",
+  "questions": [
+    {
+      "en": "What day is it?",
+      "ipa": "/wʌt deɪ ɪz ɪt/",
+      "vi": "Hôm nay là thứ mấy?"
+    },
+    {
+      "en": "Who does Little Rabbit visit?",
+      "ipa": "/huː dʌz ˈlɪt̬.əl ˈræb.ɪt ˈvɪz.ɪt/",
+      "vi": "Thỏ Nhỏ đến thăm ai?"
+    },
+    {
+      "en": "What are they building?",
+      "ipa": "/wʌt ɑːr ðeɪ ˈbɪl.dɪŋ/",
+      "vi": "Các bạn đang đóng gì?"
+    },
+    {
+      "en": "What do you do on Saturday?",
+      "ipa": "/wʌt duː juː duː ɑːn ˈsæt̬.ɚ.deɪ/",
+      "vi": "Con làm gì vào thứ Bảy?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc từng chương ngắn, bé chỉ và gọi tên các con vật."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc phân vai cùng mẹ, mỗi người một nhân vật."
+    }
+  ],
+  "activities": [
+    "Cùng bé làm một nhà chim nhỏ bằng hộp giấy.",
+    "Làm bánh hoặc pha nước dâu đơn giản, gọi tên nguyên liệu bằng tiếng Anh.",
+    "Lên kế hoạch cho thứ Bảy của gia đình và vẽ thành tranh."
+  ]
+}

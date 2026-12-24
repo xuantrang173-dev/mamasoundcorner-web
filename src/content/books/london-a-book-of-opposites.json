@@ -1,0 +1,147 @@
+{
+  "title": "London: A Book of Opposites",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Mép bìa hơi sờn trắng, bìa sau có nhãn giá và mã vạch của cửa hàng cũ.",
+  "type": "Bồi cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0170",
+  "series": "Hello, World",
+  "images": [
+    "/img/library/ML-0170/1.webp",
+    "/img/library/ML-0170/2.webp",
+    "/img/library/ML-0170/3.webp",
+    "/img/library/ML-0170/4.webp",
+    "/img/library/ML-0170/5.webp",
+    "/img/library/ML-0170/6.webp",
+    "/img/library/ML-0170/7.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Từ trái nghĩa",
+    "Thành phố",
+    "Du lịch"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Ashley Evanson"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Grosset & Dunlap (Penguin Random House), 2015"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-448-48916-2"
+    },
+    {
+      "label": "Lứa tuổi in trên sách",
+      "value": "3 tuổi trở lên"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Sách bồi cứng, tranh phẳng hiện đại"
+    }
+  ],
+  "aboutText": "Sách thuộc loạt Hello, World dạy các cặp từ trái nghĩa qua cảnh đẹp ở London: anh lính gác, xe buýt đỏ, Tu viện Westminster, buồng điện thoại đỏ, tiệc trà. Tranh phẳng màu sắc nhã nhặn, mỗi trang một cặp từ nên rất dễ dạy.",
+  "hook": "Ở London có anh lính gác to và anh lính gác nhỏ, có cỗ xe ngựa cũ và chiếc xe buýt mới tinh. Trời lúc nắng, lúc mưa. Bé đi một vòng London và tìm các cặp từ trái nghĩa nhé!",
+  "story": "Mỗi trang sách là một góc London với một cặp từ trái nghĩa. Bé gặp anh lính gác to và nhỏ, cỗ xe ngựa cũ và xe buýt mới, ngày nắng và ngày mưa bên Tu viện Westminster, tách trà đầy và tách trà cạn, đứng trong và ngoài buồng điện thoại đỏ. Cuối sách, bé vừa nhớ các cặp từ vừa biết thêm về thành phố nổi tiếng này.",
+  "gives": [
+    "Opposites: Học các cặp từ big/little, old/new, full/empty, inside/outside.",
+    "City discovery: Làm quen với những biểu tượng nổi tiếng của London.",
+    "Clear layout: Mỗi trang một cặp từ, rất dễ chỉ và gọi tên.",
+    "Talking prompts: Gợi ý mẹ hỏi bé so sánh đồ vật quanh nhà.",
+    "Sturdy pages: Trang bồi cứng bền, bé nhỏ tự lật được."
+  ],
+  "keywords": [
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to"
+    },
+    {
+      "word": "little",
+      "ipa": "/ˈlɪt̬.əl/",
+      "vi": "nhỏ"
+    },
+    {
+      "word": "old",
+      "ipa": "/oʊld/",
+      "vi": "cũ"
+    },
+    {
+      "word": "new",
+      "ipa": "/nuː/",
+      "vi": "mới"
+    },
+    {
+      "word": "sunny",
+      "ipa": "/ˈsʌn.i/",
+      "vi": "nắng"
+    },
+    {
+      "word": "rainy",
+      "ipa": "/ˈreɪ.ni/",
+      "vi": "mưa"
+    },
+    {
+      "word": "full",
+      "ipa": "/fʊl/",
+      "vi": "đầy"
+    },
+    {
+      "word": "empty",
+      "ipa": "/ˈemp.ti/",
+      "vi": "trống"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “old” và “phone”: old /oʊld/, phone /foʊn/. Mẹ hướng dẫn bé mở miệng nói “ô” rồi tròn môi dần lại như “ô-u”, giữ hơi dài. Mẹ đọc chậm rồi đọc lại trong câu: “The old carriage goes slowly.” /ðə oʊld ˈker.ɪdʒ ɡoʊz ˈsloʊ.li/ (Cỗ xe ngựa cũ chạy chầm chậm.)",
+  "questions": [
+    {
+      "en": "Which guard is big?",
+      "ipa": "/wɪtʃ ɡɑːrd ɪz bɪɡ/",
+      "vi": "Anh lính gác nào to?"
+    },
+    {
+      "en": "Is the bus old or new?",
+      "ipa": "/ɪz ðə bʌs oʊld ɔːr nuː/",
+      "vi": "Xe buýt cũ hay mới?"
+    },
+    {
+      "en": "Is the teacup full or empty?",
+      "ipa": "/ɪz ðə ˈtiː.kʌp fʊl ɔːr ˈemp.ti/",
+      "vi": "Tách trà đầy hay cạn?"
+    },
+    {
+      "en": "Who is inside the phone box?",
+      "ipa": "/huː ɪz ɪnˈsaɪd ðə foʊn bɑːks/",
+      "vi": "Ai đang ở trong buồng điện thoại?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ tranh, nói từng cặp từ với giọng to và nhỏ khác nhau cho bé thích thú."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé tự nói từ trái nghĩa của từ mẹ đưa ra, rồi tìm ví dụ trong nhà."
+    }
+  ],
+  "activities": [
+    "Chơi “đối nhau”: mẹ nói “big”, bé nói “little” kèm động tác.",
+    "Tìm trong nhà một cái cốc đầy và một cái cốc rỗng, gọi tên bằng tiếng Anh.",
+    "Vẽ xe buýt hai tầng màu đỏ và kể bé muốn đi đâu ở London."
+  ]
+}

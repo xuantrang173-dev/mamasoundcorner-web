@@ -1,0 +1,148 @@
+{
+  "title": "Dora's Snowy Forest Adventure",
+  "photos": [],
+  "price": 10000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách đã qua sử dụng, nội dung còn đầy đủ. Đây là bản đóng bìa thư viện (Penworthy), góc bìa trước có vết trầy nhỏ.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0181",
+  "series": "Dora the Explorer, Ready-to-Read Level 1 (#18)",
+  "images": [
+    "/img/library/ML-0181/1.webp",
+    "/img/library/ML-0181/2.webp",
+    "/img/library/ML-0181/3.webp",
+    "/img/library/ML-0181/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Phiêu lưu",
+    "Mùa đông",
+    "Giúp đỡ"
+  ],
+  "about": [
+    {
+      "label": "Chuyển thể",
+      "value": "Lauryn Silverhardt"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Robert Roper"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Simon Spotlight / Nick Jr."
+    },
+    {
+      "label": "ISBN",
+      "value": "978-1-4169-5865-9"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Ready-to-Read Level 1: Starting to Read"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng bản thư viện, chữ kèm hình gợi ý (rebus)"
+    }
+  ],
+  "aboutText": "Truyện đọc sớm cấp độ 1 trong bộ Ready-to-Read, dùng hình nhỏ thay cho từ khó (rebus) nên bé mới tập đọc vẫn theo được câu chuyện. Dora và Boots lên đường giúp Công chúa Tuyết cứu khu rừng tuyết.",
+  "hook": "Khu Rừng Tuyết đang tan chảy! Công chúa Tuyết cần Dora giúp trước khi mọi thứ biến mất mãi mãi. Dora, Boots và Tiên Tuyết phải tìm viên pha lê thần. Bé có sẵn sàng phiêu lưu cùng Dora không?",
+  "story": "Tiên Tuyết nhờ Dora giúp: nếu Công chúa Tuyết mỉm cười vào viên pha lê thần, tuyết sẽ rơi trở lại. Dora và Boots hỏi Bản Đồ đường đi, rồi gặp cô bé Paj, người đưa các bạn bằng xe chó kéo đến Hang Tối. Vượt qua thử thách, các bạn giúp Công chúa Tuyết, và Khu Rừng Tuyết được cứu.",
+  "gives": [
+    "Rebus reading: Hình thay chữ giúp bé tự đọc câu hoàn chỉnh.",
+    "Winter words: Học snow, crystal, cave, dog sled.",
+    "Helping others: Dora luôn sẵn lòng giúp bạn.",
+    "Asking for help: Câu “Who do we ask for help?” dạy bé biết nhờ giúp đỡ.",
+    "Level 1 reader: Câu dài hơn một chút, từ vựng mở rộng dần."
+  ],
+  "keywords": [
+    {
+      "word": "snow",
+      "ipa": "/snoʊ/",
+      "vi": "tuyết"
+    },
+    {
+      "word": "forest",
+      "ipa": "/ˈfɔːr.ɪst/",
+      "vi": "khu rừng"
+    },
+    {
+      "word": "princess",
+      "ipa": "/ˈprɪn.ses/",
+      "vi": "công chúa"
+    },
+    {
+      "word": "fairy",
+      "ipa": "/ˈfer.i/",
+      "vi": "nàng tiên"
+    },
+    {
+      "word": "crystal",
+      "ipa": "/ˈkrɪs.təl/",
+      "vi": "pha lê"
+    },
+    {
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "vi": "hang động"
+    },
+    {
+      "word": "dog sled",
+      "ipa": "/ˈdɑːɡ sled/",
+      "vi": "xe chó kéo"
+    },
+    {
+      "word": "help",
+      "ipa": "/help/",
+      "vi": "giúp đỡ"
+    }
+  ],
+  "sound": "Tập trung vào cụm âm /sn/ trong “snow” và “snowy”: snow /snoʊ/, snowy /ˈsnoʊ.i/. Mẹ hướng dẫn bé đọc “s” xì nhẹ rồi nối ngay sang “n”, không chen âm “ơ” vào giữa. Mẹ đọc chậm rồi đọc lại trong câu: “It will start to snow again!” /ɪt wɪl stɑːrt tuː snoʊ əˈɡen/ (Tuyết sẽ lại rơi!)",
+  "questions": [
+    {
+      "en": "Who needs Dora's help?",
+      "ipa": "/huː niːdz ˈdɔːr.əz help/",
+      "vi": "Ai cần Dora giúp?"
+    },
+    {
+      "en": "What will make it snow again?",
+      "ipa": "/wʌt wɪl meɪk ɪt snoʊ əˈɡen/",
+      "vi": "Điều gì sẽ làm tuyết rơi trở lại?"
+    },
+    {
+      "en": "Who has a dog sled?",
+      "ipa": "/huː hæz ə ˈdɑːɡ sled/",
+      "vi": "Ai có xe chó kéo?"
+    },
+    {
+      "en": "Who do you ask for help?",
+      "ipa": "/huː duː juː æsk fɔːr help/",
+      "vi": "Con nhờ ai giúp đỡ?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chữ, bé đọc to tên các hình nhỏ thay chữ."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc cả câu và kể lại hành trình theo thứ tự."
+    }
+  ],
+  "activities": [
+    "Vẽ bản đồ đường đi của Dora từ khu rừng đến Hang Tối.",
+    "Cắt bông tuyết bằng giấy trắng và dán lên cửa sổ.",
+    "Chơi “Who do we ask for help?”: bé kể những người có thể giúp mình."
+  ]
+}

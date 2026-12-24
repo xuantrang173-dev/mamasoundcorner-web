@@ -1,0 +1,153 @@
+{
+  "title": "Sam Slime and Other Stories",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0183",
+  "series": "Little Owl Fun-time Readers",
+  "images": [
+    "/img/library/ML-0183/1.webp",
+    "/img/library/ML-0183/2.webp",
+    "/img/library/ML-0183/3.webp",
+    "/img/library/ML-0183/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Thơ thiếu nhi",
+    "Khủng long",
+    "Hài hước"
+  ],
+  "about": [
+    {
+      "label": "Thơ của",
+      "value": "Clive Hopwood, Pat Milne và Valerie Sach"
+    },
+    {
+      "label": "Biên tập",
+      "value": "Anne Hegerty"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Heather Clarke"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "World International Publishing (Egmont), 1992"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-7498-0561-7"
+    },
+    {
+      "label": "Lứa tuổi in trên sách",
+      "value": "4–7 tuổi"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng khổ nhỏ, tuyển tập truyện thơ có tranh màu"
+    }
+  ],
+  "aboutText": "Tuyển tập truyện kể bằng thơ trong bộ Little Owl Fun-time Readers. Mở đầu là Sam Slime, chú khủng long thám tử cao tám mét, tiếp theo là những bài thơ nhẹ nhàng như White Beauty về chú thiên nga. Nhịp thơ đều, từ vựng dễ, rất hợp đọc to cho bé nghe.",
+  "hook": "Cao tám mét, nặng mười tấn, Sam Slime là chú khủng long thám tử dũng cảm nhất vùng! Bộ não thì bé tí, nhưng chưa tên khủng long xấu nào thoát khỏi tay Sam. Lần này Sam sẽ bắt ai đây?",
+  "story": "Bài thơ mở đầu kể về Sam Slime, thám tử khủng long khiến bọn xấu sợ chạy tán loạn và lúc nào cũng tóm được thủ phạm. Các bài tiếp theo đổi giọng nhẹ nhàng hơn, như White Beauty miêu tả chú thiên nga trắng duyên dáng lướt trên mặt hồ. Mỗi bài là một câu chuyện nhỏ trọn vẹn, đọc vài phút là xong.",
+  "gives": [
+    "Story poems: Mỗi bài thơ là một câu chuyện ngắn trọn vẹn.",
+    "Rhythm and rhyme: Nhịp thơ đều giúp bé cảm nhận âm điệu tiếng Anh.",
+    "Read aloud: Bố mẹ đọc to trước, bé đọc theo sau.",
+    "British English: Từ vựng và cách viết kiểu Anh như metres, favourite.",
+    "Variety: Có bài vui nhộn, có bài nhẹ nhàng."
+  ],
+  "keywords": [
+    {
+      "word": "dinosaur",
+      "ipa": "/ˈdaɪ.nə.sɔːr/",
+      "vi": "khủng long"
+    },
+    {
+      "word": "detective",
+      "ipa": "/dɪˈtek.tɪv/",
+      "vi": "thám tử"
+    },
+    {
+      "word": "brave",
+      "ipa": "/breɪv/",
+      "vi": "dũng cảm"
+    },
+    {
+      "word": "tall",
+      "ipa": "/tɑːl/",
+      "vi": "cao"
+    },
+    {
+      "word": "swan",
+      "ipa": "/swɑːn/",
+      "vi": "thiên nga"
+    },
+    {
+      "word": "feather",
+      "ipa": "/ˈfeð.ɚ/",
+      "vi": "lông vũ"
+    },
+    {
+      "word": "water",
+      "ipa": "/ˈwɑː.t̬ɚ/",
+      "vi": "nước"
+    },
+    {
+      "word": "poem",
+      "ipa": "/ˈpoʊ.əm/",
+      "vi": "bài thơ"
+    }
+  ],
+  "sound": "Tập trung vào âm /eɪ/ trong “brave” và “grace”: brave /breɪv/, grace /ɡreɪs/. Mẹ hướng dẫn bé mở miệng nói “ê” rồi trượt nhẹ sang “i”, như “ây”. Mẹ đọc chậm rồi đọc lại trong câu: “Brave Sam Slime was always there.” /breɪv sæm slaɪm wʌz ˈɑːl.weɪz ðer/ (Sam Slime dũng cảm lúc nào cũng có mặt.)",
+  "questions": [
+    {
+      "en": "How tall is Sam Slime?",
+      "ipa": "/haʊ tɑːl ɪz sæm slaɪm/",
+      "vi": "Sam Slime cao bao nhiêu?"
+    },
+    {
+      "en": "What is Sam's job?",
+      "ipa": "/wʌt ɪz sæmz dʒɑːb/",
+      "vi": "Sam làm nghề gì?"
+    },
+    {
+      "en": "What colour is the swan?",
+      "ipa": "/wʌt ˈkʌl.ɚ ɪz ðə swɑːn/",
+      "vi": "Thiên nga màu gì?"
+    },
+    {
+      "en": "Which poem do you like best?",
+      "ipa": "/wɪtʃ ˈpoʊ.əm duː juː laɪk best/",
+      "vi": "Con thích bài thơ nào nhất?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc to theo nhịp, bé vỗ tay ở cuối mỗi dòng có vần."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc một bài thơ, tìm các cặp từ có vần như feet/beat, rare/there."
+    }
+  ],
+  "activities": [
+    "Đóng vai thám tử Sam: dùng kính lúp đi tìm đồ vật mẹ giấu.",
+    "Vẽ chú khủng long thám tử với mũ và áo khoác của riêng bé.",
+    "Cùng bé nghĩ ra hai câu thơ có vần về con vật yêu thích."
+  ]
+}

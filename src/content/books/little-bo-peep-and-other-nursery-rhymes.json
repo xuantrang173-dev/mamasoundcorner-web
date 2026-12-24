@@ -1,0 +1,141 @@
+{
+  "title": "Little Bo Peep and Other Nursery Rhymes",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0176",
+  "series": "Ladybird Mother Goose (S892)",
+  "images": [
+    "/img/library/ML-0176/1.webp",
+    "/img/library/ML-0176/2.webp",
+    "/img/library/ML-0176/3.webp",
+    "/img/library/ML-0176/4.webp",
+    "/img/library/ML-0176/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Đồng dao",
+    "Âm nhạc",
+    "Kinh điển"
+  ],
+  "about": [
+    {
+      "label": "Minh hoạ",
+      "value": "Carolyn Bracken"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Ladybird Books, 1989"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-7214-9592-3"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng khổ nhỏ, tuyển tập đồng dao có tranh"
+    }
+  ],
+  "aboutText": "Tuyển tập đồng dao tiếng Anh quen thuộc của Ladybird, mở đầu bằng Little Bo Peep. Mỗi bài ngắn, có vần, đi kèm tranh minh hoạ cổ điển dịu dàng. Đây là cách tự nhiên để bé nghe nhịp điệu và âm thanh tiếng Anh từ rất sớm.",
+  "hook": "Cô bé Bo Peep làm lạc mất đàn cừu, chẳng biết tìm chúng ở đâu! Đừng lo, cứ để chúng yên, rồi đàn cừu sẽ tự về nhà, vẫy vẫy những chiếc đuôi phía sau. Cùng hát những bài đồng dao vui nhé!",
+  "story": "Cuốn sách tập hợp nhiều bài đồng dao truyền thống, bắt đầu với Little Bo Peep, cô bé chăn cừu làm lạc đàn cừu và được khuyên cứ yên tâm chờ chúng tự trở về. Các bài tiếp theo là những câu hát ngắn quen thuộc với trẻ em Anh qua nhiều thế hệ, rất hợp để mẹ hát ru hoặc đọc theo nhịp.",
+  "gives": [
+    "Nursery rhymes: Làm quen những bài đồng dao kinh điển.",
+    "Rhythm and rhyme: Nghe nhịp điệu, vần điệu tự nhiên của tiếng Anh.",
+    "Short and sweet: Bài ngắn, đọc vài phút là xong.",
+    "Bonding time: Mẹ hát, bé vỗ tay theo, gắn kết hơn.",
+    "Classic illustrations: Tranh cổ điển nhẹ nhàng của Ladybird."
+  ],
+  "keywords": [
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "vi": "con cừu"
+    },
+    {
+      "word": "lost",
+      "ipa": "/lɑːst/",
+      "vi": "bị lạc"
+    },
+    {
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "vi": "nhà"
+    },
+    {
+      "word": "tail",
+      "ipa": "/teɪl/",
+      "vi": "cái đuôi"
+    },
+    {
+      "word": "find",
+      "ipa": "/faɪnd/",
+      "vi": "tìm"
+    },
+    {
+      "word": "little",
+      "ipa": "/ˈlɪt̬.əl/",
+      "vi": "bé nhỏ"
+    },
+    {
+      "word": "alone",
+      "ipa": "/əˈloʊn/",
+      "vi": "một mình"
+    },
+    {
+      "word": "behind",
+      "ipa": "/bɪˈhaɪnd/",
+      "vi": "phía sau"
+    }
+  ],
+  "sound": "Tập trung vào âm /iː/ trong “sheep” và “Peep”: sheep /ʃiːp/, Peep /piːp/. Mẹ hướng dẫn bé kéo hai khoé môi sang hai bên như đang cười và kéo dài âm “i”. Mẹ đọc chậm rồi đọc lại trong câu: “Little Bo Peep has lost her sheep.” /ˈlɪt̬.əl boʊ piːp hæz lɑːst hɝː ʃiːp/ (Cô bé Bo Peep làm lạc đàn cừu.)",
+  "questions": [
+    {
+      "en": "What did Bo Peep lose?",
+      "ipa": "/wʌt dɪd boʊ piːp luːz/",
+      "vi": "Bo Peep đã làm lạc gì?"
+    },
+    {
+      "en": "Where are the sheep?",
+      "ipa": "/wer ɑːr ðə ʃiːp/",
+      "vi": "Đàn cừu ở đâu?"
+    },
+    {
+      "en": "Will the sheep come home?",
+      "ipa": "/wɪl ðə ʃiːp kʌm hoʊm/",
+      "vi": "Đàn cừu có về nhà không?"
+    },
+    {
+      "en": "Which rhyme do you like best?",
+      "ipa": "/wɪtʃ raɪm duː juː laɪk best/",
+      "vi": "Con thích bài đồng dao nào nhất?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ hát chậm từng bài, vừa hát vừa vỗ tay theo nhịp cho bé nghe."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé thuộc dần và hát cùng mẹ, tự điền từ cuối câu có vần."
+    }
+  ],
+  "activities": [
+    "Giấu thú cừu đồ chơi quanh phòng để bé đi tìm như Bo Peep.",
+    "Hát đồng dao và gõ nhịp bằng muỗng lên hộp nhựa.",
+    "Vẽ một chú cừu bằng bông gòn dán lên giấy."
+  ]
+}

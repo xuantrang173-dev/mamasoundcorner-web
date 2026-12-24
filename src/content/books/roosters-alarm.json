@@ -1,0 +1,144 @@
+{
+  "title": "Rooster's Alarm",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Đây là sách thư viện cũ, có nhãn thư viện trên bìa.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0173",
+  "series": "Tadpoles",
+  "images": [
+    "/img/library/ML-0173/1.webp",
+    "/img/library/ML-0173/2.webp",
+    "/img/library/ML-0173/3.webp",
+    "/img/library/ML-0173/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Động vật nông trại",
+    "Hài hước",
+    "Buổi sáng"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "Ian Smith"
+    },
+    {
+      "label": "Minh hoạ",
+      "value": "Sean Julian"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Crabtree Publishing Company"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-7787-3874-9"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, truyện đọc sớm, tranh màu vui nhộn"
+    }
+  ],
+  "aboutText": "Truyện thuộc bộ Tadpoles dành cho trẻ mới tập đọc, câu ngắn, từ quen thuộc và tranh minh hoạ hài hước. Câu chuyện xoay quanh một buổi sáng lộn xộn ở nông trại khi chú gà trống không gáy.",
+  "hook": "“Cúc cù cu!” Ơ, sao lại là bác cừu gáy? Sáng nay cả nông trại vẫn ngủ say vì chú gà trống không thức dậy. Chuyện gì đã xảy ra với gà trống vậy nhỉ?",
+  "story": "Mỗi sáng gà trống gáy để gọi cả nông trại thức dậy. Nhưng hôm nay chú im lặng, nên các con vật khác phải thay nhau gọi mọi người. Bác cừu cố gắng gáy “cock-a-doodle-doo” khiến ai cũng bật cười. Cuối cùng các bạn tìm ra lý do gà trống chưa dậy và mọi việc lại trở về như cũ.",
+  "gives": [
+    "Early reader: Câu ngắn, từ đơn giản, hợp bé mới tập đọc.",
+    "Farm animals: Học tên và tiếng kêu của các con vật nông trại.",
+    "Funny twist: Tình huống ngộ nghĩnh giúp bé thích đọc.",
+    "Morning routine: Nói chuyện về việc thức dậy buổi sáng.",
+    "Problem solving: Bé đoán xem gà trống bị sao."
+  ],
+  "keywords": [
+    {
+      "word": "rooster",
+      "ipa": "/ˈruː.stɚ/",
+      "vi": "gà trống"
+    },
+    {
+      "word": "alarm",
+      "ipa": "/əˈlɑːrm/",
+      "vi": "báo thức"
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "vi": "con cừu"
+    },
+    {
+      "word": "farm",
+      "ipa": "/fɑːrm/",
+      "vi": "nông trại"
+    },
+    {
+      "word": "asleep",
+      "ipa": "/əˈsliːp/",
+      "vi": "đang ngủ"
+    },
+    {
+      "word": "wake up",
+      "ipa": "/weɪk ʌp/",
+      "vi": "thức dậy"
+    },
+    {
+      "word": "morning",
+      "ipa": "/ˈmɔːr.nɪŋ/",
+      "vi": "buổi sáng"
+    },
+    {
+      "word": "cried",
+      "ipa": "/kraɪd/",
+      "vi": "kêu lên"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʃ/ trong “sheep” và “shh”: sheep /ʃiːp/, shh /ʃ/. Mẹ hướng dẫn bé chu môi ra trước, hai hàm răng gần chạm nhau rồi thổi hơi ra như khi bảo “suỵt”. Mẹ đọc chậm rồi đọc lại trong câu: “The sheep cried, cock-a-doodle-doo!” /ðə ʃiːp kraɪd ˌkɑːk.əˌduː.dəlˈduː/ (Bác cừu kêu cúc cù cu!)",
+  "questions": [
+    {
+      "en": "Who usually wakes up the farm?",
+      "ipa": "/huː ˈjuː.ʒu.ə.li weɪks ʌp ðə fɑːrm/",
+      "vi": "Ai thường gọi nông trại thức dậy?"
+    },
+    {
+      "en": "Who cried cock-a-doodle-doo?",
+      "ipa": "/huː kraɪd ˌkɑːk.əˌduː.dəlˈduː/",
+      "vi": "Ai đã kêu cúc cù cu?"
+    },
+    {
+      "en": "Why didn't the rooster crow?",
+      "ipa": "/waɪ ˈdɪd.ənt ðə ˈruː.stɚ kroʊ/",
+      "vi": "Vì sao gà trống không gáy?"
+    },
+    {
+      "en": "What wakes you up in the morning?",
+      "ipa": "/wʌt weɪks juː ʌp ɪn ðə ˈmɔːr.nɪŋ/",
+      "vi": "Điều gì đánh thức con mỗi sáng?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc và để bé bắt chước tiếng kêu của từng con vật."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc rồi đoán trước kết thúc trước khi lật trang cuối."
+    }
+  ],
+  "activities": [
+    "Chơi đóng vai nông trại: mỗi người làm một con vật và thay nhau gáy gọi cả nhà dậy.",
+    "Vẽ chiếc đồng hồ báo thức hình gà trống.",
+    "Cùng bé lập thời gian biểu buổi sáng bằng tranh: wake up, brush teeth, eat breakfast."
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "title": "Farm Animals",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Một vài trang có nét bút nhỏ ở mép giấy, không ảnh hưởng chữ và hình.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0182",
+  "series": "Scholastic Reader, Level 2",
+  "images": [
+    "/img/library/ML-0182/1.webp",
+    "/img/library/ML-0182/2.webp",
+    "/img/library/ML-0182/3.webp",
+    "/img/library/ML-0182/4.webp",
+    "/img/library/ML-0182/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Động vật nông trại",
+    "Khoa học",
+    "Ảnh thật"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Cartwheel Books (Scholastic), © 2008 make believe ideas"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-545-00721-4"
+    },
+    {
+      "label": "Cấp độ",
+      "value": "Developing Reader Level 2, lớp 1–2"
+    },
+    {
+      "label": "Số từ",
+      "value": "432 từ, Lexile 370L"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, ảnh chụp thật, có từ điển nhỏ và trang câu đố"
+    }
+  ],
+  "aboutText": "Sách khoa học đọc sớm với ảnh chụp thật về các con vật nông trại: bò, dê, ngỗng, cừu, lợn, ngựa... Mỗi con vật có vài câu thơ ngắn tự giới thiệu và ô “Did you know?” với một điều thú vị. Cuối sách có từ điển hình, trang từ khoá và câu đố để kiểm tra.",
+  "hook": "“Chúng tớ sống ở nông trại, ngủ trên rơm mềm và chạy quanh sân!” Bò kêu moo, lợn kêu oink, cừu kêu baa. Bé có muốn biết các bạn ấy là ai không?",
+  "story": "Từng con vật lần lượt tự giới thiệu bằng những câu thơ ngắn: chú cừu non kể mẹ là cừu cái, bố là cừu đực; chú lợn kể mình ủn ỉn, đào rễ cây và lăn bùn cho mát. Mỗi trang có ô “Did you know?” cung cấp kiến thức thật, như việc người nông dân xén lông cừu vào mùa hè. Cuối sách là từ điển và câu đố ôn tập.",
+  "gives": [
+    "Real photos: Ảnh chụp thật giúp bé nhận biết con vật chính xác.",
+    "Science facts: Ô Did you know? mở rộng hiểu biết.",
+    "Animal sounds: Học tiếng kêu moo, oink, baa, quack.",
+    "Rhyming lines: Câu thơ ngắn, dễ đọc thành tiếng.",
+    "Quiz and dictionary: Từ điển hình và câu đố cuối sách để ôn tập."
+  ],
+  "keywords": [
+    {
+      "word": "farm",
+      "ipa": "/fɑːrm/",
+      "vi": "nông trại"
+    },
+    {
+      "word": "lamb",
+      "ipa": "/læm/",
+      "vi": "cừu non"
+    },
+    {
+      "word": "pig",
+      "ipa": "/pɪɡ/",
+      "vi": "con lợn"
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "vi": "con bò"
+    },
+    {
+      "word": "horn",
+      "ipa": "/hɔːrn/",
+      "vi": "cái sừng"
+    },
+    {
+      "word": "feather",
+      "ipa": "/ˈfeð.ɚ/",
+      "vi": "lông vũ"
+    },
+    {
+      "word": "hay",
+      "ipa": "/heɪ/",
+      "vi": "rơm khô"
+    },
+    {
+      "word": "mud",
+      "ipa": "/mʌd/",
+      "vi": "bùn"
+    }
+  ],
+  "sound": "Tập trung vào âm /ð/ trong “feather” và “the”: feather /ˈfeð.ɚ/, the /ðə/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi ra, lần này có rung cổ họng (đặt tay lên cổ sẽ thấy rung). Mẹ đọc chậm rồi đọc lại trong câu: “We live on the farm.” /wiː lɪv ɑːn ðə fɑːrm/ (Chúng tớ sống ở nông trại.)",
+  "questions": [
+    {
+      "en": "Where do the animals sleep?",
+      "ipa": "/wer duː ði ˈæn.ɪ.məlz sliːp/",
+      "vi": "Các con vật ngủ ở đâu?"
+    },
+    {
+      "en": "What sound does a pig make?",
+      "ipa": "/wʌt saʊnd dʌz ə pɪɡ meɪk/",
+      "vi": "Con lợn kêu thế nào?"
+    },
+    {
+      "en": "Why do pigs roll in the mud?",
+      "ipa": "/waɪ duː pɪɡz roʊl ɪn ðə mʌd/",
+      "vi": "Vì sao lợn lăn trong bùn?"
+    },
+    {
+      "en": "Which animal gives us milk?",
+      "ipa": "/wɪtʃ ˈæn.ɪ.məl ɡɪvz ʌs mɪlk/",
+      "vi": "Con vật nào cho chúng ta sữa?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc, bé chỉ ảnh và bắt chước tiếng kêu của từng con vật."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc rồi làm câu đố cuối sách, tra từ điển hình khi gặp từ mới."
+    }
+  ],
+  "activities": [
+    "Chơi đoán tiếng kêu: mẹ kêu “moo”, bé nói tên con vật.",
+    "Làm sổ tay “Did you know?” vẽ một điều mới học về mỗi con vật.",
+    "Sờ thử len, lông vũ hoặc rơm (nếu có) và tả cảm giác bằng tiếng Anh: soft, rough."
+  ]
+}

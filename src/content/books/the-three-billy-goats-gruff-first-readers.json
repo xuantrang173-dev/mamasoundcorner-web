@@ -1,0 +1,138 @@
+{
+  "title": "The Three Billy Goats Gruff",
+  "photos": [],
+  "price": 15000,
+  "qty": 1,
+  "condition": "kha",
+  "conditionNote": "Sách hơi cũ, giấy ố vàng nhưng các trang đầy đủ, nội dung còn nguyên. Đây là sách thư viện cũ, có nhãn và mã vạch thư viện trên bìa.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0174",
+  "series": "First Readers",
+  "images": [
+    "/img/library/ML-0174/1.webp",
+    "/img/library/ML-0174/2.webp",
+    "/img/library/ML-0174/3.webp",
+    "/img/library/ML-0174/4.webp",
+    "/img/library/ML-0174/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Truyện cổ tích",
+    "Động vật",
+    "Lòng dũng cảm"
+  ],
+  "about": [
+    {
+      "label": "Truyện gốc",
+      "value": "Truyện cổ tích Na Uy"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "First Readers"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, câu ngắn, lời thoại trong bong bóng"
+    }
+  ],
+  "aboutText": "Phiên bản đọc sớm của truyện cổ tích Na Uy kinh điển Ba chú dê Gruff. Lời thoại đặt trong bong bóng như truyện tranh, câu ngắn và lặp lại nên bé dễ đọc theo.",
+  "hook": "Bên kia cầu là đồng cỏ xanh mướt, nhưng dưới gầm cầu có một con quỷ troll hung dữ! Ba chú dê nhỏ, vừa và lớn muốn sang ăn cỏ. Làm sao các chú qua cầu an toàn đây?",
+  "story": "Ba anh em dê muốn qua cầu sang đồng cỏ. Chú dê nhỏ đi trước, bị troll chặn lại, chú khôn khéo bảo troll đợi anh lớn hơn. Chú dê vừa cũng làm như vậy. Cuối cùng chú dê lớn bước lên cầu, dùng cặp sừng hất troll xuống sông. Ba anh em được thoả thích ăn cỏ bên kia cầu.",
+  "gives": [
+    "Classic tale: Làm quen truyện cổ tích nổi tiếng thế giới.",
+    "Size words: Học big, middle-sized, little qua ba chú dê.",
+    "Repetition: Câu “Who's that trip-trapping over my bridge?” lặp lại dễ nhớ.",
+    "Speech bubbles: Đọc lời thoại ngắn như truyện tranh.",
+    "Clever thinking: Bé thấy sự khéo léo giúp vượt qua nguy hiểm."
+  ],
+  "keywords": [
+    {
+      "word": "goat",
+      "ipa": "/ɡoʊt/",
+      "vi": "con dê"
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "vi": "cây cầu"
+    },
+    {
+      "word": "troll",
+      "ipa": "/troʊl/",
+      "vi": "quỷ troll"
+    },
+    {
+      "word": "grass",
+      "ipa": "/ɡræs/",
+      "vi": "cỏ"
+    },
+    {
+      "word": "big",
+      "ipa": "/bɪɡ/",
+      "vi": "to"
+    },
+    {
+      "word": "middle-sized",
+      "ipa": "/ˈmɪd.əl saɪzd/",
+      "vi": "cỡ vừa"
+    },
+    {
+      "word": "little",
+      "ipa": "/ˈlɪt̬.əl/",
+      "vi": "nhỏ"
+    },
+    {
+      "word": "river",
+      "ipa": "/ˈrɪv.ɚ/",
+      "vi": "dòng sông"
+    }
+  ],
+  "sound": "Tập trung vào âm /oʊ/ trong “goat” và “troll”: goat /ɡoʊt/, troll /troʊl/. Mẹ hướng dẫn bé mở miệng nói “ô” rồi tròn môi dần như “ô-u”. Mẹ đọc chậm rồi đọc lại trong câu: “I am a big goat.” /aɪ æm ə bɪɡ ɡoʊt/ (Tớ là chú dê lớn.)",
+  "questions": [
+    {
+      "en": "How many goats are there?",
+      "ipa": "/haʊ ˈmen.i ɡoʊts ɑːr ðer/",
+      "vi": "Có bao nhiêu chú dê?"
+    },
+    {
+      "en": "Who lives under the bridge?",
+      "ipa": "/huː lɪvz ˈʌn.dɚ ðə brɪdʒ/",
+      "vi": "Ai sống dưới gầm cầu?"
+    },
+    {
+      "en": "Which goat crossed first?",
+      "ipa": "/wɪtʃ ɡoʊt krɑːst fɝːst/",
+      "vi": "Chú dê nào qua cầu trước?"
+    },
+    {
+      "en": "What happened to the troll?",
+      "ipa": "/wʌt ˈhæp.ənd tuː ðə troʊl/",
+      "vi": "Con troll đã ra sao?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc với ba giọng nhỏ, vừa, to cho ba chú dê; bé gõ tay “trip-trap” theo."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con đọc lời thoại trong bong bóng, mẹ đọc lời dẫn truyện."
+    }
+  ],
+  "activities": [
+    "Dùng gối làm cầu, bé đóng vai dê đi “trip-trap” qua cầu.",
+    "Xếp ba món đồ chơi theo thứ tự little, middle-sized, big.",
+    "Vẽ đồng cỏ bên kia cầu và kể ba chú dê làm gì sau đó."
+  ]
+}

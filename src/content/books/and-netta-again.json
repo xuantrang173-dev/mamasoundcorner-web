@@ -1,0 +1,136 @@
+{
+  "title": "And Netta Again",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0172",
+  "series": "Gazelle Books",
+  "images": [
+    "/img/library/ML-0172/1.webp",
+    "/img/library/ML-0172/2.webp",
+    "/img/library/ML-0172/3.webp",
+    "/img/library/ML-0172/4.webp"
+  ],
+  "ages": [
+    "6–8"
+  ],
+  "kidLevels": [
+    "Movers",
+    "Flyers"
+  ],
+  "topics": [
+    "Gia đình",
+    "Cuộc sống hằng ngày",
+    "Truyện chương ngắn"
+  ],
+  "about": [
+    {
+      "label": "Tác giả",
+      "value": "William Mayne"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Gazelle Books (truyện cho trẻ mới tự đọc)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng khổ nhỏ, chữ to, có tranh minh hoạ"
+    }
+  ],
+  "aboutText": "Một cuốn trong loạt truyện về cô bé Netta của William Mayne, nhà văn thiếu nhi nổi tiếng người Anh. Bộ Gazelle Books gồm những truyện ngắn trọn vẹn, chữ to rõ, dành cho trẻ vừa chuyển từ sách tranh sang sách chữ.",
+  "hook": "Netta lại trở lại! Cô bé mặc áo mưa đỏ, đi ủng vàng, luôn có cách nhìn thế giới thật riêng. Hôm nay Netta sẽ khám phá điều gì quanh nhà và khu vườn của mình?",
+  "story": "Truyện kể tiếp những chuyện nhỏ thường ngày của Netta ở nhà, ngoài vườn và bên gia đình. Qua giọng văn nhẹ nhàng, hài hước của William Mayne, những việc rất bình thường trở nên thú vị dưới góc nhìn tò mò của một cô bé. Đây là cuốn tiếp theo sau Netta, nên bé có thể đọc riêng mà không cần biết phần trước.",
+  "gives": [
+    "First chapter book: Bước đệm từ sách tranh sang sách chữ.",
+    "Large clear type: Chữ to, câu rõ ràng, dễ tự đọc.",
+    "British English: Làm quen với văn phong Anh tự nhiên.",
+    "Everyday vocabulary: Từ vựng về nhà cửa, gia đình, khu vườn.",
+    "Reading stamina: Luyện đọc liền mạch một câu chuyện dài hơn."
+  ],
+  "keywords": [
+    {
+      "word": "garden",
+      "ipa": "/ˈɡɑːr.dən/",
+      "vi": "khu vườn"
+    },
+    {
+      "word": "raincoat",
+      "ipa": "/ˈreɪn.koʊt/",
+      "vi": "áo mưa"
+    },
+    {
+      "word": "boots",
+      "ipa": "/buːts/",
+      "vi": "đôi ủng"
+    },
+    {
+      "word": "puddle",
+      "ipa": "/ˈpʌd.əl/",
+      "vi": "vũng nước"
+    },
+    {
+      "word": "again",
+      "ipa": "/əˈɡen/",
+      "vi": "lần nữa"
+    },
+    {
+      "word": "story",
+      "ipa": "/ˈstɔːr.i/",
+      "vi": "câu chuyện"
+    },
+    {
+      "word": "family",
+      "ipa": "/ˈfæm.əl.i/",
+      "vi": "gia đình"
+    },
+    {
+      "word": "wonder",
+      "ipa": "/ˈwʌn.dɚ/",
+      "vi": "thắc mắc"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʌ/ trong “puddle” và “wonder”: puddle /ˈpʌd.əl/, wonder /ˈwʌn.dɚ/. Mẹ hướng dẫn bé mở miệng vừa phải, thả lỏng lưỡi và nói nhanh một âm “ă” ngắn. Mẹ đọc chậm rồi đọc lại trong câu: “Netta jumps in the puddle.” /ˈnet̬.ə dʒʌmps ɪn ðə ˈpʌd.əl/ (Netta nhảy vào vũng nước.)",
+  "questions": [
+    {
+      "en": "What is Netta wearing?",
+      "ipa": "/wʌt ɪz ˈnet̬.ə ˈwer.ɪŋ/",
+      "vi": "Netta đang mặc gì?"
+    },
+    {
+      "en": "Where does Netta play?",
+      "ipa": "/wer dʌz ˈnet̬.ə pleɪ/",
+      "vi": "Netta chơi ở đâu?"
+    },
+    {
+      "en": "Who is in Netta's family?",
+      "ipa": "/huː ɪz ɪn ˈnet̬.əz ˈfæm.əl.i/",
+      "vi": "Gia đình Netta có những ai?"
+    },
+    {
+      "en": "What would you do on a rainy day?",
+      "ipa": "/wʌt wʊd juː duː ɑːn ə ˈreɪ.ni deɪ/",
+      "vi": "Con sẽ làm gì vào ngày mưa?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "6 tuổi",
+      "how": "Mẹ và con đọc luân phiên mỗi người một trang, dừng lại nói về tranh."
+    },
+    {
+      "age": "7–8 tuổi",
+      "how": "Con tự đọc mỗi ngày một chương, rồi kể lại cho mẹ nghe phần mình thích nhất."
+    }
+  ],
+  "activities": [
+    "Ngày mưa, mặc áo mưa và đi ủng ra ngoài nhảy vũng nước như Netta.",
+    "Bé vẽ khu vườn của Netta và đặt tên cho các loài cây hoa bằng tiếng Anh.",
+    "Viết hai câu tiếng Anh kể về một việc nhỏ vui trong ngày của bé."
+  ]
+}

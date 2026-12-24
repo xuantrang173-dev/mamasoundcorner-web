@@ -1,0 +1,137 @@
+{
+  "title": "Goodnight Darth Vader",
+  "photos": [],
+  "price": 35000,
+  "qty": 1,
+  "condition": "nhu-moi",
+  "conditionNote": "Sách đã qua sử dụng nhưng còn như mới, các trang sạch đẹp, đầy đủ.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0177",
+  "series": "Star Wars",
+  "images": [
+    "/img/library/ML-0177/1.webp",
+    "/img/library/ML-0177/2.webp",
+    "/img/library/ML-0177/3.webp",
+    "/img/library/ML-0177/4.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters",
+    "Movers"
+  ],
+  "topics": [
+    "Giờ đi ngủ",
+    "Hài hước",
+    "Star Wars"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Jeffrey Brown"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Chronicle Books, 2014"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, tranh hài hước, lời có vần"
+    }
+  ],
+  "aboutText": "Cuốn truyện giờ đi ngủ hài hước của Jeffrey Brown, tác giả loạt Darth Vader and Son. Darth Vader cố gắng dỗ hai con Luke và Leia đi ngủ, trong khi khắp thiên hà các nhân vật Star Wars cũng chuẩn bị lên giường. Lời có vần, tranh dễ thương, cả bố mẹ mê Star Wars cũng sẽ bật cười.",
+  "hook": "Đã đến giờ đi ngủ trên khắp thiên hà! Darth Vader phải dỗ cặp song sinh Luke và Leia vào giường. Nhưng hai đứa nhỏ đâu dễ ngủ, còn các nhân vật khác thì cũng có kiểu đi ngủ rất... khó đỡ!",
+  "story": "Darth Vader kể chuyện cho Luke và Leia trước giờ ngủ, lần lượt điểm qua các nhân vật Star Wars đang chuẩn bị đi ngủ ở những hành tinh khác nhau, mỗi người một thói quen buồn cười. Hai đứa trẻ vẫn còn tinh nghịch, nhưng cuối cùng cũng chìm vào giấc ngủ và Vader chúc cả thiên hà ngủ ngon.",
+  "gives": [
+    "Bedtime story: Hợp đọc trước giờ ngủ, nhịp nhẹ nhàng.",
+    "Rhyming lines: Câu có vần giúp bé nhớ nhanh.",
+    "Gentle humor: Tranh ngộ nghĩnh, cả nhà cùng cười.",
+    "Family love: Hình ảnh một người bố dỗ con đi ngủ.",
+    "Fan favorite: Nhân vật Star Wars quen thuộc kích thích bé đọc."
+  ],
+  "keywords": [
+    {
+      "word": "goodnight",
+      "ipa": "/ɡʊdˈnaɪt/",
+      "vi": "chúc ngủ ngon"
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "vi": "giường"
+    },
+    {
+      "word": "sleep",
+      "ipa": "/sliːp/",
+      "vi": "ngủ"
+    },
+    {
+      "word": "dream",
+      "ipa": "/driːm/",
+      "vi": "giấc mơ"
+    },
+    {
+      "word": "galaxy",
+      "ipa": "/ˈɡæl.ək.si/",
+      "vi": "thiên hà"
+    },
+    {
+      "word": "twins",
+      "ipa": "/twɪnz/",
+      "vi": "cặp song sinh"
+    },
+    {
+      "word": "tired",
+      "ipa": "/taɪrd/",
+      "vi": "mệt mỏi"
+    },
+    {
+      "word": "story",
+      "ipa": "/ˈstɔːr.i/",
+      "vi": "câu chuyện"
+    }
+  ],
+  "sound": "Tập trung vào âm /aɪ/ trong “goodnight” và “tired”: goodnight /ɡʊdˈnaɪt/, tired /taɪrd/. Mẹ hướng dẫn bé mở miệng nói “a” rồi trượt nhanh sang “i”, như “ai”. Mẹ đọc chậm rồi đọc lại trong câu: “Goodnight, Darth Vader.” /ɡʊdˈnaɪt dɑːrθ ˈveɪ.dɚ/ (Chúc ngủ ngon, Darth Vader.)",
+  "questions": [
+    {
+      "en": "Who is going to bed?",
+      "ipa": "/huː ɪz ˈɡoʊ.ɪŋ tuː bed/",
+      "vi": "Ai đang đi ngủ?"
+    },
+    {
+      "en": "What are the twins' names?",
+      "ipa": "/wʌt ɑːr ðə twɪnz neɪmz/",
+      "vi": "Cặp song sinh tên là gì?"
+    },
+    {
+      "en": "Are the twins tired?",
+      "ipa": "/ɑːr ðə twɪnz taɪrd/",
+      "vi": "Hai bé có buồn ngủ chưa?"
+    },
+    {
+      "en": "What do you do before bed?",
+      "ipa": "/wʌt duː juː duː bɪˈfɔːr bed/",
+      "vi": "Con làm gì trước khi ngủ?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc nhỏ nhẹ, chỉ từng nhân vật và nói “goodnight” với mỗi người."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc các câu có vần và tìm chi tiết hài hước trong tranh."
+    }
+  ],
+  "activities": [
+    "Trước khi ngủ, bé nói “goodnight” với từng món đồ trong phòng.",
+    "Vẽ hành tinh mơ ước của bé và nhân vật sống ở đó.",
+    "Kể cho mẹ nghe thói quen trước khi ngủ của bé bằng tiếng Anh: brush teeth, read a book, sleep."
+  ]
+}

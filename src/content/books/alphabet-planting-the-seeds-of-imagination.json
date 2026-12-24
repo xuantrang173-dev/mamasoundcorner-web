@@ -1,0 +1,132 @@
+{
+  "title": "Alphabet",
+  "photos": [],
+  "price": 25000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0179",
+  "series": "Planting the Seeds of Imagination",
+  "images": [
+    "/img/library/ML-0179/1.webp",
+    "/img/library/ML-0179/2.webp",
+    "/img/library/ML-0179/3.webp",
+    "/img/library/ML-0179/4.webp",
+    "/img/library/ML-0179/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Bảng chữ cái",
+    "Từ vựng đầu đời"
+  ],
+  "about": [
+    {
+      "label": "Bộ sách",
+      "value": "Planting the Seeds of Imagination (Alphabet, Colors, Counting, Shapes)"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, mỗi chữ cái kèm một từ và tranh lớn"
+    }
+  ],
+  "aboutText": "Sách bảng chữ cái tiếng Anh từ A đến Z, mỗi chữ có chữ hoa, chữ thường và một từ minh hoạ bằng tranh lớn sặc sỡ như alligator, bear, cake, dragon, king. Đây là cuốn đầu tiên trong bộ bốn chủ đề nền tảng: chữ cái, màu sắc, đếm số và hình khối.",
+  "hook": "Aa là cá sấu Alligator, Bb là chú gấu Bear, Cc là chú mèo bên chiếc bánh Cake! Bé cùng các bạn thú đi một vòng từ A đến Z nhé!",
+  "story": "Sách đi lần lượt qua 26 chữ cái. Mỗi trang có chữ hoa, chữ thường và một từ bắt đầu bằng chữ đó, kèm tranh các con vật ngộ nghĩnh: cá sấu, gấu, mèo bên bánh sinh nhật, rồng, hộp bật, nhà vua, kẹo mút... Bé vừa nhận mặt chữ vừa học thêm từ vựng đầu đời.",
+  "gives": [
+    "A to Z: Nhận mặt 26 chữ cái hoa và thường.",
+    "First words: Mỗi chữ một từ vựng kèm tranh.",
+    "Letter sounds: Gợi ý mẹ dạy âm đầu của từng chữ.",
+    "Bright pictures: Tranh lớn, màu sắc tươi thu hút bé nhỏ.",
+    "Foundation series: Thuộc bộ sách nền tảng cho bé mầm non."
+  ],
+  "keywords": [
+    {
+      "word": "alligator",
+      "ipa": "/ˈæl.ə.ɡeɪ.t̬ɚ/",
+      "vi": "cá sấu"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "vi": "con mèo"
+    },
+    {
+      "word": "cake",
+      "ipa": "/keɪk/",
+      "vi": "bánh ngọt"
+    },
+    {
+      "word": "dragon",
+      "ipa": "/ˈdræɡ.ən/",
+      "vi": "con rồng"
+    },
+    {
+      "word": "king",
+      "ipa": "/kɪŋ/",
+      "vi": "nhà vua"
+    },
+    {
+      "word": "lollipop",
+      "ipa": "/ˈlɑː.li.pɑːp/",
+      "vi": "kẹo mút"
+    },
+    {
+      "word": "letter",
+      "ipa": "/ˈlet̬.ɚ/",
+      "vi": "chữ cái"
+    }
+  ],
+  "sound": "Tập trung vào âm /k/ ở đầu “cat” và “king”: cat /kæt/, king /kɪŋ/. Mẹ hướng dẫn bé nâng phần cuống lưỡi chạm vòm họng mềm rồi bật hơi mạnh ra, đặt tay trước miệng sẽ thấy luồng hơi. Mẹ đọc chậm rồi đọc lại trong câu: “The cat likes cake.” /ðə kæt laɪks keɪk/ (Chú mèo thích bánh ngọt.)",
+  "questions": [
+    {
+      "en": "What starts with A?",
+      "ipa": "/wʌt stɑːrts wɪð eɪ/",
+      "vi": "Từ nào bắt đầu bằng chữ A?"
+    },
+    {
+      "en": "What letter does bear start with?",
+      "ipa": "/wʌt ˈlet̬.ɚ dʌz ber stɑːrt wɪð/",
+      "vi": "Từ bear bắt đầu bằng chữ gì?"
+    },
+    {
+      "en": "Can you find the king?",
+      "ipa": "/kæn juː faɪnd ðə kɪŋ/",
+      "vi": "Con tìm được nhà vua không?"
+    },
+    {
+      "en": "What letter is your name?",
+      "ipa": "/wʌt ˈlet̬.ɚ ɪz jʊr neɪm/",
+      "vi": "Tên con bắt đầu bằng chữ gì?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ tranh và đọc to từ, bé nghe và chỉ theo."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé gọi tên chữ cái, nói âm đầu và tìm đồ vật trong nhà cùng chữ."
+    }
+  ],
+  "activities": [
+    "Hát bài ABC và chỉ từng chữ trong sách.",
+    "Đi “săn chữ”: tìm đồ vật trong nhà bắt đầu bằng chữ B, C, D.",
+    "Nặn đất sét hoặc xếp que thành chữ cái đầu trong tên bé."
+  ]
+}

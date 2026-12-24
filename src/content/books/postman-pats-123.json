@@ -1,0 +1,137 @@
+{
+  "title": "Postman Pat's 123",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0180",
+  "series": "Postman Pat",
+  "images": [
+    "/img/library/ML-0180/1.webp",
+    "/img/library/ML-0180/2.webp",
+    "/img/library/ML-0180/3.webp",
+    "/img/library/ML-0180/4.webp",
+    "/img/library/ML-0180/5.webp"
+  ],
+  "ages": [
+    "0–2",
+    "3–5"
+  ],
+  "kidLevels": [
+    "Làm quen"
+  ],
+  "topics": [
+    "Đếm số",
+    "Nghề nghiệp",
+    "Làng quê"
+  ],
+  "about": [
+    {
+      "label": "Nhà xuất bản",
+      "value": "Heinemann"
+    },
+    {
+      "label": "ISBN",
+      "value": "0-434-96709-2"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, mỗi số một trang lớn kèm tranh minh hoạ"
+    }
+  ],
+  "aboutText": "Sách đếm số từ 1 đến 10 cùng Bác đưa thư Pat và chú mèo Jess trong loạt phim hoạt hình Anh nổi tiếng. Mỗi con số có một trang lớn với hình đồ vật để đếm, trang bên là cảnh làng Greendale và một câu ngắn có chứa con số đó.",
+  "hook": "Bác đưa thư Pat và chú mèo Jess bắt đầu chuyến giao thư quanh làng Greendale! Trên đường đi có bao nhiêu bánh xe, bao nhiêu quả chuối? Bé cùng Pat đếm từ 1 đến 10 nhé!",
+  "story": "Pat và Jess đi giao thư khắp làng. Ở mỗi nơi, bé gặp một con số: hai bánh xe trên chiếc xe đạp của cô Hubbard, năm quả chuối Pat mua ở cửa hàng của bác Sam Waldron... Cứ thế đến số 10. Cuối sách có bảng tổng hợp các số kèm chấm tròn để bé ôn lại.",
+  "gives": [
+    "Counting 1–10: Đếm đồ vật thật qua từng trang.",
+    "Number words: Học cách đọc và viết one, two, three...",
+    "Story context: Mỗi con số gắn với một cảnh đời thường dễ nhớ.",
+    "Review page: Bảng tổng hợp số và chấm tròn để ôn tập.",
+    "Familiar character: Nhân vật Postman Pat quen thuộc, thân thiện."
+  ],
+  "keywords": [
+    {
+      "word": "postman",
+      "ipa": "/ˈpoʊst.mən/",
+      "vi": "người đưa thư"
+    },
+    {
+      "word": "letter",
+      "ipa": "/ˈlet̬.ɚ/",
+      "vi": "lá thư"
+    },
+    {
+      "word": "cat",
+      "ipa": "/kæt/",
+      "vi": "con mèo"
+    },
+    {
+      "word": "count",
+      "ipa": "/kaʊnt/",
+      "vi": "đếm"
+    },
+    {
+      "word": "wheel",
+      "ipa": "/wiːl/",
+      "vi": "bánh xe"
+    },
+    {
+      "word": "banana",
+      "ipa": "/bəˈnæn.ə/",
+      "vi": "quả chuối"
+    },
+    {
+      "word": "bicycle",
+      "ipa": "/ˈbaɪ.sɪ.kəl/",
+      "vi": "xe đạp"
+    },
+    {
+      "word": "shop",
+      "ipa": "/ʃɑːp/",
+      "vi": "cửa hàng"
+    }
+  ],
+  "sound": "Tập trung vào âm /θ/ trong “three” và “thank”: three /θriː/, thank /θæŋk/. Mẹ hướng dẫn bé đặt đầu lưỡi giữa hai hàm răng, thổi hơi nhẹ ra, không rung cổ họng. Mẹ đọc chậm rồi đọc lại trong câu: “One, two, three, count with me!” /wʌn tuː θriː kaʊnt wɪð miː/ (Một, hai, ba, đếm cùng tớ nào!)",
+  "questions": [
+    {
+      "en": "Who is Pat's cat?",
+      "ipa": "/huː ɪz pæts kæt/",
+      "vi": "Chú mèo của Pat tên gì?"
+    },
+    {
+      "en": "How many wheels are on the bicycle?",
+      "ipa": "/haʊ ˈmen.i wiːlz ɑːr ɑːn ðə ˈbaɪ.sɪ.kəl/",
+      "vi": "Xe đạp có mấy bánh?"
+    },
+    {
+      "en": "How many bananas does Pat buy?",
+      "ipa": "/haʊ ˈmen.i bəˈnæn.əz dʌz pæt baɪ/",
+      "vi": "Pat mua mấy quả chuối?"
+    },
+    {
+      "en": "Can you count to ten?",
+      "ipa": "/kæn juː kaʊnt tuː ten/",
+      "vi": "Con đếm được đến mười không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "0–2 tuổi",
+      "how": "Mẹ chỉ từng đồ vật và đếm chậm, bé chạm tay theo."
+    },
+    {
+      "age": "3–5 tuổi",
+      "how": "Bé tự đếm, đọc số bằng tiếng Anh và tìm số trong tranh."
+    }
+  ],
+  "activities": [
+    "Chơi đưa thư: bé phát “thư” cho từng người trong nhà và đếm số thư.",
+    "Đếm chuối, táo trong bếp bằng tiếng Anh.",
+    "Vẽ một con số yêu thích và vẽ đủ số đồ vật bên cạnh."
+  ]
+}

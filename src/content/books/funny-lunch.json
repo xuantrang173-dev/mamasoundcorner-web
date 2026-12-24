@@ -1,0 +1,137 @@
+{
+  "title": "Funny Lunch",
+  "photos": [],
+  "price": 20000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0175",
+  "series": "Max Spaniel",
+  "images": [
+    "/img/library/ML-0175/1.webp",
+    "/img/library/ML-0175/2.webp",
+    "/img/library/ML-0175/3.webp",
+    "/img/library/ML-0175/4.webp",
+    "/img/library/ML-0175/5.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Starters"
+  ],
+  "topics": [
+    "Đồ ăn",
+    "Hài hước",
+    "Tưởng tượng"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "David Catrow"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Orchard Books (Scholastic), 2010"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, câu ngắn, tranh hài hước"
+    }
+  ],
+  "aboutText": "Truyện thuộc loạt Max Spaniel của họa sĩ David Catrow, dành cho trẻ mới tập đọc. Chú chó Max có trí tưởng tượng phong phú, biến một bữa trưa thành chuỗi món ăn kỳ quặc khiến bé cười không ngớt. Chữ ít, tranh chi tiết, rất hợp để mẹ con cùng chỉ và gọi tên đồ ăn.",
+  "hook": "Hôm nay chú chó Max làm đầu bếp! Nhưng thực đơn của Max thật lạ: tôm hùm trong nồi, bánh pizza bay vèo vèo... Bữa trưa của Max sẽ “vui” đến mức nào đây?",
+  "story": "Max tưởng tượng mình là đầu bếp và chuẩn bị bữa trưa. Món này nối tiếp món kia ngày càng kỳ quặc và hỗn loạn, bột bay, nồi đổ, con tôm hùm suýt bò đi mất. Câu chữ ngắn, lặp lại, còn tranh của David Catrow đầy những chi tiết ngộ nghĩnh để bé tìm. Cuối cùng bữa trưa “vui nhộn” cũng hoàn thành theo kiểu rất riêng của Max.",
+  "gives": [
+    "Food vocabulary: Học tên món ăn và dụng cụ nhà bếp.",
+    "Short sentences: Câu ngắn, từ lặp lại giúp bé tự đọc.",
+    "Humor: Tranh hài hước khiến bé thích quay lại đọc.",
+    "Imagination: Khuyến khích bé tự nghĩ ra món ăn của mình.",
+    "Detail spotting: Tranh nhiều chi tiết để bé tìm và gọi tên."
+  ],
+  "keywords": [
+    {
+      "word": "lunch",
+      "ipa": "/lʌntʃ/",
+      "vi": "bữa trưa"
+    },
+    {
+      "word": "funny",
+      "ipa": "/ˈfʌn.i/",
+      "vi": "buồn cười"
+    },
+    {
+      "word": "cook",
+      "ipa": "/kʊk/",
+      "vi": "nấu ăn"
+    },
+    {
+      "word": "pot",
+      "ipa": "/pɑːt/",
+      "vi": "cái nồi"
+    },
+    {
+      "word": "pizza",
+      "ipa": "/ˈpiːt.sə/",
+      "vi": "bánh pizza"
+    },
+    {
+      "word": "lobster",
+      "ipa": "/ˈlɑːb.stɚ/",
+      "vi": "tôm hùm"
+    },
+    {
+      "word": "hungry",
+      "ipa": "/ˈhʌŋ.ɡri/",
+      "vi": "đói bụng"
+    },
+    {
+      "word": "yummy",
+      "ipa": "/ˈjʌm.i/",
+      "vi": "ngon"
+    }
+  ],
+  "sound": "Tập trung vào âm /ʌ/ trong “lunch” và “funny”: lunch /lʌntʃ/, funny /ˈfʌn.i/. Mẹ hướng dẫn bé mở miệng vừa phải, thả lỏng lưỡi và nói nhanh một âm “ă” ngắn. Mẹ đọc chậm rồi đọc lại trong câu: “What a funny lunch!” /wʌt ə ˈfʌn.i lʌntʃ/ (Bữa trưa buồn cười quá!)",
+  "questions": [
+    {
+      "en": "Who is cooking lunch?",
+      "ipa": "/huː ɪz ˈkʊk.ɪŋ lʌntʃ/",
+      "vi": "Ai đang nấu bữa trưa?"
+    },
+    {
+      "en": "What is in the pot?",
+      "ipa": "/wʌt ɪz ɪn ðə pɑːt/",
+      "vi": "Trong nồi có gì?"
+    },
+    {
+      "en": "Is this lunch funny?",
+      "ipa": "/ɪz ðɪs lʌntʃ ˈfʌn.i/",
+      "vi": "Bữa trưa này có buồn cười không?"
+    },
+    {
+      "en": "What do you like for lunch?",
+      "ipa": "/wʌt duː juː laɪk fɔːr lʌntʃ/",
+      "vi": "Con thích ăn gì vào bữa trưa?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ chỉ từng món ăn trong tranh, bé gọi tên và nói thích hay không thích."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc rồi thử viết thực đơn “funny lunch” của riêng mình."
+    }
+  ],
+  "activities": [
+    "Chơi nhà hàng: bé làm đầu bếp, mời mẹ gọi món bằng tiếng Anh.",
+    "Vẽ một món ăn kỳ quặc tự nghĩ ra và đặt tên cho nó.",
+    "Cùng làm bánh mì kẹp đơn giản, gọi tên từng nguyên liệu."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "title": "One Night in the Zoo",
+  "photos": [],
+  "price": 30000,
+  "qty": 1,
+  "condition": "tot",
+  "conditionNote": "Sách đã qua sử dụng, còn tốt, các trang đầy đủ, nội dung không bị ảnh hưởng. Gáy sách hơi sờn nhẹ.",
+  "type": "Bìa cứng",
+  "pages": null,
+  "note": "",
+  "status": "dang-ban",
+  "sku": "ML-0171",
+  "series": "",
+  "images": [
+    "/img/library/ML-0171/1.webp",
+    "/img/library/ML-0171/2.webp",
+    "/img/library/ML-0171/3.webp",
+    "/img/library/ML-0171/4.webp",
+    "/img/library/ML-0171/5.webp",
+    "/img/library/ML-0171/6.webp",
+    "/img/library/ML-0171/7.webp"
+  ],
+  "ages": [
+    "3–5",
+    "6–8"
+  ],
+  "kidLevels": [
+    "Làm quen",
+    "Starters"
+  ],
+  "topics": [
+    "Động vật",
+    "Đếm số",
+    "Truyện có vần"
+  ],
+  "about": [
+    {
+      "label": "Tác giả, minh hoạ",
+      "value": "Judith Kerr"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "HarperCollins Children's Books, in lần đầu 2009"
+    },
+    {
+      "label": "ISBN",
+      "value": "978-0-00-790412-9"
+    },
+    {
+      "label": "Hình thức",
+      "value": "Bìa cứng, lời có vần, tranh màu"
+    }
+  ],
+  "aboutText": "Truyện đếm số có vần của Judith Kerr, tác giả nổi tiếng của The Tiger Who Came to Tea. Khi sở thú đóng cửa, các con vật lần lượt làm những trò kỳ lạ mà không ai hay biết. Lời văn lặp lại vui tai, giúp bé vừa đếm từ 1 đến 10 vừa học tên con vật.",
+  "hook": "Đêm xuống, sở thú vắng tanh. Một chú voi bỗng nhảy lên trời và bay đi, nhưng chẳng ai biết cả! Rồi cá sấu và chuột túi cùng đạp chiếc xe đạp đôi... Đêm nay còn chuyện gì lạ nữa đây?",
+  "story": "Trong một đêm trăng ở sở thú, các con vật lần lượt bày trò: một chú voi bay lên trời, hai con vật cùng đạp xe đạp đôi, ba, bốn rồi năm con vật làm những việc ngộ nghĩnh, như bốn chú gấu nấu món hầm. Cứ thế tăng dần đến mười. Mỗi lần câu chuyện lại nhắc “nhưng chẳng ai biết”, và sáng hôm sau sở thú lại yên ắng như chưa có gì xảy ra.",
+  "gives": [
+    "Counting 1–10: Đếm số con vật tăng dần qua từng trang.",
+    "Animal names: Học tên voi, cá sấu, chuột túi, gấu và nhiều con khác.",
+    "Rhyme and repetition: Câu lặp “but nobody knew” giúp bé đọc theo.",
+    "Imagination: Kích thích bé tưởng tượng thế giới bí mật về đêm.",
+    "Classic author: Làm quen với Judith Kerr, tác giả kinh điển nước Anh."
+  ],
+  "keywords": [
+    {
+      "word": "zoo",
+      "ipa": "/zuː/",
+      "vi": "sở thú"
+    },
+    {
+      "word": "night",
+      "ipa": "/naɪt/",
+      "vi": "ban đêm"
+    },
+    {
+      "word": "elephant",
+      "ipa": "/ˈel.ə.fənt/",
+      "vi": "con voi"
+    },
+    {
+      "word": "crocodile",
+      "ipa": "/ˈkrɑː.kə.daɪl/",
+      "vi": "cá sấu"
+    },
+    {
+      "word": "kangaroo",
+      "ipa": "/ˌkæŋ.ɡəˈruː/",
+      "vi": "chuột túi"
+    },
+    {
+      "word": "bear",
+      "ipa": "/ber/",
+      "vi": "con gấu"
+    },
+    {
+      "word": "flew",
+      "ipa": "/fluː/",
+      "vi": "đã bay"
+    },
+    {
+      "word": "knew",
+      "ipa": "/nuː/",
+      "vi": "đã biết"
+    }
+  ],
+  "sound": "Tập trung vào âm /uː/ trong “zoo” và “knew”: zoo /zuː/, knew /nuː/. Mẹ hướng dẫn bé chu tròn môi như thổi sáo và kéo dài âm “u”. Lưu ý chữ “k” trong “knew” không đọc. Mẹ đọc chậm rồi đọc lại trong câu: “But nobody knew.” /bʌt ˈnoʊ.bɑː.di nuː/ (Nhưng chẳng ai biết cả.)",
+  "questions": [
+    {
+      "en": "What did the elephant do?",
+      "ipa": "/wʌt dɪd ði ˈel.ə.fənt duː/",
+      "vi": "Chú voi đã làm gì?"
+    },
+    {
+      "en": "Who rode the bicycle?",
+      "ipa": "/huː roʊd ðə ˈbaɪ.sɪ.kəl/",
+      "vi": "Ai đã đạp xe đạp?"
+    },
+    {
+      "en": "How many bears were there?",
+      "ipa": "/haʊ ˈmen.i berz wɚ ðer/",
+      "vi": "Có bao nhiêu chú gấu?"
+    },
+    {
+      "en": "Did anybody know?",
+      "ipa": "/dɪd ˈen.i.bɑː.di noʊ/",
+      "vi": "Có ai biết không?"
+    }
+  ],
+  "byAge": [
+    {
+      "age": "3–5 tuổi",
+      "how": "Mẹ đọc chậm, cùng bé đếm con vật trên mỗi trang và nói to “but nobody knew”."
+    },
+    {
+      "age": "6–8 tuổi",
+      "how": "Con tự đọc, tìm các cặp từ có vần như flew/knew, two/kangaroo."
+    }
+  ],
+  "activities": [
+    "Đếm thú nhồi bông từ 1 đến 10 rồi xếp thành sở thú mini.",
+    "Bé chọn một con vật và tưởng tượng nó làm gì khi sở thú đóng cửa.",
+    "Tắt đèn, dùng đèn pin soi tranh con vật như đang đi thăm sở thú ban đêm."
+  ]
+}
