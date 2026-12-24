@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { ogPage } from '../../data/og';
 import PickGrid, { type PickItem } from '../../components/PickGrid.astro';
 import MamaPick from '../../components/MamaPick.astro';
 import { listedBooks, STOCK, fold, levelsOf } from '../../data/books';
@@ -36,7 +37,7 @@ covers.splice(6, 0, { slug: 'llama-llama-nighty-night', w: 397, title: 'Llama Ll
 const half = Math.ceil(covers.length / 2);
 const rows = [covers.slice(0, half), covers.slice(half)];
 ---
-<Base title="Kho sách ngoại văn" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ tụi mình chọn theo ngân sách.">
+<Base title="Kho sách ngoại văn" image={ogPage('kho-sach')} description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ tụi mình chọn theo ngân sách.">
 <section class="band hero"><div class="wrap lib-hero">
   <div>
   <span class="tag s">Mama's Library · sách ngoại văn tuyển chọn</span>

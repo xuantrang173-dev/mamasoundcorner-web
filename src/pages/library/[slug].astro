@@ -1,6 +1,7 @@
 ---
 import Say from '../../components/Say.astro';
 import Base from '../../layouts/Base.astro';
+import { ogBook } from '../../data/og';
 import Gallery from '../../components/Gallery.astro';
 import AddToCart from '../../components/AddToCart.astro';
 import { pagedBooks, CONDITION, STOCK, levelsOf } from '../../data/books';
@@ -12,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
   itemCondition: 'https://schema.org/UsedCondition',
   ...(b.price && !b.combo ? { offers: { '@type': 'Offer', price: b.price, priceCurrency: 'VND', availability: b.stock === 'con' ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut' } } : {}) };
 ---
-<Base noindex={b.status !== 'dang-ban'} title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
+<Base noindex={b.status !== 'dang-ban'} image={ogBook(b.slug)} title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
 <section class="band"><div class="wrap">
   <div class="crumb"><a href="/library">← Kho sách ngoại văn</a><a class="pickbtn" href="/library?pick=1">Nhờ tụi mình chọn sách</a></div>
   {b.status === 'cho-duyet' && <p class="note">Bản nháp chờ Trang duyệt, chưa hiện trong danh mục. Duyệt xong, vào /admin đổi Trạng thái sang Đang bán.</p>}
