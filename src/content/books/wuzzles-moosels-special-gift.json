@@ -33,12 +33,20 @@
   ],
   "about": [
     {
-      "label": "Bộ sách",
-      "value": "Wuzzles Collector Series, Book #2"
+      "label": "Tác giả",
+      "value": "Douglas Hutchinson"
     },
     {
-      "label": "Nhân vật",
-      "value": "The Wuzzles của Disney (phim hoạt hình năm 1985)"
+      "label": "Minh hoạ",
+      "value": "Pat Paris"
+    },
+    {
+      "label": "Nhà xuất bản",
+      "value": "Hasbro Bradley, Inc. (bản quyền Hasbro Bradley và Walt Disney Productions), 1984"
+    },
+    {
+      "label": "Bộ sách",
+      "value": "Wuzzles Collector Series, Book #2"
     },
     {
       "label": "Hình thức",
