@@ -56,7 +56,7 @@ collections:
         hint: "Ảnh đầu tiên là bìa trước. Thêm bìa sau, 2-3 trang bên trong. Claude sẽ tách nền và căn chỉnh."
       - { name: price, label: "Giá bán (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Ví dụ 30000" }
       - { name: oldPrice, label: "Giá gốc trước giảm (đồng)", widget: number, value_type: int, min: 0, step: 1000, required: false, hint: "Chỉ điền khi giảm giá. Web hiện giá này gạch ngang cạnh Giá bán." }
-      - { name: qty, label: "Số lượng còn", widget: number, value_type: int, min: 0, default: 1, hint: "Bán hết thì đổi về 0, web tự chuyển sang nút Nhắn Mama giữ sách." }
+      - { name: qty, label: "Số lượng còn", widget: number, value_type: int, min: 0, default: 1, hint: "Bán hết thì đổi về 0, web tự chuyển sang nút Nhắn tụi mình giữ sách." }
       - { name: held, label: "Có mẹ đang giữ", widget: boolean, default: false, required: false, hint: "Bật khi có mẹ hẹn lấy, web hiện nhãn Đang giữ. Bán xong thì đổi Số lượng về 0." }
       - name: condition
         label: "Tình trạng"
@@ -155,7 +155,7 @@ collections:
       - { name: activities, label: "Chơi tiếp", widget: list, required: false, field: { name: item, label: "Hoạt động", widget: text } }
 
   - name: combos
-    label: "Mama Picks (set Mama chọn sẵn)"
+    label: "Mama Picks (set tụi mình chọn sẵn)"
     label_singular: "Mama Picks"
     description: "Gộp 6-8 cuốn cùng chủ đề, cùng tuổi. Sách trong set Đang bán thì chỉ bán theo set. Set 2-3 tuần chưa bán: chọn Trạng thái Ẩn, các cuốn tự về kệ sách lẻ."
     folder: src/content/combos
@@ -217,7 +217,7 @@ collections:
 
       # ---- Phần 2: Claude viết, Trang sửa nếu muốn ----
       - { name: hook, label: "Câu mở đầu", widget: text, required: false }
-      - { name: why, label: "Vì sao Mama xếp combo này", widget: text, required: false }
+      - { name: why, label: "Vì sao tụi mình xếp combo này", widget: text, required: false }
       - name: keywords
         label: "Từ khóa chung"
         widget: list

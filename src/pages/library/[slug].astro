@@ -14,7 +14,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
 ---
 <Base noindex={b.status !== 'dang-ban'} title={`${b.title} · Mama's Library`} description={`${b.hook} Cho bé ${b.ages.join(', ')} tuổi. Kèm từ khóa có IPA và cách đọc cùng con.`}>
 <section class="band"><div class="wrap">
-  <div class="crumb"><a href="/library">← Kho sách ngoại văn</a><a class="pickbtn" href="/library?pick=1">Nhờ Mama chọn sách</a></div>
+  <div class="crumb"><a href="/library">← Kho sách ngoại văn</a><a class="pickbtn" href="/library?pick=1">Nhờ tụi mình chọn sách</a></div>
   {b.status === 'cho-duyet' && <p class="note">Bản nháp chờ Trang duyệt, chưa hiện trong danh mục. Duyệt xong, vào /admin đổi Trạng thái sang Đang bán.</p>}
   <div class="detail">
     <Gallery images={b.images} alt={`${b.title} - ảnh thật của cuốn sách`} ratio="4/5" />
@@ -31,15 +31,15 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
         <p style="margin:8px 0"><b>Tình trạng: {c.label}.</b> {c.desc} {b.conditionNote}</p>
         {b.combo ? (<>
           <p class="incombo">Cuốn này nằm trong Mama Picks <b>{b.combo.title}</b>. Sách trong set chỉ bán theo cả bộ, kèm bộ hướng dẫn đọc chung.</p>
-          <div class="row"><a class="btn p" href={`/library/mama-picks/${b.combo.slug}`}>Xem set {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi Mama Picks ${b.combo.title}.`)}>Nhắn Mama</a></div>
+          <div class="row"><a class="btn p" href={`/library/mama-picks/${b.combo.slug}`}>Xem set {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama Sound Corner, mình muốn hỏi Mama Picks ${b.combo.title}.`)}>Nhắn tụi mình</a></div>
         </>) : b.stock === 'con' ? (<>
-          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Sách ngoại văn · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama</a></div>
+          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Sách ngoại văn · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama Sound Corner, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn tụi mình</a></div>
         </>) : b.stock === 'dang-giu' ? (<>
-          <p class="mute" style="margin:0 0 8px">Cuốn này đang có người giữ. Nếu cuốn sách được trả lại, Mama sẽ báo cho mẹ xếp hàng tiếp theo.</p>
-          <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ cuốn ${b.title} (${b.sku}).`)}>Nhắn Mama xếp hàng chờ</a>
+          <p class="mute" style="margin:0 0 8px">Cuốn này đang có người giữ. Nếu cuốn sách được trả lại, tụi mình sẽ báo cho mẹ xếp hàng tiếp theo.</p>
+          <a class="btn p" href={messenger(`Chào Mama Sound Corner, mình muốn xếp hàng chờ cuốn ${b.title} (${b.sku}).`)}>Nhắn tụi mình xếp hàng chờ</a>
         </>) : (<>
           {b.waiting ? <p class="mute" style="margin:0 0 8px">{b.waiting} mẹ đang chờ cuốn này.</p> : null}
-          <a class="btn p" href={messenger(`Chào Mama, mình muốn giữ cuốn ${b.title} (${b.sku}) khi có lại.`)}>Nhắn Mama giữ sách khi có lại</a>
+          <a class="btn p" href={messenger(`Chào Mama Sound Corner, mình muốn giữ cuốn ${b.title} (${b.sku}) khi có lại.`)}>Nhắn tụi mình giữ sách khi có lại</a>
         </>)}
       </div>
 

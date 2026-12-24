@@ -27,7 +27,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
     <div>
       {isOffer ? <span class="tag offer-tag">Ưu đãi tháng 12 · dành cho mẹ level 1</span> : <span class="tag s">{p.level}</span>}
       <h1 style="margin-top:10px">{p.title}</h1>
-      <p class="lead">{isOffer ? 'Khóa học phát âm và tài liệu thực hành của Mama trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.' : p.short}</p>
+      <p class="lead">{isOffer ? 'Khóa học phát âm và tài liệu thực hành của tụi mình trong một lần mua: mẹ học phát âm, và có sẵn truyện, bài hát, worksheet để dùng ngay cùng con.' : p.short}</p>
       {p.versions ? (
         <div id="phien-ban" class="vers">
           {p.versions.map((v, i) => (
@@ -41,7 +41,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
           ))}
         </div>
       ) : (
-        <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)}{p.unit} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Nhắn Mama để báo giá'}</p>
+        <p class="price" style="font-size:26px;color:var(--rose);margin:8px 0">{p.price ? <>{vnd(p.price)}{p.unit} {p.oldPrice && <s class="mute" style="font-size:16px">{vnd(p.oldPrice)}</s>}</> : 'Nhắn tụi mình để báo giá'}</p>
       )}
       {isOffer && <>
         <p class="save">Tiết kiệm {vnd(p.oldPrice! - p.price!)}</p>
@@ -49,7 +49,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.title
           <span class="cd-u"><b data-u="d">--</b><i>ngày</i></span><span class="cd-u"><b data-u="h">--</b><i>giờ</i></span><span class="cd-u"><b data-u="m">--</b><i>phút</i></span><span class="cd-u"><b data-u="s">--</b><i>giây</i></span>
         </div>
       </>}
-      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub={kindOf(p.slug)} p={p.price ?? 0} col={p.color} />}{(p.slug === 'lo-trinh-phat-am-30-ngay' || isOffer) && <a class="btn try" href="/qua"><span>Học thử <span class="lx">3 ngày </span>miễn phí</span></a>}<a class="btn" href={messenger(`Chào Mama, mình muốn hỏi về ${p.title}.`)}><span>Nhắn Mama<span class="lx"> hỏi thêm</span></span></a></div>
+      <div class="row acts">{!p.versions && <AddToCart k={p.slug} t={p.title} sub={kindOf(p.slug)} p={p.price ?? 0} col={p.color} />}{(p.slug === 'lo-trinh-phat-am-30-ngay' || isOffer) && <a class="btn try" href="/qua"><span>Học thử <span class="lx">3 ngày </span>miễn phí</span></a>}<a class="btn" href={messenger(`Chào Mama Sound Corner, mình muốn hỏi về ${p.title}.`)}><span>Nhắn tụi mình<span class="lx"> hỏi thêm</span></span></a></div>
       {isOffer && <>
         <OfferDetails combo={p} />
         <p class="mute" style="margin-top:16px;font-size:14px">Ưu đãi kết thúc 23:59 ngày 31/12/2026. Mẹ nhận file qua Messenger sau khi xác nhận đơn.</p>

@@ -29,17 +29,17 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: `Mama P
         </div>
         <p style="margin:8px 0">{n} cuốn sách cũ tuyển chọn, chỉ có một bộ. Kèm bộ hướng dẫn đọc chung cho cả set.</p>
         {c.stock === 'con' ? (
-          <div class="row"><AddToCart k={`combo:${c.slug}`} t={`Mama Picks: ${c.title}`} sub={`Combo sách ngoại văn · ${n} cuốn`} p={c.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama, mình muốn hỏi Mama Picks ${c.title}.`)}>Nhắn Mama</a></div>
+          <div class="row"><AddToCart k={`combo:${c.slug}`} t={`Mama Picks: ${c.title}`} sub={`Combo sách ngoại văn · ${n} cuốn`} p={c.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama Sound Corner, mình muốn hỏi Mama Picks ${c.title}.`)}>Nhắn tụi mình</a></div>
         ) : c.stock === 'dang-giu' ? (<>
-          <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ set này. Nếu mẹ ấy không lấy, Mama sẽ báo cho người xếp hàng tiếp theo.</p>
-          <a class="btn p" href={messenger(`Chào Mama, mình muốn xếp hàng chờ Mama Picks ${c.title}.`)}>Nhắn Mama xếp hàng chờ</a>
+          <p class="mute" style="margin:0 0 8px">Có mẹ đang giữ set này. Nếu mẹ ấy không lấy, tụi mình sẽ báo cho người xếp hàng tiếp theo.</p>
+          <a class="btn p" href={messenger(`Chào Mama Sound Corner, mình muốn xếp hàng chờ Mama Picks ${c.title}.`)}>Nhắn tụi mình xếp hàng chờ</a>
         </>) : (
-          <a class="btn p" href={messenger(`Chào Mama, Mama Picks ${c.title} đã bán rồi. Khi có set tương tự Mama báo mình nhé.`)}>Nhắn Mama báo khi có set tương tự</a>
+          <a class="btn p" href={messenger(`Chào Mama Sound Corner, Mama Picks ${c.title} đã bán rồi. Khi có set tương tự thì báo mình nhé.`)}>Nhắn tụi mình báo khi có set tương tự</a>
         )}
       </div>
 
   <div class="bk-body">
-    {c.why && <section class="sec open-sec"><h2>Vì sao Mama xếp set này</h2><p>{c.why}</p></section>}
+    {c.why && <section class="sec open-sec"><h2>Vì sao tụi mình xếp set này</h2><p>{c.why}</p></section>}
     <section class="sec open-sec">
       <h2>{n} cuốn trong set</h2>
       <div class="cb-books">

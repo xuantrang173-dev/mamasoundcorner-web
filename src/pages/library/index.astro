@@ -36,13 +36,13 @@ covers.splice(6, 0, { slug: 'llama-llama-nighty-night', w: 397, title: 'Llama Ll
 const half = Math.ceil(covers.length / 2);
 const rows = [covers.slice(0, half), covers.slice(half)];
 ---
-<Base title="Kho sách ngoại văn" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
+<Base title="Kho sách ngoại văn" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ tụi mình chọn theo ngân sách.">
 <section class="band hero"><div class="wrap lib-hero">
   <div>
   <span class="tag s">Mama's Library · sách ngoại văn tuyển chọn</span>
   <h1 style="margin-top:10px">Kho sách ngoại văn</h1>
-  <p class="lead">Mỗi cuốn ở đây đều do Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Mẹ có thể tự tìm sách ở bên dưới, hoặc cho Mama biết tuổi và sở thích của con để Mama chọn giúp.</p>
-  <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ Mama chọn sách</button></div>
+  <p class="lead">Mỗi cuốn ở đây đều do tụi mình tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Mẹ có thể tự tìm sách ở bên dưới, hoặc cho tụi mình biết tuổi và sở thích của con để tụi mình chọn giúp.</p>
+  <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ tụi mình chọn sách</button></div>
   <p class="mute small" style="margin:14px 0 0">Sách mới lên kệ vào 20h tối thứ 6 hằng tuần.</p>
   </div>
   <div class="lib-covers">
@@ -60,7 +60,7 @@ const rows = [covers.slice(0, half), covers.slice(half)];
 <section class="band" id="tat-ca"><div class="wrap">
   <h2 style="margin-bottom:6px">Mẹ tự tìm sách</h2>
   <p class="mute" style="margin-top:0">Mẹ gõ tên sách, nhân vật hoặc chủ đề con thích vào ô tìm kiếm, hoặc dùng bộ lọc.</p>
-  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào phù hợp. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick" data-open-pick>nhờ Mama chọn giúp</a>.'} />
+  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào phù hợp. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick" data-open-pick>nhờ tụi mình chọn giúp</a>.'} />
 </div></section>
 </Base>
 <style>

@@ -3,15 +3,15 @@ import Base from '../layouts/Base.astro';
 import { BUNDLE, PRODUCTS, cartCatalog } from '../data/products';
 const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.title };
 ---
-<Base title="Giỏ hàng" description="Giỏ tài liệu và sách của mẹ. Gửi danh sách cho Mama qua Messenger để kiểm tra sách và chốt đơn.">
+<Base title="Giỏ hàng" description="Giỏ tài liệu và sách của mẹ. Gửi danh sách cho tụi mình qua Messenger để kiểm tra sách và chốt đơn.">
 <section class="band"><div class="wrap narrow">
   <h1>Giỏ của mẹ</h1>
-  <p class="lead">Mẹ chọn xong thì gửi danh sách cho Mama qua Messenger. Mama sẽ kiểm tra sách, báo phí ship và chốt đơn với mẹ trong tin nhắn.</p>
+  <p class="lead">Mẹ chọn xong thì gửi danh sách cho tụi mình qua Messenger. Tụi mình sẽ kiểm tra sách, báo phí ship và chốt đơn với mẹ trong tin nhắn.</p>
   <div id="cartList" data-bundle={JSON.stringify(bundle)} data-cat={JSON.stringify(cartCatalog())}></div>
   <div id="cartFoot" hidden>
     <p style="display:flex;justify-content:space-between;font-size:18px;margin:16px 0"><span id="sumLabel">Tạm tính</span><b class="price" id="sum"></b></p>
-    <p class="small mute">Sách cũ thường mỗi cuốn chỉ có một bản. Mama giữ sách cho mẹ ngay khi nhận được tin nhắn.</p>
-    <div class="row"><a class="btn p" id="sendCart" href="#messenger">Gửi danh sách cho Mama qua Messenger</a><button class="btn" id="copyCart" type="button">Sao chép danh sách</button></div>
+    <p class="small mute">Sách cũ thường mỗi cuốn chỉ có một bản. Tụi mình giữ sách cho mẹ ngay khi nhận được tin nhắn.</p>
+    <div class="row"><a class="btn p" id="sendCart" href="#messenger">Gửi danh sách cho tụi mình qua Messenger</a><button class="btn" id="copyCart" type="button">Sao chép danh sách</button></div>
     <p class="small" style="margin:18px 0 6px"><b>Tin nhắn sẽ gửi:</b></p>
     <div class="msgprev" id="msgprev"></div>
   </div>
@@ -36,8 +36,8 @@ const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.ti
   const price = (c: { k: string; p: number }[], x: { k: string; p: number }) => (inBundle(c, x.k) ? 0 : x.p);
   const text = () => {
     const c = getCart(), sum = c.reduce((a, x) => a + price(c, x), 0);
-    return 'Chào Mama, mình muốn hỏi và đặt:\n' + c.map((x, i) => `${i + 1}. ${x.t}${x.k.startsWith('ML-') ? ' (' + x.k + ')' : ''}${inBundle(c, x.k) ? ' – 0đ (đã có trong ' + bundle.title + ')' : x.p ? ' – ' + vnd(x.p) : ''}`).join('\n') +
-      (sum ? `\nTạm tính: ${vnd(sum)} (chưa gồm ship)` : '') + '\nMama kiểm tra giúp mình còn hàng không nhé.';
+    return 'Chào Mama Sound Corner, mình muốn hỏi và đặt:\n' + c.map((x, i) => `${i + 1}. ${x.t}${x.k.startsWith('ML-') ? ' (' + x.k + ')' : ''}${inBundle(c, x.k) ? ' – 0đ (đã có trong ' + bundle.title + ')' : x.p ? ' – ' + vnd(x.p) : ''}`).join('\n') +
+      (sum ? `\nTạm tính: ${vnd(sum)} (chưa gồm ship)` : '') + '\nKiểm tra giúp mình còn hàng không nhé.';
   };
   const render = () => {
     const c = getCart();

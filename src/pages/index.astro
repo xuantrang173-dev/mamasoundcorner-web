@@ -11,12 +11,12 @@ const journey: [string, string, string, string, string, string, string][] = [
   ['3', 'Kho sách ngoại văn', 'Cho con', 'Sách đa dạng, hợp từng lứa tuổi và nhu cầu của mẹ và con, được Mama Sound Corner tuyển chọn.', '/img/home/kho-sach.webp', '/library', 'Đi đến kho sách'],
 ];
 const faq = [
-  ['Mẹ phát âm chưa chuẩn có nên đọc sách tiếng Anh cho con không?', 'Có. Điều con cần nhất là có mẹ ngồi cạnh. Mỗi học liệu và mỗi cuốn sách của Mama đều có IPA cho phần mẹ đọc, nên mẹ vừa đọc cho con vừa chỉnh dần phát âm của mình.'],
-  ['Mẹ chưa biết bắt đầu từ đâu?', 'Mẹ ghé trang Bắt đầu, chọn trình độ tiếng Anh của mình, Mama sẽ gợi ý học liệu và sách phù hợp.'],
+  ['Mẹ phát âm chưa chuẩn có nên đọc sách tiếng Anh cho con không?', 'Có. Điều con cần nhất là có mẹ ngồi cạnh. Mỗi học liệu và mỗi cuốn sách của tụi mình đều có IPA cho phần mẹ đọc, nên mẹ vừa đọc cho con vừa chỉnh dần phát âm của mình.'],
+  ['Mẹ chưa biết bắt đầu từ đâu?', 'Mẹ ghé trang Bắt đầu, chọn trình độ tiếng Anh của mình, tụi mình sẽ gợi ý học liệu và sách phù hợp.'],
   ['Con mấy tuổi thì dùng được?', "Bộ truyện và worksheet hợp nhất với con dưới 6 tuổi, khi mẹ là người đọc chính. Còn Mama's Library có sách cho mọi độ tuổi, cuốn nào cũng ghi rõ tuổi và trình độ của con để mẹ dễ chọn."],
-  ['Mua học liệu và sách như thế nào?', 'Mẹ thêm vào giỏ rồi gửi danh sách cho Mama qua Messenger, hoặc bấm "Nhắn Mama" ở từng sản phẩm. Mama tư vấn và chốt đơn với mẹ trong tin nhắn.'],
-  ['Mua xong mẹ nhận học liệu thế nào?', 'Bản PDF Mama gửi qua email ngay sau khi mẹ thanh toán, mẹ tải về đọc trên điện thoại hoặc tự in, dùng trọn đời. Bộ in sẵn được gửi tận nhà, miễn phí giao hàng. Mua học liệu nào cũng được tặng kèm ebook hướng dẫn phát âm.'],
-  ["Sách cũ trong Mama's Library tình trạng ra sao?", 'Cuốn nào Mama cũng chụp ảnh thật và ghi rõ tình trạng để mẹ yên tâm. Sách cũ nên mỗi cuốn thường chỉ có một bản.'],
+  ['Mua học liệu và sách như thế nào?', 'Mẹ thêm vào giỏ rồi gửi danh sách cho tụi mình qua Messenger, hoặc bấm "Nhắn tụi mình" ở từng sản phẩm. Tụi mình tư vấn và chốt đơn với mẹ trong tin nhắn.'],
+  ['Mua xong mẹ nhận học liệu thế nào?', 'Bản PDF tụi mình gửi qua email ngay sau khi mẹ thanh toán, mẹ tải về đọc trên điện thoại hoặc tự in, dùng trọn đời. Bộ in sẵn được gửi tận nhà, miễn phí giao hàng. Mua học liệu nào cũng được tặng kèm ebook hướng dẫn phát âm.'],
+  ["Sách cũ trong Mama's Library tình trạng ra sao?", 'Cuốn nào tụi mình cũng chụp ảnh thật và ghi rõ tình trạng để mẹ yên tâm. Sách cũ nên mỗi cuốn thường chỉ có một bản.'],
 ];
 ---
 <Base title="Trang chủ" description="Góc của một người mẹ đọc sách tiếng Anh cùng con. Học liệu có IPA cho mẹ, sách ngoại văn cũ tuyển chọn kèm hướng dẫn, lời nhắn mỗi ngày.">
@@ -32,7 +32,7 @@ const faq = [
 
 <section class="band"><div class="wrap">
   <h2>Hành trình của mẹ</h2>
-  <p class="lead jl">Mama hướng dẫn mẹ từng bước trong hành trình đồng hành cùng con.</p>
+  <p class="lead jl">Tụi mình hướng dẫn mẹ từng bước trong hành trình đồng hành cùng con.</p>
   <div class="jr">
     {journey.map(([n, t, who, d, img, h, cta], i) => (
       <a class:list={['card', 'jc', `j${n}`, i === 0 && 'big']} href={h}>
@@ -73,10 +73,10 @@ const faq = [
 </div></section>
 
 <section class="band hero"><div class="wrap">
-  <h2>Mẹ hỏi, Mama trả lời</h2>
+  <h2>Mẹ hỏi, tụi mình trả lời</h2>
   <div class="faq">{faq.slice(0, 4).map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
     <details class="more"><summary>Xem thêm câu hỏi</summary>{faq.slice(4).map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</details></div>
-  <p style="margin-top:18px">Mẹ còn thắc mắc khác? <a class="btn p" style="margin-left:6px" href={messenger('Chào Mama, mình có câu hỏi ạ.')}>Nhắn Mama</a></p>
+  <p style="margin-top:18px">Mẹ còn thắc mắc khác? <a class="btn p" style="margin-left:6px" href={messenger('Chào Mama Sound Corner, mình có câu hỏi ạ.')}>Nhắn tụi mình</a></p>
 </div></section>
 
 <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })} />

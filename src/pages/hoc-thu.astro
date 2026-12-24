@@ -53,7 +53,7 @@ const pdf = '/files/hoc-thu-tracker-ngay-1-3.pdf';
     <div class="card done">
       {d.n === 3 && <>
         <h3 style="margin:0">Ngày cuối: ghi âm gửi Trang check</h3>
-        <p style="margin:6px 0 12px">Mẹ mở lại 7 video, đọc theo từng âm <span class="ipa">/iː/ /ɪ/ /e/ /æ/ /uː/ /ʊ/ /ɔː/</span> và vài từ ví dụ, ghi âm bằng điện thoại rồi gửi vào tin nhắn Zalo với Mama. Trang sẽ nghe và nhận xét riêng cho mẹ.</p>
+        <p style="margin:6px 0 12px">Mẹ mở lại 7 video, đọc theo từng âm <span class="ipa">/iː/ /ɪ/ /e/ /æ/ /uː/ /ʊ/ /ɔː/</span> và vài từ ví dụ, ghi âm bằng điện thoại rồi gửi vào tin nhắn Zalo với tụi mình. Trang sẽ nghe và nhận xét riêng cho mẹ.</p>
       </>}
       <p class="mute need" style="margin:0 0 10px">Mẹ tick đủ 3 bước ở trên rồi bấm nút này nhé.</p>
       <button type="button" class="btn p fin" data-fin={d.n} disabled>✓ Đã xong Ngày {d.n}{d.n < 3 ? `, mở khóa Ngày ${d.n + 1}` : ''}</button>
@@ -61,7 +61,7 @@ const pdf = '/files/hoc-thu-tracker-ngay-1-3.pdf';
         <h3 style="margin:0">Mẹ đã xong Ngày {d.n}! 🎉</h3>
         <p style="margin:6px 0 12px">Nhớ tick vào Tracker nhé. Một dấu tick nhỏ thôi cũng đã là thành công rồi.</p>
         {d.n < 3 ? <a class="btn p" href={`#ngay-${d.n + 1}`} data-tab={d.n + 1}>Sang Ngày {d.n + 1} →</a>
-          : <a class="btn p" href={messenger('Chào Mama, mình học xong 3 ngày học thử rồi, mình gửi ghi âm nhờ Trang check ạ.')}>Gửi ghi âm qua Messenger</a>}
+          : <a class="btn p" href={messenger('Chào Mama Sound Corner, mình học xong 3 ngày học thử rồi, mình gửi ghi âm nhờ Trang check ạ.')}>Gửi ghi âm qua Messenger</a>}
       </div>
     </div>
   </div></div>

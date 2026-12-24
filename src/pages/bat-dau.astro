@@ -21,7 +21,7 @@ const paths: Record<number, [string, string][]> = {
   3: [['Kho sách ngoại văn', 'Chọn sách theo tuổi con, làm theo hướng dẫn đọc và câu hỏi gợi mở.'], ['Tài liệu thực hành', 'Con còn nhỏ thì đọc truyện, hát, tô màu cùng con.']],
 };
 ---
-<Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, Mama gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
+<Base title="Bắt đầu từ đâu?" description="Mẹ chọn level tiếng Anh của mình, tụi mình gợi ý bước bắt đầu và học liệu phù hợp để mẹ đồng hành cùng con.">
 <section class="band"><div class="wrap">
   <div class="hero">
     <p class="eb">Hành trình đồng hành cùng con</p>
@@ -47,7 +47,7 @@ const paths: Record<number, [string, string][]> = {
         </div>
         <DailyNote compact />
         {l.n === 1 && combo?.oldPrice && <p class="deal"><a href={`/goc-hoc/${combo.slug}`}><b>{combo.title}</b></a> có đủ mọi học liệu mẹ cần ở level này, ưu đãi {vnd(combo.price!)} <s class="mute">{vnd(combo.oldPrice)}</s> đến hết 31/12.</p>}
-        <p class="ask">Chưa chắc chọn gì? <a href="#messenger" data-msg={`level-${l.n}`}>Nhắn Mama tư vấn</a></p>
+        <p class="ask">Chưa chắc chọn gì? <a href="#messenger" data-msg={`level-${l.n}`}>Nhắn tụi mình tư vấn</a></p>
       </div>
     ))}
   </div>
@@ -67,7 +67,7 @@ const paths: Record<number, [string, string][]> = {
     if (scroll) document.getElementById('goi-y')!.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   };
   const setMsg = () => document.querySelectorAll<HTMLAnchorElement>('[data-msg]').forEach((a) => {
-    if (cfg.fanpage) a.href = `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(`Chào Mama, mình ở level ${a.dataset.msg!.slice(6)}. Mama tư vấn giúp mình nhé.`)}`;
+    if (cfg.fanpage) a.href = `https://m.me/${cfg.fanpage}?text=${encodeURIComponent(`Chào Mama Sound Corner, mình ở level ${a.dataset.msg!.slice(6)}. Tư vấn giúp mình nhé.`)}`;
   });
   document.querySelectorAll<HTMLElement>('[data-pick]').forEach((b) => b.addEventListener('click', () => show(+b.dataset.pick!, true)));
   const q = +(new URLSearchParams(location.search).get('level') || 1);
