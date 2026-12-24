@@ -28,7 +28,7 @@ const PAGE = 8;
         <p class="ep-date">{i === 0 ? 'Lời nhắn hôm nay' : 'Lời nhắn ngày'} · {fmt(e.date)}</p>
         <h2>{e.title}</h2>
         {e.outro && <p class="ep-outro">“{e.outro}”</p>}
-        {e.sample && <button type="button" class="btn p sm" data-sample={e.sample}>Nghe Mama đọc mẫu</button>}
+        {e.sample && <button type="button" class="btn p sm" data-sample={e.sample}>Nghe tụi mình đọc mẫu</button>}
         <ol class="lines">{e.lines.map((l) => <li><span lang="en">{l.en}</span>{l.ipa && <span class="ipa">{l.ipa}</span>}<span class="vi">{l.vi}</span></li>)}</ol>
       </div>
     </article>
@@ -109,7 +109,7 @@ const PAGE = 8;
   document.querySelectorAll<HTMLButtonElement>('.lite').forEach((b) => b.addEventListener('click', () => { const f = frame(b.dataset.yt!, b.getAttribute('aria-label') || 'Dear Mama'); (f as any)._lite = b; b.replaceWith(f); }));
   // Video đọc mẫu mở trong khung nổi
   const dlg = document.getElementById('smpDlg') as HTMLDialogElement;
-  document.querySelectorAll<HTMLButtonElement>('[data-sample]').forEach((b) => b.addEventListener('click', () => { dlg.querySelector('.smp-v')!.replaceChildren(frame(b.dataset.sample!, 'Mama đọc mẫu')); dlg.showModal(); }));
+  document.querySelectorAll<HTMLButtonElement>('[data-sample]').forEach((b) => b.addEventListener('click', () => { dlg.querySelector('.smp-v')!.replaceChildren(frame(b.dataset.sample!, 'Tụi mình đọc mẫu')); dlg.showModal(); }));
   const closeS = () => { dlg.close(); dlg.querySelector('.smp-v')!.replaceChildren(); };
   dlg.querySelector('.smp-x')!.addEventListener('click', closeS);
   dlg.addEventListener('click', (e) => { if (e.target === dlg) closeS(); });

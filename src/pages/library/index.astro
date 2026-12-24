@@ -19,14 +19,40 @@ const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).m
   k: b.sku, s: b.slug, t: b.title, img: b.images[0], p: b.price!, age: b.ages, need: b.needs, lv: b.kidLevels,
   tp: b.topics.map(fold), tpd: b.topics.map((t) => t.toLowerCase()),
 }));
+// Bìa các cuốn nổi tiếng trên banner, đã cắt sẵn ở public/img/library/banner/<slug>.webp (cao 400px): [slug, rộng].
+// Hiện 6 cuốn đầu còn hàng; cuốn nào bán rồi thì cuốn dự bị phía sau tự lên thay.
+const FAMOUS: [string, number][] = [
+  ['goodnight-moon', 479], ['click-clack-moo-cows-that-type', 329], ['guess-how-much-i-love-you', 458],
+  ['if-you-take-a-mouse-to-school', 364], ['the-little-engine-that-could', 458], ['gorilla-anthony-browne', 498],
+  ['not-now-bernard', 309], ['peppa-is-kind', 411], ['magic-school-bus-gets-so-cold', 286],
+];
+const covers = FAMOUS.flatMap(([slug, w]) => {
+  const b = books.find((x) => x.slug === slug && x.stock === 'con');
+  return b ? [{ slug, w, title: b.title, href: `/library/${slug}` as string | undefined }] : [];
+}).slice(0, 6);
+// Hai cuốn Trang chọn để minh hoạ, không có trong kho nên không có link.
+covers.splice(2, 0, { slug: 'the-very-hungry-caterpillar', w: 563, title: 'The Very Hungry Caterpillar', href: undefined });
+covers.splice(6, 0, { slug: 'llama-llama-nighty-night', w: 397, title: 'Llama Llama Nighty-Night', href: undefined });
+const half = Math.ceil(covers.length / 2);
+const rows = [covers.slice(0, half), covers.slice(half)];
 ---
-<Base title="Kho sách ngoại văn" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ Mama pick theo ngân sách.">
-<section class="band hero"><div class="wrap">
+<Base title="Kho sách ngoại văn" description="Sách ngoại văn cũ tuyển chọn, mỗi cuốn kèm hướng dẫn đọc cùng con. Mẹ tự tìm, lọc theo tuổi và nhu cầu, hoặc nhờ tụi mình chọn theo ngân sách.">
+<section class="band hero"><div class="wrap lib-hero">
+  <div>
   <span class="tag s">Mama's Library · sách ngoại văn tuyển chọn</span>
   <h1 style="margin-top:10px">Kho sách ngoại văn</h1>
-  <p class="lead">Mỗi cuốn ở đây đều do Mama tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Mẹ có thể tự tìm sách ở bên dưới, hoặc cho Mama biết tuổi và sở thích của con để Mama chọn giúp.</p>
-  <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ Mama chọn sách</button></div>
+  <p class="lead">Mỗi cuốn ở đây đều do tụi mình tự tay chọn, chụp ảnh thật và viết sẵn cách đọc cùng con. Mẹ có thể tự tìm sách ở bên dưới, hoặc cho tụi mình biết tuổi và sở thích của con để tụi mình chọn giúp.</p>
+  <div class="row" style="align-items:center"><button type="button" class="btn p" data-open-pick>Nhờ tụi mình chọn sách</button></div>
   <p class="mute small" style="margin:14px 0 0">Sách mới lên kệ vào 20h tối thứ 6 hằng tuần.</p>
+  </div>
+  <div class="lib-covers">
+    {rows.map((row, r) => <div class="lib-row">
+      {row.map((c, i) => {
+        const Tag = c.href ? 'a' : 'span';
+        return <Tag class="lib-cov" href={c.href} style={`--r:${c.w / 400};--i:${r * half + i}`}><img src={`/img/library/banner/${c.slug}.webp`} width={c.w} height="400" alt={`Bìa sách ${c.title}`} /></Tag>;
+      })}
+    </div>)}
+  </div>
 </div></section>
 
 <MamaPick books={pickable} />
@@ -34,6 +60,33 @@ const pickable = books.filter((b) => b.stock === 'con' && b.price && !b.combo).m
 <section class="band" id="tat-ca"><div class="wrap">
   <h2 style="margin-bottom:6px">Mẹ tự tìm sách</h2>
   <p class="mute" style="margin-top:0">Mẹ gõ tên sách, nhân vật hoặc chủ đề con thích vào ô tìm kiếm, hoặc dùng bộ lọc.</p>
-  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào phù hợp. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick" data-open-pick>nhờ Mama chọn giúp</a>.'} />
+  <PickGrid items={items} unit="cuốn" empty={'Chưa có cuốn nào phù hợp. Mẹ thử bỏ bớt bộ lọc, đổi từ khóa khác, hoặc <a href="#mama-pick" data-open-pick>nhờ tụi mình chọn giúp</a>.'} />
 </div></section>
 </Base>
+<style>
+  .lib-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,4vw,56px);align-items:center}
+  /* Mỗi hàng tự giãn cho vừa bề ngang, các bìa trong một hàng cao bằng nhau */
+  .lib-covers{display:grid;gap:18px}
+  .lib-row{display:flex;gap:16px}
+  .lib-cov{display:block;flex:var(--r) 1 0;aspect-ratio:var(--r);border-radius:3px 6px 6px 3px;overflow:hidden;box-shadow:0 12px 20px -10px rgba(58,36,48,.55),0 2px 5px rgba(58,36,48,.2);position:relative;transform:rotate(-1.5deg);transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s,filter .35s}
+  .lib-cov:nth-child(even){transform:rotate(1.5deg)}
+  /* Đưa chuột vào: cuốn đó bật to ra phía trước, các cuốn khác lùi nhẹ */
+  @media(hover:hover){
+    .lib-covers:has(.lib-cov:hover) .lib-cov:not(:hover){transform:scale(.95);filter:saturate(.75) opacity(.8)}
+    .lib-covers .lib-cov:hover{transform:translateY(-6px) scale(1.38);z-index:2;box-shadow:0 26px 36px -14px rgba(58,36,48,.6),0 4px 10px rgba(58,36,48,.25)}
+  }
+  a.lib-cov:focus-visible{transform:scale(1.2);z-index:2}
+  a.lib-cov:active{transform:scale(1.08);z-index:2}
+  /* Mở trang: các cuốn lần lượt nảy lên kệ */
+  @media(prefers-reduced-motion:no-preference){
+    .lib-cov{animation:lib-in .6s cubic-bezier(.34,1.4,.64,1) calc(var(--i)*80ms) backwards}
+  }
+  @keyframes lib-in{from{opacity:0;translate:0 36px;scale:.8}}
+  .lib-cov img{width:100%;height:100%;object-fit:cover}
+  @media(max-width:860px){
+    .lib-hero{grid-template-columns:minmax(0,1fr)}
+    .lib-covers{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:100%;max-width:560px;margin:0 auto}
+    .lib-row{display:contents}
+    .lib-cov{flex:none;height:clamp(78px,23vw,140px)}
+  }
+</style>

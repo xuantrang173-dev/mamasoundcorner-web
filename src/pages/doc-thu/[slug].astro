@@ -38,7 +38,7 @@ const pdf = p.versions?.[0];
     <div class="row">
       {pdf && <AddToCart k={`${p.slug}-0`} t={`${p.title} · ${pdf.name}`} sub={kindOf(p.slug)} p={pdf.price} col={p.color} label={`Thêm bản PDF ${vnd(pdf.price)}`} />}
       <a class="btn" href={`/goc-hoc/${p.slug}#phien-ban`}>Xem các phiên bản</a>
-      <a class="btn" href={messenger(`Chào Mama, mình vừa đọc thử ${s.title} và muốn hỏi về bộ ${p.title}.`)}>Nhắn Mama</a>
+      <a class="btn" href={messenger(`Chào Mama Sound Corner, mình vừa đọc thử ${s.title} và muốn hỏi về bộ ${p.title}.`)}>Nhắn tụi mình</a>
     </div>
   </div>
 </div></section>

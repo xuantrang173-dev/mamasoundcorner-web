@@ -11,7 +11,7 @@ export const toast = (t: string) => {
 // Nút Messenger khi chưa có tên Fanpage
 document.addEventListener('click', (e) => {
   const a = (e.target as HTMLElement).closest('a[href="#messenger"]');
-  if (a) { e.preventDefault(); toast('Chưa gắn link Fanpage. Mama sẽ cập nhật sớm.'); }
+  if (a) { e.preventDefault(); toast('Chưa gắn link Fanpage. Tụi mình sẽ cập nhật sớm.'); }
 });
 
 // Giỏ hàng lưu trên máy của mẹ
@@ -42,8 +42,8 @@ document.querySelectorAll<HTMLFormElement>('form.lead').forEach((f) => {
     const zv = z.value.replace(/[\s.-]/g, ''), mv = m.value.trim();
     let ok = true;
     er[0].textContent = /^(0|\+84)\d{9}$/.test(zv) ? '' : ((ok = false), 'Mẹ nhập số Zalo 10 số, ví dụ 0901234567.');
-    er[1].textContent = !mv || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mv) ? '' : ((ok = false), 'Email chưa đúng, mẹ kiểm tra lại giúp Mama.');
-    er[2].textContent = c.checked ? '' : ((ok = false), 'Mẹ tick đồng ý để Mama gửi quà nhé.');
+    er[1].textContent = !mv || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mv) ? '' : ((ok = false), 'Email chưa đúng, mẹ kiểm tra lại giúp tụi mình.');
+    er[2].textContent = c.checked ? '' : ((ok = false), 'Mẹ tick đồng ý để tụi mình gửi quà nhé.');
     if (!ok) return;
     const btn = f.querySelector<HTMLButtonElement>('[type=submit]')!; btn.disabled = true;
     if (f.dataset.trial) {
@@ -56,7 +56,7 @@ document.querySelectorAll<HTMLFormElement>('form.lead').forEach((f) => {
           done.querySelector<HTMLAnchorElement>('[data-trial-link]')!.href = link;
           done.querySelector<HTMLButtonElement>('[data-copy]')!.onclick = () => navigator.clipboard?.writeText(link).then(() => toast('Đã sao chép link học thử'), () => {});
         }
-      } catch { /* vẫn hiện lời cảm ơn, Mama sẽ nhắn link qua Zalo */ }
+      } catch { /* vẫn hiện lời cảm ơn, tụi mình sẽ nhắn link qua Zalo */ }
     } else if (cfg.leadEndpoint) {
       try {
         await fetch(cfg.leadEndpoint, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ time: new Date().toISOString(), zalo: zv, email: mv, source: f.dataset.src || '', book: f.dataset.book || '' }) });

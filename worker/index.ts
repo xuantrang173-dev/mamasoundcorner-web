@@ -55,7 +55,7 @@ function locked(reason: 'none' | 'full') {
     : 'Trang học thử dành cho mẹ đã đăng ký. Link riêng của mẹ có hạn 7 ngày.';
   const html = `<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Học thử 3 ngày | Mama Sound Corner</title>
 <style>body{margin:0;background:#ecd3cf;color:#3a2430;font:16px/1.6 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;padding:20px;box-sizing:border-box}.c{background:#fff;border-radius:16px;padding:28px;max-width:440px;text-align:center}h1{font:600 24px Georgia,serif;margin:0 0 10px}a{display:inline-block;margin-top:14px;background:#b5646d;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px}</style></head>
-<body><div class="c"><h1>Học thử 3 ngày cùng Mama</h1><p>${msg}</p><p>Mẹ để lại số Zalo để nhận link học thử miễn phí nhé.</p><a href="/qua">Nhận link học thử</a></div></body></html>`;
+<body><div class="c"><h1>Học thử 3 ngày cùng tụi mình</h1><p>${msg}</p><p>Mẹ để lại số Zalo để nhận link học thử miễn phí nhé.</p><a href="/qua">Nhận link học thử</a></div></body></html>`;
   return new Response(html, { status: 403, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
 }
 
