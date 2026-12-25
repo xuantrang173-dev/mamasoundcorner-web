@@ -1,5 +1,90 @@
 [
  {
+  "date": "2026-12-25",
+  "slug": "qua-doi-mat-con",
+  "title": "Qua đôi mắt con",
+  "outro": "See the magic again.",
+  "lines": [
+   {
+    "en": "Today is Friday, December 25th.",
+    "ipa": "/təˈdeɪ ɪz ˈfraɪdi dɪˈsɛmbɚ ˈtwɛnti fɪfθ/",
+    "vi": "Hôm nay là Thứ Sáu, ngày 25 tháng 12."
+   },
+   {
+    "en": "Merry Christmas.",
+    "ipa": "/ˈmɛri ˈkrɪsməs/",
+    "vi": "Giáng Sinh vui vẻ."
+   },
+   {
+    "en": "And this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "Và thông điệp này dành cho bạn,"
+   },
+   {
+    "en": "the mom who forgot that winter could be magic.",
+    "ipa": "/ðə mɑm hu fɚˈɡɑt ðæt ˈwɪntɚ kʊd bi ˈmædʒɪk/",
+    "vi": "người mẹ đã quên rằng mùa đông có thể diệu kỳ."
+   },
+   {
+    "en": "Somewhere along the way,",
+    "ipa": "/ˈsʌmwɛr əˈlɔŋ ðə weɪ/",
+    "vi": "Ở đâu đó trên đường đời,"
+   },
+   {
+    "en": "the lights became just lights.",
+    "ipa": "/ðə laɪts bɪˈkeɪm dʒʌst laɪts/",
+    "vi": "ánh đèn chỉ còn là ánh đèn."
+   },
+   {
+    "en": "Snow became just cold.",
+    "ipa": "/snoʊ bɪˈkeɪm dʒʌst koʊld/",
+    "vi": "Tuyết chỉ còn là cái lạnh."
+   },
+   {
+    "en": "And then, your child looked up and gasped,",
+    "ipa": "/ənd ðɛn jʊr tʃaɪld lʊkt ʌp ənd ɡæspt/",
+    "vi": "Rồi con ngước lên và reo lên,"
+   },
+   {
+    "en": "like the whole sky was made for them.",
+    "ipa": "/laɪk ðə hoʊl skaɪ wəz meɪd fɚ ðəm/",
+    "vi": "như thể cả bầu trời được làm ra cho con."
+   },
+   {
+    "en": "Let them lend you their eyes today.",
+    "ipa": "/lɛt ðəm lɛnd ju ðɛr aɪz təˈdeɪ/",
+    "vi": "Hôm nay, hãy mượn đôi mắt của con."
+   },
+   {
+    "en": "Look at the tree the way they do.",
+    "ipa": "/lʊk æt ðə tri ðə weɪ ðeɪ du/",
+    "vi": "Ngắm cây thông theo cách con ngắm."
+   },
+   {
+    "en": "Taste the cookie like it's the first one ever.",
+    "ipa": "/teɪst ðə ˈkʊki laɪk ɪts ðə fɝst wʌn ˈɛvɚ/",
+    "vi": "Nếm chiếc bánh quy như thể đó là chiếc đầu tiên."
+   },
+   {
+    "en": "Childhood isn't only theirs, mama.",
+    "ipa": "/ˈtʃaɪldhʊd ˈɪzənt ˈoʊnli ðɛrz ˈmɑmə/",
+    "vi": "Tuổi thơ không chỉ là của con đâu mẹ."
+   },
+   {
+    "en": "Today, it can be yours again.",
+    "ipa": "/təˈdeɪ ɪt kən bi jʊrz əˈɡɛn/",
+    "vi": "Hôm nay, nó có thể lại là của mẹ."
+   },
+   {
+    "en": "Merry Christmas.",
+    "ipa": "/ˈmɛri ˈkrɪsməs/",
+    "vi": "Giáng Sinh vui vẻ."
+   }
+  ],
+  "youtube": "JeXPQgbukJw",
+  "sample": "ILRylwnvLWM"
+ },
+ {
   "date": "2026-12-24",
   "slug": "mon-qua-that-su",
   "title": "The real gift is you",
