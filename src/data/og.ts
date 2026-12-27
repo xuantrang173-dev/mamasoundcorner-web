@@ -1,6 +1,6 @@
 /**
  * Ảnh hiện ra khi dán link lên Facebook, Messenger, Zalo (1200x630), tạo lúc build.
- * Ảnh trang chủ (public/img/og/trang-chu.jpg) là ảnh vẽ sẵn, dùng cho mọi trang chưa có ảnh riêng.
+ * Ảnh trang chủ ('trang-chu') gom đủ các sản phẩm, dùng cho mọi trang chưa có ảnh riêng.
  * Không ghi giá lên ảnh: mạng xã hội giữ ảnh cũ khá lâu.
  */
 import { readFile } from 'node:fs/promises';
@@ -21,6 +21,13 @@ const pair = (a: string, b: string): Pic[] => [{ src: a, w: 400, x: 10, y: 70, r
 const fan = (left: string, right: string, front: string): Pic[] => [{ src: left, w: 235, x: 20, y: 150, r: -8 }, { src: right, w: 235, x: 260, y: 150, r: 8 }, { src: front, w: 270, x: 122, y: 115 }];
 
 const PAGES: Record<string, Card> = {
+  // Đủ hệ sinh thái: ebook và khóa phát âm, worksheet, kho sách ngoại văn, Little Voice, Little Feelings, Dear Mama
+  'trang-chu': { bg: '#ecd3cf', title: 'Mẹ tự tin\nđồng hành\ntiếng Anh\ncùng con', sub: 'Mẹ không cần nói tiếng Anh\nlưu loát rồi mới bắt đầu.', pics: [
+    { src: '/img/sp/eb-1.webp', w: 165, x: -158, y: 62, r: -6 }, { src: '/img/sp/hoc-thu-bia.webp', w: 182, x: -18, y: 38, r: -1 },
+    { src: '/img/sp/ws-1.webp', w: 172, x: 152, y: 46, r: 4 },
+    { src: '/img/library/banner/goodnight-moon.webp', w: 192, x: 332, y: 40, r: 3 }, { src: '/img/library/banner/the-very-hungry-caterpillar.webp', w: 200, x: 326, y: 212, r: -2 },
+    { src: '/img/bia/lv-twinkle-twinkle-little-star.webp', w: 268, x: -165, y: 326, r: -3 }, { src: '/img/bia/lf-benny-the-little-bunny-loves-mama.webp', w: 262, x: 66, y: 372, r: 2 },
+    { src: '/img/og/dear-mama.webp', w: 226, x: 306, y: 412, r: 3 }] },
   'lo-trinh-phat-am-30-ngay': { bg: '#e4dcef', title: 'Khóa học\nphát âm\n30 ngày', sub: '44 âm IPA, mỗi ngày\nmột bài ngắn cho mẹ.', pics: fan('/img/sp/hoc-thu-day1.webp', '/img/sp/hoc-thu-day2.webp', '/img/sp/hoc-thu-bia.webp') },
   'little-feelings': { bg: '#f6e3c8', kicker: 'Bộ 10 cuốn truyện', title: 'Little\nFeelings', sub: '10 cảm xúc của bé,\nphần mẹ đọc có IPA.', pics: pair('/img/bia/lf-kiki-the-penguin-learns-to-wait.webp', '/img/bia/lf-benny-the-little-bunny-loves-mama.webp') },
   'little-voice': { bg: '#d9e6f0', kicker: 'Bộ 10 cuốn truyện', title: 'Little\nVoice', sub: '10 bài hát quen thuộc,\nquét QR để nghe cùng con.', pics: pair('/img/bia/lv-twinkle-twinkle-little-star.webp', '/img/bia/lv-baby-shark.webp') },

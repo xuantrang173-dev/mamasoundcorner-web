@@ -3,7 +3,7 @@ import '../styles/global.css';
 import { SITE, messenger } from '../data/site';
 interface Props { title: string; description: string; image?: string; noindex?: boolean }
 // Trang nào không truyền image thì dùng ảnh trang chủ khi dán link lên Facebook, Zalo.
-const { title, description, image = '/img/og/trang-chu.jpg', noindex } = Astro.props;
+const { title, description, image = '/og/trang-chu.jpg', noindex } = Astro.props;
 const ogImage = new URL(image, Astro.site).href;
 // Tạm ẩn trang This is Trang và link app mẫu câu ở footer. Đổi thành true để hiện lại.
 const SHOW_TRANG = false, SHOW_APP_LINK = false;
