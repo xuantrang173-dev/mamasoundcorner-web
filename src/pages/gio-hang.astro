@@ -1,13 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
 import { BUNDLE, PRODUCTS, cartCatalog } from '../data/products';
+import { pagedBooks, pagedCombos } from '../data/books';
 const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.title };
+const cat = cartCatalog();
+// Ảnh bìa theo mã trong giỏ, để món mẹ đã thêm từ trước cũng có ảnh
+const covers = Object.fromEntries([
+  ...Object.entries(cat).map(([k, v]) => [k, v.img]),
+  ...(await pagedBooks()).map((b) => [b.sku, b.images[0]]),
+  ...(await pagedCombos()).map((c) => [`combo:${c.slug}`, c.images[0]]),
+].filter(([, src]) => src));
+const names = Object.fromEntries(Object.entries(cat).map(([k, { t, sub }]) => [k, { t, sub }]));
 ---
 <Base title="Giỏ hàng" description="Giỏ tài liệu và sách của mẹ. Gửi danh sách cho tụi mình qua Messenger để kiểm tra sách và chốt đơn.">
 <section class="band"><div class="wrap narrow">
   <h1>Giỏ của mẹ</h1>
   <p class="lead">Mẹ chọn xong thì gửi danh sách cho tụi mình qua Messenger. Tụi mình sẽ kiểm tra sách, báo phí ship và chốt đơn với mẹ trong tin nhắn.</p>
-  <div id="cartList" data-bundle={JSON.stringify(bundle)} data-cat={JSON.stringify(cartCatalog())}></div>
+  <div id="cartList" data-bundle={JSON.stringify(bundle)} data-cat={JSON.stringify(names)} data-covers={JSON.stringify(covers)}></div>
   <div id="cartFoot" hidden>
     <p style="display:flex;justify-content:space-between;font-size:18px;margin:16px 0"><span id="sumLabel">Tạm tính</span><b class="price" id="sum"></b></p>
     <p class="small mute">Sách cũ thường mỗi cuốn chỉ có một bản. Tụi mình giữ sách cho mẹ ngay khi nhận được tin nhắn.</p>
@@ -27,8 +36,9 @@ const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.ti
   // Trong giỏ có Trọn bộ thì các học liệu lẻ đã nằm trong trọn bộ tính 0đ, tránh trả tiền hai lần
   // Cập nhật tên và loại theo bản mới nhất cho các món mẹ đã thêm từ trước
   const cat = JSON.parse(list.dataset.cat!) as Record<string, { t: string; sub: string }>;
+  const covers = JSON.parse(list.dataset.covers!) as Record<string, string>;
   const fresh = (x: { k: string; t: string; sub: string }) => cat[x.k] ? { ...x, ...cat[x.k] }
-    : x.k.startsWith('ML-') ? { ...x, sub: `Sách ngoại văn · ${x.k}` }
+    : x.k.startsWith('ML-') ? { ...x, sub: 'Sách ngoại văn' }
     : x.k.startsWith('combo:') ? { ...x, sub: x.sub.replace(/^Mama Picks/, 'Combo sách ngoại văn') } : x;
   { const c = getCart(), n = c.map(fresh); if (JSON.stringify(n) !== JSON.stringify(c)) setCart(n); }
   const bundle = JSON.parse(list.dataset.bundle!) as { k: string; title: string; items: string[] };
@@ -48,6 +58,8 @@ const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.ti
     }
     for (const x of c) {
       const row = document.createElement('div'); row.className = 'ci';
+      const cov = document.createElement('div'); cov.className = 'ci-cov';
+      if (covers[x.k]) { const im = document.createElement('img'); im.src = covers[x.k]; im.alt = ''; im.width = 72; im.height = 90; cov.append(im); }
       const mid = document.createElement('div'); const b = document.createElement('b'); b.textContent = x.t; const s = document.createElement('div'); s.className = 'tiny mute'; s.textContent = x.sub; mid.append(b, s);
       const right = document.createElement('div'); right.style.cssText = 'display:flex;gap:10px;align-items:center';
       const pr = document.createElement('span'); pr.className = 'price';
@@ -55,7 +67,7 @@ const bundle = { ...BUNDLE, title: PRODUCTS.find((p) => p.slug === BUNDLE.k)!.ti
       else pr.textContent = x.p ? vnd(x.p) : 'Báo giá';
       const rm = document.createElement('button'); rm.className = 'x2'; rm.type = 'button'; rm.textContent = '×'; rm.setAttribute('aria-label', 'Bỏ ' + x.t);
       rm.addEventListener('click', () => { setCart(getCart().filter((y) => y.k !== x.k)); render(); });
-      right.append(pr, rm); row.append(mid, right); list.append(row);
+      right.append(pr, rm); row.append(cov, mid, right); list.append(row);
     }
     const sum = c.reduce((a, x) => a + price(c, x), 0);
     document.getElementById('sum')!.textContent = vnd(sum);

@@ -1,5 +1,515 @@
 [
  {
+  "date": "2026-12-30",
+  "slug": "ban-da-lam-duoc-roi",
+  "title": "You did it, love",
+  "outro": "You did it, love.",
+  "youtube": "D17GvQgTL_c",
+  "sample": "MQiQZjgyJz8",
+  "lines": [
+   {
+    "en": "Today is Wednesday, December 30th.",
+    "ipa": "/təˈdeɪ ɪz ˈwɛnzdeɪ dɪˈsɛmbɚ ˈθɝtiəθ/",
+    "vi": "Hôm nay là Thứ Tư, ngày 30 tháng 12."
+   },
+   {
+    "en": "And this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "Và thông điệp này dành cho bạn,"
+   },
+   {
+    "en": "from you, a few years from now.",
+    "ipa": "/frəm ju ə fju jɪrz frəm naʊ/",
+    "vi": "từ chính bạn, vài năm sau."
+   },
+   {
+    "en": "Dear me,",
+    "ipa": "/dɪr mi/",
+    "vi": "Gửi tôi,"
+   },
+   {
+    "en": "I know you're tired.",
+    "ipa": "/aɪ noʊ jʊr ˈtaɪɚd/",
+    "vi": "mình biết bạn đang mệt."
+   },
+   {
+    "en": "I know you wonder if you're doing it right.",
+    "ipa": "/aɪ noʊ ju ˈwʌndɚ ɪf jʊr ˈduɪŋ ɪt raɪt/",
+    "vi": "Mình biết bạn tự hỏi liệu mình có làm đúng không."
+   },
+   {
+    "en": "Let me tell you how it turns out.",
+    "ipa": "/lɛt mi tɛl ju haʊ ɪt tɝnz aʊt/",
+    "vi": "Để mình kể bạn nghe mọi chuyện rồi sẽ ra sao."
+   },
+   {
+    "en": "The sleepless nights end.",
+    "ipa": "/ðə ˈslipləs naɪts ɛnd/",
+    "vi": "Những đêm mất ngủ sẽ qua."
+   },
+   {
+    "en": "The tantrums fade.",
+    "ipa": "/ðə ˈtæntrəmz feɪd/",
+    "vi": "Những cơn ăn vạ sẽ nhạt dần."
+   },
+   {
+    "en": "The laughter stays.",
+    "ipa": "/ðə ˈlæftɚ steɪz/",
+    "vi": "Còn tiếng cười thì ở lại."
+   },
+   {
+    "en": "Your child still runs to you",
+    "ipa": "/jʊr tʃaɪld stɪl rʌnz tə ju/",
+    "vi": "Con vẫn chạy đến bên bạn"
+   },
+   {
+    "en": "when the world feels too big.",
+    "ipa": "/wɛn ðə wɝld filz tu bɪɡ/",
+    "vi": "mỗi khi thế giới quá rộng lớn."
+   },
+   {
+    "en": "You did it, love.",
+    "ipa": "/ju dɪd ɪt lʌv/",
+    "vi": "Bạn đã làm được rồi."
+   },
+   {
+    "en": "Not perfectly.",
+    "ipa": "/nɑt ˈpɝfəktli/",
+    "vi": "Không hoàn hảo."
+   },
+   {
+    "en": "Just the way you are.",
+    "ipa": "/dʒʌst ðə weɪ ju ɑr/",
+    "vi": "Chỉ đúng như con người bạn."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "phu-me-mot-tay",
+  "title": "Little hands, big hearts",
+  "outro": "Little hands, big hearts.",
+  "youtube": "L3Jljs0pTjs",
+  "sample": "eMzoL_UboE0",
+  "lines": [
+   {
+    "en": "Today is Tuesday, December 29th.",
+    "ipa": "/təˈdeɪ ɪz ˈtuzdeɪ dɪˈsɛmbɚ ˈtwɛnti naɪnθ/",
+    "vi": "Hôm nay là Thứ Ba, ngày 29 tháng 12."
+   },
+   {
+    "en": "And this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "Và thông điệp này dành cho bạn,"
+   },
+   {
+    "en": "the mom whose child wants to help with everything.",
+    "ipa": "/ðə mɑm huz tʃaɪld wɑnts tə hɛlp wɪð ˈɛvriθɪŋ/",
+    "vi": "người mẹ có đứa con muốn giúp mọi việc."
+   },
+   {
+    "en": "They stir the batter, and half of it flies.",
+    "ipa": "/ðeɪ stɝ ðə ˈbætɚ ənd hæf əv ɪt flaɪz/",
+    "vi": "Con khuấy bột, và một nửa bay ra ngoài."
+   },
+   {
+    "en": "They fold the towels into strange little shapes.",
+    "ipa": "/ðeɪ foʊld ðə ˈtaʊəlz ˈɪntu streɪndʒ ˈlɪtəl ʃeɪps/",
+    "vi": "Con gấp khăn thành những hình thù kỳ lạ."
+   },
+   {
+    "en": "They water the plant, and the floor, and the cat.",
+    "ipa": "/ðeɪ ˈwɔtɚ ðə plænt ənd ðə flɔr ənd ðə kæt/",
+    "vi": "Con tưới cây, tưới cả sàn nhà, và cả con mèo."
+   },
+   {
+    "en": "It would be faster to do it yourself.",
+    "ipa": "/ɪt wʊd bi ˈfæstɚ tə du ɪt jɚˈsɛlf/",
+    "vi": "Tự làm thì sẽ nhanh hơn."
+   },
+   {
+    "en": "Much faster.",
+    "ipa": "/mʌtʃ ˈfæstɚ/",
+    "vi": "Nhanh hơn nhiều."
+   },
+   {
+    "en": "But look at their face.",
+    "ipa": "/bʌt lʊk æt ðɛr feɪs/",
+    "vi": "Nhưng hãy nhìn gương mặt con."
+   },
+   {
+    "en": "So proud. So serious.",
+    "ipa": "/soʊ praʊd soʊ ˈsɪriəs/",
+    "vi": "Thật tự hào. Thật nghiêm túc."
+   },
+   {
+    "en": "They're not just helping, mama.",
+    "ipa": "/ðɛr nɑt dʒʌst ˈhɛlpɪŋ ˈmɑmə/",
+    "vi": "Con không chỉ đang giúp đâu mẹ."
+   },
+   {
+    "en": "They're learning that they matter,",
+    "ipa": "/ðɛr ˈlɝnɪŋ ðæt ðeɪ ˈmætɚ/",
+    "vi": "Con đang học rằng mình quan trọng,"
+   },
+   {
+    "en": "that their hands can make a difference.",
+    "ipa": "/ðæt ðɛr hændz kən meɪk ə ˈdɪfɚəns/",
+    "vi": "rằng đôi tay bé nhỏ của mình có thể làm nên điều gì đó."
+   },
+   {
+    "en": "The mess will dry.",
+    "ipa": "/ðə mɛs wɪl draɪ/",
+    "vi": "Chỗ bừa bộn rồi sẽ khô."
+   },
+   {
+    "en": "That feeling will stay.",
+    "ipa": "/ðæt ˈfilɪŋ wɪl steɪ/",
+    "vi": "Còn cảm giác ấy sẽ ở lại."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "giong-cua-me-la-du",
+  "title": "Your voice is enough",
+  "outro": "Your voice is enough.",
+  "lines": [
+   {
+    "en": "Today is Monday, December 28th.",
+    "ipa": "/təˈdeɪ ɪz ˈmʌndeɪ dɪˈsɛmbɚ ˈtwɛnti eɪtθ/",
+    "vi": "Hôm nay là Thứ Hai, ngày 28 tháng 12."
+   },
+   {
+    "en": "And this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "Và thông điệp này dành cho bạn,"
+   },
+   {
+    "en": "the mom who speaks English with an accent,",
+    "ipa": "/ðə mɑm hu spiks ˈɪŋɡlɪʃ wɪð ən ˈæksɛnt/",
+    "vi": "người mẹ nói tiếng Anh còn lơ lớ,"
+   },
+   {
+    "en": "and worries it isn't good enough.",
+    "ipa": "/ənd ˈwɝiz ɪt ˈɪzənt ɡʊd ɪˈnʌf/",
+    "vi": "và lo rằng như vậy chưa đủ tốt."
+   },
+   {
+    "en": "You stumble on the word.",
+    "ipa": "/ju ˈstʌmbəl ɑn ðə wɝd/",
+    "vi": "Bạn vấp ở một từ."
+   },
+   {
+    "en": "You check the pronunciation twice.",
+    "ipa": "/ju tʃɛk ðə prəˌnʌnsiˈeɪʃən twaɪs/",
+    "vi": "Bạn tra cách phát âm đến hai lần."
+   },
+   {
+    "en": "But your child doesn't hear mistakes.",
+    "ipa": "/bʌt jʊr tʃaɪld ˈdʌzənt hɪr mɪˈsteɪks/",
+    "vi": "Nhưng con không nghe thấy lỗi sai."
+   },
+   {
+    "en": "They hear you trying.",
+    "ipa": "/ðeɪ hɪr ju ˈtraɪɪŋ/",
+    "vi": "Con nghe thấy mẹ đang cố gắng."
+   },
+   {
+    "en": "They hear brave.",
+    "ipa": "/ðeɪ hɪr breɪv/",
+    "vi": "Con nghe thấy sự dũng cảm."
+   },
+   {
+    "en": "They hear a mother learning out loud, right beside them.",
+    "ipa": "/ðeɪ hɪr ə ˈmʌðɚ ˈlɝnɪŋ aʊt laʊd raɪt bɪˈsaɪd ðəm/",
+    "vi": "Con nghe thấy một người mẹ đang học thành tiếng, ngay bên cạnh con."
+   },
+   {
+    "en": "That is the best lesson of all.",
+    "ipa": "/ðæt ɪz ðə bɛst ˈlɛsən əv ɔl/",
+    "vi": "Đó là bài học hay nhất."
+   },
+   {
+    "en": "Perfect sounds can come later.",
+    "ipa": "/ˈpɝfɪkt saʊndz kən kʌm ˈleɪtɚ/",
+    "vi": "Phát âm chuẩn có thể đến sau."
+   },
+   {
+    "en": "But your voice, just as it is,",
+    "ipa": "/bʌt jʊr vɔɪs dʒʌst æz ɪt ɪz/",
+    "vi": "Nhưng giọng của mẹ, đúng như bây giờ,"
+   },
+   {
+    "en": "is the one they love most.",
+    "ipa": "/ɪz ðə wʌn ðeɪ lʌv moʊst/",
+    "vi": "là giọng con yêu nhất."
+   }
+  ],
+  "youtube": "C7LfJg_XLfA",
+  "sample": "mGBVnHpjSi0"
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "them-mot-lan-nua",
+  "title": "Your voice is home",
+  "outro": "Your voice is home.",
+  "lines": [
+   {
+    "en": "Today is Sunday, December 27th.",
+    "ipa": "/təˈdeɪ ɪz ˈsʌndeɪ dɪˈsɛmbɚ ˈtwɛnti ˈsɛvənθ/",
+    "vi": "Hôm nay là Chủ Nhật, ngày 27 tháng 12."
+   },
+   {
+    "en": "And this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "Và thông điệp này dành cho bạn,"
+   },
+   {
+    "en": "the mom reading the same book for the hundredth time.",
+    "ipa": "/ðə mɑm ˈridɪŋ ðə seɪm bʊk fɚ ðə ˈhʌndrədθ taɪm/",
+    "vi": "người mẹ đang đọc cùng một cuốn sách lần thứ một trăm."
+   },
+   {
+    "en": "“Again,” they say.",
+    "ipa": "/əˈɡɛn ðeɪ seɪ/",
+    "vi": "“Nữa đi mẹ,” con nói."
+   },
+   {
+    "en": "“One more time.”",
+    "ipa": "/wʌn mɔr taɪm/",
+    "vi": "“Thêm một lần nữa.”"
+   },
+   {
+    "en": "And you know every page by heart.",
+    "ipa": "/ənd ju noʊ ˈɛvri peɪdʒ baɪ hɑrt/",
+    "vi": "Và bạn đã thuộc lòng từng trang."
+   },
+   {
+    "en": "But here's what's happening, mama.",
+    "ipa": "/bʌt hɪrz wʌts ˈhæpənɪŋ ˈmɑmə/",
+    "vi": "Nhưng mẹ biết điều gì đang diễn ra không?"
+   },
+   {
+    "en": "Every time you read it,",
+    "ipa": "/ˈɛvri taɪm ju rid ɪt/",
+    "vi": "Mỗi lần mẹ đọc,"
+   },
+   {
+    "en": "new words are finding a home in their little heads.",
+    "ipa": "/nu wɝdz ɑr ˈfaɪndɪŋ ə hoʊm ɪn ðɛr ˈlɪtəl hɛdz/",
+    "vi": "những từ mới lại tìm được chỗ trong cái đầu bé xíu của con."
+   },
+   {
+    "en": "Your voice is becoming the sound of safe.",
+    "ipa": "/jʊr vɔɪs ɪz bɪˈkʌmɪŋ ðə saʊnd əv seɪf/",
+    "vi": "Giọng mẹ đang trở thành âm thanh của sự bình yên."
+   },
+   {
+    "en": "One day, they will read to you.",
+    "ipa": "/wʌn deɪ ðeɪ wɪl rid tə ju/",
+    "vi": "Một ngày nào đó, con sẽ đọc cho mẹ nghe."
+   },
+   {
+    "en": "Slowly. Proudly.",
+    "ipa": "/ˈsloʊli ˈpraʊdli/",
+    "vi": "Chậm rãi. Đầy tự hào."
+   },
+   {
+    "en": "And you'll hear your own voice in theirs.",
+    "ipa": "/ənd jul hɪr jʊr oʊn vɔɪs ɪn ðɛrz/",
+    "vi": "Và mẹ sẽ nghe thấy giọng mình trong giọng con."
+   },
+   {
+    "en": "So yes. One more time.",
+    "ipa": "/soʊ jɛs wʌn mɔr taɪm/",
+    "vi": "Vậy nên, được. Thêm một lần nữa."
+   }
+  ],
+  "youtube": "qCd7JpGC5WM",
+  "sample": "DDa_e_j0bzk"
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "sau-bua-tiec",
+  "title": "A slow day, well earned",
+  "outro": "A slow day, well earned.",
+  "lines": [
+   {
+    "en": "Today is Saturday, December 26th.",
+    "ipa": "/təˈdeɪ ɪz ˈsætɚdi dɪˈsɛmbɚ ˈtwɛnti sɪksθ/",
+    "vi": "Hôm nay là Thứ Bảy, ngày 26 tháng 12."
+   },
+   {
+    "en": "And this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "Và thông điệp này dành cho bạn,"
+   },
+   {
+    "en": "the mom picking up wrapping paper from the floor.",
+    "ipa": "/ðə mɑm ˈpɪkɪŋ ʌp ˈræpɪŋ ˈpeɪpɚ frəm ðə flɔr/",
+    "vi": "người mẹ đang nhặt giấy gói quà trên sàn nhà."
+   },
+   {
+    "en": "The guests are gone.",
+    "ipa": "/ðə ɡɛsts ɑr ɡɔn/",
+    "vi": "Khách đã về hết."
+   },
+   {
+    "en": "The house is quiet,",
+    "ipa": "/ðə haʊs ɪz ˈkwaɪət/",
+    "vi": "Căn nhà yên ắng,"
+   },
+   {
+    "en": "and a little upside down.",
+    "ipa": "/ənd ə ˈlɪtəl ˈʌpsaɪd daʊn/",
+    "vi": "và hơi lộn xộn một chút."
+   },
+   {
+    "en": "You made the holiday happen.",
+    "ipa": "/ju meɪd ðə ˈhɑlədeɪ ˈhæpən/",
+    "vi": "Bạn đã làm nên kỳ nghỉ lễ này."
+   },
+   {
+    "en": "The food, the gifts,",
+    "ipa": "/ðə fud ðə ɡɪfts/",
+    "vi": "Đồ ăn, quà tặng,"
+   },
+   {
+    "en": "the smiles in every photo.",
+    "ipa": "/ðə smaɪlz ɪn ˈɛvɚi ˈfoʊtoʊ/",
+    "vi": "nụ cười trong từng bức ảnh."
+   },
+   {
+    "en": "And now, maybe, you feel a little empty.",
+    "ipa": "/ənd naʊ ˈmeɪbi ju fil ə ˈlɪtəl ˈɛmpti/",
+    "vi": "Và giờ, có lẽ bạn thấy hơi trống trải."
+   },
+   {
+    "en": "That's okay.",
+    "ipa": "/ðæts oʊˈkeɪ/",
+    "vi": "Không sao đâu."
+   },
+   {
+    "en": "You poured out so much.",
+    "ipa": "/ju pɔrd aʊt soʊ mʌtʃ/",
+    "vi": "Bạn đã cho đi rất nhiều."
+   },
+   {
+    "en": "Today, let someone else fill your cup.",
+    "ipa": "/təˈdeɪ lɛt ˈsʌmwʌn ɛls fɪl jʊr kʌp/",
+    "vi": "Hôm nay, hãy để ai đó rót đầy chiếc cốc của bạn."
+   },
+   {
+    "en": "Sleep a little later.",
+    "ipa": "/slip ə ˈlɪtəl ˈleɪtɚ/",
+    "vi": "Ngủ muộn hơn một chút."
+   },
+   {
+    "en": "Eat the leftovers in your pajamas.",
+    "ipa": "/it ðə ˈlɛftoʊvɚz ɪn jʊr pəˈdʒɑməz/",
+    "vi": "Ăn đồ thừa trong bộ đồ ngủ."
+   },
+   {
+    "en": "You've earned a slow day, mama.",
+    "ipa": "/juv ɝnd ə sloʊ deɪ ˈmɑmə/",
+    "vi": "Mẹ xứng đáng có một ngày chậm rãi."
+   },
+   {
+    "en": "Take it.",
+    "ipa": "/teɪk ɪt/",
+    "vi": "Hãy nhận lấy nó."
+   }
+  ],
+  "youtube": "rUXWPHLjIKg",
+  "sample": "8uOFVhvQelw"
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "qua-doi-mat-con",
+  "title": "See the magic again",
+  "outro": "See the magic again.",
+  "lines": [
+   {
+    "en": "Today is Friday, December 25th.",
+    "ipa": "/təˈdeɪ ɪz ˈfraɪdi dɪˈsɛmbɚ ˈtwɛnti fɪfθ/",
+    "vi": "Hôm nay là Thứ Sáu, ngày 25 tháng 12."
+   },
+   {
+    "en": "Merry Christmas.",
+    "ipa": "/ˈmɛri ˈkrɪsməs/",
+    "vi": "Giáng Sinh vui vẻ."
+   },
+   {
+    "en": "And this message is for you,",
+    "ipa": "/ənd ðɪs ˈmɛsədʒ ɪz fɚ ju/",
+    "vi": "Và thông điệp này dành cho bạn,"
+   },
+   {
+    "en": "the mom who forgot that winter could be magic.",
+    "ipa": "/ðə mɑm hu fɚˈɡɑt ðæt ˈwɪntɚ kʊd bi ˈmædʒɪk/",
+    "vi": "người mẹ đã quên rằng mùa đông có thể diệu kỳ."
+   },
+   {
+    "en": "Somewhere along the way,",
+    "ipa": "/ˈsʌmwɛr əˈlɔŋ ðə weɪ/",
+    "vi": "Ở đâu đó trên đường đời,"
+   },
+   {
+    "en": "the lights became just lights.",
+    "ipa": "/ðə laɪts bɪˈkeɪm dʒʌst laɪts/",
+    "vi": "ánh đèn chỉ còn là ánh đèn."
+   },
+   {
+    "en": "Snow became just cold.",
+    "ipa": "/snoʊ bɪˈkeɪm dʒʌst koʊld/",
+    "vi": "Tuyết chỉ còn là cái lạnh."
+   },
+   {
+    "en": "And then, your child looked up and gasped,",
+    "ipa": "/ənd ðɛn jʊr tʃaɪld lʊkt ʌp ənd ɡæspt/",
+    "vi": "Rồi con ngước lên và reo lên,"
+   },
+   {
+    "en": "like the whole sky was made for them.",
+    "ipa": "/laɪk ðə hoʊl skaɪ wəz meɪd fɚ ðəm/",
+    "vi": "như thể cả bầu trời được làm ra cho con."
+   },
+   {
+    "en": "Let them lend you their eyes today.",
+    "ipa": "/lɛt ðəm lɛnd ju ðɛr aɪz təˈdeɪ/",
+    "vi": "Hôm nay, hãy mượn đôi mắt của con."
+   },
+   {
+    "en": "Look at the tree the way they do.",
+    "ipa": "/lʊk æt ðə tri ðə weɪ ðeɪ du/",
+    "vi": "Ngắm cây thông theo cách con ngắm."
+   },
+   {
+    "en": "Taste the cookie like it's the first one ever.",
+    "ipa": "/teɪst ðə ˈkʊki laɪk ɪts ðə fɝst wʌn ˈɛvɚ/",
+    "vi": "Nếm chiếc bánh quy như thể đó là chiếc đầu tiên."
+   },
+   {
+    "en": "Childhood isn't only theirs, mama.",
+    "ipa": "/ˈtʃaɪldhʊd ˈɪzənt ˈoʊnli ðɛrz ˈmɑmə/",
+    "vi": "Tuổi thơ không chỉ là của con đâu mẹ."
+   },
+   {
+    "en": "Today, it can be yours again.",
+    "ipa": "/təˈdeɪ ɪt kən bi jʊrz əˈɡɛn/",
+    "vi": "Hôm nay, nó có thể lại là của mẹ."
+   },
+   {
+    "en": "Merry Christmas.",
+    "ipa": "/ˈmɛri ˈkrɪsməs/",
+    "vi": "Giáng Sinh vui vẻ."
+   }
+  ],
+  "youtube": "JeXPQgbukJw",
+  "sample": "ILRylwnvLWM"
+ },
+ {
   "date": "2026-12-24",
   "slug": "mon-qua-that-su",
   "title": "The real gift is you",
@@ -602,7 +1112,7 @@
  {
   "date": "2026-12-17",
   "slug": "nguoi-me-cua-me",
-  "title": "Người mẹ của mẹ",
+  "title": "Love, passed down",
   "outro": "love, passed down",
   "lines": [
    {
@@ -692,7 +1202,7 @@
  {
   "date": "2026-12-16",
   "slug": "ngay-mua-cung-la-ngay-tot",
-  "title": "Ngày mưa cũng là ngày tốt",
+  "title": "Let it rain",
   "outro": "Let it rain.",
   "lines": [
    {
@@ -767,7 +1277,7 @@
  {
   "date": "2026-12-15",
   "slug": "nhung-cau-hoi-dau-doi",
-  "title": "Những câu hỏi đầu đời",
+  "title": "Very first questions",
   "outro": "Very first questions.",
   "lines": [
    {
@@ -857,7 +1367,7 @@
  {
   "date": "2026-12-14",
   "slug": "me-duoc-phep-nghi-ngoi",
-  "title": "Mẹ được phép nghỉ ngơi",
+  "title": "You are allowed to rest",
   "outro": "You are allowed to rest.",
   "lines": [
    {
@@ -937,7 +1447,7 @@
  {
   "date": "2026-12-13",
   "slug": "doi-tay-cua-me",
-  "title": "Đôi tay của mẹ",
+  "title": "Hands that hold the world",
   "outro": "Hands that hold the world.",
   "lines": [
    {
@@ -1027,7 +1537,7 @@
  {
   "date": "2026-12-12",
   "slug": "me-cung-dang-lon",
-  "title": "Mẹ cũng đang lớn",
+  "title": "Growing up, together",
   "outro": "Growing up, together.",
   "lines": [
    {
@@ -1112,7 +1622,7 @@
  {
   "date": "2026-12-11",
   "slug": "nhung-dieu-nho-xiu",
-  "title": "Những điều nhỏ xíu",
+  "title": "Small things, whole world",
   "outro": "Small things, whole world.",
   "lines": [
    {
@@ -1197,7 +1707,7 @@
  {
   "date": "2026-12-11",
   "slug": "me-khong-can-hoan-hao",
-  "title": "Mẹ không cần hoàn hảo",
+  "title": "Just the way you are",
   "outro": "Just the way you are.",
   "lines": [
    {
