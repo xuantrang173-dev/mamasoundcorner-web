@@ -5,6 +5,7 @@ export const SITE = {
   // Tên trang Facebook dùng trong link m.me, ví dụ 'mamasoundcorner'. Để trống: nút Messenger hiện thông báo thay vì mở link.
   fanpage: '61570196709078',
   sentenceApp: 'https://practice.mamasoundcorner.com', // link web app luyện mẫu câu
+  game: 'https://emworld.mamasoundcorner.com', // game Emworld, nút ở trang /emworld và footer
   facebookGroup: '', // link nhóm Góc Đọc Của Mẹ
   facebook: 'https://www.facebook.com/profile.php?id=61570196709078', // Fanpage, nút ở footer
   youtube: 'https://www.youtube.com/@mamasoundcorner', // link kênh YouTube This is Trang, nút ở footer (để trống thì ẩn)
