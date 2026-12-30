@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import { ogPage } from '../data/og';
+import { SITE } from '../data/site';
+const features: [string, string, string][] = [
+  ['ghi-am', 'Nghe, đọc theo, ghi âm', 'Câu nào cũng có IPA và giọng đọc mẫu. Mẹ ghi âm rồi tự nghe lại giọng mình, không ai chấm điểm.'],
+  ['vuon', '30 bài, 30 bông hoa', 'Học xong một bài, mẹ trồng thêm một bông hoa. Khu vườn đầy dần theo từng ngày mẹ học.'],
+  ['nha', 'Bày nhà theo ý mẹ', 'Dùng Mama Coin nhận được sau mỗi bài để sắm đồ cho phòng khách, bếp, phòng con.'],
+  ['truyen', 'Đọc truyện cùng con', 'Phòng đọc sách có truyện Little Feelings, đọc đến câu nào sáng câu đó để mẹ và con dễ theo.'],
+  ['ca-phe', 'Đi cà phê, đi spa, đi biển', 'Những phần thưởng nhỏ mẹ dành cho mình sau giờ học.'],
+  ['chup-anh', 'Chụp ảnh mang về', 'Tạo nhân vật giống mẹ, thêm các con vào nhà, rồi lưu ảnh cả gia đình về máy.'],
+];
+const faq = [
+  ['Chơi Emworld có mất phí không?', 'Mẹ vào chơi miễn phí. Bản miễn phí có video hướng dẫn phát âm của 3 bài đầu và một số truyện đọc mẫu. Muốn mở trọn kệ truyện và kho video, mẹ nhắn Fanpage để tụi mình hướng dẫn.'],
+  ['Mẹ có cần tải app không?', 'Không cần. Emworld chạy ngay trên trình duyệt của điện thoại hoặc máy tính, mẹ bấm nút là vào được.'],
+  ['Bận vài hôm thì có mất bài không?', 'Không. Hoa, bài học và ngôi nhà vẫn còn nguyên, mẹ học tiếp từ bài đang dở.'],
+];
+---
+<Base title="Emworld, thế giới nhỏ của mẹ" image={ogPage('emworld')} description="Emworld là game luyện phát âm tiếng Anh dành cho mẹ: mỗi ngày một bài có IPA, học xong trồng hoa, bày nhà và đọc truyện cùng con. Chơi ngay trên trình duyệt.">
+<section class="band hero"><div class="wrap em-top">
+  <div class="em-txt">
+    <span class="em-k">Game mới của Mama Sound Corner</span>
+    <h1>Emworld, thế giới nhỏ của mẹ</h1>
+    <p class="lead">Mỗi ngày một bài phát âm tiếng Anh thật nhẹ nhàng. Học xong, mẹ trồng một bông hoa, bày lại căn nhà và dành chút thời gian cho mình.</p>
+    <div class="row"><a class="btn p em-go" href={SITE.game} target="_blank" rel="noopener">Vào chơi Emworld ↗</a></div>
+    <p class="small mute">Chơi miễn phí ngay trên trình duyệt, không cần tải app.</p>
+  </div>
+  <video class="em-v" src="/video/emworld.mp4" poster="/img/emworld/poster.webp" controls playsinline preload="none" width="720" height="1280" aria-label="Video giới thiệu game Emworld"></video>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Trong Emworld có gì?</h2>
+  <div class="em-f">
+    {features.map(([img, t, d]) => (
+      <div class="card"><img src={`/img/emworld/${img}.webp`} alt="" width="640" height="480" loading="lazy" /><div><h3>{t}</h3><p>{d}</p></div></div>
+    ))}
+  </div>
+</div></section>
+
+<section class="band hero"><div class="wrap narrow">
+  <h2>Mẹ hỏi về Emworld</h2>
+  <div class="faq">{faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+  <p class="em-end"><a class="btn p em-go" href={SITE.game} target="_blank" rel="noopener">Vào chơi Emworld ↗</a></p>
+</div></section>
+</Base>
+<style>
+  .em-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:center;max-width:1040px}
+  .em-k{display:block;font-weight:600;color:#8f4a57;margin-bottom:10px}
+  .em-txt .small{margin:14px 0 0}
+  .em-v{display:block;width:auto;height:min(74vh,640px);aspect-ratio:9/16;border-radius:20px;background:#fff8f0;box-shadow:0 16px 34px rgba(58,36,48,.2)}
+  .em-go{min-height:52px;padding:0 26px;font-size:17px}
+  .em-f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+  .em-f .card{padding:12px}
+  .em-f img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:12px}
+  .em-f h3{margin:0 0 4px}.em-f p{margin:0}
+  .em-end{margin:20px 0 0}
+  @media(max-width:760px){
+    .em-top{grid-template-columns:minmax(0,1fr)}
+    .em-v{width:min(100%,340px);height:auto;margin:0 auto}
+    .em-go{width:100%}
+    .em-f{grid-template-columns:minmax(0,1fr);gap:10px}
+    .em-f .card{display:grid;grid-template-columns:40% minmax(0,1fr);gap:12px;padding:10px;align-items:start}
+    .em-f img{margin:0}.em-f h3{font-size:17px}.em-f p{font-size:14px;line-height:1.5}
+  }
+</style>

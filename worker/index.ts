@@ -102,11 +102,34 @@ async function issue(req: Request, env: Env, url: URL, ctx: ExecutionContext) {
   return Response.json({ link }, { headers: { 'cache-control': 'no-store' } });
 }
 
+// Safari trên iPhone chỉ phát video khi máy chủ trả từng đoạn (206), mà web tĩnh của Cloudflare luôn trả cả file.
+async function video(req: Request, env: Env) {
+  const range = req.headers.get('range');
+  const m = range?.match(/^bytes=(\d*)-(\d*)$/);
+  const headers = new Headers(req.headers);
+  headers.delete('range');
+  if (m) { headers.delete('if-none-match'); headers.delete('if-modified-since'); }
+  const res = await env.ASSETS.fetch(new Request(req.url, { method: m ? 'GET' : req.method, headers }));
+  const out = new Headers(res.headers);
+  out.set('accept-ranges', 'bytes');
+  if (!m || (!m[1] && !m[2]) || res.status !== 200) return new Response(res.body, { status: res.status, headers: out });
+  const buf = await res.arrayBuffer();
+  const size = buf.byteLength;
+  const start = m[1] ? Number(m[1]) : Math.max(0, size - Number(m[2]));
+  const end = m[1] && m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
+  out.delete('content-length');
+  if (start > end || start >= size) { out.set('content-range', `bytes */${size}`); return new Response(null, { status: 416, headers: out }); }
+  out.set('content-range', `bytes ${start}-${end}/${size}`);
+  out.set('content-length', String(end - start + 1));
+  return new Response(req.method === 'HEAD' ? null : buf.slice(start, end + 1), { status: 206, headers: out });
+}
+
 export default {
   async fetch(req: Request, env: Env, ctx: ExecutionContext) {
     const url = new URL(req.url);
     if (url.pathname === '/api/hoc-thu' && req.method === 'POST') return issue(req, env, url, ctx);
     if (env.TOKEN_SECRET && GATED.test(url.pathname)) return gate(req, env, url);
+    if (url.pathname.startsWith('/video/')) return video(req, env);
     return env.ASSETS.fetch(req);
   },
 };

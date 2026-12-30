@@ -8,7 +8,7 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/hoc-thu", "/hoc-thu/*", "/files/hoc-thu*", "/api/*"]
+    "run_worker_first": ["/hoc-thu", "/hoc-thu/*", "/files/hoc-thu*", "/api/*", "/video/*"]
   },
   "vars": {
     "LEAD_ENDPOINT": "https://script.google.com/macros/s/AKfycbzfrxbZv1RQ38KKqQXJZRfhZI9izNvWthcr-V-ALVvNHUtCPtfzfAnLr6uBNhHgeYBm/exec"
