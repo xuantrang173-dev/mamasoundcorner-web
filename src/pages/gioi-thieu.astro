@@ -1,27 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import { ogPage } from '../data/og';
-import { listedBooks } from '../data/books';
-import { SITE, messenger } from '../data/site';
-// Ảnh thật của Trang (hoặc hai mẹ con). Có ảnh thì điền đường dẫn vào đây, web tự thay hình bìa truyện.
-const photo = '';
-const soSach = Math.floor(((await listedBooks()).filter((b) => b.stock === 'con').length - 1) / 10) * 10; // số tựa đang còn, làm tròn xuống
-const gocs: [string, string, string, string][] = [
-  ['/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa học phát âm', 'Phần của riêng mẹ. 44 âm trong 30 ngày, mỗi ngày một chút.', '/img/home/khoa-hoc.webp'],
-  ['/luyen-tap', 'Tài liệu thực hành', 'Truyện cảm xúc, truyện bài hát và worksheet tô màu để hai mẹ con làm chung.', '/img/home/tai-lieu.webp'],
-  ['/library', 'Kho sách ngoại văn', `Hơn ${soSach} tựa sách cũ đang còn trên kệ, cuốn nào cũng có ảnh chụp thật.`, '/img/home/kho-sach.webp'],
-];
+const EMWORLD = '/emworld'; // trang giới thiệu game
 ---
-<Base title="Giới thiệu" description="Mama Sound Corner là góc của một người mẹ đọc sách tiếng Anh cùng con. Gặp Trang, mẹ của Fin, và xem tụi mình làm gì ở đây." image={ogPage('gioi-thieu')}>
+<Base title="Giới thiệu" description="Trang, mẹ của Fin, kể chuyện Mama Sound Corner ra đời: từ một ý nghĩ năm 2023 đến khóa phát âm, truyện, kho sách ngoại văn và EMWORLD." image={ogPage('gioi-thieu')}>
 <section class="band hero"><div class="wrap split">
   <div>
     <h1>Chào mẹ, mình là Trang</h1>
     <p class="lead">Mình là mẹ của Fin, em bé 2 tuổi, và là người làm ra Mama Sound Corner.</p>
     <p class="lead">Góc này dành cho những người mẹ muốn đọc sách tiếng Anh cùng con mà còn ngại giọng của mình.</p>
   </div>
-  {photo
-    ? <img class="me" src={photo} alt="Trang, người làm ra Mama Sound Corner" width="960" height="720" />
-    : <div class="fan" aria-hidden="true"><img src="/img/bia/lv-twinkle-twinkle-little-star.webp" alt="" width="720" height="507" /><img src="/img/bia/lf-the-shy-hog-pip.webp" alt="" width="720" height="507" /><img src="/img/bia/lf-benny-the-little-bunny-loves-mama.webp" alt="" width="720" height="507" /></div>}
+  <img class="me" src="/img/gioi-thieu/hai-me-con.webp" alt="Trang ôm bé Fin ngồi trên xích đu" width="1080" height="1350" />
 </div></section>
 
 <section class="band"><div class="doc">
@@ -31,45 +20,35 @@ const gocs: [string, string, string, string][] = [
   <p>Nên mẹ nào nói với mình "chị ngại đọc tiếng Anh lắm, sợ sai", mình hiểu liền. Mẹ không cần hết ngại rồi mới đọc cho con. Tối nay mở một cuốn thiệt ít chữ, ngồi xuống cạnh con, đọc một trang. Vậy là bắt đầu rồi.</p>
   <p><a href="/blog/nhut-nhat-hay-dung-cam">Chuyện hai mẹ con cùng nhát, mình kể ở đây</a></p>
 
-  <h2>Đây không phải lớp tiếng Anh</h2>
-  <p>Ở đây không ai đứng lớp, cũng không ai chấm điểm mẹ. Con dưới 6 tuổi thì mẹ là người đọc chính. Con lớn, tự đọc được rồi thì đổi vai: con đọc, mẹ nghe và chỉnh. Kiểu nào thì mẹ cũng ngồi cạnh con.</p>
-  <p>Vì mẹ là người đọc nên món nào tụi mình làm ra cũng có phiên âm IPA cho phần của mẹ, có gợi ý mẹ làm gì, nói câu gì với con, và ghi sẵn tuổi với trình độ để mẹ khỏi đoán.</p>
-</div></section>
+  <h2>Mama Sound Corner bắt đầu từ đâu</h2>
+  <p>Năm 2023, sau khi dạy tiếng Anh cho một số mẹ, mình bắt đầu nghĩ tới một chương trình giúp các mẹ tự tin dùng tiếng Anh với con. Nghĩ vậy thôi, chứ mãi đến khi sinh Fin thì cái tên Mama Sound Corner mới ra đời. Mà cũng chỉ được vài content, vài video bài giảng rồi tắt ngúm, vì mẹ Fin cũng xoay vòng với đủ thứ chuyện trên đời như mọi bà mẹ khác.</p>
+  <p>Ban đầu mình nghĩ đơn giản lắm: làm sao để mẹ tự tin phát âm, biết nói những câu tiếng Anh đơn giản, và có thêm tài liệu để thực hành cùng con mỗi ngày. Đến tháng 6 năm 2026, Mama Sound Corner mới chính thức có những sản phẩm đầu tiên: <a href="/goc-hoc/lo-trinh-phat-am-30-ngay">chương trình học phát âm tiếng Anh trong 30 ngày</a> và <a href="/luyen-tap">bộ truyện tiếng Anh có phiên âm</a> cho mẹ và bé.</p>
 
-<section class="band mid"><div class="wrap">
-  <h2>Ở đây có gì cho hai mẹ con</h2>
-  <div class="gs">{gocs.map(([h, t, d, img]) => <a href={h}><img src={img} alt="" width="960" height="720" loading="lazy" /><b>{t}</b><span>{d}</span></a>)}</div>
-  <p class="dm">Ngoài ra mỗi ngày tụi mình có một <a href="/dear-mama">lời nhắn cho mẹ</a>, vừa nghe vừa tập đọc theo, và thỉnh thoảng viết <a href="/blog">blog</a>.</p>
-</div></section>
+  <h2>Rồi mẹ Fin lỡ va vào sách cũ</h2>
+  <p>Niềm đam mê với sách lớn dần từ đó. Nhưng chuyện tự sáng tác thêm truyện cho trẻ em thì... thú thật là mình chưa đủ tự tin. Mình cũng không muốn phụ thuộc vào các trợ lý để minh họa sách nữa, nào biết vẽ thì tính tiếp :))</p>
+  <p>Vậy là mẹ Fin va vào sách ngoại văn cũ, nhập hết thùng này đến thùng kia về cho hai mẹ con đọc. Còn bao nhiêu thì bỏ hết vào <a href="/library">kho sách ngoại văn của Mama Sound Corner</a>, hơn 200 cuốn, để các mẹ có thêm nguồn sách uy tín, xịn xò mà đọc cùng con.</p>
+  <p>Đừng ai hỏi mình bán sách có lời không. Chồng mình chỉ mong mình không xin thêm tiền mua thêm thùng sách nữa 🙂 Các mẹ vào <a href="/library">lựa sách</a> giúp, để mình xoay đủ tiền mua thùng tiếp theo nha.</p>
 
-<section class="band"><div class="wrap">
-  <h2>Hơn 300 ba mẹ đã ghé góc này</h2>
-  <div class="fbs">{['04', '02', '03', '01'].map((n) => <div class="fb"><img src={`/img/feedback/fb-${n}.webp`} alt="Tin nhắn cảm nhận của ba mẹ" loading="lazy" width="640" height="480" /></div>)}</div>
-</div></section>
+  <h2>Học được vài hôm thì nản</h2>
+  <p>Có video bài giảng rồi, có học liệu rồi, có sách rồi. Nhưng sau 6 tháng thử nghiệm, tiếp xúc với hàng trăm mẹ, mình lại thấy một chuyện khác.</p>
+  <p>Rất nhiều mẹ bắt đầu học hào hứng lắm, rồi dần dần nản. Có mẹ bận chăm con, có mẹ không giữ được thói quen luyện tập, có mẹ học được vài hôm rồi bỏ dở. Mẹ biết mình cần học, rất muốn học, nhưng cứ nhìn thấy bài tập là lại thấy... hơi mệt :)))</p>
+  <p>Đây thực sự là nỗi đau rất lớn của các bà mẹ, trong đó có mình. Và thế là <a href={EMWORLD}>EMWORLD</a> ra đời!</p>
+  <p>EMWORLD không chỉ có học tiếng Anh. Đó là một thế giới của riêng mẹ, có hào hứng, có thư giãn, có phấn khởi. Mẹ vui thì chuyện học cũng đỡ áp lực đi một chút xíu.</p>
 
-<section class="band hero"><div class="wrap end">
-  <div><h2 style="margin-bottom:6px">Mẹ chưa biết bắt đầu từ đâu?</h2><p class="lead" style="margin:0">Nhắn tụi mình, kể con mấy tuổi và mẹ đang vướng chỗ nào nha.</p></div>
-  <div class="row"><a class="btn p" href={messenger('Chào Mama Sound Corner, mình muốn hỏi nên bắt đầu từ đâu ạ.')}>Nhắn tụi mình</a><a class="btn" href="/bat-dau">Tự xem gợi ý</a></div>
+  <h2>Những mảnh ghép dần nối lại</h2>
+  <p>May thật, kịp kết thúc năm 2026 với một Mama Sound Corner hoàn thiện nhất có thể.</p>
+  <p>Mình không dám nói đây là một hệ sinh thái hoàn hảo. Còn rất nhiều thứ cần cải thiện và làm thêm. Nhưng sau một hành trình khá dài, mình đã nhìn thấy những mảnh ghép dần kết nối với nhau. Từ <a href="/goc-hoc/lo-trinh-phat-am-30-ngay">phát âm</a>, <a href="/library">sách</a>, <a href="/luyen-tap">học liệu luyện tập</a> đến <a href={EMWORLD}>game</a>, tất cả đều để mẹ tự tin dùng tiếng Anh cùng con, nhẹ nhàng và vui hơn mỗi ngày.</p>
+  <p>2026 có lẽ là năm mình làm được nhiều điều mà trước đây chỉ nằm trong đầu. Hy vọng 2027, Mama Sound Corner sẽ được đồng hành cùng nhiều mẹ và em bé hơn nữa.</p>
+  <p>Cảm ơn những mẹ đã tin tưởng, học tập, đọc sách và cùng mình thử nghiệm suốt thời gian qua. Mình cũng rất trân trọng những góp ý sắp tới của các mẹ, để mẹ Fin hoàn thiện bản thân và sản phẩm của mình hơn.</p>
+  <p class="ky">Trang, mẹ Fin</p>
 </div></section>
 </Base>
 <style>
   .split .lead{max-width:34em}
-  .me{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
-  .fan{position:relative;aspect-ratio:16/10;max-width:600px;width:100%;margin:0 auto}
-  .fan img{position:absolute;width:62%;border-radius:10px;border:4px solid #fff;box-shadow:0 14px 28px -12px rgba(58,36,48,.45)}
-  .fan img:nth-child(1){left:0;top:2%;transform:rotate(-6deg)}
-  .fan img:nth-child(2){right:0;top:10%;transform:rotate(5deg)}
-  .fan img:nth-child(3){left:19%;bottom:0;transform:rotate(-1deg)}
+  .me{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:18px}
   .doc{max-width:720px;margin:0 auto;font-size:18px;line-height:1.75}
-  .doc p{margin:0 0 1em}.doc a,.dm a{color:var(--rose);font-weight:600}
+  .doc p{margin:0 0 1em}.doc a{color:var(--rose);font-weight:600}
   .doc h2+p{margin-top:.2em}.doc p+h2{margin-top:1.5em}
-  .mid{background:var(--card);border-block:1px solid var(--line)}
-  .gs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:18px}
-  .gs a{display:flex;flex-direction:column;gap:4px;text-decoration:none}
-  .gs img{border-radius:12px;margin-bottom:8px;width:100%}
-  .gs b{font:600 21px/1.25 Lora,Georgia,serif}.gs a:hover b{text-decoration:underline;text-underline-offset:4px}
-  .gs span{color:var(--mute)}
-  .dm{margin:26px 0 0;font-size:17px}
-  .end{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
-  @media(max-width:760px){.doc{font-size:17px}.gs{grid-template-columns:minmax(0,1fr);gap:18px}.gs a{display:grid;grid-template-columns:38% minmax(0,1fr);column-gap:14px;align-content:center}.gs img{grid-row:1/3;margin:0}.gs b{align-self:end;font-size:18px}.gs span{font-size:14px}}
+  .ky{font:italic 500 21px/1.4 Lora,Georgia,serif;margin-top:1.4em}
+  @media(max-width:760px){.doc{font-size:17px}}
 </style>
