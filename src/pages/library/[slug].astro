@@ -34,7 +34,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Product', name: b.title
           <p class="incombo">Cuốn này nằm trong Mama Picks <b>{b.combo.title}</b>. Sách trong set chỉ bán theo cả bộ, kèm bộ hướng dẫn đọc chung.</p>
           <div class="row"><a class="btn p" href={`/library/mama-picks/${b.combo.slug}`}>Xem set {b.combo.title}</a><a class="btn" href={messenger(`Chào Mama Sound Corner, mình muốn hỏi Mama Picks ${b.combo.title}.`)}>Nhắn tụi mình</a></div>
         </>) : b.stock === 'con' ? (<>
-          <div class="row"><AddToCart k={b.sku} t={b.title} sub={`Sách ngoại văn · ${b.sku}`} p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama Sound Corner, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn tụi mình</a></div>
+          <div class="row"><AddToCart k={b.sku} t={b.title} sub="Sách ngoại văn" p={b.price ?? 0} col="#b5646d" /><a class="btn" href={messenger(`Chào Mama Sound Corner, mình muốn hỏi cuốn ${b.title} (${b.sku}).`)}>Nhắn tụi mình</a></div>
         </>) : b.stock === 'dang-giu' ? (<>
           <p class="mute" style="margin:0 0 8px">Cuốn này đang có người giữ. Nếu cuốn sách được trả lại, tụi mình sẽ báo cho mẹ xếp hàng tiếp theo.</p>
           <a class="btn p" href={messenger(`Chào Mama Sound Corner, mình muốn xếp hàng chờ cuốn ${b.title} (${b.sku}).`)}>Nhắn tụi mình xếp hàng chờ</a>
