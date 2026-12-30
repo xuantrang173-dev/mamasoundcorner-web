@@ -1,5 +1,5 @@
 ---
-// Ô "Lời nhắn hôm nay": lấy tập mới nhất của Dear Mama, hiện câu nhắn tiếng Anh, nghĩa tiếng Việt
+// Ô "Lời nhắn hôm nay": lấy tập mới nhất của Dear Mama, hiện câu nhắn tiếng Anh (kèm tiêu đề nếu khác câu nhắn)
 // và ảnh video, để mẹ thấy ngay hôm nay Mama nhắn gì và muốn bấm vào nghe.
 import data from '../data/dear-mama.json';
 type Ep = { date: string; slug: string; title: string; outro?: string; youtube?: string; poster?: string; lines: { en: string; vi: string }[] };
@@ -10,6 +10,7 @@ const days = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm'
 const dow = days[new Date(`${e.date}T00:00:00Z`).getUTCDay()];
 const dm = `${+e.date.slice(8, 10)}/${+e.date.slice(5, 7)}`;
 const quote = e.outro ?? e.lines.at(-1)?.en ?? '';
+const norm = (s: string) => s.trim().replace(/\.$/, '').toLowerCase();
 const img = e.poster ?? (e.youtube ? `https://i.ytimg.com/vi/${e.youtube}/hqdefault.jpg` : '');
 ---
 <a class:list={['dn', compact && 'dn-c']} href="/dear-mama#hom-nay" aria-label={`Nghe lời nhắn hôm nay: ${e.title}`}>
@@ -18,7 +19,7 @@ const img = e.poster ?? (e.youtube ? `https://i.ytimg.com/vi/${e.youtube}/hqdefa
   <span class="dn-tx">
     <span class="dn-eb"><span class="dn-dot"></span><span>Lời nhắn hôm nay · <span class="dn-dw">{dow}, </span>{dm}</span></span>
     <span class="dn-en" lang="en">{quote}</span>
-    <span class="dn-vi">{e.title}</span>
+    {norm(e.title) !== norm(quote) && <span class="dn-vi">{e.title}</span>}
     <span class="dn-ft">
       <span class="dn-go"><span class="dn-pi" aria-hidden="true"></span>Nghe tụi mình nhắn mẹ</span>
       <span class="dn-sub">1 phút nghe và nói theo, có IPA từng câu</span>

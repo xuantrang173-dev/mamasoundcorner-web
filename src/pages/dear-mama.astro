@@ -8,6 +8,8 @@ const episodes = data as Ep[];
 const fmt = (d: string) => `${+d.slice(8, 10)}/${+d.slice(5, 7)}`;
 const id = (e: Ep) => `${e.date}-${e.slug}`;
 const thumb = (e: Ep) => e.poster ?? (e.youtube ? `https://i.ytimg.com/vi/${e.youtube}/hqdefault.jpg` : '');
+// Tiêu đề thường chính là câu kết: khi trùng thì không lặp lại câu kết bên dưới.
+const norm = (s = '') => s.trim().replace(/\.$/, '').toLowerCase();
 const PAGE = 8;
 ---
 <Base title="Lời nhắn cho mẹ" image={ogDearMama} description="Dear Mama là chuyên mục để mẹ luyện phát âm tiếng Anh mỗi ngày qua một lời nhắn ngắn, kèm phiên âm IPA và bản dịch, đồng thời nhận những thông điệp nhẹ nhàng cho hành trình làm mẹ.">
@@ -28,7 +30,7 @@ const PAGE = 8;
       <div class="ep-body">
         <p class="ep-date">{i === 0 ? 'Lời nhắn hôm nay' : 'Lời nhắn ngày'} · {fmt(e.date)}</p>
         <h2>{e.title}</h2>
-        {e.outro && <p class="ep-outro">“{e.outro}”</p>}
+        {e.outro && norm(e.outro) !== norm(e.title) && <p class="ep-outro">“{e.outro}”</p>}
         {e.sample && <button type="button" class="btn p sm" data-sample={e.sample}>Nghe tụi mình đọc mẫu</button>}
         <ol class="lines">{e.lines.map((l) => <li><span lang="en">{l.en}</span>{l.ipa && <span class="ipa">{l.ipa}</span>}<span class="vi">{l.vi}</span></li>)}</ol>
       </div>
