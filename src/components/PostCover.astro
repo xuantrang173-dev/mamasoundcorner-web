@@ -1,0 +1,14 @@
+---
+// Ảnh bài viết: một ảnh, hoặc xếp bìa các cuốn sách nhắc trong bài.
+interface Props { imgs: string[]; eager?: boolean }
+const { imgs, eager } = Astro.props;
+---
+<span class:list={['pcv', `n${imgs.length}`]}>{imgs.map((s) => <img src={s} alt="" loading={eager ? 'eager' : 'lazy'} />)}</span>
+<style>
+  .pcv{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);aspect-ratio:3/2;border-radius:12px;overflow:hidden;background:#f6efe4}
+  .pcv img{width:100%;height:100%;object-fit:cover}
+  .n2{grid-template-columns:repeat(2,minmax(0,1fr))}.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .n2 img,.n3 img{object-fit:contain}
+  .n4{grid-template:repeat(2,minmax(0,1fr))/repeat(2,minmax(0,1fr))}
+  .n4 img{object-fit:contain;object-position:right}.n4 img:nth-child(even){object-position:left}
+</style>

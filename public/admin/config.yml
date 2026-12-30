@@ -248,3 +248,48 @@ collections:
           - { name: ipa, label: "IPA", widget: string }
           - { name: vi, label: "Nghĩa", widget: string }
       - { name: activities, label: "Chơi tiếp", widget: list, required: false, field: { name: item, label: "Hoạt động", widget: text } }
+
+  - name: blog
+    label: "Blog"
+    label_singular: "Bài viết"
+    description: "Mỗi bài là một trang trong mục Blog. Để Bản nháp thì chỉ người có link mới xem được, chọn Đăng thì bài hiện lên web."
+    folder: src/content/blog
+    format: frontmatter
+    extension: md
+    create: true
+    delete: true
+    media_folder: /public/img/blog
+    public_folder: /img/blog
+    slug: "{{title}}"
+    identifier_field: title
+    summary: "{{title}} · {{status}}"
+    sortable_fields: [date, title, status]
+    fields:
+      - { name: title, label: "Tiêu đề", widget: string }
+      - { name: date, label: "Ngày đăng", widget: datetime, hint: "Bài có ngày mới nhất đứng đầu trang Blog." }
+      - name: category
+        label: "Chủ đề"
+        widget: select
+        options: ["Đọc sách cùng con", "Chuyện làm mẹ", "Sách hay cho con"]
+      - { name: author, label: "Người viết", widget: string, default: "Mẹ Trang", required: false }
+      - { name: excerpt, label: "Câu giới thiệu", widget: text, hint: "Một hai câu, hiện ngoài trang Blog và khi chia sẻ lên Facebook." }
+      - { name: cover, label: "Ảnh bìa bài viết", widget: image, required: false, hint: "Bỏ trống thì web dùng bìa các cuốn sách chọn bên dưới." }
+      - name: books
+        label: "Sách nhắc trong bài"
+        widget: relation
+        collection: books
+        value_field: "{{slug}}"
+        search_fields: [title]
+        display_fields: [title]
+        multiple: true
+        required: false
+        hint: "Cuối bài sẽ hiện bìa sách, tình trạng còn hàng và link sang Kho sách."
+      - name: status
+        label: "Trạng thái"
+        widget: select
+        default: nhap
+        options:
+          - { label: "Bản nháp", value: nhap }
+          - { label: "Đăng", value: dang }
+          - { label: "Ẩn", value: an }
+      - { name: body, label: "Nội dung", widget: markdown }
