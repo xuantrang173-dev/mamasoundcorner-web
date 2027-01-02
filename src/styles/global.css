@@ -32,6 +32,7 @@ nav.top a.l[aria-current=page],.dd button.on{border-color:var(--rose)}
 .dd-menu{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:8px}
 .dd-menu>div{min-width:230px;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 30px -10px rgba(58,36,48,.25)}
 .dd-menu a{display:block;padding:10px 14px;border-radius:9px;font-size:15px;text-decoration:none;white-space:nowrap}
+.dd-menu small{display:block;font-size:13px;color:var(--mute);font-weight:400}
 .dd-menu a:hover,.dd-menu a:focus-visible{background:var(--roseBg)}
 .dd-menu a[aria-current=page]{color:var(--rose);font-weight:600}
 .cnt{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--rose);color:#fff;font-size:12px;font-weight:600;padding:0 6px;margin-left:2px}

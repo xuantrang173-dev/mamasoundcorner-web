@@ -10,12 +10,13 @@ const SHOW_APP_LINK = false;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const canonical = new URL(path, Astro.site).href;
 const full = path === '/' ? `${SITE.name} – ${SITE.tagline}` : `${title} | ${SITE.name}`;
-// 4 sản phẩm chính, gom trong mục "Tụi mình có" trên máy tính.
+// Sản phẩm chính (thêm dòng mô tả nhỏ nếu cần), gom trong mục "Tụi mình có" trên máy tính.
 const products = [
   ['/goc-hoc/lo-trinh-phat-am-30-ngay', 'Khóa học phát âm'],
   ['/luyen-tap', 'Tài liệu thực hành'],
   ['/library', 'Kho sách ngoại văn'],
   ['/mien-phi', 'Tài liệu miễn phí'],
+  ['/emworld', 'Emworld', 'Webapp học phát âm cho mẹ'],
 ];
 // Menu ☰ trên điện thoại (Bắt đầu và Giỏ luôn nằm sẵn trên thanh).
 const mobileNav = [
@@ -61,7 +62,7 @@ const cur = (h: string) => (path === h || path.startsWith(h + '/') ? 'page' : un
   <div class="dd m-hide">
     <button type="button" class:list={['l', products.some(([h]) => cur(h)) && 'on']} aria-expanded="false" aria-controls="ddmenu">Tụi mình có <svg viewBox="0 0 12 8" width="11" height="8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg></button>
     <div class="dd-menu" id="ddmenu" hidden><div>
-      {products.map(([h, t]) => <a href={h} aria-current={cur(h)}>{t}</a>)}
+      {products.map(([h, t, sub]) => <a href={h} aria-current={cur(h)}>{t}{sub && <small>{sub}</small>}</a>)}
     </div></div>
   </div>
   <a class="l m-hide" href="/blog" aria-current={cur('/blog')}>Blog</a>
@@ -69,7 +70,7 @@ const cur = (h: string) => (path === h || path.startsWith(h + '/') ? 'page' : un
   <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mmenu" aria-label="Mở menu"><span></span><span></span><span></span></button>
 </div>
 <div class="mmenu" id="mmenu" hidden>
-  {mobileNav.map(([h, t]) => <a href={h} aria-current={cur(h)}>{t}</a>)}
+  {mobileNav.map(([h, t, sub]) => <a href={h} aria-current={cur(h)}>{t}{sub && <small>{sub}</small>}</a>)}
 </div></nav>
 <script is:inline>
   (() => {
